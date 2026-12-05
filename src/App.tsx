@@ -1,0 +1,294 @@
+import { useCallback, useEffect, useMemo, useState } from "react";
+import { MapView } from "./MapView";
+import { Ficha } from "./Ficha";
+import { Credits } from "./Credits";
+import {
+  applyFilters, BY_ID, COMARCAS, datingText, distanceKm, EMPTY, ESTILOS_PRESENT, isEmpty, MUNICIPIOS, name, PIECES, styleText, TIPOS_PRESENT,
+  type Filters, type Piece,
+} from "./data";
+import { centuryLabel, ESTILO_ORDER, ESTILOS, GROUP_COLORS, LANGS, TIPOS, tr, detectLang, type Lang } from "./i18n";
+
+type Route = { kind: "home" } | { kind: "piece"; id: string } | { kind: "credits" };
+function parseHash(): Route {
+  const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
+  if (h.startsWith("p/") && BY_ID.has(h.slice(2))) return { kind: "piece", id: h.slice(2) };
+  if (h === "creditos") return { kind: "credits" };
+  return { kind: "home" };
+}
+const go = (h: string) => {
+  location.hash = h;
+};
+
+function loadFavs(): Set<string> {
+  try {
+    return new Set(JSON.parse(localStorage.getItem("pyt-favs") || "[]"));
+  } catch {
+    return new Set();
+  }
+}
+
+const CENTURIES = Array.from({ length: 14 }, (_, i) => i + 5);
+
+export function App() {
+  const [lang, setLang] = useState<Lang>(detectLang);
+  const [route, setRoute] = useState<Route>(parseHash);
+  const [filters, setFilters] = useState<Filters>(EMPTY);
+  const [showFilters, setShowFilters] = useState(false);
+  const [sheet, setSheet] = useState(false); // mobile: list sheet open
+  const [favs, setFavs] = useState<Set<string>>(loadFavs);
+  const [userPos, setUserPos] = useState<[number, number] | null>(null);
+  const [geoMsg, setGeoMsg] = useState<string | null>(null);
+  const [wide, setWide] = useState(() => matchMedia("(min-width: 900px)").matches);
+
+  useEffect(() => {
+    const on = () => setRoute(parseHash());
+    window.addEventListener("hashchange", on);
+    const mq = matchMedia("(min-width: 900px)");
+    const onMq = () => setWide(mq.matches);
+    mq.addEventListener("change", onMq);
+    return () => {
+      window.removeEventListener("hashchange", on);
+      mq.removeEventListener("change", onMq);
+    };
+  }, []);
+  useEffect(() => {
+    localStorage.setItem("pyt-lang", lang);
+    document.documentElement.lang = lang;
+  }, [lang]);
+  useEffect(() => {
+    localStorage.setItem("pyt-favs", JSON.stringify([...favs]));
+  }, [favs]);
+
+  const filtered = useMemo(() => applyFilters(filters, favs), [filters, favs]);
+  const sorted = useMemo(() => {
+    const arr = filtered.map((p) => ({ p, d: userPos ? distanceKm(userPos, [p.la, p.lo]) : null }));
+    if (userPos) arr.sort((a, b) => a.d! - b.d!);
+    else arr.sort((a, b) => a.p.m.localeCompare(b.p.m, "es") || name(a.p, lang).localeCompare(name(b.p, lang), "es"));
+    return arr;
+  }, [filtered, userPos, lang]);
+
+  const selected: Piece | null = route.kind === "piece" ? BY_ID.get(route.id)! : null;
+  const set = <K extends keyof Filters>(k: K, v: Filters[K]) => setFilters((f) => ({ ...f, [k]: v }));
+  const toggle = (k: "tipos" | "estilos", v: string) =>
+    setFilters((f) => ({ ...f, [k]: f[k].includes(v) ? f[k].filter((x) => x !== v) : [...f[k], v] }));
+
+  const toggleFav = useCallback((id: string) => {
+    setFavs((s) => {
+      const n = new Set(s);
+      if (n.has(id)) n.delete(id);
+      else n.add(id);
+      return n;
+    });
+  }, []);
+
+  const locate = () => {
+    if (userPos) {
+      setUserPos(null);
+      return;
+    }
+    if (!navigator.geolocation) {
+      setGeoMsg(tr(lang, "geoError"));
+      return;
+    }
+    setGeoMsg(tr(lang, "locating"));
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        setUserPos([pos.coords.latitude, pos.coords.longitude]);
+        setGeoMsg(null);
+        setSheet(true);
+      },
+      () => setGeoMsg(tr(lang, "geoError")),
+      { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 },
+    );
+  };
+
+  const muniOptions = filters.comarca ? MUNICIPIOS.filter((m) => PIECES.some((p) => p.m === m && p.c === filters.comarca)) : MUNICIPIOS;
+  const tiposOrdered = Object.keys(TIPOS).filter((t) => TIPOS_PRESENT.includes(t));
+  const estilosOrdered = ESTILO_ORDER.filter((e) => ESTILOS_PRESENT.includes(e));
+  const tipoLabel = (t: string) => (lang === "es" ? TIPOS[t].esPl : lang === "en" ? TIPOS[t].en : TIPOS[t].fr);
+
+  const panelOpen = wide || sheet || route.kind !== "home";
+  const filterPanel = (
+    <section className="filters" aria-label={tr(lang, "filters")}>
+      <fieldset>
+        <legend>{tr(lang, "type")}</legend>
+        <div className="chips">
+          {tiposOrdered.map((t) => (
+            <button key={t} className={`chip ${filters.tipos.includes(t) ? "on" : ""}`} onClick={() => toggle("tipos", t)}>
+              <i style={{ background: GROUP_COLORS[TIPOS[t].group] }} />
+              {tipoLabel(t)}
+            </button>
+          ))}
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>{tr(lang, "style")}</legend>
+        <div className="chips">
+          {estilosOrdered.map((e) => (
+            <button key={e} className={`chip ${filters.estilos.includes(e) ? "on" : ""}`} onClick={() => toggle("estilos", e)}>
+              {ESTILOS[e][lang]}
+            </button>
+          ))}
+          <button className={`chip ${filters.estilos.includes("__study") ? "on" : ""}`} onClick={() => toggle("estilos", "__study")}>
+            {tr(lang, "styleFilterStudy")}
+          </button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>{tr(lang, "century")}</legend>
+        <div className="row gap">
+          <label>
+            {tr(lang, "from")}{" "}
+            <select value={filters.from} onChange={(e) => set("from", Math.min(+e.target.value, filters.to))}>
+              {CENTURIES.map((c) => <option key={c} value={c}>{centuryLabel(lang, c)}</option>)}
+            </select>
+          </label>
+          <label>
+            {tr(lang, "to")}{" "}
+            <select value={filters.to} onChange={(e) => set("to", Math.max(+e.target.value, filters.from))}>
+              {CENTURIES.map((c) => <option key={c} value={c}>{centuryLabel(lang, c)}</option>)}
+            </select>
+          </label>
+        </div>
+        <label className="check">
+          <input type="checkbox" checked={filters.study} onChange={(e) => set("study", e.target.checked)} /> {tr(lang, "includeStudy")}
+        </label>
+      </fieldset>
+      <div className="grid2">
+        <label>
+          {tr(lang, "comarca")}
+          <select value={filters.comarca} onChange={(e) => setFilters((f) => ({ ...f, comarca: e.target.value, municipio: "" }))}>
+            <option value="">{tr(lang, "allf")}</option>
+            {COMARCAS.map((c) => <option key={c}>{c}</option>)}
+          </select>
+        </label>
+        <label>
+          {tr(lang, "municipio")}
+          <select value={filters.municipio} onChange={(e) => set("municipio", e.target.value)}>
+            <option value="">{tr(lang, "all")}</option>
+            {muniOptions.map((m) => <option key={m}>{m}</option>)}
+          </select>
+        </label>
+        <label>
+          {tr(lang, "protection")}
+          <select value={filters.bic} onChange={(e) => set("bic", e.target.value as Filters["bic"])}>
+            <option value="">{tr(lang, "all")}</option>
+            <option value="bic">{tr(lang, "onlyBic")}</option>
+            <option value="no">{tr(lang, "noBic")}</option>
+          </select>
+        </label>
+        <label>
+          {tr(lang, "photo")}
+          <select value={filters.foto} onChange={(e) => set("foto", e.target.value as Filters["foto"])}>
+            <option value="">{tr(lang, "allf")}</option>
+            <option value="con">{tr(lang, "withPhoto")}</option>
+            <option value="sin">{tr(lang, "withoutPhoto")}</option>
+          </select>
+        </label>
+      </div>
+      <label className="check">
+        <input type="checkbox" checked={filters.fav} onChange={(e) => set("fav", e.target.checked)} /> ★ {tr(lang, "onlyFav")} ({favs.size})
+      </label>
+      {!isEmpty(filters) && (
+        <button className="btn" onClick={() => setFilters(EMPTY)}>{tr(lang, "clear")}</button>
+      )}
+    </section>
+  );
+
+  return (
+    <div className={`app ${panelOpen ? "panel-open" : ""} ${wide ? "wide" : "narrow"}`}>
+      <header className="topbar">
+        <a className="brand" href="#/" onClick={() => setSheet(false)}>
+          <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" width={34} height={34} />
+          <span>
+            <b>Piedra y Tiempo</b>
+            <small>{tr(lang, "tagline")}</small>
+          </span>
+        </a>
+        <div className="row gap">
+          <div className="langs" role="group" aria-label="Idioma / Language / Langue">
+            {LANGS.map((l) => (
+              <button key={l} className={l === lang ? "on" : ""} onClick={() => setLang(l)}>{l.toUpperCase()}</button>
+            ))}
+          </div>
+          <a className="btn ghost info" href="#/creditos" title={tr(lang, "credits")}>ⓘ<span className="sr">{tr(lang, "credits")}</span></a>
+        </div>
+      </header>
+
+      <MapView
+        pieces={filtered}
+        selected={selected}
+        onSelect={(id) => go(`/p/${encodeURIComponent(id)}`)}
+        userPos={userPos}
+        lang={lang}
+        padding={{ left: wide ? 420 : 0, bottom: wide ? 0 : Math.round(window.innerHeight * 0.7) }}
+      />
+
+      <aside className="panel">
+        {route.kind === "piece" && selected ? (
+          <Ficha
+            p={selected}
+            lang={lang}
+            fav={favs.has(selected.id)}
+            onFav={() => toggleFav(selected.id)}
+            onClose={() => go("/")}
+            dist={userPos ? distanceKm(userPos, [selected.la, selected.lo]) : null}
+          />
+        ) : route.kind === "credits" ? (
+          <Credits lang={lang} onClose={() => go("/")} />
+        ) : (
+          <>
+            <div className="searchbar">
+              <input
+                type="search"
+                value={filters.q}
+                placeholder={tr(lang, "search")}
+                aria-label={tr(lang, "search")}
+                onChange={(e) => set("q", e.target.value)}
+                onFocus={() => setSheet(true)}
+              />
+              <button className={`btn ${showFilters ? "primary" : ""}`} onClick={() => setShowFilters((s) => !s)} aria-expanded={showFilters}>
+                {tr(lang, "filters")}{!isEmpty({ ...filters, q: "" }) ? " •" : ""}
+              </button>
+            </div>
+            <div className="row gap between meta">
+              <span data-testid="count">{tr(lang, "results", { n: filtered.length })}</span>
+              <button className={`btn ghost ${userPos ? "on" : ""}`} onClick={locate}>◎ {tr(lang, userPos ? "nearOff" : "near")}</button>
+            </div>
+            {geoMsg && <p className="muted small">{geoMsg}</p>}
+            {showFilters && filterPanel}
+            <ul className="results">
+              {sorted.slice(0, 300).map(({ p, d }) => (
+                <li key={p.id}>
+                  <a href={`#/p/${encodeURIComponent(p.id)}`}>
+                    <i className="dot" style={{ background: GROUP_COLORS[TIPOS[p.t]?.group ?? "civil"] }} />
+                    <span className="r-main">
+                      <b>{name(p, lang)}</b>
+                      <small>
+                        {p.m} · {p.sc && p.s.length ? datingText(p, lang) : <em className="study-s">{tr(lang, "study")}</em>}
+                        {p.ec && p.e.length ? ` · ${styleText(p, lang)}` : ""}
+                      </small>
+                    </span>
+                    <span className="r-side">
+                      {favs.has(p.id) && "★"}
+                      {p.bic && <span className="bic">BIC</span>}
+                      {d != null && <small>{tr(lang, "km", { d: d.toFixed(1) })}</small>}
+                    </span>
+                  </a>
+                </li>
+              ))}
+              {sorted.length > 300 && <li className="muted small more">+{sorted.length - 300}</li>}
+              {!sorted.length && <li className="muted">{tr(lang, "empty")}</li>}
+            </ul>
+          </>
+        )}
+      </aside>
+
+      {!wide && route.kind === "home" && (
+        <button className="sheet-toggle btn primary" onClick={() => setSheet((s) => !s)}>
+          {sheet ? tr(lang, "map") : `${tr(lang, "list")} · ${filtered.length}`}
+        </button>
+      )}
+    </div>
+  );
+}

@@ -1,0 +1,28 @@
+# Piedra y Tiempo – La Rioja
+
+Mapa del patrimonio de La Rioja desde la Edad Media (s. V) hasta el s. XVIII: iglesias, ermitas, monasterios, castillos y torres y arquitectura civil (palacios, puentes, murallas, hospitales, cruceros y rollos). Interfaz en español, inglés y francés.
+
+**Web (PWA instalable):** https://datt76.github.io/piedra-y-tiempo/
+
+- Mapa con agrupación de marcadores (MapLibre GL + teselas OpenFreeMap / OpenStreetMap), búsqueda, filtros (tipo, estilo, siglo V–XVIII, comarca, municipio, BIC, foto, favoritos), «Cerca de mí», ficha con foto de Wikimedia Commons (autor y licencia), datación, estilo, protección, enlaces a fuentes y «Cómo llegar».
+- Los siglos o estilos no documentados, de confianza baja o con dudas abiertas se muestran como **«En proceso de estudio»** (EN «Under study», FR «En cours d'étude»).
+- Sin cuentas, sin analítica, sin anuncios, sin pagos. Favoritos guardados solo en el dispositivo.
+- Funciona sin conexión: datos e interfaz van empaquetados; las teselas del mapa y las fotos se guardan en caché a medida que se ven.
+
+## Desarrollo
+```bash
+npm ci
+npm run dev            # servidor local
+npm run build          # web -> dist/ (GitHub Pages, base /piedra-y-tiempo/)
+npm run native:sync    # Capacitor (Android/iOS) -> dist-native/ + cap sync
+cd desktop && npm ci && npm run prepare-app && npm run dist:linux   # Electron
+```
+Datos: ver [`data/README.md`](data/README.md). Para regenerar los datos de la app: `python3 data/export_app.py`.
+
+## Apps nativas y de escritorio
+`.github/workflows/native-apps.yml` genera: APK de Android (debug), iOS sin firmar (.ipa), macOS arm64 (.dmg), Windows (.exe portable + .zip) y Linux (AppImage). Son compilaciones sin firmar para pruebas.
+
+## Licencias
+- Datos: ODbL 1.0 (contiene datos de OpenStreetMap); Wikidata CC0; IDERioja CC BY 4.0. Ver [`data/LICENSE-DATA.md`](data/LICENSE-DATA.md).
+- Fotos: Wikimedia Commons, cada una con su licencia (créditos en la app, sección ⓘ).
+- Mapa base: © OpenFreeMap, © OpenMapTiles, © colaboradores de OpenStreetMap.

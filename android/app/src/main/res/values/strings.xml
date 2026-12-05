@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Piedra y Tiempo</string>
+    <string name="title_activity_main">Piedra y Tiempo</string>
+    <string name="package_name">com.datt76.piedraytiempo</string>
+    <string name="custom_url_scheme">com.datt76.piedraytiempo</string>
+</resources>

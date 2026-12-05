@@ -1,0 +1,102 @@
+name: Native apps (Android, iOS, desktop)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: native-apps-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  android:
+    name: Android (debug APK)
+    # The GitHub Ubuntu runner already includes the Android SDK (ANDROID_HOME).
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: npm ci --no-audit --no-fund
+      - name: Build web bundle and sync into the native projects
+        run: npm run native:sync
+      - name: Build debug APK
+        working-directory: android
+        run: ./gradlew assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v7
+        with:
+          name: piedra-y-tiempo-android-debug-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+
+  ios:
+    name: iOS (unsigned build)
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Build web bundle and sync into the native projects
+        run: npm run native:sync
+      - name: Build for iOS device (unsigned)
+        working-directory: ios/App
+        run: |
+          xcodebuild -project App.xcodeproj -scheme App -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build
+      - name: Package unsigned app
+        working-directory: ios/App/build/Build/Products/Release-iphoneos
+        run: |
+          mkdir Payload && cp -R App.app Payload/
+          zip -qry ../../../../piedra-y-tiempo-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v7
+        with:
+          name: piedra-y-tiempo-ios-unsigned
+          path: ios/App/piedra-y-tiempo-unsigned.ipa
+
+  desktop:
+    name: Desktop (${{ matrix.name }}, unsigned)
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: macOS, os: macos-15, script: "dist:mac", artifact: piedra-y-tiempo-desktop-macos, files: "desktop/release/*.dmg" }
+          - { name: Windows, os: windows-2025, script: "dist:win", artifact: piedra-y-tiempo-desktop-windows, files: "desktop/release/*.exe\ndesktop/release/*.zip" }
+          - { name: Linux, os: ubuntu-24.04, script: "dist:linux", artifact: piedra-y-tiempo-desktop-linux, files: "desktop/release/*.AppImage" }
+    runs-on: ${{ matrix.os }}
+    env:
+      CSC_IDENTITY_AUTO_DISCOVERY: "false"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Install Electron tooling
+        working-directory: desktop
+        run: npm ci --no-audit --no-fund
+      - name: Build offline web bundle for desktop
+        working-directory: desktop
+        shell: bash
+        run: npm run prepare-app
+      - name: Package (unsigned)
+        working-directory: desktop
+        run: npm run ${{ matrix.script }} -- --publish never
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.artifact }}
+          path: ${{ matrix.files }}

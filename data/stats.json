@@ -1,0 +1,300 @@
+{
+ "total": 520,
+ "por_tipo": [
+  [
+   "ermita",
+   177
+  ],
+  [
+   "iglesia",
+   177
+  ],
+  [
+   "cruz_rollo",
+   35
+  ],
+  [
+   "castillo",
+   31
+  ],
+  [
+   "palacio",
+   24
+  ],
+  [
+   "monasterio",
+   17
+  ],
+  [
+   "torre",
+   14
+  ],
+  [
+   "muralla_puerta",
+   10
+  ],
+  [
+   "hospital",
+   8
+  ],
+  [
+   "capilla",
+   6
+  ],
+  [
+   "santuario",
+   6
+  ],
+  [
+   "puente",
+   5
+  ],
+  [
+   "convento",
+   4
+  ],
+  [
+   "catedral",
+   3
+  ],
+  [
+   "casa_senorial",
+   2
+  ],
+  [
+   "colegiata",
+   1
+  ]
+ ],
+ "por_estilo": [
+  [
+   "gótico",
+   27
+  ],
+  [
+   "barroco",
+   23
+  ],
+  [
+   "románico",
+   20
+  ],
+  [
+   "renacentista",
+   19
+  ],
+  [
+   "prerrománico",
+   3
+  ],
+  [
+   "mudéjar",
+   1
+  ],
+  [
+   "neoclásico",
+   1
+  ],
+  [
+   "paleocristiano",
+   1
+  ]
+ ],
+ "sin_estilo": 449,
+ "por_siglo": [
+  [
+   5,
+   1
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   7,
+   1
+  ],
+  [
+   9,
+   1
+  ],
+  [
+   10,
+   7
+  ],
+  [
+   11,
+   9
+  ],
+  [
+   12,
+   25
+  ],
+  [
+   13,
+   23
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   15,
+   28
+  ],
+  [
+   16,
+   80
+  ],
+  [
+   17,
+   41
+  ],
+  [
+   18,
+   40
+  ]
+ ],
+ "sin_siglo": 356,
+ "por_comarca": [
+  [
+   "Logroño",
+   106
+  ],
+  [
+   "Haro",
+   91
+  ],
+  [
+   "Arnedo",
+   52
+  ],
+  [
+   "Santo Domingo de la Calzada",
+   45
+  ],
+  [
+   "Nájera",
+   42
+  ],
+  [
+   "Anguiano",
+   38
+  ],
+  [
+   "Camero Viejo",
+   33
+  ],
+  [
+   "Camero Nuevo",
+   33
+  ],
+  [
+   "Cervera",
+   27
+  ],
+  [
+   "Ezcaray",
+   22
+  ],
+  [
+   "Calahorra",
+   20
+  ],
+  [
+   "Alfaro",
+   11
+  ]
+ ],
+ "proteccion": [
+  [
+   "ninguna",
+   405
+  ],
+  [
+   "BIC",
+   115
+  ]
+ ],
+ "con_foto": 176,
+ "por_revisar": 454,
+ "municipios_con_piezas": 143,
+ "con_en": 110,
+ "con_fr": 15,
+ "fuente_principal": [
+  [
+   "OpenStreetMap",
+   312
+  ],
+  [
+   "Wikidata",
+   202
+  ],
+  [
+   "IDERioja (Gobierno de La Rioja) BIC Camino de Santiago",
+   6
+  ]
+ ],
+ "licencias_foto": [
+  [
+   "CC BY-SA 4.0",
+   91
+  ],
+  [
+   "CC0",
+   30
+  ],
+  [
+   "CC BY-SA 3.0",
+   19
+  ],
+  [
+   "CC BY 2.5",
+   14
+  ],
+  [
+   "CC BY 2.0",
+   6
+  ],
+  [
+   "Public domain",
+   6
+  ],
+  [
+   "CC BY-SA 3.0 es",
+   6
+  ],
+  [
+   "CC BY-SA 2.0",
+   2
+  ],
+  [
+   "CC BY-SA 2.5",
+   1
+  ],
+  [
+   "CC BY 4.0",
+   1
+  ]
+ ],
+ "enriquecimiento": {
+  "con_consulta_individual": 163,
+  "confianza": [
+   [
+    "media",
+    100
+   ],
+   [
+    "alta",
+    54
+   ],
+   [
+    "baja",
+    9
+   ]
+  ],
+  "siglo_y_estilo": 67,
+  "solo_siglo": 97,
+  "sin_siglo": 356
+ }
+}

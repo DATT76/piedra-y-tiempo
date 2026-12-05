@@ -1,0 +1,31 @@
+{
+  "name": "piedra-y-tiempo-desktop",
+  "productName": "Piedra y Tiempo",
+  "version": "1.0.0",
+  "description": "Piedra y Tiempo – La Rioja (desktop)",
+  "author": "DATT76",
+  "main": "main.cjs",
+  "private": true,
+  "scripts": {
+    "prepare-app": "node prepare.mjs",
+    "start": "electron .",
+    "dist:linux": "electron-builder --linux AppImage",
+    "dist:win": "electron-builder --win portable zip",
+    "dist:mac": "electron-builder --mac dmg"
+  },
+  "build": {
+    "appId": "com.datt76.piedraytiempo",
+    "productName": "Piedra y Tiempo",
+    "artifactName": "PiedraYTiempo-${version}-${os}-${arch}.${ext}",
+    "files": ["main.cjs", "app/**/*"],
+    "icon": "app/icon-512.png",
+    "directories": { "output": "release" },
+    "linux": { "category": "Education", "target": "AppImage" },
+    "win": { "target": ["portable", "zip"] },
+    "mac": { "target": "dmg", "category": "public.app-category.education", "identity": null }
+  },
+  "devDependencies": {
+    "electron": "^38.0.0",
+    "electron-builder": "^26.0.0"
+  }
+}

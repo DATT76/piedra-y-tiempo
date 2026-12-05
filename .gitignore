@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-native
+dist-desktop
+desktop/app
+desktop/release
+desktop/node_modules
+*.log
+.DS_Store
+__pycache__
+data/enrich/wp
+data/enrich/digest.json
