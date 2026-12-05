@@ -62,6 +62,19 @@ const es: Dict = {
   install: "Instalar en el iPhone/iPad: Compartir → «Añadir a pantalla de inicio».",
   centuries: "siglos",
   centuryOne: "siglo",
+  geoOutside: "Estás fuera de La Rioja. El mapa solo muestra la región, así que «Cerca de mí» funciona dentro de ella.",
+  help: "Ayuda",
+  guide: "Guía de uso",
+  skip: "Saltar",
+  explore: "Explorar",
+  next: "Siguiente",
+  prev: "Anterior",
+  start: "Empezar",
+  closeGuide: "Cerrar",
+  coverKicker: "Patrimonio de La Rioja · siglos V–XVIII",
+  coverSub: "Iglesias, ermitas, monasterios y castillos riojanos, de la Edad Media al siglo XVIII, en un solo mapa.",
+  coverPhoto: "Monasterio de San Millán de Yuso · Foto: horrapics",
+  riojaBoundary: "Límite de La Rioja",
 };
 const en: Dict = {
   tagline: "Heritage of La Rioja · 5th–18th centuries",
@@ -123,6 +136,19 @@ const en: Dict = {
   install: "Install on iPhone/iPad: Share → “Add to Home Screen”.",
   centuries: "centuries",
   centuryOne: "century",
+  geoOutside: "You are outside La Rioja. The map only shows the region, so “Near me” works inside it.",
+  help: "Help",
+  guide: "How to use",
+  skip: "Skip",
+  explore: "Explore",
+  next: "Next",
+  prev: "Back",
+  start: "Get started",
+  closeGuide: "Close",
+  coverKicker: "Heritage of La Rioja · 5th–18th centuries",
+  coverSub: "Churches, hermitages, monasteries and castles of La Rioja, from the Middle Ages to the 18th century, on one map.",
+  coverPhoto: "Monastery of San Millán de Yuso · Photo: horrapics",
+  riojaBoundary: "La Rioja boundary",
 };
 const fr: Dict = {
   tagline: "Patrimoine de La Rioja · Ve–XVIIIe siècles",
@@ -184,6 +210,19 @@ const fr: Dict = {
   install: "Installer sur iPhone/iPad : Partager → « Sur l’écran d’accueil ».",
   centuries: "siècles",
   centuryOne: "siècle",
+  geoOutside: "Vous êtes hors de La Rioja. La carte n’affiche que la région : « Autour de moi » fonctionne à l’intérieur.",
+  help: "Aide",
+  guide: "Guide d’utilisation",
+  skip: "Passer",
+  explore: "Explorer",
+  next: "Suivant",
+  prev: "Retour",
+  start: "Commencer",
+  closeGuide: "Fermer",
+  coverKicker: "Patrimoine de La Rioja · Ve–XVIIIe siècles",
+  coverSub: "Églises, ermitages, monastères et châteaux de La Rioja, du Moyen Âge au XVIIIe siècle, sur une seule carte.",
+  coverPhoto: "Monastère de San Millán de Yuso · Photo : horrapics",
+  riojaBoundary: "Limite de La Rioja",
 };
 export const DICTS: Record<Lang, Dict> = { es, en, fr };
 
@@ -214,10 +253,10 @@ export const TIPOS: Record<string, { es: string; esPl: string; g: "m" | "f"; en:
 };
 export type Group = "religioso" | "monastico" | "militar" | "civil";
 export const GROUP_COLORS: Record<Group, string> = {
-  religioso: "#8a3a2c",
-  monastico: "#5d4f7a",
-  militar: "#3f4d58",
-  civil: "#b0782a",
+  religioso: "#833a32",
+  monastico: "#60346a",
+  militar: "#3b5e7a",
+  civil: "#a67b46",
 };
 export const GROUP_LABEL: Record<Group, Record<Lang, string>> = {
   religioso: { es: "Templos", en: "Churches & chapels", fr: "Églises et chapelles" },

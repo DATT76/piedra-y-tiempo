@@ -10,7 +10,7 @@ function createWindow() {
     minWidth: 360,
     minHeight: 560,
     title: "Piedra y Tiempo",
-    backgroundColor: "#2b2926",
+    backgroundColor: "#2e1625",
     icon: path.join(__dirname, "app", "icon-512.png"),
     webPreferences: { contextIsolation: true, sandbox: true },
   });

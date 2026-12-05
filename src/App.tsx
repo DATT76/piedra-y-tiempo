@@ -2,6 +2,9 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { MapView } from "./MapView";
 import { Ficha } from "./Ficha";
 import { Credits } from "./Credits";
+import { Cover } from "./Cover";
+import { Guide } from "./Guide";
+import { inRioja } from "./geo";
 import {
   applyFilters, BY_ID, COMARCAS, datingText, distanceKm, EMPTY, ESTILOS_PRESENT, isEmpty, MUNICIPIOS, name, PIECES, styleText, TIPOS_PRESENT,
   type Filters, type Piece,
@@ -17,6 +20,23 @@ function parseHash(): Route {
 }
 const go = (h: string) => {
   location.hash = h;
+};
+
+const store = {
+  get: (k: string) => {
+    try {
+      return localStorage.getItem(k);
+    } catch {
+      return null;
+    }
+  },
+  set: (k: string, v: string) => {
+    try {
+      localStorage.setItem(k, v);
+    } catch {
+      /* private mode */
+    }
+  },
 };
 
 function loadFavs(): Set<string> {
@@ -38,6 +58,11 @@ export function App() {
   const [favs, setFavs] = useState<Set<string>>(loadFavs);
   const [userPos, setUserPos] = useState<[number, number] | null>(null);
   const [geoMsg, setGeoMsg] = useState<string | null>(null);
+  // Portada: completa la primera vez, destello breve después; nada si se abre un enlace directo a una ficha.
+  const [cover, setCover] = useState<null | "full" | "brief">(() =>
+    parseHash().kind !== "home" ? null : store.get("pyt-cover") ? "brief" : "full",
+  );
+  const [guide, setGuide] = useState(false);
   const [wide, setWide] = useState(() => matchMedia("(min-width: 900px)").matches);
 
   useEffect(() => {
@@ -58,6 +83,17 @@ export function App() {
   useEffect(() => {
     localStorage.setItem("pyt-favs", JSON.stringify([...favs]));
   }, [favs]);
+
+  const endCover = () => {
+    const first = cover === "full";
+    store.set("pyt-cover", "1");
+    setCover(null);
+    if (first && !store.get("pyt-guide")) setGuide(true);
+  };
+  const closeGuide = () => {
+    store.set("pyt-guide", "1");
+    setGuide(false);
+  };
 
   const filtered = useMemo(() => applyFilters(filters, favs), [filters, favs]);
   const sorted = useMemo(() => {
@@ -93,7 +129,12 @@ export function App() {
     setGeoMsg(tr(lang, "locating"));
     navigator.geolocation.getCurrentPosition(
       (pos) => {
-        setUserPos([pos.coords.latitude, pos.coords.longitude]);
+        const { latitude: la, longitude: lo } = pos.coords;
+        if (!inRioja(la, lo)) {
+          setGeoMsg(tr(lang, "geoOutside"));
+          return;
+        }
+        setUserPos([la, lo]);
         setGeoMsg(null);
         setSheet(true);
       },
@@ -211,6 +252,7 @@ export function App() {
               <button key={l} className={l === lang ? "on" : ""} onClick={() => setLang(l)}>{l.toUpperCase()}</button>
             ))}
           </div>
+          <button className="btn ghost info" onClick={() => setGuide(true)} title={tr(lang, "guide")} data-testid="help">?<span className="sr">{tr(lang, "help")}</span></button>
           <a className="btn ghost info" href="#/creditos" title={tr(lang, "credits")}>ⓘ<span className="sr">{tr(lang, "credits")}</span></a>
         </div>
       </header>
@@ -283,6 +325,9 @@ export function App() {
           </>
         )}
       </aside>
+
+      {guide && <Guide lang={lang} onClose={closeGuide} />}
+      {cover && <Cover lang={lang} setLang={setLang} brief={cover === "brief"} onDone={endCover} />}
 
       {!wide && route.kind === "home" && (
         <button className="sheet-toggle btn primary" onClick={() => setSheet((s) => !s)}>

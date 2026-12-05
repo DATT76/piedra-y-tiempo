@@ -9,9 +9,9 @@ const config: CapacitorConfig = {
   appId: "com.datt76.piedraytiempo",
   appName: "Piedra y Tiempo",
   webDir: "dist-native",
-  backgroundColor: "#2b2926",
-  android: { backgroundColor: "#2b2926" },
-  ios: { backgroundColor: "#2b2926", contentInset: "never" },
+  backgroundColor: "#2e1625",
+  android: { backgroundColor: "#2e1625" },
+  ios: { backgroundColor: "#2e1625", contentInset: "never" },
 };
 
 export default config;

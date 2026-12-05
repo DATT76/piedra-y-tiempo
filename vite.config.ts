@@ -34,8 +34,8 @@ export default defineConfig(({ mode }) => {
             short_name: "Piedra y Tiempo",
             description: "Mapa del patrimonio medieval y moderno de La Rioja (siglos V–XVIII).",
             lang: "es",
-            theme_color: "#2b2926",
-            background_color: "#f3efe8",
+            theme_color: "#2e1625",
+            background_color: "#f5f2ed",
             display: "standalone",
             orientation: "any",
             icons: [

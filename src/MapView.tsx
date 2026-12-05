@@ -3,9 +3,18 @@ import maplibregl, { type GeoJSONSource, type Map as MLMap } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { Piece } from "./data";
 import { GROUP_COLORS, TIPOS, tr, type Lang } from "./i18n";
+import { MAX_BOUNDS, RIOJA_FEATURE, RIOJA_RING, RIOJA_VIEW } from "./geo";
 
 const STYLE = "https://tiles.openfreemap.org/styles/positron";
-const RIOJA: [[number, number], [number, number]] = [[-3.2, 41.88], [-1.62, 42.68]];
+/** Fuera del contorno de La Rioja el mapa se atenúa con el tono «noche» de la paleta. */
+const MASK = {
+  type: "Feature" as const,
+  properties: {},
+  geometry: {
+    type: "Polygon" as const,
+    coordinates: [[[-180, -85], [180, -85], [180, 85], [-180, 85], [-180, -85]], RIOJA_RING],
+  },
+};
 
 /** Base-map place names in the UI language, falling back to the local name. */
 function localizeLabels(m: MLMap, lang: Lang) {
@@ -56,8 +65,11 @@ export function MapView(props: {
       m = new maplibregl.Map({
         container: el.current,
         style: STYLE,
-        bounds: RIOJA,
-        maxBounds: [[-4.6, 41.2], [-0.4, 43.4]],
+        bounds: RIOJA_VIEW,
+        fitBoundsOptions: { padding: 8 },
+        // Solo La Rioja (+ margen pequeño): no se puede desplazar ni alejar hasta otras comunidades.
+        maxBounds: MAX_BOUNDS,
+        minZoom: 7.5,
         attributionControl: { compact: true },
         cooperativeGestures: false,
       });
@@ -66,6 +78,7 @@ export function MapView(props: {
       return;
     }
     map.current = m;
+    if (import.meta.env.DEV || location.search.includes("debug")) (window as unknown as { __pytMap: MLMap }).__pytMap = m; // solo para pruebas
     m.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
     m.on("error", (e) => {
       if (!ready.current && /style|Failed to fetch|NetworkError/i.test(String(e?.error?.message ?? ""))) setFailed(true);
@@ -73,13 +86,17 @@ export function MapView(props: {
     m.on("load", () => {
       ready.current = true;
       setFailed(false);
+      m.addSource("rioja-mask", { type: "geojson", data: MASK });
+      m.addSource("rioja", { type: "geojson", data: RIOJA_FEATURE });
+      m.addLayer({ id: "rioja-mask", type: "fill", source: "rioja-mask", paint: { "fill-color": "#2e1625", "fill-opacity": 0.42 } });
+      m.addLayer({ id: "rioja-line", type: "line", source: "rioja", paint: { "line-color": "#612c3a", "line-width": 2, "line-opacity": 0.85 } });
       m.addSource("pieces", { type: "geojson", data: toGeoJSON(latest.current), cluster: true, clusterRadius: 44, clusterMaxZoom: 13 });
       m.addLayer({
         id: "clusters", type: "circle", source: "pieces", filter: ["has", "point_count"],
         paint: {
-          "circle-color": "#2b2926",
+          "circle-color": "#2e1625",
           "circle-opacity": 0.88,
-          "circle-stroke-color": "#e7dfd1",
+          "circle-stroke-color": "#e8c997",
           "circle-stroke-width": 2,
           "circle-radius": ["step", ["get", "point_count"], 15, 10, 19, 40, 25, 100, 31],
         },
@@ -87,20 +104,20 @@ export function MapView(props: {
       m.addLayer({
         id: "cluster-count", type: "symbol", source: "pieces", filter: ["has", "point_count"],
         layout: { "text-field": ["get", "point_count_abbreviated"], "text-size": 13, "text-font": ["Noto Sans Bold"] },
-        paint: { "text-color": "#f3efe8" },
+        paint: { "text-color": "#f5f2ed" },
       });
       m.addLayer({
         id: "points", type: "circle", source: "pieces", filter: ["!", ["has", "point_count"]],
         paint: {
           "circle-color": ["get", "color"],
           "circle-radius": ["case", ["==", ["get", "bic"], 1], 8, 6.5],
-          "circle-stroke-color": ["case", ["==", ["get", "bic"], 1], "#e9c46a", "#f3efe8"],
+          "circle-stroke-color": ["case", ["==", ["get", "bic"], 1], "#ca9652", "#f5f2ed"],
           "circle-stroke-width": ["case", ["==", ["get", "bic"], 1], 2.6, 1.8],
         },
       });
       m.addLayer({
         id: "selected", type: "circle", source: "pieces", filter: ["==", ["get", "id"], ""],
-        paint: { "circle-color": "rgba(0,0,0,0)", "circle-radius": 14, "circle-stroke-color": "#a8642a", "circle-stroke-width": 3 },
+        paint: { "circle-color": "rgba(0,0,0,0)", "circle-radius": 14, "circle-stroke-color": "#7b5b36", "circle-stroke-width": 3 },
       });
       m.on("click", "clusters", async (e) => {
         const f = e.features?.[0];
