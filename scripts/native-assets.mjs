@@ -56,7 +56,7 @@ for (const f of walk("android/app/src/main/res")) {
 const ios = "ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png";
 if (existsSync(ios)) {
   const inner = await sharp(svg).resize(1024 - 320, 1024 - 320).png().toBuffer();
-  await sharp({ create: { width: 1024, height: 1024, channels: 3, background: NOCHE } }).composite([{ input: inner, top: 160, left: 160 }]).png().toFile(ios);
+  await sharp({ create: { width: 1024, height: 1024, channels: 3, background: NOCHE } }).composite([{ input: inner, top: 160, left: 160 }]).flatten({ background: NOCHE }).removeAlpha().png().toFile(ios);
   n++;
 }
 console.log("native assets ok:", n);
