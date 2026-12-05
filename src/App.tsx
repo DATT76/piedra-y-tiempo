@@ -55,7 +55,12 @@ export function App() {
   const [route, setRoute] = useState<Route>(parseHash);
   const [filters, setFilters] = useState<Filters>(EMPTY);
   const [showFilters, setShowFilters] = useState(false);
-  const [sheet, setSheet] = useState(false); // mobile: list sheet open
+  const [panel, setPanel] = useState(() => {
+    const saved = store.get("pyt-panel");
+    if (saved === "0") return false;
+    if (saved === "1") return true;
+    return matchMedia("(min-width: 900px)").matches;
+  });
   const [favs, setFavs] = useState<Set<string>>(loadFavs);
   const [userPos, setUserPos] = useState<[number, number] | null>(null);
   const [geoMsg, setGeoMsg] = useState<string | null>(null);
@@ -84,6 +89,13 @@ export function App() {
   useEffect(() => {
     localStorage.setItem("pyt-favs", JSON.stringify([...favs]));
   }, [favs]);
+  useEffect(() => {
+    store.set("pyt-panel", panel ? "1" : "0");
+  }, [panel]);
+  // Al abrir una ficha o créditos, sacar el panel para que se vean.
+  useEffect(() => {
+    if (route.kind !== "home") setPanel(true);
+  }, [route.kind, route.kind === "piece" ? route.id : ""]);
 
   const endCover = () => {
     const first = cover === "full";
@@ -137,7 +149,7 @@ export function App() {
         }
         setUserPos([la, lo]);
         setGeoMsg(null);
-        setSheet(true);
+        setPanel(true);
       },
       () => setGeoMsg(tr(lang, "geoError")),
       { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 },
@@ -149,7 +161,8 @@ export function App() {
   const estilosOrdered = ESTILO_ORDER.filter((e) => ESTILOS_PRESENT.includes(e));
   const tipoLabel = (t: string) => (lang === "es" ? TIPOS[t].esPl : lang === "en" ? TIPOS[t].en : TIPOS[t].fr);
 
-  const panelOpen = wide || sheet || route.kind !== "home";
+  const panelOpen = panel;
+  const togglePanel = () => setPanel((v) => !v);
   const filterPanel = (
     <section className="filters" aria-label={tr(lang, "filters")}>
       <fieldset>
@@ -240,7 +253,7 @@ export function App() {
   return (
     <div className={`app ${panelOpen ? "panel-open" : ""} ${wide ? "wide" : "narrow"}`}>
       <header className="topbar">
-        <a className="brand" href="#/" onClick={() => setSheet(false)}>
+        <a className="brand" href="#/" onClick={() => { if (!wide) setPanel(false); }}>
           <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" width={34} height={34} />
           <span>
             <b>Piedra y Tiempo</b>
@@ -264,10 +277,11 @@ export function App() {
         onSelect={(id) => go(`/p/${encodeURIComponent(id)}`)}
         userPos={userPos}
         lang={lang}
-        padding={{ left: wide ? 420 : 0, bottom: wide ? 0 : Math.round(window.innerHeight * 0.7) }}
+        padding={{ left: wide && panelOpen ? 420 : 0, bottom: wide || !panelOpen ? 0 : Math.round(window.innerHeight * 0.7) }}
+        panelOpen={panelOpen}
       />
 
-      <aside className="panel">
+      <aside className="panel" id="pyt-panel" data-testid="panel">
         {route.kind === "piece" && selected ? (
           <Ficha
             p={selected}
@@ -288,7 +302,7 @@ export function App() {
                 placeholder={tr(lang, "search")}
                 aria-label={tr(lang, "search")}
                 onChange={(e) => set("q", e.target.value)}
-                onFocus={() => setSheet(true)}
+                onFocus={() => setPanel(true)}
               />
               <button className={`btn ${showFilters ? "primary" : ""}`} onClick={() => setShowFilters((s) => !s)} aria-expanded={showFilters}>
                 {tr(lang, "filters")}{!isEmpty({ ...filters, q: "" }) ? " •" : ""}
@@ -330,12 +344,34 @@ export function App() {
       {guide && <Guide lang={lang} onClose={closeGuide} />}
       {cover && <Cover lang={lang} setLang={setLang} brief={cover === "brief"} onDone={endCover} />}
       {!cover && !guide && (
-        <RotateHint lang={lang} blocked={!wide && (sheet || route.kind !== "home")} />
+        <RotateHint lang={lang} blocked={!wide && (panel || route.kind !== "home")} />
+      )}
+
+      {wide && (
+        <button
+          type="button"
+          className="panel-fold"
+          data-testid="panel-fold"
+          aria-expanded={panelOpen}
+          aria-controls="pyt-panel"
+          title={tr(lang, panelOpen ? "panelHide" : "panelShow")}
+          onClick={togglePanel}
+        >
+          <span aria-hidden="true">{panelOpen ? "‹" : "›"}</span>
+          <span className="sr">{tr(lang, panelOpen ? "panelHide" : "panelShow")}</span>
+        </button>
       )}
 
       {!wide && route.kind === "home" && (
-        <button className="sheet-toggle btn primary" onClick={() => setSheet((s) => !s)}>
-          {sheet ? tr(lang, "map") : `${tr(lang, "list")} · ${filtered.length}`}
+        <button
+          type="button"
+          className="sheet-toggle btn primary"
+          data-testid="panel-fold"
+          aria-expanded={panelOpen}
+          aria-controls="pyt-panel"
+          onClick={togglePanel}
+        >
+          {panelOpen ? tr(lang, "map") : `${tr(lang, "list")} · ${filtered.length}`}
         </button>
       )}
     </div>

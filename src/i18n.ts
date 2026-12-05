@@ -78,6 +78,8 @@ const es: Dict = {
   rotateHint: "Para ver mejor el mapa, pon el móvil preferiblemente en horizontal.",
   understood: "Entendido",
   dontShowAgain: "No volver a mostrar",
+  panelHide: "Ocultar el listado",
+  panelShow: "Mostrar el listado",
 };
 const en: Dict = {
   tagline: "Heritage of La Rioja · 5th–18th centuries",
@@ -155,6 +157,8 @@ const en: Dict = {
   rotateHint: "For a better view of the map, please turn your phone to landscape.",
   understood: "Got it",
   dontShowAgain: "Don’t show again",
+  panelHide: "Hide the list",
+  panelShow: "Show the list",
 };
 const fr: Dict = {
   tagline: "Patrimoine de La Rioja · Ve–XVIIIe siècles",
@@ -232,6 +236,8 @@ const fr: Dict = {
   rotateHint: "Pour mieux voir la carte, passez de préférence le téléphone en mode paysage.",
   understood: "Compris",
   dontShowAgain: "Ne plus afficher",
+  panelHide: "Masquer la liste",
+  panelShow: "Afficher la liste",
 };
 export const DICTS: Record<Lang, Dict> = { es, en, fr };
 

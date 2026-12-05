@@ -4,6 +4,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import type { Piece } from "./data";
 import { GROUP_COLORS, TIPOS, tr, type Lang } from "./i18n";
 import { boundsEqual, mapPadding, maxBoundsForViewport, RIOJA_FEATURE, RIOJA_RING, RIOJA_VIEW, type LngBounds } from "./geo";
+import { attachTrackpadNav } from "./trackpad";
 
 const STYLE = "https://tiles.openfreemap.org/styles/positron";
 /** Fuera del contorno de La Rioja el mapa se atenúa con el tono «noche» de la paleta. */
@@ -45,6 +46,7 @@ export function MapView(props: {
   userPos: [number, number] | null;
   lang: Lang;
   padding: { left: number; bottom: number };
+  panelOpen?: boolean;
 }) {
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<MLMap | null>(null);
@@ -65,7 +67,9 @@ export function MapView(props: {
     const pad = mapPadding(c.clientWidth);
     const next = maxBoundsForViewport(c.clientWidth, c.clientHeight, pad);
     m.setMaxBounds(next);
-    m.setMinZoom(6);
+    const cam = m.cameraForBounds(next, { padding: 0 });
+    const floor = cam?.zoom != null ? Math.max(5, cam.zoom - 0.02) : 6;
+    m.setMinZoom(floor);
     if (fit && !selectedRef.current) {
       m.fitBounds(RIOJA_VIEW, { padding: pad, duration: ready.current ? 400 : 0 });
     }
@@ -92,6 +96,7 @@ export function MapView(props: {
       return;
     }
     map.current = m;
+    const detachTrackpad = attachTrackpadNav(m);
     if (import.meta.env.DEV || location.search.includes("debug")) {
       const w = window as unknown as { __pytMap: MLMap; __pytLimits: () => LngBounds };
       w.__pytMap = m;
@@ -109,8 +114,9 @@ export function MapView(props: {
       setFailed(false);
       m.addSource("rioja-mask", { type: "geojson", data: MASK });
       m.addSource("rioja", { type: "geojson", data: RIOJA_FEATURE });
-      m.addLayer({ id: "rioja-mask", type: "fill", source: "rioja-mask", paint: { "fill-color": "#2e1625", "fill-opacity": 0.42 } });
-      m.addLayer({ id: "rioja-line", type: "line", source: "rioja", paint: { "line-color": "#612c3a", "line-width": 2, "line-opacity": 0.85 } });
+      m.addLayer({ id: "rioja-mask", type: "fill", source: "rioja-mask", paint: { "fill-color": "#2e1625", "fill-opacity": 0.78 } });
+      m.addLayer({ id: "rioja-halo", type: "line", source: "rioja", paint: { "line-color": "#2e1625", "line-width": 8, "line-opacity": 0.7, "line-blur": 1.2 } });
+      m.addLayer({ id: "rioja-line", type: "line", source: "rioja", paint: { "line-color": "#ca9652", "line-width": 3.4, "line-opacity": 1 } });
       m.addSource("pieces", { type: "geojson", data: toGeoJSON(latest.current), cluster: true, clusterRadius: 44, clusterMaxZoom: 13 });
       m.addLayer({
         id: "clusters", type: "circle", source: "pieces", filter: ["has", "point_count"],
@@ -160,7 +166,8 @@ export function MapView(props: {
     });
     let last: LngBounds = maxBoundsForViewport(m.getContainer().clientWidth, m.getContainer().clientHeight);
     const onSize = () => {
-      const next = maxBoundsForViewport(m.getContainer().clientWidth, m.getContainer().clientHeight);
+      m.resize();
+      const next = maxBoundsForViewport(m.getContainer().clientWidth, m.getContainer().clientHeight, mapPadding(m.getContainer().clientWidth));
       const changed = !boundsEqual(last, next);
       last = next;
       applyLimits(m, changed && ready.current);
@@ -169,6 +176,7 @@ export function MapView(props: {
     ro.observe(m.getContainer());
     window.addEventListener("orientationchange", onSize);
     return () => {
+      detachTrackpad();
       ro.disconnect();
       window.removeEventListener("orientationchange", onSize);
       m.remove();
@@ -180,6 +188,21 @@ export function MapView(props: {
   useEffect(() => {
     if (map.current && ready.current) localizeLabels(map.current, props.lang);
   }, [props.lang]);
+
+  useEffect(() => {
+    const m = map.current;
+    if (!m) return;
+    const run = () => {
+      m.resize();
+      if (ready.current) applyLimits(m, false);
+    };
+    const a = requestAnimationFrame(run);
+    const t = window.setTimeout(run, 280);
+    return () => {
+      cancelAnimationFrame(a);
+      clearTimeout(t);
+    };
+  }, [props.panelOpen]);
 
   useEffect(() => {
     const m = map.current;

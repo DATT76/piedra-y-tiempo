@@ -67,8 +67,10 @@ button { font: inherit; color: inherit; }
   position: absolute; z-index: 20; background: var(--lime);
   overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 12px 14px calc(20px + env(safe-area-inset-bottom));
 }
-.wide .panel { top: var(--top); left: 0; bottom: 0; width: 420px; border-right: 1px solid var(--lime-3); box-shadow: 2px 0 14px rgba(0, 0, 0, 0.08); }
-.wide .map-wrap { left: 420px; }
+.wide .panel { top: var(--top); left: 0; bottom: 0; width: 420px; border-right: 1px solid var(--lime-3); box-shadow: 2px 0 14px rgba(0, 0, 0, 0.08); transition: transform 0.25s ease; }
+.wide .map-wrap { left: 420px; transition: left 0.25s ease; }
+.wide:not(.panel-open) .panel { transform: translateX(-105%); pointer-events: none; }
+.wide:not(.panel-open) .map-wrap { left: 0; }
 .narrow .panel {
   left: 0; right: 0; bottom: 0; height: 62vh; border-radius: 18px 18px 0 0;
   box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.18); transform: translateY(105%); transition: transform 0.25s ease;
@@ -266,4 +268,24 @@ h2, h3 { color: var(--vino); }
 .rotate-hint .btn.primary:hover { background: var(--oro-c); }
 @media (prefers-reduced-motion: reduce) {
   .rotate-hint { animation: none; }
+}
+
+/* ---- Plegar / desplegar el listado ---- */
+.panel-fold {
+  position: absolute; z-index: 26;
+  top: calc(var(--top) + 14px);
+  left: 420px;
+  width: 28px; height: 56px; padding: 0;
+  display: grid; place-items: center;
+  background: var(--noche); color: var(--oro-c);
+  border: 1px solid var(--oro); border-left: 0;
+  border-radius: 0 10px 10px 0;
+  font-size: 1.35rem; line-height: 1; cursor: pointer;
+  box-shadow: 2px 2px 12px rgba(46, 22, 37, 0.28);
+}
+.wide:not(.panel-open) .panel-fold { left: 0; }
+.panel-fold:hover { background: var(--vino); }
+.panel-fold:focus-visible { outline: 2px solid var(--oro); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .wide .panel, .wide .map-wrap { transition: none; }
 }
