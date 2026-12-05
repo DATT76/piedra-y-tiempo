@@ -1,53 +1,53 @@
 {
- "total": 520,
+ "total": 460,
  "por_tipo": [
   [
    "ermita",
-   177
+   159
   ],
   [
    "iglesia",
-   177
+   157
   ],
   [
    "cruz_rollo",
-   35
+   33
   ],
   [
    "castillo",
-   31
+   27
   ],
   [
    "palacio",
-   24
+   21
   ],
   [
    "monasterio",
-   17
+   13
   ],
   [
    "torre",
-   14
+   13
   ],
   [
    "muralla_puerta",
-   10
-  ],
-  [
-   "hospital",
-   8
-  ],
-  [
-   "capilla",
-   6
+   7
   ],
   [
    "santuario",
    6
   ],
   [
+   "capilla",
+   5
+  ],
+  [
    "puente",
    5
+  ],
+  [
+   "hospital",
+   4
   ],
   [
    "convento",
@@ -68,31 +68,47 @@
  ],
  "por_estilo": [
   [
-   "gótico",
-   27
+   "barroco",
+   69
   ],
   [
-   "barroco",
-   23
+   "gótico",
+   46
   ],
   [
    "románico",
-   20
+   44
   ],
   [
    "renacentista",
-   19
+   27
   ],
   [
-   "prerrománico",
+   "clasicista",
+   10
+  ],
+  [
+   "mozárabe",
    3
   ],
   [
    "mudéjar",
-   1
+   3
+  ],
+  [
+   "visigodo",
+   2
+  ],
+  [
+   "prerrománico",
+   2
   ],
   [
    "neoclásico",
+   1
+  ],
+  [
+   "plateresco",
    1
   ],
   [
@@ -100,7 +116,7 @@
    1
   ]
  ],
- "sin_estilo": 449,
+ "sin_estilo": 282,
  "por_siglo": [
   [
    5,
@@ -108,19 +124,19 @@
   ],
   [
    6,
-   1
+   4
   ],
   [
    7,
-   1
+   3
   ],
   [
    9,
-   1
+   2
   ],
   [
    10,
-   7
+   13
   ],
   [
    11,
@@ -128,70 +144,70 @@
   ],
   [
    12,
-   25
+   44
   ],
   [
    13,
-   23
+   49
   ],
   [
    14,
-   15
+   34
   ],
   [
    15,
-   28
+   51
   ],
   [
    16,
-   80
+   195
   ],
   [
    17,
-   41
+   126
   ],
   [
    18,
-   40
+   143
   ]
  ],
- "sin_siglo": 356,
+ "sin_siglo": 33,
  "por_comarca": [
   [
    "Logroño",
-   106
+   85
   ],
   [
    "Haro",
-   91
+   84
   ],
   [
    "Arnedo",
-   52
-  ],
-  [
-   "Santo Domingo de la Calzada",
    45
   ],
   [
-   "Nájera",
-   42
-  ],
-  [
    "Anguiano",
-   38
+   37
   ],
   [
-   "Camero Viejo",
-   33
+   "Santo Domingo de la Calzada",
+   37
+  ],
+  [
+   "Nájera",
+   35
   ],
   [
    "Camero Nuevo",
    33
   ],
   [
+   "Camero Viejo",
+   32
+  ],
+  [
    "Cervera",
-   27
+   23
   ],
   [
    "Ezcaray",
@@ -199,7 +215,7 @@
   ],
   [
    "Calahorra",
-   20
+   16
   ],
   [
    "Alfaro",
@@ -209,44 +225,52 @@
  "proteccion": [
   [
    "ninguna",
-   405
+   320
   ],
   [
    "BIC",
-   115
+   140
   ]
  ],
- "con_foto": 176,
- "por_revisar": 454,
- "municipios_con_piezas": 143,
- "con_en": 110,
- "con_fr": 15,
+ "con_foto": 173,
+ "por_revisar": 281,
+ "municipios_con_piezas": 139,
+ "con_en": 0,
+ "con_fr": 0,
  "fuente_principal": [
   [
    "OpenStreetMap",
-   312
+   263
   ],
   [
    "Wikidata",
-   202
+   192
+  ],
+  [
+   "Hispania Nostra – Lista Roja",
+   2
   ],
   [
    "IDERioja (Gobierno de La Rioja) BIC Camino de Santiago",
-   6
+   2
+  ],
+  [
+   "Hispania Nostra – Lista Verde",
+   1
   ]
  ],
  "licencias_foto": [
   [
    "CC BY-SA 4.0",
-   91
+   90
   ],
   [
    "CC0",
-   30
+   29
   ],
   [
    "CC BY-SA 3.0",
-   19
+   18
   ],
   [
    "CC BY 2.5",
@@ -278,23 +302,23 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 163,
+  "con_consulta_individual": 427,
   "confianza": [
    [
     "media",
-    100
+    275
    ],
    [
     "alta",
-    54
+    137
    ],
    [
     "baja",
-    9
+    15
    ]
   ],
-  "siglo_y_estilo": 67,
-  "solo_siglo": 97,
-  "sin_siglo": 356
+  "siglo_y_estilo": 178,
+  "solo_siglo": 249,
+  "sin_siglo": 33
  }
 }

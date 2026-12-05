@@ -53,7 +53,6 @@ export function Ficha({ p, lang, fav, onFav, onClose, dist }: { p: Piece; lang: 
       )}
       <p className="kicker">{tipo}{p.ru ? ` · ${tr(lang, "ruins")}` : ""}{dist != null ? ` · ${tr(lang, "km", { d: dist.toFixed(1) })}` : ""}</p>
       <h2>{name(p, lang)}</h2>
-      {name(p, lang) !== p.n && <p className="muted">{p.n}</p>}
       <p className="place">{p.m}{p.c ? ` · ${tr(lang, "comarca")}: ${p.c}` : ""}</p>
 
       <dl className="facts">
@@ -63,6 +62,12 @@ export function Ficha({ p, lang, fav, onFav, onClose, dist }: { p: Piece; lang: 
         <dd>{p.ec && p.e.length ? styleText(p, lang) : <Study lang={lang} />}</dd>
         <dt>{tr(lang, "protection")}</dt>
         <dd>{p.bic ? <>{tr(lang, "bic")}{p.code.length ? <small className="code"> {p.code.join(", ")}</small> : null}</> : tr(lang, "noProtection")}</dd>
+        {p.est && (
+          <>
+            <dt>{tr(lang, "condition")}</dt>
+            <dd>{p.est[lang]}</dd>
+          </>
+        )}
         {p.conf && (p.sc || p.ec) && (
           <>
             <dt>{tr(lang, "confidence")}</dt>
@@ -70,6 +75,9 @@ export function Ficha({ p, lang, fav, onFav, onClose, dist }: { p: Piece; lang: 
           </>
         )}
       </dl>
+      {p.sg && (
+        <p className="nota segun" data-testid="segun"><strong>ⓘ</strong> {p.sg[lang]}</p>
+      )}
       <p className="desc">{describe(p, lang)}</p>
       {p.nota && (
         <p className="nota"><strong>{tr(lang, "datingNote")}:</strong> {p.nota}</p>

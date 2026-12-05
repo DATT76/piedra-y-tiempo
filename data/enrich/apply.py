@@ -1,20 +1,24 @@
-import json,re,csv,urllib.parse,collections as C
-import os
+import json,re,csv,urllib.parse,collections as C,os
 BASE=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')+'/'
 P=json.load(open(BASE+'enrich/pieces_v0.json'))
+if os.path.exists(BASE+'enrich/nuevas.json'): P=P+json.load(open(BASE+'enrich/nuevas.json'))
 MP=json.load(open(BASE+'enrich/muni_pages.json'));MON=json.load(open(BASE+'enrich/mon_pages.json'))
-dec={}
+dec={};SETS={}
 for l in open(BASE+'enrich/decisions.jsonl'):
-    d=json.loads(l);dec[d['id']]=d
+    d=json.loads(l)
+    if d.get('set'): SETS.setdefault(d['id'],{}).update(d['set'])
+    if d.get('solo_set'): continue
+    dec[d['id']]=d
 def wp(t): return 'https://es.wikipedia.org/wiki/'+urllib.parse.quote(t.replace(' ','_'),safe="()_,.-")
 def host(u): return re.sub(r'^www\.','',urllib.parse.urlparse(u).netloc)
 LICW='CC BY-SA 4.0 (solo se anota el dato; texto no copiado)'
 RETAB=re.compile(r'retablo|imagen|talla|pila|lienzo|pintur|órgano',re.I)
-VALID={'románico','gótico','renacentista','barroco','mudéjar','neoclásico','prerrománico','paleocristiano'}
-DUDAS={'Q16489562':'s. V frente a s. IX-X según fuentes','Q106576711':'origen s. XI, reconstruido tras 1775; fábrica principal quizá s. XVIII-XIX','Q126617920':'probablemente s. X-XI, sin confirmar','Q56189995':'finales s. XIII frente a hacia 1200','Q11693418':'siglo de la torre románica no confirmado','Q43116127':'mozárabe, sin siglo','ide-337075':'s. XIV deducido (muerte del obispo en 1348)','Q57305557':'fecha 1752 por confirmar'}
+VALID={'visigodo','mozárabe','clasicista','manierista','rococó','herreriano','plateresco','románico','gótico','renacentista','barroco','mudéjar','neoclásico','prerrománico','paleocristiano'}
+DUDAS={}  # t60: las tres dudas fijas se resolvieron con estudios (ver decisions.jsonl)
 excl_new=[];n_upd=0;stats=C.Counter()
 out=[]
 for p in P:
+    if p['id'] in SETS: p.update(SETS[p['id']])
     d=dec.get(p['id'])
     if not d: out.append(p);continue
     # sources
@@ -22,6 +26,7 @@ for p in P:
     if d.get('excluir'):
         excl_new.append({'id':p['id'],'nombre':p['nombre'],'motivo':d['motivo']+' [confianza %s]'%d['conf'],'fuente':'enriquecimiento','lat':p['lat'],'lon':p['lon'],'url':'; '.join(urls)})
         stats['excluidos']+=1;continue
+    if d.get('proteccion'): p['proteccion']=d['proteccion'];p['proteccion_nota']=d.get('proteccion_nota')
     s=sorted({c for c in d['siglos'] if 5<=c<=18})
     st=[x for x in d['estilos'] if x in VALID]
     if d['src']=='muni' and RETAB.search(d.get('nota') or '') and not d['siglos']: st=[]
@@ -55,12 +60,16 @@ for p in out:
     baja=dz.get('confianza')=='baja'
     if p['id'] in DUDAS:
         p['duda']=DUDAS[p['id']];p['por_revisar']=True;p['motivo']='duda abierta: '+DUDAS[p['id']]
-    else: p['duda']=None
+    else:
+        p['duda']=SETS.get(p['id'],{}).get('duda') or None
+        if p['duda']: p['por_revisar']=True;p['motivo']='duda abierta: '+p['duda']
     mot=p.get('motivo') or ''
     sc=bool(p['siglos']) and not baja and not p['duda'] and 'inferido' not in mot and 'fecha desconocida' not in mot
     ec=bool(p['estilos']) and not baja and not p['duda']
     p['siglo_estado']='confirmado' if sc else 'en_estudio'
     p['estilo_estado']='confirmado' if ec else 'en_estudio'
+    p['nombre_en']=None
+    p['nombre_fr']=None
 P=out
 P.sort(key=lambda p:(p['municipio'] or '',p['nombre']))
 json.dump(P,open(BASE+'pieces.json','w'),ensure_ascii=False,indent=1)

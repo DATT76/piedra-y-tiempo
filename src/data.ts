@@ -2,7 +2,7 @@ import raw from "./data/pieces.json";
 import { centuriesText, ESTILOS, TIPOS, tr, type Lang } from "./i18n";
 
 export type Piece = {
-  id: string; n: string; en: string | null; fr: string | null; t: string;
+  id: string; n: string; t: string;
   e: string[]; s: number[]; sc: boolean; ec: boolean;
   m: string; c: string | null; la: number; lo: number;
   bic: boolean; code: string[]; ru: boolean;
@@ -10,12 +10,16 @@ export type Piece = {
   src: { l: string; u: string; lic: string }[];
   ph: { th: string; page: string; a: string; lic: string; licu: string; file: string } | null;
   conf: "alta" | "media" | "baja" | null; nota: string | null;
+  /** «Según algunas fuentes…» (ES/EN/FR) when sources disagree on date or name. */
+  sg: Record<Lang, string> | null;
+  /** Conservation state (ES/EN/FR), when known. */
+  est: Record<Lang, string> | null;
 };
 export const DATA = raw as unknown as { meta: { generado: string; total: number }; pieces: Piece[] };
 export const PIECES = DATA.pieces;
 export const BY_ID = new Map(PIECES.map((p) => [p.id, p]));
 
-export const name = (p: Piece, lang: Lang) => (lang === "en" && p.en) || (lang === "fr" && p.fr) || p.n;
+export const name = (p: Piece, _lang?: Lang) => p.n;
 
 export const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
@@ -64,7 +68,7 @@ export function applyFilters(f: Filters, favs: Set<string>) {
   const q = norm(f.q.trim());
   const fullRange = f.from === 5 && f.to === 18;
   return PIECES.filter((p) => {
-    if (q && !norm(`${p.n} ${p.en ?? ""} ${p.fr ?? ""} ${p.m}`).includes(q)) return false;
+    if (q && !norm(`${p.n} ${p.m}`).includes(q)) return false;
     if (f.tipos.length && !f.tipos.includes(p.t)) return false;
     if (f.estilos.length) {
       const ok = f.estilos.some((e) => (e === "__study" ? !p.ec : p.ec && p.e.includes(e)));

@@ -1,74 +1,78 @@
 # Estadísticas
 
-Total: 520
+Total: 460
 
 ## Tipo
-- ermita: 177
-- iglesia: 177
-- cruz_rollo: 35
-- castillo: 31
-- palacio: 24
-- monasterio: 17
-- torre: 14
-- muralla_puerta: 10
-- hospital: 8
-- capilla: 6
+- ermita: 159
+- iglesia: 157
+- cruz_rollo: 33
+- castillo: 27
+- palacio: 21
+- monasterio: 13
+- torre: 13
+- muralla_puerta: 7
 - santuario: 6
+- capilla: 5
 - puente: 5
+- hospital: 4
 - convento: 4
 - catedral: 3
 - casa_senorial: 2
 - colegiata: 1
 
-## Estilo (solo 71 tienen estilo)
-- gótico: 27
-- barroco: 23
-- románico: 20
-- renacentista: 19
-- prerrománico: 3
-- mudéjar: 1
+## Estilo (solo 178 tienen estilo)
+- barroco: 69
+- gótico: 46
+- románico: 44
+- renacentista: 27
+- clasicista: 10
+- mozárabe: 3
+- mudéjar: 3
+- visigodo: 2
+- prerrománico: 2
 - neoclásico: 1
+- plateresco: 1
 - paleocristiano: 1
 
-## Siglo (356 sin siglo)
+## Siglo (33 sin siglo)
 - s. 5: 1
-- s. 6: 1
-- s. 7: 1
-- s. 9: 1
-- s. 10: 7
+- s. 6: 4
+- s. 7: 3
+- s. 9: 2
+- s. 10: 13
 - s. 11: 9
-- s. 12: 25
-- s. 13: 23
-- s. 14: 15
-- s. 15: 28
-- s. 16: 80
-- s. 17: 41
-- s. 18: 40
+- s. 12: 44
+- s. 13: 49
+- s. 14: 34
+- s. 15: 51
+- s. 16: 195
+- s. 17: 126
+- s. 18: 143
 
 ## Comarca (aprox.)
-- Logroño: 106
-- Haro: 91
-- Arnedo: 52
-- Santo Domingo de la Calzada: 45
-- Nájera: 42
-- Anguiano: 38
-- Camero Viejo: 33
+- Logroño: 85
+- Haro: 84
+- Arnedo: 45
+- Anguiano: 37
+- Santo Domingo de la Calzada: 37
+- Nájera: 35
 - Camero Nuevo: 33
-- Cervera: 27
+- Camero Viejo: 32
+- Cervera: 23
 - Ezcaray: 22
-- Calahorra: 20
+- Calahorra: 16
 - Alfaro: 11
 
 ## Protección
-- ninguna: 405
-- BIC: 115
+- ninguna: 320
+- BIC: 140
 
-Con foto: 176 · por_revisar: 454 · municipios con piezas: 143/174 · nombre EN: 110 · nombre FR: 15
+Con foto: 173 · por_revisar: 281 · municipios con piezas: 139/174 · nombre EN: 0 · nombre FR: 0
 
 ## Licencias de foto
-- CC BY-SA 4.0: 91
-- CC0: 30
-- CC BY-SA 3.0: 19
+- CC BY-SA 4.0: 90
+- CC0: 29
+- CC BY-SA 3.0: 18
 - CC BY 2.5: 14
 - CC BY 2.0: 6
 - Public domain: 6
@@ -78,6 +82,6 @@ Con foto: 176 · por_revisar: 454 · municipios con piezas: 143/174 · nombre EN
 - CC BY 4.0: 1
 
 ## Enriquecimiento (consulta individual)
-- piezas con datación consultada una a una: 163 (confianza: media 100, alta 54, baja 9)
-- con siglo y estilo: 67 · solo siglo: 97 · sin siglo: 356
+- piezas con datación consultada una a una: 427 (confianza: media 275, alta 137, baja 15)
+- con siglo y estilo: 178 · solo siglo: 249 · sin siglo: 33
 - por_revisar queda activo si falta siglo o estilo documentado, o la confianza es baja

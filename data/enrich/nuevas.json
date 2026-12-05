@@ -1,0 +1,122 @@
+[
+ {
+  "id": "lr-santa-maria-de-rute",
+  "nombre": "Ermita de Santa María de Rute",
+  "nombre_en": null,
+  "nombre_fr": null,
+  "tipo": "ermita",
+  "estilos": [],
+  "siglos": [],
+  "fecha_fuente": null,
+  "municipio": "Lagunilla del Jubera",
+  "comarca": "Logroño",
+  "comarca_metodo": "municipio",
+  "lat": 42.359,
+  "lon": -2.297921,
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "osm": [],
+  "fuentes": [
+   {
+    "fuente": "Hispania Nostra – Lista Verde",
+    "id": "santa-maria-de-rute",
+    "url": "https://listaroja.hispanianostra.org/ficha/santa-maria-de-rute/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ventas-blancas-lagunilla-del-jubera.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   }
+  ],
+  "foto": null,
+  "por_revisar": true,
+  "motivo": "ficha añadida desde la Lista Roja",
+  "ruinas": true,
+  "estado": "Ruinas consolidadas en 2026 (Lista Verde Hispania Nostra)"
+ },
+ {
+  "id": "lr-iglesia-de-santa-maria-de-robres",
+  "nombre": "Iglesia de Santa María de Robres del Castillo",
+  "nombre_en": null,
+  "nombre_fr": null,
+  "tipo": "iglesia",
+  "estilos": [],
+  "siglos": [],
+  "fecha_fuente": null,
+  "municipio": "Robres del Castillo",
+  "comarca": "Logroño",
+  "comarca_metodo": "municipio",
+  "lat": 42.272119,
+  "lon": -2.291172,
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "osm": [],
+  "fuentes": [
+   {
+    "fuente": "Hispania Nostra – Lista Roja",
+    "id": "iglesia-ermita-de-santa-maria-de-robres-del-castillo",
+    "url": "https://listaroja.hispanianostra.org/ficha/iglesia-ermita-de-santa-maria-de-robres-del-castillo/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/robres-del-castillo-iglesia-de-santa.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   }
+  ],
+  "foto": null,
+  "por_revisar": true,
+  "motivo": "ficha añadida desde la Lista Roja",
+  "ruinas": true,
+  "estado": "Ruina parcial (Lista Roja Hispania Nostra)"
+ },
+ {
+  "id": "lr-iglesia-de-santa-elena-de-turza",
+  "nombre": "Iglesia de Santa Elena (Turza)",
+  "nombre_en": null,
+  "nombre_fr": null,
+  "tipo": "iglesia",
+  "estilos": [],
+  "siglos": [],
+  "fecha_fuente": null,
+  "municipio": "Ezcaray",
+  "comarca": "Ezcaray",
+  "comarca_metodo": "municipio",
+  "lat": 42.31921,
+  "lon": -2.966378,
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "osm": [],
+  "fuentes": [
+   {
+    "fuente": "Hispania Nostra – Lista Roja",
+    "id": "iglesia-santa-elena",
+    "url": "https://listaroja.hispanianostra.org/ficha/iglesia-santa-elena/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/iglesia-de-santa-elena.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   }
+  ],
+  "foto": null,
+  "por_revisar": true,
+  "motivo": "ficha añadida desde la Lista Roja",
+  "ruinas": true,
+  "estado": "Ruina total (Lista Roja Hispania Nostra)"
+ }
+]
