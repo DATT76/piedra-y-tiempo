@@ -274,7 +274,10 @@ export function App() {
       <MapView
         pieces={filtered}
         selected={selected}
-        onSelect={(id) => go(`/p/${encodeURIComponent(id)}`)}
+        onSelect={(id) => {
+          setPanel(true);
+          go(`/p/${encodeURIComponent(id)}`);
+        }}
         userPos={userPos}
         lang={lang}
         padding={{ left: wide && panelOpen ? 420 : 0, bottom: wide || !panelOpen ? 0 : Math.round(window.innerHeight * 0.7) }}

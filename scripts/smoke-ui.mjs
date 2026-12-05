@@ -187,6 +187,89 @@ for (const [label, viewport, ua, touchPoints] of [
   await ctx.close();
 }
 
+
+// --- Panel plegado + clic en un marcador abre la ficha ---
+const PIECE = { id: "Q2572709", lo: -2.872694, la: 42.329389 };
+async function clickMapPoint(page, { lo, la }, useTouch) {
+  await page.evaluate(({ lo, la }) => {
+    const m = window.__pytMap;
+    m.jumpTo({ center: [lo, la], zoom: 14.2 });
+  }, { lo, la });
+  await page.waitForTimeout(900);
+  const pt = await page.evaluate(({ lo, la }) => {
+    const m = window.__pytMap;
+    const p = m.project([lo, la]);
+    const r = m.getCanvas().getBoundingClientRect();
+    return { x: r.left + p.x, y: r.top + p.y };
+  }, { lo, la });
+  await page.evaluate(() => {
+    const m = window.__pytMap;
+    window.__resizeCount = 0;
+    if (!m.__resizeHooked) {
+      const orig = m.resize.bind(m);
+      m.resize = (...a) => { window.__resizeCount++; return orig(...a); };
+      m.__resizeHooked = true;
+    }
+  });
+  if (useTouch) await page.touchscreen.tap(pt.x, pt.y);
+  else await page.mouse.click(pt.x, pt.y);
+  return pt;
+}
+
+for (const [label, viewport, ua, touchPoints, hasTouch] of [
+  ["desktop-marker", { width: 1280, height: 800 }, undefined, 0, false],
+  ["tablet-marker", { width: 1180, height: 820 }, "Mozilla/5.0 (iPad; CPU OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1", 5, true],
+  ["mobile-marker", { width: 390, height: 844 }, undefined, 0, true],
+]) {
+  const ctx = await browser.newContext({
+    viewport,
+    locale: "es-ES",
+    userAgent: ua,
+    hasTouch: !!hasTouch,
+    isMobile: label !== "desktop-marker",
+  });
+  const page = await ctx.newPage();
+  await page.addInitScript(() => {
+    localStorage.setItem("pyt-cover", "1");
+    localStorage.setItem("pyt-guide", "1");
+    sessionStorage.setItem("pyt-rotate", "1");
+    localStorage.setItem("pyt-panel", "0");
+  });
+  if (touchPoints) {
+    await page.addInitScript((pts) => {
+      Object.defineProperty(navigator, "maxTouchPoints", { get: () => pts, configurable: true });
+    }, touchPoints);
+  }
+  const errors = [];
+  page.on("pageerror", (e) => errors.push(String(e)));
+  await page.goto(url + (url.includes("?") ? "&" : "?") + "debug", { waitUntil: "load" });
+  await page.waitForFunction(() => document.body.dataset.mapReady === "1", null, { timeout: 60000 });
+  await page.waitForTimeout(1500);
+  // Asegurar panel plegado (en escritorio/tablet ancha el botón está visible)
+  const fold = page.locator('[data-testid="panel-fold"]');
+  if (await fold.count()) {
+    if ((await fold.getAttribute("aria-expanded")) === "true") {
+      await fold.click();
+      await page.waitForTimeout(400);
+    }
+    check(`${label}-starts-folded`, (await fold.getAttribute("aria-expanded")) === "false");
+  } else {
+    check(`${label}-starts-folded`, await page.evaluate(() => !document.querySelector(".app").classList.contains("panel-open")));
+  }
+  check(`${label}-no-ficha-yet`, (await page.locator('[data-testid="ficha"]').count()) === 0);
+  await clickMapPoint(page, PIECE, hasTouch);
+  await page.waitForSelector('[data-testid="ficha"]', { timeout: 10000 });
+  await page.waitForTimeout(500);
+  const fichaVisible = await page.locator('[data-testid="ficha"]').isVisible();
+  const appOpen = await page.evaluate(() => document.querySelector(".app").classList.contains("panel-open"));
+  const title = await page.locator('[data-testid="ficha"] h2, [data-testid="ficha"] h1').first().textContent().catch(() => "");
+  const resized = await page.evaluate(() => window.__resizeCount > 0);
+  check(`${label}-ficha-opens`, fichaVisible && appOpen, { fichaVisible, appOpen, title, resized, errors });
+  check(`${label}-resize-after-open`, resized, { resized });
+  check(`${label}-no-pageerror`, errors.length === 0, { errors });
+  await ctx.close();
+}
+
 console.log(JSON.stringify({ failed, report }, null, 2));
 await browser.close();
 process.exit(failed ? 1 : 0);

@@ -215,6 +215,7 @@ export function MapView(props: {
     if (!m) return;
     const apply = () => {
       if (!ready.current) return;
+      m.resize();
       m.setFilter("selected", ["==", ["get", "id"], props.selected?.id ?? ""]);
       if (props.selected) {
         m.easeTo({
@@ -227,7 +228,7 @@ export function MapView(props: {
     };
     if (ready.current) apply();
     else m.once("load", apply);
-  }, [props.selected?.id]);
+  }, [props.selected?.id, props.padding.left, props.padding.bottom, props.panelOpen]);
 
   useEffect(() => {
     const m = map.current;
