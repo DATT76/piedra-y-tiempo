@@ -75,6 +75,9 @@ const es: Dict = {
   coverSub: "Iglesias, ermitas, monasterios y castillos riojanos, de la Edad Media al siglo XVIII, en un solo mapa.",
   coverPhoto: "Monasterio de San Millán de Yuso · Foto: horrapics",
   riojaBoundary: "Límite de La Rioja",
+  rotateHint: "Para ver mejor el mapa, pon el móvil preferiblemente en horizontal.",
+  understood: "Entendido",
+  dontShowAgain: "No volver a mostrar",
 };
 const en: Dict = {
   tagline: "Heritage of La Rioja · 5th–18th centuries",
@@ -149,6 +152,9 @@ const en: Dict = {
   coverSub: "Churches, hermitages, monasteries and castles of La Rioja, from the Middle Ages to the 18th century, on one map.",
   coverPhoto: "Monastery of San Millán de Yuso · Photo: horrapics",
   riojaBoundary: "La Rioja boundary",
+  rotateHint: "For a better view of the map, please turn your phone to landscape.",
+  understood: "Got it",
+  dontShowAgain: "Don’t show again",
 };
 const fr: Dict = {
   tagline: "Patrimoine de La Rioja · Ve–XVIIIe siècles",
@@ -223,6 +229,9 @@ const fr: Dict = {
   coverSub: "Églises, ermitages, monastères et châteaux de La Rioja, du Moyen Âge au XVIIIe siècle, sur une seule carte.",
   coverPhoto: "Monastère de San Millán de Yuso · Photo : horrapics",
   riojaBoundary: "Limite de La Rioja",
+  rotateHint: "Pour mieux voir la carte, passez de préférence le téléphone en mode paysage.",
+  understood: "Compris",
+  dontShowAgain: "Ne plus afficher",
 };
 export const DICTS: Record<Lang, Dict> = { es, en, fr };
 

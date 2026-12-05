@@ -3,7 +3,7 @@ import maplibregl, { type GeoJSONSource, type Map as MLMap } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { Piece } from "./data";
 import { GROUP_COLORS, TIPOS, tr, type Lang } from "./i18n";
-import { MAX_BOUNDS, RIOJA_FEATURE, RIOJA_RING, RIOJA_VIEW } from "./geo";
+import { boundsEqual, mapPadding, maxBoundsForViewport, RIOJA_FEATURE, RIOJA_RING, RIOJA_VIEW, type LngBounds } from "./geo";
 
 const STYLE = "https://tiles.openfreemap.org/styles/positron";
 /** Fuera del contorno de La Rioja el mapa se atenúa con el tono «noche» de la paleta. */
@@ -57,6 +57,19 @@ export function MapView(props: {
   langRef.current = props.lang;
   const latest = useRef(props.pieces);
   latest.current = props.pieces;
+  const selectedRef = useRef(props.selected);
+  selectedRef.current = props.selected;
+
+  const applyLimits = (m: MLMap, fit: boolean) => {
+    const c = m.getContainer();
+    const pad = mapPadding(c.clientWidth);
+    const next = maxBoundsForViewport(c.clientWidth, c.clientHeight, pad);
+    m.setMaxBounds(next);
+    m.setMinZoom(6);
+    if (fit && !selectedRef.current) {
+      m.fitBounds(RIOJA_VIEW, { padding: pad, duration: ready.current ? 400 : 0 });
+    }
+  };
 
   useEffect(() => {
     if (!el.current) return;
@@ -66,10 +79,11 @@ export function MapView(props: {
         container: el.current,
         style: STYLE,
         bounds: RIOJA_VIEW,
-        fitBoundsOptions: { padding: 8 },
-        // Solo La Rioja (+ margen pequeño): no se puede desplazar ni alejar hasta otras comunidades.
-        maxBounds: MAX_BOUNDS,
-        minZoom: 7.5,
+        fitBoundsOptions: { padding: mapPadding(el.current.clientWidth) },
+        // Límites duros (MapLibre no tiene maxBoundsViscosity; equivale a 1):
+        // en horizontal/escritorio, MAX_BOUNDS; en vertical, el mínimo para encajar La Rioja.
+        maxBounds: maxBoundsForViewport(el.current.clientWidth, el.current.clientHeight, mapPadding(el.current.clientWidth)),
+        minZoom: 6,
         attributionControl: { compact: true },
         cooperativeGestures: false,
       });
@@ -78,7 +92,14 @@ export function MapView(props: {
       return;
     }
     map.current = m;
-    if (import.meta.env.DEV || location.search.includes("debug")) (window as unknown as { __pytMap: MLMap }).__pytMap = m; // solo para pruebas
+    if (import.meta.env.DEV || location.search.includes("debug")) {
+      const w = window as unknown as { __pytMap: MLMap; __pytLimits: () => LngBounds };
+      w.__pytMap = m;
+      w.__pytLimits = () => {
+        const b = m.getMaxBounds();
+        return b ? [b.getSouthWest().toArray() as [number, number], b.getNorthEast().toArray() as [number, number]] : maxBoundsForViewport(m.getContainer().clientWidth, m.getContainer().clientHeight);
+      };
+    }
     m.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
     m.on("error", (e) => {
       if (!ready.current && /style|Failed to fetch|NetworkError/i.test(String(e?.error?.message ?? ""))) setFailed(true);
@@ -137,7 +158,19 @@ export function MapView(props: {
       localizeLabels(m, langRef.current);
       document.body.dataset.mapReady = "1";
     });
+    let last: LngBounds = maxBoundsForViewport(m.getContainer().clientWidth, m.getContainer().clientHeight);
+    const onSize = () => {
+      const next = maxBoundsForViewport(m.getContainer().clientWidth, m.getContainer().clientHeight);
+      const changed = !boundsEqual(last, next);
+      last = next;
+      applyLimits(m, changed && ready.current);
+    };
+    const ro = new ResizeObserver(onSize);
+    ro.observe(m.getContainer());
+    window.addEventListener("orientationchange", onSize);
     return () => {
+      ro.disconnect();
+      window.removeEventListener("orientationchange", onSize);
       m.remove();
       map.current = null;
       ready.current = false;

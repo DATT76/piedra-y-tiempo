@@ -6,7 +6,7 @@ const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH 
 let ok = true;
 for (const [label, vp] of [["mobile", { width: 390, height: 844 }], ["desktop", { width: 1280, height: 800 }]]) {
   const page = await browser.newPage({ viewport: vp, deviceScaleFactor: 2, locale: "es-ES" });
-  await page.addInitScript(() => { localStorage.setItem("pyt-cover", "1"); localStorage.setItem("pyt-guide", "1"); });
+  await page.addInitScript(() => { localStorage.setItem("pyt-cover", "1"); localStorage.setItem("pyt-guide", "1"); sessionStorage.setItem("pyt-rotate", "1"); });
   const errors = [];
   page.on("pageerror", (e) => errors.push(String(e)));
   await page.goto(url, { waitUntil: "load" });

@@ -29,6 +29,11 @@ for (const [label, vp] of [["movil", { width: 390, height: 844 }], ["escritorio"
   await page.waitForFunction(() => document.body.dataset.mapReady === "1", null, { timeout: 60000 });
   await page.waitForTimeout(4000);
   await page.screenshot({ path: `${out}/03-mapa-${label}.png` });
+  // quitar el aviso de orientación si está, para no tapar el resto de capturas
+  if (await page.locator('[data-testid="rotate-hint"]').count()) {
+    await page.click('[data-testid="rotate-ok"]');
+    await page.waitForSelector('[data-testid="rotate-hint"]', { state: "detached" });
+  }
   // límites del mapa: intentar salir de La Rioja (Madrid, Pamplona, Burgos) y alejar al máximo
   const lim = await page.evaluate(async () => {
     const m = window.__pytMap;
@@ -79,6 +84,45 @@ for (const [label, vp] of [["movil", { width: 390, height: 844 }], ["escritorio"
   await page.waitForSelector('[data-testid="guide"]');
   await page.waitForTimeout(600);
   await page.screenshot({ path: `${out}/09-guia-desde-ayuda-${label}.png` });
+  await ctx.close();
+}
+
+// 10 aviso vertical, 11 mapa vertical entero, 12 mapa horizontal
+{
+  const vp = { width: 390, height: 844 };
+  const ctx = await browser.newContext({ viewport: vp, deviceScaleFactor: 2, locale: "es-ES" });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on("pageerror", (e) => errors.push(String(e)));
+  await page.addInitScript(() => {
+    localStorage.setItem("pyt-cover", "1");
+    localStorage.setItem("pyt-guide", "1");
+  });
+  await page.goto(url + "?debug", { waitUntil: "load" });
+  await page.waitForFunction(() => document.body.dataset.mapReady === "1", null, { timeout: 60000 });
+  await page.waitForSelector('[data-testid="rotate-hint"]', { timeout: 10000 });
+  await page.waitForTimeout(3500);
+  await page.screenshot({ path: `${out}/10-aviso-vertical-movil.png` });
+  const containsPortrait = await page.evaluate(() => {
+    const m = window.__pytMap;
+    const b = m.getBounds();
+    const [w, s, e, n] = [-3.1343, 41.9191, -1.679, 42.6443];
+    return { ok: b.getWest() <= w && b.getSouth() <= s && b.getEast() >= e && b.getNorth() >= n, zoom: +m.getZoom().toFixed(2), sw: b.getSouthWest().toArray().map((v) => +v.toFixed(3)), ne: b.getNorthEast().toArray().map((v) => +v.toFixed(3)), max: window.__pytLimits?.() };
+  });
+  await page.click('[data-testid="rotate-ok"]');
+  await page.waitForSelector('[data-testid="rotate-hint"]', { state: "detached" });
+  await page.waitForTimeout(400);
+  await page.screenshot({ path: `${out}/11-mapa-vertical-movil.png` });
+  await page.setViewportSize({ width: 844, height: 390 });
+  await page.waitForTimeout(1500);
+  const containsLand = await page.evaluate(() => {
+    const m = window.__pytMap;
+    const b = m.getBounds();
+    const [w, s, e, n] = [-3.1343, 41.9191, -1.679, 42.6443];
+    return { ok: b.getWest() <= w && b.getSouth() <= s && b.getEast() >= e && b.getNorth() >= n, zoom: +m.getZoom().toFixed(2), sw: b.getSouthWest().toArray().map((v) => +v.toFixed(3)), ne: b.getNorthEast().toArray().map((v) => +v.toFixed(3)), max: window.__pytLimits?.(), hint: !!document.querySelector('[data-testid="rotate-hint"]') };
+  });
+  await page.screenshot({ path: `${out}/12-mapa-horizontal-movil.png` });
+  res["orientacion"] = { portrait: containsPortrait, landscape: containsLand, errors };
   await ctx.close();
 }
 console.log(JSON.stringify(res, null, 1));

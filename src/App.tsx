@@ -4,6 +4,7 @@ import { Ficha } from "./Ficha";
 import { Credits } from "./Credits";
 import { Cover } from "./Cover";
 import { Guide } from "./Guide";
+import { RotateHint } from "./RotateHint";
 import { inRioja } from "./geo";
 import {
   applyFilters, BY_ID, COMARCAS, datingText, distanceKm, EMPTY, ESTILOS_PRESENT, isEmpty, MUNICIPIOS, name, PIECES, styleText, TIPOS_PRESENT,
@@ -328,6 +329,9 @@ export function App() {
 
       {guide && <Guide lang={lang} onClose={closeGuide} />}
       {cover && <Cover lang={lang} setLang={setLang} brief={cover === "brief"} onDone={endCover} />}
+      {!cover && !guide && (
+        <RotateHint lang={lang} blocked={!wide && (sheet || route.kind !== "home")} />
+      )}
 
       {!wide && route.kind === "home" && (
         <button className="sheet-toggle btn primary" onClick={() => setSheet((s) => !s)}>
