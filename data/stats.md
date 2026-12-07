@@ -1,6 +1,6 @@
 # Estadísticas
 
-Total: 460
+Total: 461
 
 ## Tipo
 - ermita: 159
@@ -8,7 +8,7 @@ Total: 460
 - cruz_rollo: 33
 - castillo: 27
 - palacio: 21
-- monasterio: 13
+- monasterio: 14
 - torre: 13
 - muralla_puerta: 7
 - santuario: 6
@@ -39,7 +39,7 @@ Total: 460
 - s. 6: 4
 - s. 7: 3
 - s. 9: 2
-- s. 10: 13
+- s. 10: 14
 - s. 11: 9
 - s. 12: 44
 - s. 13: 49
@@ -50,7 +50,7 @@ Total: 460
 - s. 18: 143
 
 ## Comarca (aprox.)
-- Logroño: 85
+- Logroño: 86
 - Haro: 84
 - Arnedo: 45
 - Anguiano: 37
@@ -64,10 +64,10 @@ Total: 460
 - Alfaro: 11
 
 ## Protección
-- ninguna: 320
+- ninguna: 321
 - BIC: 140
 
-Con foto: 173 · por_revisar: 281 · municipios con piezas: 139/174 · nombre EN: 0 · nombre FR: 0
+Con foto: 173 · por_revisar: 282 · municipios con piezas: 139/174 · nombre EN: 0 · nombre FR: 0
 
 ## Licencias de foto
 - CC BY-SA 4.0: 90
@@ -82,6 +82,6 @@ Con foto: 173 · por_revisar: 281 · municipios con piezas: 139/174 · nombre EN
 - CC BY 4.0: 1
 
 ## Enriquecimiento (consulta individual)
-- piezas con datación consultada una a una: 427 (confianza: media 275, alta 137, baja 15)
-- con siglo y estilo: 178 · solo siglo: 249 · sin siglo: 33
+- piezas con datación consultada una a una: 428 (confianza: media 276, alta 137, baja 15)
+- con siglo y estilo: 178 · solo siglo: 250 · sin siglo: 33
 - por_revisar queda activo si falta siglo o estilo documentado, o la confianza es baja

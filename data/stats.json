@@ -1,5 +1,5 @@
 {
- "total": 460,
+ "total": 461,
  "por_tipo": [
   [
    "ermita",
@@ -23,7 +23,7 @@
   ],
   [
    "monasterio",
-   13
+   14
   ],
   [
    "torre",
@@ -116,7 +116,7 @@
    1
   ]
  ],
- "sin_estilo": 282,
+ "sin_estilo": 283,
  "por_siglo": [
   [
    5,
@@ -136,7 +136,7 @@
   ],
   [
    10,
-   13
+   14
   ],
   [
    11,
@@ -175,7 +175,7 @@
  "por_comarca": [
   [
    "Logroño",
-   85
+   86
   ],
   [
    "Haro",
@@ -225,7 +225,7 @@
  "proteccion": [
   [
    "ninguna",
-   320
+   321
   ],
   [
    "BIC",
@@ -233,7 +233,7 @@
   ]
  ],
  "con_foto": 173,
- "por_revisar": 281,
+ "por_revisar": 282,
  "municipios_con_piezas": 139,
  "con_en": 0,
  "con_fr": 0,
@@ -253,6 +253,10 @@
   [
    "IDERioja (Gobierno de La Rioja) BIC Camino de Santiago",
    2
+  ],
+  [
+   "Ayuntamiento de Albelda de Iregua",
+   1
   ],
   [
    "Hispania Nostra – Lista Verde",
@@ -302,11 +306,11 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 427,
+  "con_consulta_individual": 428,
   "confianza": [
    [
     "media",
-    275
+    276
    ],
    [
     "alta",
@@ -318,7 +322,7 @@
    ]
   ],
   "siglo_y_estilo": 178,
-  "solo_siglo": 249,
+  "solo_siglo": 250,
   "sin_siglo": 33
  }
 }

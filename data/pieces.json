@@ -1070,7 +1070,7 @@
   },
   "por_revisar": true,
   "motivo": "siglo documentado (media); estilo sin fuente",
-  "ruinas": false,
+  "ruinas": true,
   "datacion": {
    "siglos": [
     10
@@ -1081,6 +1081,76 @@
     "https://es.wikipedia.org/wiki/Monasterio_de_San_Mart%C3%ADn_de_Albelda"
    ],
    "nota": "Fundado en el s. X (924); de él quedan ruinas/parte rupestre"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "id": "scriptorium-albelda-de-iregua",
+  "nombre": "Scriptorium rupestre de San Martín de Albelda",
+  "nombre_en": null,
+  "nombre_fr": null,
+  "tipo": "monasterio",
+  "estilos": [],
+  "siglos": [
+   10
+  ],
+  "fecha_fuente": "consulta individual (media): albelda.org, parlamento-larioja.org, maps.app.goo.gl",
+  "municipio": "Albelda de Iregua",
+  "comarca": "Logroño",
+  "comarca_metodo": "municipio",
+  "lat": 42.3602767,
+  "lon": -2.4706756,
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "osm": [],
+  "fuentes": [
+   {
+    "fuente": "Ayuntamiento de Albelda de Iregua",
+    "id": null,
+    "url": "https://www.albelda.org/index.php/turismo/puntos-de-interes/85-scriptorium",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Parlamento de La Rioja",
+    "id": null,
+    "url": "https://www.parlamento-larioja.org/comunicacion/noticias/la-presidenta-del-parlamento-ha-participado-en-la-inauguracion-de-las-obras-de-rehabilitacion-del-scriptorium-de-albelda-de-iregua",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Google Maps (coordenadas del lugar «Scriptorium»)",
+    "id": null,
+    "url": "https://maps.app.goo.gl/wbyGxaFcz45jvpSp7",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "foto": null,
+  "por_revisar": true,
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "ruinas": false,
+  "estado": null,
+  "segun": {
+   "es": "Según algunas fuentes, estas cuevas albergaron el scriptorium del monasterio de San Martín, donde se copió el Códice Albeldense o Vigilano; según otras, el conjunto es un granero rupestre.",
+   "en": "According to some sources, these caves housed the scriptorium of the monastery of San Martín, where the Codex Albeldensis or Vigilanus was copied; according to others, the complex is a rock-cut granary.",
+   "fr": "Selon certaines sources, ces grottes abritèrent le scriptorium du monastère de San Martín, où fut copié le Codex Albeldensis ou Vigilain ; selon d’autres, l’ensemble est un grenier rupestre."
+  },
+  "datacion": {
+   "siglos": [
+    10
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://www.albelda.org/index.php/turismo/puntos-de-interes/85-scriptorium",
+    "https://www.parlamento-larioja.org/comunicacion/noticias/la-presidenta-del-parlamento-ha-participado-en-la-inauguracion-de-las-obras-de-rehabilitacion-del-scriptorium-de-albelda-de-iregua",
+    "https://maps.app.goo.gl/wbyGxaFcz45jvpSp7"
+   ],
+   "nota": "Conjunto rupestre del barrio de las bodegas (Diseminado Albelda Iregua, 611). Antonino González Blanco lo relaciona con el scriptorium del monasterio de San Martín, donde se copió el Códice Albeldense o Vigilano (976). Rehabilitado en 2026. Coordenadas exactas del lugar «Scriptorium» en Google Maps (@42.3602767,-2.4706756 y !3d/!4d). Sitio distinto de las ruinas del monasterio (Q7414883), a unos 1,03 km."
   },
   "estilo_pendiente": true,
   "duda": null,
