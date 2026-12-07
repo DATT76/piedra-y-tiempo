@@ -1,36 +1,36 @@
 # Estadísticas
 
-Total: 466
+Total: 473
 
 ## Tipo
 - ermita: 159
-- iglesia: 158
+- iglesia: 159
 - cruz_rollo: 33
 - castillo: 27
-- palacio: 21
+- palacio: 23
 - monasterio: 14
 - torre: 13
+- casa_senorial: 9
 - muralla_puerta: 7
 - puente: 6
 - santuario: 6
-- casa_senorial: 5
 - capilla: 5
 - hospital: 4
 - convento: 4
 - catedral: 3
 - colegiata: 1
 
-## Estilo (solo 179 tienen estilo)
-- barroco: 69
-- gótico: 47
+## Estilo (solo 184 tienen estilo)
+- barroco: 73
+- gótico: 48
 - románico: 44
-- renacentista: 27
+- renacentista: 28
 - clasicista: 10
 - mozárabe: 3
 - mudéjar: 3
+- neoclásico: 2
 - visigodo: 2
 - prerrománico: 2
-- neoclásico: 1
 - plateresco: 1
 - paleocristiano: 1
 
@@ -45,13 +45,13 @@ Total: 466
 - s. 13: 49
 - s. 14: 34
 - s. 15: 52
-- s. 16: 196
-- s. 17: 127
-- s. 18: 146
+- s. 16: 199
+- s. 17: 128
+- s. 18: 151
 
 ## Comarca (aprox.)
+- Haro: 93
 - Logroño: 86
-- Haro: 86
 - Arnedo: 45
 - Anguiano: 40
 - Santo Domingo de la Calzada: 37
@@ -64,10 +64,10 @@ Total: 466
 - Alfaro: 11
 
 ## Protección
-- ninguna: 326
+- ninguna: 333
 - BIC: 140
 
-Con foto: 173 · por_revisar: 286 · municipios con piezas: 139/174 · nombre EN: 0 · nombre FR: 0
+Con foto: 173 · por_revisar: 288 · municipios con piezas: 139/174 · nombre EN: 0 · nombre FR: 0
 
 ## Licencias de foto
 - CC BY-SA 4.0: 90
@@ -82,6 +82,6 @@ Con foto: 173 · por_revisar: 286 · municipios con piezas: 139/174 · nombre EN
 - CC BY 4.0: 1
 
 ## Enriquecimiento (consulta individual)
-- piezas con datación consultada una a una: 433 (confianza: media 276, alta 142, baja 15)
-- con siglo y estilo: 179 · solo siglo: 254 · sin siglo: 33
+- piezas con datación consultada una a una: 440 (confianza: media 279, alta 146, baja 15)
+- con siglo y estilo: 184 · solo siglo: 256 · sin siglo: 33
 - por_revisar queda activo si falta siglo o estilo documentado, o la confianza es baja

@@ -409,5 +409,328 @@
     "por_revisar": true,
     "motivo": "ficha añadida al revisar la web de turismo de Ábalos y sus subpáginas",
     "ruinas": false
+  },
+  {
+    "id": "palacio-de-los-quincoces-briones",
+    "nombre": "Palacio de los Quincoces",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "palacio",
+    "estilos": [],
+    "siglos": [],
+    "fecha_fuente": null,
+    "municipio": "Briones",
+    "comarca": "Haro",
+    "comarca_metodo": "wikipedia",
+    "lat": 42.543561,
+    "lon": -2.785552,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "osm": [
+      "way/1575043826"
+    ],
+    "fuentes": [
+      {
+        "fuente": "Mancomunidad Rioja Alta",
+        "id": null,
+        "url": "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/61-palacios/101-palacio-de-lso-quincoces-briones",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/briones-briones-palacio-de-los-quincoces.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAESTRO BERGARECHE 5)",
+        "id": "7703206WN1170S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7703206WN1170S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "motivo": "ficha añadida al cotejar el patrimonio de enoturismoriojaalta.com",
+    "ruinas": false
+  },
+  {
+    "id": "palacio-de-los-gadea-briones",
+    "nombre": "Palacio de los Gadea",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "palacio",
+    "estilos": [],
+    "siglos": [],
+    "fecha_fuente": null,
+    "municipio": "Briones",
+    "comarca": "Haro",
+    "comarca_metodo": "wikipedia",
+    "lat": 42.544748,
+    "lon": -2.784267,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "osm": [
+      "way/1575043705"
+    ],
+    "fuentes": [
+      {
+        "fuente": "Mancomunidad Rioja Alta",
+        "id": null,
+        "url": "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/61-palacios/102-palacio-de-los-gasdea-briones",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/briones-casa-de-los-gadea.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL LA RIOJA 18)",
+        "id": "7804403WN1170S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7804403WN1170S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "motivo": "ficha añadida al cotejar el patrimonio de enoturismoriojaalta.com",
+    "ruinas": false
+  },
+  {
+    "id": "casona-calle-cruz-8-san-asensio",
+    "nombre": "Casona de la Calle Cruz, 8",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "casa_senorial",
+    "estilos": [],
+    "siglos": [],
+    "fecha_fuente": null,
+    "municipio": "San Asensio",
+    "comarca": "Haro",
+    "comarca_metodo": "wikipedia",
+    "lat": 42.498108,
+    "lon": -2.748447,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "osm": [
+      "way/1575587410"
+    ],
+    "fuentes": [
+      {
+        "fuente": "Mancomunidad Rioja Alta",
+        "id": null,
+        "url": "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/62-casas-solariegas/331-recursos-331",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/san-asensio-casa-de-la-calle-de-la-cruz.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL CRUZ 8)",
+        "id": "0753415WN2005D",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0753415WN2005D",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "motivo": "ficha añadida al cotejar el patrimonio de enoturismoriojaalta.com",
+    "ruinas": false
+  },
+  {
+    "id": "casona-calle-jose-iturmendi-12-san-asensio",
+    "nombre": "Casona de la Calle José Iturmendi, 12",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "casa_senorial",
+    "estilos": [],
+    "siglos": [],
+    "fecha_fuente": null,
+    "municipio": "San Asensio",
+    "comarca": "Haro",
+    "comarca_metodo": "wikipedia",
+    "lat": 42.496333,
+    "lon": -2.74882,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "osm": [
+      "way/1575592934"
+    ],
+    "fuentes": [
+      {
+        "fuente": "Mancomunidad Rioja Alta",
+        "id": null,
+        "url": "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/62-casas-solariegas/333-recursos-333",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/san-asensio-casa-calle-jose-iturmendi-n.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL JOSE ITURMENDI 12)",
+        "id": "0751814WN2005B",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0751814WN2005B",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "motivo": "ficha añadida al cotejar el patrimonio de enoturismoriojaalta.com",
+    "ruinas": false
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "estilos": [],
+    "siglos": [],
+    "fecha_fuente": null,
+    "comarca": "Haro",
+    "comarca_metodo": "wikipedia",
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "motivo": "ficha añadida al cotejar el patrimonio de enoturismoriojaalta.com",
+    "ruinas": false,
+    "id": "iglesia-parroquial-de-la-concepcion-rivas-de-tereso",
+    "nombre": "Iglesia Parroquial de la Concepción (Rivas de Tereso)",
+    "tipo": "iglesia",
+    "municipio": "San Vicente de la Sonsierra",
+    "lat": 42.603974,
+    "lon": -2.750339,
+    "osm": [
+      "way/101273655"
+    ],
+    "fuentes": [
+      {
+        "fuente": "Mancomunidad Rioja Alta",
+        "id": null,
+        "url": "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/patrimonio-religioso/57-iglesias-patronales/327-recursos-327",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/101273655",
+        "url": "https://www.openstreetmap.org/way/101273655",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (PZ DE LA PAZ-RIVAS 1, uso religioso)",
+        "id": "0570601WN2107S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0570601WN2107S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "estilos": [],
+    "siglos": [],
+    "fecha_fuente": null,
+    "comarca": "Haro",
+    "comarca_metodo": "wikipedia",
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "motivo": "ficha añadida al cotejar el patrimonio de enoturismoriojaalta.com",
+    "ruinas": false,
+    "id": "casona-calle-felipe-corres-15-san-asensio",
+    "nombre": "Casona de la Calle Felipe Corres, 15",
+    "tipo": "casa_senorial",
+    "municipio": "San Asensio",
+    "lat": 42.496988,
+    "lon": -2.748147,
+    "osm": [
+      "way/1575588379"
+    ],
+    "fuentes": [
+      {
+        "fuente": "Mancomunidad Rioja Alta",
+        "id": null,
+        "url": "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/62-casas-solariegas/330-recursos-330",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/san-asensio-casa-calle-felipe-corres.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL FELIPE CORRES 15)",
+        "id": "0851132WN2005B",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0851132WN2005B",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "estilos": [],
+    "siglos": [],
+    "fecha_fuente": null,
+    "comarca": "Haro",
+    "comarca_metodo": "wikipedia",
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "motivo": "ficha añadida al cotejar el patrimonio de enoturismoriojaalta.com",
+    "ruinas": false,
+    "id": "casona-calle-jesus-ceballos-10-san-asensio",
+    "nombre": "Casona de la Calle Jesús Ceballos, 10",
+    "tipo": "casa_senorial",
+    "municipio": "San Asensio",
+    "lat": 42.497931,
+    "lon": -2.748952,
+    "osm": [
+      "way/1575590420"
+    ],
+    "fuentes": [
+      {
+        "fuente": "Mancomunidad Rioja Alta",
+        "id": null,
+        "url": "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/62-casas-solariegas/336-recursos-336",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL JESUS CEBALLOS 10)",
+        "id": "0753014WN2005D",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0753014WN2005D",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
   }
 ]

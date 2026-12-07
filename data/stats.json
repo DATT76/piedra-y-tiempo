@@ -1,5 +1,5 @@
 {
- "total": 466,
+ "total": 473,
  "por_tipo": [
   [
    "ermita",
@@ -7,7 +7,7 @@
   ],
   [
    "iglesia",
-   158
+   159
   ],
   [
    "cruz_rollo",
@@ -19,7 +19,7 @@
   ],
   [
    "palacio",
-   21
+   23
   ],
   [
    "monasterio",
@@ -28,6 +28,10 @@
   [
    "torre",
    13
+  ],
+  [
+   "casa_senorial",
+   9
   ],
   [
    "muralla_puerta",
@@ -40,10 +44,6 @@
   [
    "santuario",
    6
-  ],
-  [
-   "casa_senorial",
-   5
   ],
   [
    "capilla",
@@ -69,11 +69,11 @@
  "por_estilo": [
   [
    "barroco",
-   69
+   73
   ],
   [
    "gótico",
-   47
+   48
   ],
   [
    "románico",
@@ -81,7 +81,7 @@
   ],
   [
    "renacentista",
-   27
+   28
   ],
   [
    "clasicista",
@@ -96,16 +96,16 @@
    3
   ],
   [
+   "neoclásico",
+   2
+  ],
+  [
    "visigodo",
    2
   ],
   [
    "prerrománico",
    2
-  ],
-  [
-   "neoclásico",
-   1
   ],
   [
    "plateresco",
@@ -116,7 +116,7 @@
    1
   ]
  ],
- "sin_estilo": 287,
+ "sin_estilo": 289,
  "por_siglo": [
   [
    5,
@@ -160,25 +160,25 @@
   ],
   [
    16,
-   196
+   199
   ],
   [
    17,
-   127
+   128
   ],
   [
    18,
-   146
+   151
   ]
  ],
  "sin_siglo": 33,
  "por_comarca": [
   [
-   "Logroño",
-   86
+   "Haro",
+   93
   ],
   [
-   "Haro",
+   "Logroño",
    86
   ],
   [
@@ -225,7 +225,7 @@
  "proteccion": [
   [
    "ninguna",
-   326
+   333
   ],
   [
    "BIC",
@@ -233,7 +233,7 @@
   ]
  ],
  "con_foto": 173,
- "por_revisar": 286,
+ "por_revisar": 288,
  "municipios_con_piezas": 139,
  "con_en": 0,
  "con_fr": 0,
@@ -245,6 +245,10 @@
   [
    "Wikidata",
    192
+  ],
+  [
+   "Mancomunidad Rioja Alta",
+   7
   ],
   [
    "Ayuntamiento de Anguiano",
@@ -314,23 +318,23 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 433,
+  "con_consulta_individual": 440,
   "confianza": [
    [
     "media",
-    276
+    279
    ],
    [
     "alta",
-    142
+    146
    ],
    [
     "baja",
     15
    ]
   ],
-  "siglo_y_estilo": 179,
-  "solo_siglo": 254,
+  "siglo_y_estilo": 184,
+  "solo_siglo": 256,
   "sin_siglo": 33
  }
 }
