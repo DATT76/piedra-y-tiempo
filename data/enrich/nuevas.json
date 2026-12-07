@@ -270,5 +270,52 @@
     "por_revisar": true,
     "motivo": "ficha añadida desde la web del Ayuntamiento de Anguiano",
     "ruinas": false
+  },
+  {
+    "id": "casona-calle-real-25-anguiano",
+    "nombre": "Casona de la Calle Real, 25",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "casa_senorial",
+    "estilos": [],
+    "siglos": [],
+    "fecha_fuente": null,
+    "municipio": "Anguiano",
+    "comarca": "Anguiano",
+    "comarca_metodo": "municipio",
+    "lat": 42.262035,
+    "lon": -2.76466,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "osm": [
+      "way/95523572"
+    ],
+    "fuentes": [
+      {
+        "fuente": "Ayuntamiento de Anguiano",
+        "id": null,
+        "url": "https://aytoanguiano.larioja.org/anguiano/arte/casonas-nobles-e-hidalgas",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Turismo Alto Najerilla",
+        "id": null,
+        "url": "https://turismoaltonajerilla.com/recurso/casona-de-la-calle-real/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (coordenadas de CL REAL 25)",
+        "id": "9591804WM1799S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?del=26&mun=14&refcat=9591804WM1799S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "motivo": "ficha añadida a petición del usuario: casa con escudo episcopal",
+    "ruinas": false
   }
 ]

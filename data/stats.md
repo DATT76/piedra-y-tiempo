@@ -1,6 +1,6 @@
 # Estadísticas
 
-Total: 463
+Total: 464
 
 ## Tipo
 - ermita: 159
@@ -16,8 +16,8 @@ Total: 463
 - capilla: 5
 - hospital: 4
 - convento: 4
+- casa_senorial: 3
 - catedral: 3
-- casa_senorial: 2
 - colegiata: 1
 
 ## Estilo (solo 179 tienen estilo)
@@ -46,14 +46,14 @@ Total: 463
 - s. 14: 34
 - s. 15: 52
 - s. 16: 196
-- s. 17: 126
+- s. 17: 127
 - s. 18: 144
 
 ## Comarca (aprox.)
 - Logroño: 86
 - Haro: 84
 - Arnedo: 45
-- Anguiano: 39
+- Anguiano: 40
 - Santo Domingo de la Calzada: 37
 - Nájera: 35
 - Camero Nuevo: 33
@@ -64,10 +64,10 @@ Total: 463
 - Alfaro: 11
 
 ## Protección
-- ninguna: 323
+- ninguna: 324
 - BIC: 140
 
-Con foto: 173 · por_revisar: 283 · municipios con piezas: 139/174 · nombre EN: 0 · nombre FR: 0
+Con foto: 173 · por_revisar: 284 · municipios con piezas: 139/174 · nombre EN: 0 · nombre FR: 0
 
 ## Licencias de foto
 - CC BY-SA 4.0: 90
@@ -82,6 +82,6 @@ Con foto: 173 · por_revisar: 283 · municipios con piezas: 139/174 · nombre EN
 - CC BY 4.0: 1
 
 ## Enriquecimiento (consulta individual)
-- piezas con datación consultada una a una: 430 (confianza: media 276, alta 139, baja 15)
-- con siglo y estilo: 179 · solo siglo: 251 · sin siglo: 33
+- piezas con datación consultada una a una: 431 (confianza: media 276, alta 140, baja 15)
+- con siglo y estilo: 179 · solo siglo: 252 · sin siglo: 33
 - por_revisar queda activo si falta siglo o estilo documentado, o la confianza es baja

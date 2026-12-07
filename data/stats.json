@@ -1,5 +1,5 @@
 {
- "total": 463,
+ "total": 464,
  "por_tipo": [
   [
    "ermita",
@@ -54,12 +54,12 @@
    4
   ],
   [
-   "catedral",
+   "casa_senorial",
    3
   ],
   [
-   "casa_senorial",
-   2
+   "catedral",
+   3
   ],
   [
    "colegiata",
@@ -116,7 +116,7 @@
    1
   ]
  ],
- "sin_estilo": 284,
+ "sin_estilo": 285,
  "por_siglo": [
   [
    5,
@@ -164,7 +164,7 @@
   ],
   [
    17,
-   126
+   127
   ],
   [
    18,
@@ -187,7 +187,7 @@
   ],
   [
    "Anguiano",
-   39
+   40
   ],
   [
    "Santo Domingo de la Calzada",
@@ -225,7 +225,7 @@
  "proteccion": [
   [
    "ninguna",
-   323
+   324
   ],
   [
    "BIC",
@@ -233,7 +233,7 @@
   ]
  ],
  "con_foto": 173,
- "por_revisar": 283,
+ "por_revisar": 284,
  "municipios_con_piezas": 139,
  "con_en": 0,
  "con_fr": 0,
@@ -248,7 +248,7 @@
   ],
   [
    "Ayuntamiento de Anguiano",
-   2
+   3
   ],
   [
    "Hispania Nostra – Lista Roja",
@@ -310,7 +310,7 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 430,
+  "con_consulta_individual": 431,
   "confianza": [
    [
     "media",
@@ -318,7 +318,7 @@
    ],
    [
     "alta",
-    139
+    140
    ],
    [
     "baja",
@@ -326,7 +326,7 @@
    ]
   ],
   "siglo_y_estilo": 179,
-  "solo_siglo": 251,
+  "solo_siglo": 252,
   "sin_siglo": 33
  }
 }
