@@ -2704,6 +2704,84 @@
   "estilo_estado": "confirmado"
  },
  {
+  "id": "iglesia-san-pedro-de-cuevas",
+  "nombre": "Iglesia de San Pedro de Cuevas",
+  "nombre_en": null,
+  "nombre_fr": null,
+  "tipo": "iglesia",
+  "estilos": [
+   "gótico"
+  ],
+  "siglos": [
+   15,
+   16
+  ],
+  "fecha_fuente": "consulta individual (alta): aytoanguiano.larioja.org, es.wikipedia.org, porlarioja.blogspot.com",
+  "municipio": "Anguiano",
+  "comarca": "Anguiano",
+  "comarca_metodo": "municipio",
+  "lat": 42.2588203,
+  "lon": -2.7697769,
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": "https://es.wikipedia.org/wiki/Las_Cuevas_(La_Rioja)",
+  "osm": [
+   "way/95523481"
+  ],
+  "fuentes": [
+   {
+    "fuente": "Ayuntamiento de Anguiano",
+    "id": null,
+    "url": "https://aytoanguiano.larioja.org/anguiano/arte/iglesia-de-san-pedro-de-cuevas",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": "Las Cuevas (La Rioja)",
+    "url": "https://es.wikipedia.org/wiki/Las_Cuevas_(La_Rioja)",
+    "licencia": "CC BY-SA (solo enlace)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/anguiano-iglesia-de-san-pedro-de-las.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/95523481",
+    "url": "https://www.openstreetmap.org/way/95523481",
+    "licencia": "ODbL"
+   }
+  ],
+  "foto": null,
+  "por_revisar": false,
+  "motivo": null,
+  "ruinas": false,
+  "datacion": {
+   "siglos": [
+    15,
+    16
+   ],
+   "estilos": [
+    "gótico"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytoanguiano.larioja.org/anguiano/arte/iglesia-de-san-pedro-de-cuevas",
+    "https://es.wikipedia.org/wiki/Las_Cuevas_(La_Rioja)",
+    "https://porlarioja.blogspot.com/2025/07/anguiano-iglesia-de-san-pedro-de-las.html"
+   ],
+   "nota": "Barrio de Cuevas. Ayuntamiento de Anguiano y Wikipedia: edificación iniciada en el s. XV y concluida en el XVI; bóvedas de crucería estrelladas sobre arcos apuntados. Coordenadas: centroide del edificio en OSM (way/95523481), 42.258820,-2.769777; el blog Por La Rioja da 42.258765,-2.769658 (a unos 12 m)."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
   "id": "Q11693418",
   "nombre": "Monasterio de Valvanera",
   "nombre_en": null,
@@ -2794,6 +2872,78 @@
   "estilo_pendiente": false,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "id": "puente-madre-de-dios-anguiano",
+  "nombre": "Puente de Madre de Dios",
+  "nombre_en": null,
+  "nombre_fr": null,
+  "tipo": "puente",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "fecha_fuente": "consulta individual (alta): aytoanguiano.larioja.org, es.wikipedia.org, porlarioja.blogspot.com",
+  "municipio": "Anguiano",
+  "comarca": "Anguiano",
+  "comarca_metodo": "municipio",
+  "lat": 42.258633,
+  "lon": -2.767747,
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": "https://es.wikipedia.org/wiki/Anguiano",
+  "osm": [
+   "way/282981435"
+  ],
+  "fuentes": [
+   {
+    "fuente": "Ayuntamiento de Anguiano",
+    "id": null,
+    "url": "https://aytoanguiano.larioja.org/anguiano/arte/puente-madre-de-dios",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": "Anguiano",
+    "url": "https://es.wikipedia.org/wiki/Anguiano",
+    "licencia": "CC BY-SA (solo enlace)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/anguiano-puente-de-madre-de-dios.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/282981435",
+    "url": "https://www.openstreetmap.org/way/282981435",
+    "licencia": "ODbL"
+   }
+  ],
+  "foto": null,
+  "por_revisar": true,
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "ruinas": false,
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytoanguiano.larioja.org/anguiano/arte/puente-madre-de-dios",
+    "https://es.wikipedia.org/wiki/Anguiano",
+    "https://porlarioja.blogspot.com/2025/07/anguiano-puente-de-madre-de-dios.html"
+   ],
+   "nota": "Puente de piedra del s. XVIII sobre el Najerilla, de un solo arco de unos 12 m, que une Mediavilla y Cuevas. Coordenadas: punto medio de la vía OSM «Puente de Madre de Dios» (way/282981435), 42.258633,-2.767747; el blog Por La Rioja da 42.258664,-2.767860 (a unos 10 m)."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "Q5909828",

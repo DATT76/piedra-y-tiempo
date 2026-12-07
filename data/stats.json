@@ -1,5 +1,5 @@
 {
- "total": 461,
+ "total": 463,
  "por_tipo": [
   [
    "ermita",
@@ -7,7 +7,7 @@
   ],
   [
    "iglesia",
-   157
+   158
   ],
   [
    "cruz_rollo",
@@ -34,15 +34,15 @@
    7
   ],
   [
+   "puente",
+   6
+  ],
+  [
    "santuario",
    6
   ],
   [
    "capilla",
-   5
-  ],
-  [
-   "puente",
    5
   ],
   [
@@ -73,7 +73,7 @@
   ],
   [
    "gótico",
-   46
+   47
   ],
   [
    "románico",
@@ -116,7 +116,7 @@
    1
   ]
  ],
- "sin_estilo": 283,
+ "sin_estilo": 284,
  "por_siglo": [
   [
    5,
@@ -156,11 +156,11 @@
   ],
   [
    15,
-   51
+   52
   ],
   [
    16,
-   195
+   196
   ],
   [
    17,
@@ -168,7 +168,7 @@
   ],
   [
    18,
-   143
+   144
   ]
  ],
  "sin_siglo": 33,
@@ -187,7 +187,7 @@
   ],
   [
    "Anguiano",
-   37
+   39
   ],
   [
    "Santo Domingo de la Calzada",
@@ -225,7 +225,7 @@
  "proteccion": [
   [
    "ninguna",
-   321
+   323
   ],
   [
    "BIC",
@@ -233,7 +233,7 @@
   ]
  ],
  "con_foto": 173,
- "por_revisar": 282,
+ "por_revisar": 283,
  "municipios_con_piezas": 139,
  "con_en": 0,
  "con_fr": 0,
@@ -245,6 +245,10 @@
   [
    "Wikidata",
    192
+  ],
+  [
+   "Ayuntamiento de Anguiano",
+   2
   ],
   [
    "Hispania Nostra – Lista Roja",
@@ -306,7 +310,7 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 428,
+  "con_consulta_individual": 430,
   "confianza": [
    [
     "media",
@@ -314,15 +318,15 @@
    ],
    [
     "alta",
-    137
+    139
    ],
    [
     "baja",
     15
    ]
   ],
-  "siglo_y_estilo": 178,
-  "solo_siglo": 250,
+  "siglo_y_estilo": 179,
+  "solo_siglo": 251,
   "sin_siglo": 33
  }
 }

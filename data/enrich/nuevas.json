@@ -164,5 +164,111 @@
     "motivo": "ficha añadida a partir del lugar Scriptorium (barrio de las bodegas)",
     "ruinas": false,
     "estado": null
+  },
+  {
+    "id": "iglesia-san-pedro-de-cuevas",
+    "nombre": "Iglesia de San Pedro de Cuevas",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "iglesia",
+    "estilos": [],
+    "siglos": [],
+    "fecha_fuente": null,
+    "municipio": "Anguiano",
+    "comarca": "Anguiano",
+    "comarca_metodo": "municipio",
+    "lat": 42.2588203,
+    "lon": -2.7697769,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": "https://es.wikipedia.org/wiki/Las_Cuevas_(La_Rioja)",
+    "osm": [
+      "way/95523481"
+    ],
+    "fuentes": [
+      {
+        "fuente": "Ayuntamiento de Anguiano",
+        "id": null,
+        "url": "https://aytoanguiano.larioja.org/anguiano/arte/iglesia-de-san-pedro-de-cuevas",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Wikipedia (es)",
+        "id": "Las Cuevas (La Rioja)",
+        "url": "https://es.wikipedia.org/wiki/Las_Cuevas_(La_Rioja)",
+        "licencia": "CC BY-SA (solo enlace)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/anguiano-iglesia-de-san-pedro-de-las.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/95523481",
+        "url": "https://www.openstreetmap.org/way/95523481",
+        "licencia": "ODbL"
+      }
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "motivo": "ficha añadida desde la web del Ayuntamiento de Anguiano",
+    "ruinas": false
+  },
+  {
+    "id": "puente-madre-de-dios-anguiano",
+    "nombre": "Puente de Madre de Dios",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "puente",
+    "estilos": [],
+    "siglos": [],
+    "fecha_fuente": null,
+    "municipio": "Anguiano",
+    "comarca": "Anguiano",
+    "comarca_metodo": "municipio",
+    "lat": 42.258633,
+    "lon": -2.767747,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": "https://es.wikipedia.org/wiki/Anguiano",
+    "osm": [
+      "way/282981435"
+    ],
+    "fuentes": [
+      {
+        "fuente": "Ayuntamiento de Anguiano",
+        "id": null,
+        "url": "https://aytoanguiano.larioja.org/anguiano/arte/puente-madre-de-dios",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Wikipedia (es)",
+        "id": "Anguiano",
+        "url": "https://es.wikipedia.org/wiki/Anguiano",
+        "licencia": "CC BY-SA (solo enlace)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/anguiano-puente-de-madre-de-dios.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/282981435",
+        "url": "https://www.openstreetmap.org/way/282981435",
+        "licencia": "ODbL"
+      }
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "motivo": "ficha añadida desde la web del Ayuntamiento de Anguiano",
+    "ruinas": false
   }
 ]
