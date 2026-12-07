@@ -6,7 +6,7 @@ Mapa del patrimonio de La Rioja desde la Edad Media (s. V) hasta el s. XVIII: ig
 
 - Mapa con agrupación de marcadores (MapLibre GL + teselas OpenFreeMap / OpenStreetMap), búsqueda, filtros (tipo, estilo, siglo V–XVIII, comarca, municipio, BIC, foto, favoritos), «Cerca de mí», ficha con foto de Wikimedia Commons (autor y licencia), datación, estilo, protección, enlaces a fuentes y «Cómo llegar».
 - Los siglos o estilos no documentados, de confianza baja o con dudas abiertas se muestran como **«En proceso de estudio»** (EN «Under study», FR «En cours d'étude»).
-- Sin cuentas, sin analítica, sin anuncios, sin pagos. Favoritos guardados solo en el dispositivo.
+- Sin cuentas, sin anuncios, sin pagos. Un contador anónimo de visitas, sin cookies ni almacenamiento local y sin guardar la IP, que solo cuenta cuando el mapa se abre desde `caminosyecosdelarioja.com/piedra-y-tiempo/` (no en las apps nativas ni en github.io). Favoritos guardados solo en el dispositivo.
 - Funciona sin conexión: datos e interfaz van empaquetados; las teselas del mapa y las fotos se guardan en caché a medida que se ven.
 
 ## Desarrollo

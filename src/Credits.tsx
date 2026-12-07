@@ -9,7 +9,7 @@ const TXT: Record<Lang, { intro: string; study: string; privacy: string; data: s
   es: {
     intro: "Piedra y Tiempo reúne iglesias, ermitas, monasterios, castillos, torres y edificios civiles de La Rioja desde la Edad Media (siglo V) hasta el siglo XVIII. No incluye yacimientos arqueológicos ni obras romanas o anteriores.",
     study: "«En proceso de estudio» indica que el siglo o el estilo de ese lugar todavía no está documentado con una fuente fiable, o que las fuentes discrepan. Esos lugares se muestran igualmente y se irán completando.",
-    privacy: "Sin cuentas, sin anuncios, sin analítica y sin pagos. Los favoritos y el idioma se guardan solo en este dispositivo. La ubicación («Cerca de mí») se usa solo en el dispositivo y no se envía a ningún servidor.",
+    privacy: "Sin cuentas, sin anuncios y sin pagos. Solo cuando abres el mapa desde caminosyecosdelarioja.com se cuenta la visita de forma anónima: sin cookies, sin guardar tu dirección IP y sin identificarte. Los favoritos y el idioma se guardan solo en este dispositivo. La ubicación («Cerca de mí») se usa solo en el dispositivo y no se envía a ningún servidor.",
     data: "Datos",
     map: "Mapa",
     photos: "Fotografías (Wikimedia Commons, licencia indicada en cada foto)",
@@ -19,7 +19,7 @@ const TXT: Record<Lang, { intro: string; study: string; privacy: string; data: s
   en: {
     intro: "Piedra y Tiempo (Stone and Time) maps churches, hermitages, monasteries, castles, towers and civil buildings in La Rioja from the Middle Ages (5th century) to the 18th century. Archaeological sites and Roman or earlier works are not included.",
     study: "“Under study” means that the century or style of that place is not yet documented by a reliable source, or that sources disagree. These places are still shown and will be completed over time.",
-    privacy: "No accounts, ads, analytics or payments. Favourites and language are stored only on this device. Your location (“Near me”) is used on the device only and never sent to any server.",
+    privacy: "No accounts, ads or payments. Only when you open the map from caminosyecosdelarioja.com is the visit counted anonymously: no cookies, no IP address stored and no way to identify you. Favourites and language are stored only on this device. Your location (“Near me”) is used on the device only and never sent to any server.",
     data: "Data",
     map: "Map",
     photos: "Photos (Wikimedia Commons, licence shown for each photo)",
@@ -29,7 +29,7 @@ const TXT: Record<Lang, { intro: string; study: string; privacy: string; data: s
   fr: {
     intro: "Piedra y Tiempo (Pierre et Temps) recense églises, ermitages, monastères, châteaux, tours et édifices civils de La Rioja, du Moyen Âge (Ve siècle) au XVIIIe siècle. Les sites archéologiques et les ouvrages romains ou antérieurs ne sont pas inclus.",
     study: "« En cours d'étude » signifie que le siècle ou le style de ce lieu n’est pas encore documenté par une source fiable, ou que les sources divergent. Ces lieux restent affichés et seront complétés.",
-    privacy: "Pas de compte, de publicité, de statistiques ni de paiement. Les favoris et la langue sont enregistrés uniquement sur cet appareil. Votre position (« Autour de moi ») reste sur l’appareil et n’est envoyée à aucun serveur.",
+    privacy: "Pas de compte, de publicité ni de paiement. Seule l’ouverture de la carte depuis caminosyecosdelarioja.com est comptée, de façon anonyme : sans cookies, sans enregistrer votre adresse IP et sans vous identifier. Les favoris et la langue sont enregistrés uniquement sur cet appareil. Votre position (« Autour de moi ») reste sur l’appareil et n’est envoyée à aucun serveur.",
     data: "Données",
     map: "Carte",
     photos: "Photos (Wikimedia Commons, licence indiquée pour chaque photo)",
