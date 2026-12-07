@@ -1,5 +1,5 @@
 {
- "total": 464,
+ "total": 466,
  "por_tipo": [
   [
    "ermita",
@@ -42,6 +42,10 @@
    6
   ],
   [
+   "casa_senorial",
+   5
+  ],
+  [
    "capilla",
    5
   ],
@@ -52,10 +56,6 @@
   [
    "convento",
    4
-  ],
-  [
-   "casa_senorial",
-   3
   ],
   [
    "catedral",
@@ -116,7 +116,7 @@
    1
   ]
  ],
- "sin_estilo": 285,
+ "sin_estilo": 287,
  "por_siglo": [
   [
    5,
@@ -168,7 +168,7 @@
   ],
   [
    18,
-   144
+   146
   ]
  ],
  "sin_siglo": 33,
@@ -179,7 +179,7 @@
   ],
   [
    "Haro",
-   84
+   86
   ],
   [
    "Arnedo",
@@ -225,7 +225,7 @@
  "proteccion": [
   [
    "ninguna",
-   324
+   326
   ],
   [
    "BIC",
@@ -233,7 +233,7 @@
   ]
  ],
  "con_foto": 173,
- "por_revisar": 284,
+ "por_revisar": 286,
  "municipios_con_piezas": 139,
  "con_en": 0,
  "con_fr": 0,
@@ -256,6 +256,10 @@
   ],
   [
    "IDERioja (Gobierno de La Rioja) BIC Camino de Santiago",
+   2
+  ],
+  [
+   "Ayuntamiento de Ábalos (guía histórica y turística)",
    2
   ],
   [
@@ -310,7 +314,7 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 431,
+  "con_consulta_individual": 433,
   "confianza": [
    [
     "media",
@@ -318,7 +322,7 @@
    ],
    [
     "alta",
-    140
+    142
    ],
    [
     "baja",
@@ -326,7 +330,7 @@
    ]
   ],
   "siglo_y_estilo": 179,
-  "solo_siglo": 252,
+  "solo_siglo": 254,
   "sin_siglo": 33
  }
 }

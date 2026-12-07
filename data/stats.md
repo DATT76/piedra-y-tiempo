@@ -1,6 +1,6 @@
 # Estadísticas
 
-Total: 464
+Total: 466
 
 ## Tipo
 - ermita: 159
@@ -13,10 +13,10 @@ Total: 464
 - muralla_puerta: 7
 - puente: 6
 - santuario: 6
+- casa_senorial: 5
 - capilla: 5
 - hospital: 4
 - convento: 4
-- casa_senorial: 3
 - catedral: 3
 - colegiata: 1
 
@@ -47,11 +47,11 @@ Total: 464
 - s. 15: 52
 - s. 16: 196
 - s. 17: 127
-- s. 18: 144
+- s. 18: 146
 
 ## Comarca (aprox.)
 - Logroño: 86
-- Haro: 84
+- Haro: 86
 - Arnedo: 45
 - Anguiano: 40
 - Santo Domingo de la Calzada: 37
@@ -64,10 +64,10 @@ Total: 464
 - Alfaro: 11
 
 ## Protección
-- ninguna: 324
+- ninguna: 326
 - BIC: 140
 
-Con foto: 173 · por_revisar: 284 · municipios con piezas: 139/174 · nombre EN: 0 · nombre FR: 0
+Con foto: 173 · por_revisar: 286 · municipios con piezas: 139/174 · nombre EN: 0 · nombre FR: 0
 
 ## Licencias de foto
 - CC BY-SA 4.0: 90
@@ -82,6 +82,6 @@ Con foto: 173 · por_revisar: 284 · municipios con piezas: 139/174 · nombre EN
 - CC BY 4.0: 1
 
 ## Enriquecimiento (consulta individual)
-- piezas con datación consultada una a una: 431 (confianza: media 276, alta 140, baja 15)
-- con siglo y estilo: 179 · solo siglo: 252 · sin siglo: 33
+- piezas con datación consultada una a una: 433 (confianza: media 276, alta 142, baja 15)
+- con siglo y estilo: 179 · solo siglo: 254 · sin siglo: 33
 - por_revisar queda activo si falta siglo o estilo documentado, o la confianza es baja

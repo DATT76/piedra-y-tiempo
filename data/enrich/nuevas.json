@@ -317,5 +317,97 @@
     "por_revisar": true,
     "motivo": "ficha añadida a petición del usuario: casa con escudo episcopal",
     "ruinas": false
+  },
+  {
+    "id": "casa-del-virrey-de-napoles-abalos",
+    "nombre": "Casa del Virrey de Nápoles",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "casa_senorial",
+    "estilos": [],
+    "siglos": [],
+    "fecha_fuente": null,
+    "municipio": "Ábalos",
+    "comarca": "Haro",
+    "comarca_metodo": "wikipedia",
+    "lat": 42.573347,
+    "lon": -2.709402,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "osm": [
+      "way/1573496625"
+    ],
+    "fuentes": [
+      {
+        "fuente": "Ayuntamiento de Ábalos (guía histórica y turística)",
+        "id": null,
+        "url": "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Mancomunidad Rioja Alta",
+        "id": null,
+        "url": "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/98-casa-del-virrey-abalos",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (coordenadas de CL VIRGEN DE LA ROSA 11)",
+        "id": "3936403WN2133N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3936403WN2133N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "motivo": "ficha añadida al revisar la web de turismo de Ábalos y sus subpáginas",
+    "ruinas": false
+  },
+  {
+    "id": "casa-del-canton-abalos",
+    "nombre": "Casa del Cantón o de los Ramírez de la Piscina",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "casa_senorial",
+    "estilos": [],
+    "siglos": [],
+    "fecha_fuente": null,
+    "municipio": "Ábalos",
+    "comarca": "Haro",
+    "comarca_metodo": "wikipedia",
+    "lat": 42.573486,
+    "lon": -2.70884,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "osm": [],
+    "fuentes": [
+      {
+        "fuente": "Ayuntamiento de Ábalos (guía histórica y turística)",
+        "id": null,
+        "url": "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/abalos-casa-del-canton-o-ramirez-de-la.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (coordenadas de PZ DEL CANTON 1)",
+        "id": "4037402WN2143N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4037402WN2143N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "motivo": "ficha añadida al revisar la web de turismo de Ábalos y sus subpáginas",
+    "ruinas": false
   }
 ]

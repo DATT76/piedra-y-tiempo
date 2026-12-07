@@ -32016,6 +32016,143 @@
   "estilo_estado": "confirmado"
  },
  {
+  "id": "casa-del-canton-abalos",
+  "nombre": "Casa del Cantón o de los Ramírez de la Piscina",
+  "nombre_en": null,
+  "nombre_fr": null,
+  "tipo": "casa_senorial",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "fecha_fuente": "consulta individual (alta): aytoabalos.larioja.org, porlarioja.blogspot.com, enoturismoriojaalta.com",
+  "municipio": "Ábalos",
+  "comarca": "Haro",
+  "comarca_metodo": "wikipedia",
+  "lat": 42.573486,
+  "lon": -2.70884,
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "osm": [],
+  "fuentes": [
+   {
+    "fuente": "Ayuntamiento de Ábalos (guía histórica y turística)",
+    "id": null,
+    "url": "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/abalos-casa-del-canton-o-ramirez-de-la.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (coordenadas de PZ DEL CANTON 1)",
+    "id": "4037402WN2143N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4037402WN2143N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "enoturismoriojaalta.com",
+    "id": null,
+    "url": "https://enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/62-casas-solariegas/339-recursos-339",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
+   }
+  ],
+  "foto": null,
+  "por_revisar": true,
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "ruinas": false,
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://porlarioja.blogspot.com/2025/06/abalos-casa-del-canton-o-ramirez-de-la.html",
+    "https://enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/62-casas-solariegas/339-recursos-339"
+   ],
+   "nota": "Casa solariega del s. XVIII en la plaza del Cantón, 1, con dos escudos: el de los Ramírez de la Piscina, fechado en 1748, y el de los López Hornillos. Coordenadas: centroide de la parcela catastral 4037402WN2143N (plaza del Cantón, 1), 42.573486,-2.708840; el blog Por La Rioja da 42.573457,-2.708746 (a unos 8 m)."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "id": "casa-del-virrey-de-napoles-abalos",
+  "nombre": "Casa del Virrey de Nápoles",
+  "nombre_en": null,
+  "nombre_fr": null,
+  "tipo": "casa_senorial",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "fecha_fuente": "consulta individual (alta): aytoabalos.larioja.org, enoturismoriojaalta.com",
+  "municipio": "Ábalos",
+  "comarca": "Haro",
+  "comarca_metodo": "wikipedia",
+  "lat": 42.573347,
+  "lon": -2.709402,
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "osm": [
+   "way/1573496625"
+  ],
+  "fuentes": [
+   {
+    "fuente": "Ayuntamiento de Ábalos (guía histórica y turística)",
+    "id": null,
+    "url": "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Mancomunidad Rioja Alta",
+    "id": null,
+    "url": "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/98-casa-del-virrey-abalos",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (coordenadas de CL VIRGEN DE LA ROSA 11)",
+    "id": "3936403WN2133N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3936403WN2133N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "foto": null,
+  "por_revisar": true,
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "ruinas": false,
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/98-casa-del-virrey-abalos"
+   ],
+   "nota": "Casa señorial del s. XVIII, en la calle Virgen de la Rosa, 11, frente al hotel de la plaza Fermín Gurbindo. Fachada entre pilastras, portada y balcón con molduraje mixtilíneo. Coordenadas: centroide de la parcela catastral 3936403WN2133N (calle Virgen de la Rosa, 11), 42.573347,-2.709402; el edificio de OSM (way/1573496625) está a unos 3 m."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-399247130",
   "nombre": "Ermita San Bartolomé",
   "nombre_en": null,
@@ -32304,8 +32441,8 @@
   "municipio": "Ábalos",
   "comarca": "Haro",
   "comarca_metodo": "wikipedia",
-  "lat": 42.57361,
-  "lon": -2.71083,
+  "lat": 42.573949,
+  "lon": -2.711108,
   "proteccion": "BIC",
   "proteccion_extra": [],
   "codigo_bic": [
