@@ -732,5 +732,99 @@
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "estilos": [],
+    "siglos": [],
+    "fecha_fuente": null,
+    "comarca": "Logroño",
+    "comarca_metodo": "wikipedia",
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "motivo": "ficha añadida al cotejar la web del Ayuntamiento de Nalda e Islallana",
+    "ruinas": false,
+    "id": "arco-de-la-villa-nalda",
+    "nombre": "Arco de la Villa",
+    "tipo": "muralla_puerta",
+    "municipio": "Nalda",
+    "lat": 42.334372,
+    "lon": -2.487073,
+    "osm": [
+      "node/2903119912"
+    ],
+    "fuentes": [
+      {
+        "fuente": "Ayuntamiento de Nalda e Islallana",
+        "id": null,
+        "url": "https://ayto-nalda.es/turismo/arco-de-la-villa-y-restos-de-la-antigua-muralla/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025_06_21_archive.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "node/2903119912",
+        "url": "https://www.openstreetmap.org/node/2903119912",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "estilos": [],
+    "siglos": [],
+    "fecha_fuente": null,
+    "comarca": "Logroño",
+    "comarca_metodo": "wikipedia",
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "motivo": "ficha añadida al cotejar la web del Ayuntamiento de Nalda e Islallana",
+    "ruinas": false,
+    "id": "ermita-del-cristo-nalda",
+    "nombre": "Ermita del Cristo",
+    "tipo": "ermita",
+    "municipio": "Nalda",
+    "lat": 42.335246,
+    "lon": -2.48697,
+    "osm": [
+      "way/99087614"
+    ],
+    "fuentes": [
+      {
+        "fuente": "Ayuntamiento de Nalda e Islallana",
+        "id": null,
+        "url": "https://ayto-nalda.es/turismo/otros-intereses-turisticos/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL CD VISTA FLORID 9, uso religioso)",
+        "id": "2373606WM4827S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2373606WM4827S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/99087614",
+        "url": "https://www.openstreetmap.org/way/99087614",
+        "licencia": "ODbL"
+      }
+    ]
   }
 ]

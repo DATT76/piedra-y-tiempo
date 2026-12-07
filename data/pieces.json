@@ -18919,6 +18919,82 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "estilos": [],
+  "siglos": [
+   13,
+   14
+  ],
+  "fecha_fuente": "consulta individual (alta): ayto-nalda.es, ayto-nalda.es, porlarioja.blogspot.com",
+  "comarca": "Logroño",
+  "comarca_metodo": "wikipedia",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "ruinas": false,
+  "id": "arco-de-la-villa-nalda",
+  "nombre": "Arco de la Villa",
+  "tipo": "muralla_puerta",
+  "municipio": "Nalda",
+  "lat": 42.334372,
+  "lon": -2.487073,
+  "osm": [
+   "node/2903119912"
+  ],
+  "fuentes": [
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/turismo/arco-de-la-villa-y-restos-de-la-antigua-muralla/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025_06_21_archive.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/2903119912",
+    "url": "https://www.openstreetmap.org/node/2903119912",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "ayto-nalda.es",
+    "id": null,
+    "url": "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    13,
+    14
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://ayto-nalda.es/turismo/arco-de-la-villa-y-restos-de-la-antigua-muralla/",
+    "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/",
+    "https://porlarioja.blogspot.com/2025_06_21_archive.html"
+   ],
+   "nota": "Antigua puerta del recinto amurallado, arco apuntado de sillería bajo un torreón cuadrado, entre la plaza de la Fuente y la iglesia de la Asunción. La web municipal y el blog Por La Rioja la datan en los ss. XIII o XIV. Coordenadas: nodo OSM barrier=sally_port node/2903119912, 42.334372,-2.487073. El blog Por La Rioja da 42.334378,-2.487027 (a unos 4 m)."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q24568131",
   "nombre": "Castillo de Nalda",
   "nombre_en": null,
@@ -19120,6 +19196,85 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "estilos": [
+   "románico"
+  ],
+  "siglos": [
+   12,
+   13
+  ],
+  "fecha_fuente": "consulta individual (alta): ayto-nalda.es, ayto-nalda.es",
+  "comarca": "Logroño",
+  "comarca_metodo": "wikipedia",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "motivo": null,
+  "ruinas": false,
+  "id": "ermita-del-cristo-nalda",
+  "nombre": "Ermita del Cristo",
+  "tipo": "ermita",
+  "municipio": "Nalda",
+  "lat": 42.335246,
+  "lon": -2.48697,
+  "osm": [
+   "way/99087614"
+  ],
+  "fuentes": [
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/turismo/otros-intereses-turisticos/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL CD VISTA FLORID 9, uso religioso)",
+    "id": "2373606WM4827S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2373606WM4827S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/99087614",
+    "url": "https://www.openstreetmap.org/way/99087614",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "ayto-nalda.es",
+    "id": null,
+    "url": "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    12,
+    13
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://ayto-nalda.es/turismo/otros-intereses-turisticos/",
+    "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/"
+   ],
+   "nota": "Ermita románica de finales del s. XII o comienzos del XIII, dentro del casco medieval, frente a un cubo de la muralla. La web municipal la llama también antigua ermita del Cristo de San Pedro. Nave remodelada en el s. XVI; hoy se usa como lugar de reuniones. Coordenadas: centroide de la parcela catastral de uso religioso 2373606WM4827S (calle Conde Vista Florida, 9), 42.335246,-2.486970; el edificio OSM way/99087614 contiene ese punto."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
   "id": "osm-w-99086036",
   "nombre": "Iglesia de San Pedro Apóstol (Islallana)",
   "nombre_en": null,
@@ -19165,6 +19320,11 @@
   "por_revisar": false,
   "motivo": null,
   "ruinas": false,
+  "segun": {
+   "es": "Según algunas fuentes, tardorrománico del s. XIII; según otras, posiblemente del s. XIV.",
+   "en": "According to some sources, late Romanesque of the 13th century; according to others, possibly 14th century.",
+   "fr": "Selon certaines sources, roman tardif du XIIIe siècle ; selon d’autres, peut-être du XIVe siècle."
+  },
   "datacion": {
    "siglos": [
     14
