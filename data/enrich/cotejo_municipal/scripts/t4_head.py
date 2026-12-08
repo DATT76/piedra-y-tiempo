@@ -21,3 +21,6 @@ def rest(m,nota='coincide con la ficha',mun=None):
 def q(m,s): m.src(B+'search?q='+s.replace(' ','+'),'blog Por La Rioja');return m
 def web(m,url,ok=False,nota=None): m.src(url,'web municipal',leida=ok,nota=nota or (None if ok else NOLEE));return m
 UNA=' Una sola fuente.'
+NOWEB='la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web'
+NOINF=NOWEB+'; no trae datos de patrimonio'
+def webr(m,url,nota=NOWEB): m.src(url,'web municipal',leida=True,nota=nota);return m

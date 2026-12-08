@@ -24,8 +24,14 @@
   {
    "url": "https://aytoalmarzadecameros.larioja.org/",
    "tipo": "web municipal",
-   "leida": false,
-   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytoalmarzadecameros.larioja.org/turism02/arte",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
   }
  ],
  "lugares": [
@@ -53,7 +59,7 @@
    "fuentes": [
     "https://porlarioja.blogspot.com/2025/07/almarza-de-cameros-ermita-de-nuestra.html"
    ],
-   "nota": "barroca del s. XVIII según el blog, con imagen del XV; el punto cae en una parcela rústica (26012A00300575) sin edificio en OSM ni uso catastral que confirme la ermita"
+   "nota": "barroca del s. XVIII según el blog, con imagen del XV; el punto cae en una parcela rústica (26012A00300575) sin edificio en OSM ni uso catastral que confirme la ermita (la web municipal también la da del s. XVIII, sin ubicación precisa)"
   },
   {
    "nombre": "Fuente",

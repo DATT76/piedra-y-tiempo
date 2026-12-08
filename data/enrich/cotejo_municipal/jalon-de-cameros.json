@@ -32,8 +32,14 @@
   {
    "url": "https://jalondecameros.org/",
    "tipo": "web municipal",
-   "leida": false,
-   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://jalondecameros.org/quevisitar.html",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
   }
  ],
  "lugares": [
@@ -50,9 +56,10 @@
    "nombre": "Ermita del Santo Cristo del Humilladero",
    "accion": "duda",
    "fuentes": [
-    "https://porlarioja.blogspot.com/2025/07/jalon-de-cameros-ermita-del-santo.html"
+    "https://porlarioja.blogspot.com/2025/07/jalon-de-cameros-ermita-del-santo.html",
+    "https://jalondecameros.org/quevisitar.html"
    ],
-   "nota": "terminada en 1655 según el blog; el punto cae en una parcela rústica y la iglesia OSM más cercana está a 53 m"
+   "nota": "terminada en 1655 según el blog; el punto cae en una parcela rústica y la iglesia OSM más cercana está a 53 m. La web municipal la da levantada a finales del s. XVII, con un escudo fechado en 1699"
   }
  ],
  "altas": [

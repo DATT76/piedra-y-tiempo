@@ -2,7 +2,7 @@ from t4_head import *
 # Camero Nuevo (2): Torrecilla, Viguera, Villanueva, Villoslada
 
 # Torrecilla en Cameros
-m=q(M('Torrecilla en Cameros'),'Torrecilla en Cameros');web(m,'https://aytotorrecillaencameros.larioja.org/')
+m=q(M('Torrecilla en Cameros'),'Torrecilla en Cameros');web(m,'https://aytotorrecillaencameros.larioja.org/',True,NOWEB);webr(m,'https://aytotorrecillaencameros.larioja.org/turismo/70-ermita-de-san-pedro')
 for n,i,s in [('Ermita San Lázaro','osm-n-3741076928','torrecilla-en-cameros-ermita-de-san_26'),('Ermita de Nuestra Señora de Tómalos','osm-w-328257079','torrecilla-en-cameros-ermita-de-la'),
  ('Ermita de San Andrés','Q43115597',('torrecilla-en-cameros-ermita-de-san','42.2526')),('Ermita de San Antón','osm-w-514740730','torrecilla-en-cameros-iglesia-de-san'),
  ('Ermita de San Pedro','Q43116127',('torrecilla-en-cameros-ermita-de-san','42.2578')),('Ermita de Santa Águeda','osm-w-101816935','torrecilla-en-cameros-ermita-de-santa'),
@@ -15,7 +15,7 @@ m.desc('Estatua del Sagrado Corazón','escultura de 1952: fuera de alcance',[U('
 m.save()
 
 # Viguera (incluye la Hermedaña, que el blog trae en Sorzano)
-m=q(M('Viguera'),'Viguera');web(m,'https://aytoviguera.larioja.org/')
+m=q(M('Viguera'),'Viguera');web(m,'https://aytoviguera.larioja.org/',True,NOWEB);webr(m,'https://aytoviguera.larioja.org/descubre-viguera/iglesia-parroquial-de-la-asuncion')
 m.alta('puente-medieval-viguera','Puente medieval (Viguera)','puente',42.31141,-2.54606,[16],[],'media',[U('viguera-puente-medieval')],
  'Puente de tres arcos del s. XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/276197904 («Puente medieval», bridge=yes), a 8 m del punto del blog.'+UNA,[osmc('way/276197904')],osm=['way/276197904'])
 m.duda('Puente de la Central','el blog lo da como otro puente del s. XVI, de cuatro arcos, a 18 m de su punto del Puente medieval; los dos puntos caen junto al mismo tramo OSM (way/276197904) y no se puede separar uno de otro',[U('viguera-puente-de-la-central')])
@@ -28,14 +28,15 @@ m.alta('ermita-hermedana-viguera','Ermita de la Hermedaña (Viguera)','ermita',4
 m.desc('Ermita de la Virgen del Rosario','reedificada sobre una ermita de 1700 y reconstruida en 1890 según el blog: la obra actual queda fuera de alcance',[U('viguera-ermita-de-la-virgen-del-rosario')])
 m.desc('Ermita de Santa Lucía (Panzares)','obra del s. XVI reconstruida en 1968 según el blog: la obra actual queda fuera de alcance',[U('panzares-viguera')])
 m.desc('Chorrón de Viguera','paraje natural: fuera de alcance',[U('viguera-chorron-de-viguera')])
-m.ok('Iglesia Parroquial de Nuestra Señora de la Asunción','Q43078786',[U('viguera-iglesia-de-la-asuncion')])
+m.corr('Q43078786','Iglesia Parroquial de Nuestra Señora de la Asunción','la web municipal añade obras del s. XVII (capilla del primer tramo y cuerpo bajo de la torre); la ficha tenía XVI y XVIII',[U('viguera-iglesia-de-la-asuncion'),'https://aytoviguera.larioja.org/descubre-viguera/iglesia-parroquial-de-la-asuncion'],
+ datacion=D([16,17,18],'alta',['https://aytoviguera.larioja.org/descubre-viguera/iglesia-parroquial-de-la-asuncion',U('viguera-iglesia-de-la-asuncion')],'Iniciada a comienzos del s. XVI; capilla del primer tramo de la Epístola y cuerpo bajo de la torre del XVII, cuerpos altos de ladrillo del XVIII, cuando también se rehicieron la cabecera y el presbiterio (web municipal)'))
 m.ok('San Esteban de Viguera','Q85877488',[U('viguera-ermita-de-san-esteban')])
 m.ok('Ermita de San Marcos','osm-n-5007358780',[U('viguera-ermita-de-san-marcos')])
 rest(m)
 m.save(nota='la Ermita de la Hermedaña, que el blog trae en Sorzano (duda de la tanda 3), cae en el término de Viguera y se da de alta aquí')
 
 # Villanueva de Cameros
-m=q(M('Villanueva de Cameros'),'Villanueva de Cameros');web(m,'https://aytovillanuevadecameros.larioja.org/')
+m=q(M('Villanueva de Cameros'),'Villanueva de Cameros');web(m,'https://aytovillanuevadecameros.larioja.org/',True,NOINF);webr(m,'https://aytovillanuevadecameros.larioja.org/villanueva-de-cameros/28-historia',NOINF)
 m.alta('ermita-san-miguel-villanueva','Ermita de San Miguel (Villanueva de Cameros)','ermita',42.167798,-2.651166,[18],[],'media',[U('villanueva-de-cameros-ermita-de-san','42.1677')],
  'Ermita del s. XVIII (blog Por La Rioja). Coordenadas: centroide del elemento OSM way/101815205 (historic=wayside_shrine), a 7 m del punto del blog, que cae en la parcela catastral de uso religioso 8960301WM2686S.'+UNA,[osmc('way/101815205'),catc('8960301WM2686S','Villanueva de Cameros')],osm=['way/101815205'])
 m.alta('ermita-san-anton-villanueva','Ermita de San Antón (Villanueva de Cameros)','ermita',42.16626,-2.65053,[16],[],'media',[U('villanueva-de-cameros-ermita-de-san','42.1662')],

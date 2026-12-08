@@ -24,8 +24,14 @@
   {
    "url": "https://aytovillanuevadecameros.larioja.org/",
    "tipo": "web municipal",
-   "leida": false,
-   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web; no trae datos de patrimonio"
+  },
+  {
+   "url": "https://aytovillanuevadecameros.larioja.org/villanueva-de-cameros/28-historia",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web; no trae datos de patrimonio"
   }
  ],
  "lugares": [

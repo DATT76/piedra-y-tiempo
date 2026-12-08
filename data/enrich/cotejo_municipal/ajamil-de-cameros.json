@@ -24,8 +24,14 @@
   {
    "url": "https://aytoajamildecameros.larioja.org/",
    "tipo": "web municipal",
-   "leida": false,
-   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytoajamildecameros.larioja.org/turismo/lugares-de-interes",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
   }
  ],
  "lugares": [
@@ -59,9 +65,10 @@
    "accion": "duda",
    "fuentes": [
     "https://porlarioja.blogspot.com/2025/06/ajamil-de-cameros-ermita-de-san-martin.html",
-    "https://porlarioja.blogspot.com/2025/06/ajamil-de-cameros-ermita-de-san-miguel.html"
+    "https://porlarioja.blogspot.com/2025/06/ajamil-de-cameros-ermita-de-san-miguel.html",
+    "https://aytoajamildecameros.larioja.org/turismo/lugares-de-interes"
    ],
-   "nota": "la ficha OSM «Ermita de San Miguel» está a 7 m del punto que el blog da para la ermita de San Martín (s. XVII); el blog sitúa San Miguel (s. XVII, hoy vivienda) en el pueblo, en la parcela del barrio de La Torre, 6. No se puede saber cuál de las dos es la de la ficha"
+   "nota": "la ficha OSM «Ermita de San Miguel» está a 7 m del punto que el blog da para la ermita de San Martín (s. XVII); el blog sitúa San Miguel (s. XVII, hoy vivienda) en el pueblo, en la parcela del barrio de La Torre, 6. La web municipal dice que la antigua ermita de San Miguel (barroca del XVII) se vendió y es hoy vivienda particular, y sitúa la de San Martín (barroca del XVII, reconstruida hacia 2001) fuera del pueblo, junto al río Vargas: apunta a que la ficha OSM es en realidad San Martín, pero el nombre en OSM no coincide y no se cambia sin confirmarlo"
   },
   {
    "nombre": "Ermita de San Miguel (Torremuña)",

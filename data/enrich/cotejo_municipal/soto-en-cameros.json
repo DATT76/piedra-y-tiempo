@@ -24,8 +24,14 @@
   {
    "url": "https://aytosotoencameros.larioja.org/",
    "tipo": "web municipal",
-   "leida": false,
-   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytosotoencameros.larioja.org/soto-en-cameros/paseo-por-el-arte",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
   }
  ],
  "lugares": [
@@ -176,9 +182,10 @@
    "nombre": "Palacio del marqués de Vallejo",
    "accion": "duda",
    "fuentes": [
-    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-palacio-del-marques-de.html"
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-palacio-del-marques-de.html",
+    "https://aytosotoencameros.larioja.org/soto-en-cameros/paseo-por-el-arte"
    ],
-   "nota": "s. XVIII según el blog, que no da dirección; el punto cae en la parcela residencial de la calle León, 10 y no hay forma de confirmar que sea ese edificio"
+   "nota": "s. XVIII según el blog, que no da dirección; el punto cae en la parcela residencial de la calle León, 10 y no hay forma de confirmar que sea ese edificio. La web municipal lo sitúa detrás de las escuelas (hoy ayuntamiento) y lo da como arquitectura nobiliaria de los ss. XVI y XVII, frente al XVIII del blog"
   },
   {
    "nombre": "Casa del Indiano",

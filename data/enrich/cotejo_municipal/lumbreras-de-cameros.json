@@ -32,8 +32,14 @@
   {
    "url": "https://aytolumbrerasdecameros.larioja.org/",
    "tipo": "web municipal",
-   "leida": false,
-   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytolumbrerasdecameros.larioja.org/lumbreras/patrimonio-cultural",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
   }
  ],
  "lugares": [
@@ -69,9 +75,10 @@
    "accion": "correccion",
    "id": "Q56190402",
    "fuentes": [
-    "https://porlarioja.blogspot.com/2021/02/lumbreras.html"
+    "https://porlarioja.blogspot.com/2021/02/lumbreras.html",
+    "https://aytolumbrerasdecameros.larioja.org/lumbreras/patrimonio-cultural"
    ],
-   "nota": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo)"
+   "nota": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo); la web municipal la da construida posiblemente a comienzos del s. XV (la ficha solo tenía el XIV)"
   },
   {
    "nombre": "Ermita de San Martín",
@@ -121,9 +128,10 @@
    "nombre": "Iglesia de San Andrés (aldea de San Andrés)",
    "accion": "duda",
    "fuentes": [
-    "https://porlarioja.blogspot.com/2021/03/san-andres-lumbreras.html"
+    "https://porlarioja.blogspot.com/2021/03/san-andres-lumbreras.html",
+    "https://aytolumbrerasdecameros.larioja.org/lumbreras/patrimonio-cultural"
    ],
-   "nota": "gótica de los ss. XIV-XV según el blog; el punto cae en una parcela de suelo sin edificar y no hay edificio en OSM que lo confirme"
+   "nota": "gótica de los ss. XIV-XV según el blog; el punto cae en una parcela de suelo sin edificar y no hay edificio en OSM que lo confirme (la web municipal la da también gótica del XIV o XV, con torre y sacristía del XVII)"
   }
  ],
  "altas": [
@@ -244,13 +252,31 @@
   },
   {
    "id": "Q56190402",
-   "motivo": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo)",
+   "motivo": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo); la web municipal la da construida posiblemente a comienzos del s. XV (la ficha solo tenía el XIV)",
    "src": [
-    "https://porlarioja.blogspot.com/2021/02/lumbreras.html"
+    "https://porlarioja.blogspot.com/2021/02/lumbreras.html",
+    "https://aytolumbrerasdecameros.larioja.org/lumbreras/patrimonio-cultural"
    ],
    "set": {
     "municipio": "Lumbreras de Cameros",
-    "comarca": "Camero Nuevo"
+    "comarca": "Camero Nuevo",
+    "segun": {
+     "es": "Según algunas fuentes, es del s. XIV; según otras, se construyó posiblemente a comienzos del XV.",
+     "en": "According to some sources, it dates from the 14th century; according to others, it was possibly built in the early 15th century.",
+     "fr": "Selon certaines sources, elle date du XIVe siècle ; selon d’autres, elle fut probablement construite au début du XVe."
+    }
+   },
+   "datacion": {
+    "siglos": [
+     14,
+     15
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://aytolumbrerasdecameros.larioja.org/lumbreras/patrimonio-cultural"
+    ],
+    "nota": "Torre de planta cuadrangular de sillarejo con contrafuertes circulares en las esquinas, construida posiblemente a comienzos del s. XV según la web municipal; el señorío de Lumbreras se concedió en 1366"
    }
   },
   {

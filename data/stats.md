@@ -20,11 +20,11 @@ Total: 748
 - catedral: 3
 - colegiata: 1
 
-## Estilo (solo 241 tienen estilo)
-- barroco: 97
-- gótico: 63
+## Estilo (solo 240 tienen estilo)
+- barroco: 96
+- gótico: 62
 - románico: 57
-- renacentista: 35
+- renacentista: 34
 - clasicista: 12
 - neoclásico: 4
 - mozárabe: 3
@@ -45,10 +45,10 @@ Total: 748
 - s. 12: 52
 - s. 13: 62
 - s. 14: 45
-- s. 15: 80
+- s. 15: 81
 - s. 16: 315
-- s. 17: 244
-- s. 18: 303
+- s. 17: 245
+- s. 18: 304
 
 ## Comarca (aprox.)
 - Logroño: 148
@@ -68,7 +68,7 @@ Total: 748
 - ninguna: 608
 - BIC: 140
 
-Con foto: 173 · por_revisar: 510 · municipios con piezas: 170/174 · nombre EN: 0 · nombre FR: 0
+Con foto: 173 · por_revisar: 511 · municipios con piezas: 170/174 · nombre EN: 0 · nombre FR: 0
 
 ## Licencias de foto
 - CC BY-SA 4.0: 90
@@ -83,6 +83,6 @@ Con foto: 173 · por_revisar: 510 · municipios con piezas: 170/174 · nombre EN
 - CC BY 4.0: 1
 
 ## Enriquecimiento (consulta individual)
-- piezas con datación consultada una a una: 720 (confianza: media 478, alta 203, baja 39)
-- con siglo y estilo: 241 · solo siglo: 478 · sin siglo: 29
+- piezas con datación consultada una a una: 720 (confianza: media 476, alta 205, baja 39)
+- con siglo y estilo: 240 · solo siglo: 479 · sin siglo: 29
 - por_revisar queda activo si falta siglo o estilo documentado, o la confianza es baja

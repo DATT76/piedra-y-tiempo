@@ -2,11 +2,11 @@ from t4_head import *
 # Camero Viejo: Ajamil, Cabezón, Hornillos, Jalón, Laguna, Leza, Muro, Rabanera, San Román, Soto, Terroba, Torre
 
 # Ajamil de Cameros
-m=q(M('Ajamil de Cameros'),'Ajamil de Cameros');web(m,'https://aytoajamildecameros.larioja.org/')
+m=q(M('Ajamil de Cameros'),'Ajamil de Cameros');web(m,'https://aytoajamildecameros.larioja.org/',True,NOWEB);webr(m,'https://aytoajamildecameros.larioja.org/turismo/lugares-de-interes')
 m.ok('iglesia de la Asunción (Ajamil)','Q5912272',[U('ajamil-de-cameros')],'principios del s. XVI, torre desde 1623: coincide')
 m.ok('Iglesia del Dulce Nombre de María o de Santa María la Blanca (Torremuña)','Q52864018',[U('torremuna-ajamil-de-cameros')])
 m.ok('Ermita de San Miguel','osm-w-673731532',[],'se mantiene la ficha; ver la duda sobre su nombre')
-m.duda('Ermita de San Martín / Ermita de San Miguel','la ficha OSM «Ermita de San Miguel» está a 7 m del punto que el blog da para la ermita de San Martín (s. XVII); el blog sitúa San Miguel (s. XVII, hoy vivienda) en el pueblo, en la parcela del barrio de La Torre, 6. No se puede saber cuál de las dos es la de la ficha',[U('ajamil-de-cameros-ermita-de-san-martin'),U('ajamil-de-cameros-ermita-de-san-miguel')])
+m.duda('Ermita de San Martín / Ermita de San Miguel','la ficha OSM «Ermita de San Miguel» está a 7 m del punto que el blog da para la ermita de San Martín (s. XVII); el blog sitúa San Miguel (s. XVII, hoy vivienda) en el pueblo, en la parcela del barrio de La Torre, 6. La web municipal dice que la antigua ermita de San Miguel (barroca del XVII) se vendió y es hoy vivienda particular, y sitúa la de San Martín (barroca del XVII, reconstruida hacia 2001) fuera del pueblo, junto al río Vargas: apunta a que la ficha OSM es en realidad San Martín, pero el nombre en OSM no coincide y no se cambia sin confirmarlo',[U('ajamil-de-cameros-ermita-de-san-martin'),U('ajamil-de-cameros-ermita-de-san-miguel'),'https://aytoajamildecameros.larioja.org/turismo/lugares-de-interes'])
 m.duda('Ermita de San Miguel (Torremuña)','románica de los ss. XIII-XIV según el blog; '+SIN,[U('torremuna-ajamil-de-cameros-ermita-de')])
 m.desc('Fuente medieval','fuente muy restaurada en el s. XX: fuera de alcance (las fuentes no entran)',[U('ajamil-de-cameros-fuente-medieval')])
 m.desc('Acueducto','obra hidráulica de la segunda mitad del s. XVI: fuera de alcance',[U('ajamil-de-cameros-acueducto')])
@@ -22,19 +22,19 @@ m.desc('Yacimiento de Valdemayor','yacimiento de icnitas: fuera de alcance',[U('
 m.save()
 
 # Hornillos de Cameros
-m=q(M('Hornillos de Cameros'),'Hornillos de Cameros');web(m,'https://aytohornillosdecameros.larioja.org/')
+m=q(M('Hornillos de Cameros'),'Hornillos de Cameros');web(m,'https://aytohornillosdecameros.larioja.org/',True,NOWEB);webr(m,'https://aytohornillosdecameros.larioja.org/hornillos-de-cameros/arte')
 m.alta('ermita-remedios-hornillos','Ermita de los Remedios (Hornillos de Cameros)','ermita',42.21079,-2.41726,[17],[],'media',[U('hornillos-de-cameros-ermita-de-los')],
  'Ermita del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 001401300WM47D, que contiene el punto del blog.'+UNA,[catc('001401300WM47D','Hornillos de Cameros')])
-m.duda('Iglesia de la Asunción','s. XVI según el blog; el punto cae en la parcela de la plaza, 1, de uso industrial, sin edificio religioso en OSM',[U('hornillos-de-cameros-iglesia-de-la')])
+m.duda('Iglesia de la Asunción','s. XVI según el blog; el punto cae en la parcela de la plaza, 1, de uso industrial, sin edificio religioso en OSM. Además, la web municipal la da construida en el s. XVII (obras de 1651 y retablo de 1679-1684), frente al XVI del blog',[U('hornillos-de-cameros-iglesia-de-la'),'https://aytohornillosdecameros.larioja.org/hornillos-de-cameros/arte'])
 m.duda('Ermita de San Adrián','s. XVII según el blog; '+NOV,[U('hornillos-de-cameros-ermita-de-san')])
 m.desc('Nevera del Tinte','nevera: fuera de alcance',[U('hornillos-de-cameros')])
 m.save()
 
 # Jalón de Cameros
-m=q(M('Jalón de Cameros'),'Jalón de Cameros');web(m,'https://jalondecameros.org/')
+m=q(M('Jalón de Cameros'),'Jalón de Cameros');web(m,'https://jalondecameros.org/',True,NOWEB);webr(m,'https://jalondecameros.org/quevisitar.html')
 m.alta('iglesia-san-miguel-jalon','Iglesia de San Miguel (Jalón de Cameros)','iglesia',42.218139,-2.489512,[16,17],[],'media',[U('jalon-de-cameros')],
  'Iglesia de los ss. XVI-XVII; torre, sacristía y coro del XVII (coro alto de 1649) (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/98050319 (building=church), a 9 m del punto del blog, que cae en la parcela catastral de uso religioso 2243701WM4724S (calle Iglesia, 15).'+UNA,[osmc('way/98050319'),catc('2243701WM4724S','CL IGLESIA 15')],osm=['way/98050319'])
-m.duda('Ermita del Santo Cristo del Humilladero','terminada en 1655 según el blog; el punto cae en una parcela rústica y la iglesia OSM más cercana está a 53 m',[U('jalon-de-cameros-ermita-del-santo')])
+m.duda('Ermita del Santo Cristo del Humilladero','terminada en 1655 según el blog; el punto cae en una parcela rústica y la iglesia OSM más cercana está a 53 m. La web municipal la da levantada a finales del s. XVII, con un escudo fechado en 1699',[U('jalon-de-cameros-ermita-del-santo'),'https://jalondecameros.org/quevisitar.html'])
 m.save()
 
 # Laguna de Cameros (sin web municipal)
@@ -50,7 +50,7 @@ m.duda('Ermita de San Juan','ermita desacralizada, hoy vivienda, sin fecha ni co
 m.save()
 
 # Leza de Río Leza
-m=q(M('Leza de Río Leza'),'Leza de Río Leza');web(m,'https://aytolezaderioleza.larioja.org/')
+m=q(M('Leza de Río Leza'),'Leza de Río Leza');web(m,'https://aytolezaderioleza.larioja.org/',True,NOINF)
 m.ok('Ermita de San Martín de Leza','Q52857587',[U('leza-de-rio-leza-ermita-de-san-martin')])
 m.ok('Ermita de la Virgen del Plano','osm-w-697192534',[U('leza-de-rio-leza-ermita-de-la-virgen')])
 m.ok('Puente Laidiez','puente-laidiez-ribafrecha',[U('leza-de-rio-leza')],'puente entre los términos de Leza y Ribafrecha, ya dado de alta en Ribafrecha (tanda 3)')
@@ -65,7 +65,7 @@ m.desc('Nevera','nevera: fuera de alcance',[U('leza-de-rio-leza-nevera')])
 m.save()
 
 # Muro en Cameros
-m=q(M('Muro en Cameros'),'Muro en Cameros');web(m,'https://aytomuroencameros.larioja.org/')
+m=q(M('Muro en Cameros'),'Muro en Cameros');web(m,'https://aytomuroencameros.larioja.org/',True,NOWEB);webr(m,'https://aytomuroencameros.larioja.org/muro-en-cameros/arte/edificios-religiosos')
 m.ok('Ermita de San Esteban','osm-w-1082463811',[U('muro-en-cameros')])
 m.ok('Ermita de la Cruz del Monte','osm-n-9896238739',[U('muro-en-cameros-ermita-de-la-cruz-del')])
 m.ok('Ermita del Cerro','osm-w-593116255',[U('muro-en-cameros-ermita-de-la-virgen-del')])
@@ -84,7 +84,7 @@ m.alta('casa-solariega-mayor-50-rabanera','Casa solariega de la calle Mayor, 50-
 m.save()
 
 # San Román de Cameros
-m=q(M('San Román de Cameros'),'San Román de Cameros');web(m,'https://aytosanromandecameros.larioja.org/')
+m=q(M('San Román de Cameros'),'San Román de Cameros');web(m,'https://aytosanromandecameros.larioja.org/',True,NOWEB);webr(m,'https://aytosanromandecameros.larioja.org/turismo/que-visitar')
 m.ok('Iglesia de la Asunción (Valdeosera)','osm-w-1329242607',[U('valdeosera-san-roman-de-cameros-iglesia')])
 m.ok('iglesia de San Miguel (Montalbo en Cameros)','Q52861809',[U('montalbo-en-cameros-san-roman-de_31')])
 m.ok('iglesia de la Asunción o de Santa María (Santa María en Cameros)','Q52859864',[U('santa-maria-en-cameros-san-roman-de','42.2492')])
@@ -109,7 +109,7 @@ m.desc('Tejera (Velilla)','horno de tejas (ss. XII-XVIII): obra industrial, fuer
 m.save()
 
 # Soto en Cameros
-m=q(M('Soto en Cameros'),'Soto en Cameros');web(m,'https://aytosotoencameros.larioja.org/')
+m=q(M('Soto en Cameros'),'Soto en Cameros');web(m,'https://aytosotoencameros.larioja.org/',True,NOWEB);webr(m,'https://aytosotoencameros.larioja.org/soto-en-cameros/paseo-por-el-arte')
 for n,i,s in [('Ermita de San Blas (Treguajantes)','osm-w-672972102',('treguajantes-soto-en-cameros-ermita-de','42.2552')),('Ermita de Serrias','osm-w-672972107',('treguajantes-soto-en-cameros-ermita-de','42.2590')),
  ('Ermita de la Virgen de Royuela','osm-w-673731541',('luezas-soto-en-cameros-ermita-de-la',)),('Ermita de la Virgen del Monte o del Santo Cristo (Trevijano)','osm-w-503323815',('trevijano-soto-en-cameros-ermita-del','42.3060')),
  ('Ermita del Pópulo o del Cúpulo (Trevijano)','osm-w-503323816',('trevijano-soto-en-cameros-ermita-del','42.3053')),('Iglesia de San Martín (Treguajantes)','osm-w-101817662',('treguajantes-soto-en-cameros-iglesia-de',)),
@@ -130,7 +130,7 @@ m.alta('puente-iglesia-soto','Puente de la Iglesia (Soto en Cameros)','puente',4
 m.alta('puente-fuente-canos-soto','Puente de la Fuente de los Caños (Soto en Cameros)','puente',42.28477,-2.422978,[16],[],'media',[U('soto-en-cameros-puente-de-la-fuente-los')],
  'Puente de un solo ojo de medio punto del s. XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/406271087 (bridge=yes), a 9 m del punto del blog.'+UNA,[osmc('way/406271087')],osm=['way/406271087'])
 m.duda('Hospital San José','construido en 1773-1775 por orden del obispo de Puerto Rico (blog Por La Rioja); el blog da la calle San Juan, 15, que no existe en Catastro, y el punto cae junto a la calle San José, 15 (7319902WM4871N). Probable errata, pero sin confirmar',[U('soto-en-cameros-hospital-san-jose')])
-m.duda('Palacio del marqués de Vallejo','s. XVIII según el blog, que no da dirección; el punto cae en la parcela residencial de la calle León, 10 y no hay forma de confirmar que sea ese edificio',[U('soto-en-cameros-palacio-del-marques-de')])
+m.duda('Palacio del marqués de Vallejo','s. XVIII según el blog, que no da dirección; el punto cae en la parcela residencial de la calle León, 10 y no hay forma de confirmar que sea ese edificio. La web municipal lo sitúa detrás de las escuelas (hoy ayuntamiento) y lo da como arquitectura nobiliaria de los ss. XVI y XVII, frente al XVIII del blog',[U('soto-en-cameros-palacio-del-marques-de'),'https://aytosotoencameros.larioja.org/soto-en-cameros/paseo-por-el-arte'])
 m.duda('Casa del Indiano','finales del s. XVIII según el blog, que no da dirección; el punto cae en la parcela de la calle Leopoldo Elías, 5 sin uso que lo confirme',[U('soto-en-cameros-casa-del-indiano')])
 m.duda('Ermita de la Virgen del Campo','ruinas de los ss. XVIII-XIX según el blog; el punto cae en suelo sin edificar, sin edificio en OSM',[U('soto-en-cameros-ermita-de-la-virgen-del')])
 m.duda('Ermita de San Andrés (Trevijano)','ruinas de antigüedad no identificada («pudiera ser del XVIII») según el blog',[U('trevijano-soto-en-cameros')])

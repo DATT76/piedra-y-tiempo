@@ -27561,9 +27561,10 @@
   "tipo": "torre",
   "estilos": [],
   "siglos": [
-   14
+   14,
+   15
   ],
-  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "fecha_fuente": "consulta individual (media): aytolumbrerasdecameros.larioja.org",
   "municipio": "Lumbreras de Cameros",
   "comarca": "Camero Nuevo",
   "comarca_metodo": "manual",
@@ -27583,9 +27584,9 @@
     "licencia": "CC0"
    },
    {
-    "fuente": "porlarioja.blogspot.com",
+    "fuente": "aytolumbrerasdecameros.larioja.org",
     "id": null,
-    "url": "https://porlarioja.blogspot.com/2021/02/lumbreras.html",
+    "url": "https://aytolumbrerasdecameros.larioja.org/lumbreras/patrimonio-cultural",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "media"
@@ -27604,16 +27605,22 @@
   "por_revisar": true,
   "motivo": "siglo documentado (media); estilo sin fuente",
   "ruinas": false,
+  "segun": {
+   "es": "Según algunas fuentes, es del s. XIV; según otras, se construyó posiblemente a comienzos del XV.",
+   "en": "According to some sources, it dates from the 14th century; according to others, it was possibly built in the early 15th century.",
+   "fr": "Selon certaines sources, elle date du XIVe siècle ; selon d’autres, elle fut probablement construite au début du XVe."
+  },
   "datacion": {
    "siglos": [
-    14
+    14,
+    15
    ],
    "estilos": [],
    "confianza": "media",
    "fuentes": [
-    "https://porlarioja.blogspot.com/2021/02/lumbreras.html"
+    "https://aytolumbrerasdecameros.larioja.org/lumbreras/patrimonio-cultural"
    ],
-   "nota": "Torre fuerte de planta cuadrangular, s. XIV, atribuida a Pedro Manrique (blog Por La Rioja)"
+   "nota": "Torre de planta cuadrangular de sillarejo con contrafuertes circulares en las esquinas, construida posiblemente a comienzos del s. XV según la web municipal; el señorío de Lumbreras se concedió en 1366"
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -33506,7 +33513,7 @@
  {
   "nombre_en": null,
   "nombre_fr": null,
-  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, aytoortigosadecameros.larioja.org",
   "proteccion": "ninguna",
   "proteccion_extra": [],
   "codigo_bic": [],
@@ -33520,12 +33527,13 @@
   ],
   "comarca": "Camero Nuevo",
   "comarca_metodo": "excel_directorio",
-  "motivo": "siglo documentado (media); estilo sin fuente",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
   "municipio": "Ortigosa de Cameros",
   "estilos": [],
   "siglos": [
    16,
-   17
+   17,
+   18
   ],
   "id": "iglesia-san-martin-ortigosa",
   "nombre": "Iglesia de San Martín (Ortigosa de Cameros)",
@@ -33537,6 +33545,12 @@
     "fuente": "blog Por La Rioja",
     "id": null,
     "url": "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "aytoortigosadecameros.larioja.org",
+    "id": null,
+    "url": "https://aytoortigosadecameros.larioja.org/municipio/arte/edificios-religiosos",
     "licencia": "fuente consultada (solo dato factual)"
    },
    {
@@ -33555,14 +33569,16 @@
   "datacion": {
    "siglos": [
     16,
-    17
+    17,
+    18
    ],
    "estilos": [],
-   "confianza": "media",
+   "confianza": "alta",
    "fuentes": [
-    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san.html"
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san.html",
+    "https://aytoortigosadecameros.larioja.org/municipio/arte/edificios-religiosos"
    ],
-   "nota": "Iglesia de los ss. XVI y XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99080655, que contiene el punto del blog, en la parcela catastral de uso religioso 5397801WM2659N (plaza de San Martín, 1). Una sola fuente."
+   "nota": "Iglesia de los ss. XVI y XVII (blog Por La Rioja); la web municipal la da del s. XVI, obra de Juan y Lucas de la Mazueca y Pedro García Cariga, con el último cuerpo de la torre y la sacristía añadidos en el XVIII. Coordenadas: centroide del edificio OSM way/99080655, que contiene el punto del blog, en la parcela catastral de uso religioso 5397801WM2659N (plaza de San Martín, 1). Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -46910,16 +46926,13 @@
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "iglesia",
-  "estilos": [
-   "gótico",
-   "renacentista",
-   "barroco"
-  ],
+  "estilos": [],
   "siglos": [
    16,
+   17,
    18
   ],
-  "fecha_fuente": "consulta individual (media): aytoviguera.larioja.org, porlarioja.blogspot.com",
+  "fecha_fuente": "consulta individual (alta): aytoviguera.larioja.org, porlarioja.blogspot.com",
   "municipio": "Viguera",
   "comarca": "Camero Nuevo",
   "comarca_metodo": "wikipedia",
@@ -46946,7 +46959,7 @@
     "url": "https://aytoviguera.larioja.org/descubre-viguera/iglesia-parroquial-de-la-asuncion",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
    },
    {
     "fuente": "porlarioja.blogspot.com",
@@ -46954,7 +46967,7 @@
     "url": "https://porlarioja.blogspot.com/2025/06/viguera-iglesia-de-la-asuncion.html",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
    }
   ],
   "foto": {
@@ -46967,30 +46980,27 @@
    "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
    "atribucion_requerida": "true"
   },
-  "por_revisar": false,
-  "motivo": null,
+  "por_revisar": true,
+  "motivo": "siglo documentado (alta); estilo sin fuente",
   "ruinas": false,
   "datacion": {
    "siglos": [
     16,
+    17,
     18
    ],
-   "estilos": [
-    "gótico",
-    "renacentista",
-    "barroco"
-   ],
-   "confianza": "media",
+   "estilos": [],
+   "confianza": "alta",
    "fuentes": [
     "https://aytoviguera.larioja.org/descubre-viguera/iglesia-parroquial-de-la-asuncion",
     "https://porlarioja.blogspot.com/2025/06/viguera-iglesia-de-la-asuncion.html"
    ],
-   "nota": "Comenzada a principios s. XVI (transición gótico-renacimiento); cabecera y presbiterio reformados s. XVIII"
+   "nota": "Iniciada a comienzos del s. XVI; capilla del primer tramo de la Epístola y cuerpo bajo de la torre del XVII, cuerpos altos de ladrillo del XVIII, cuando también se rehicieron la cabecera y el presbiterio (web municipal)"
   },
-  "estilo_pendiente": false,
+  "estilo_pendiente": true,
   "duda": null,
   "siglo_estado": "confirmado",
-  "estilo_estado": "confirmado"
+  "estilo_estado": "en_estudio"
  },
  {
   "nombre_en": null,

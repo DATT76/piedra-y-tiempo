@@ -32,8 +32,14 @@
   {
    "url": "https://aytoviguera.larioja.org/",
    "tipo": "web municipal",
-   "leida": false,
-   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytoviguera.larioja.org/descubre-viguera/iglesia-parroquial-de-la-asuncion",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
   }
  ],
  "lugares": [
@@ -108,12 +114,13 @@
   },
   {
    "nombre": "Iglesia Parroquial de Nuestra Señora de la Asunción",
-   "accion": "existe",
+   "accion": "correccion",
    "id": "Q43078786",
    "fuentes": [
-    "https://porlarioja.blogspot.com/2025/06/viguera-iglesia-de-la-asuncion.html"
+    "https://porlarioja.blogspot.com/2025/06/viguera-iglesia-de-la-asuncion.html",
+    "https://aytoviguera.larioja.org/descubre-viguera/iglesia-parroquial-de-la-asuncion"
    ],
-   "nota": "coincide con la ficha"
+   "nota": "la web municipal añade obras del s. XVII (capilla del primer tramo y cuerpo bajo de la torre); la ficha tenía XVI y XVIII"
   },
   {
    "nombre": "San Esteban de Viguera",
@@ -255,6 +262,28 @@
    "set": {
     "lat": 42.312111,
     "lon": -2.556641
+   }
+  },
+  {
+   "id": "Q43078786",
+   "motivo": "la web municipal añade obras del s. XVII (capilla del primer tramo y cuerpo bajo de la torre); la ficha tenía XVI y XVIII",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/viguera-iglesia-de-la-asuncion.html",
+    "https://aytoviguera.larioja.org/descubre-viguera/iglesia-parroquial-de-la-asuncion"
+   ],
+   "datacion": {
+    "siglos": [
+     16,
+     17,
+     18
+    ],
+    "estilos": [],
+    "conf": "alta",
+    "src": [
+     "https://aytoviguera.larioja.org/descubre-viguera/iglesia-parroquial-de-la-asuncion",
+     "https://porlarioja.blogspot.com/2025/06/viguera-iglesia-de-la-asuncion.html"
+    ],
+    "nota": "Iniciada a comienzos del s. XVI; capilla del primer tramo de la Epístola y cuerpo bajo de la torre del XVII, cuerpos altos de ladrillo del XVIII, cuando también se rehicieron la cabecera y el presbiterio (web municipal)"
    }
   }
  ],

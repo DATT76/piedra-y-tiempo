@@ -24,8 +24,14 @@
   {
    "url": "https://aytohornillosdecameros.larioja.org/",
    "tipo": "web municipal",
-   "leida": false,
-   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytohornillosdecameros.larioja.org/hornillos-de-cameros/arte",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
   }
  ],
  "lugares": [
@@ -42,9 +48,10 @@
    "nombre": "Iglesia de la Asunción",
    "accion": "duda",
    "fuentes": [
-    "https://porlarioja.blogspot.com/2025/06/hornillos-de-cameros-iglesia-de-la.html"
+    "https://porlarioja.blogspot.com/2025/06/hornillos-de-cameros-iglesia-de-la.html",
+    "https://aytohornillosdecameros.larioja.org/hornillos-de-cameros/arte"
    ],
-   "nota": "s. XVI según el blog; el punto cae en la parcela de la plaza, 1, de uso industrial, sin edificio religioso en OSM"
+   "nota": "s. XVI según el blog; el punto cae en la parcela de la plaza, 1, de uso industrial, sin edificio religioso en OSM. Además, la web municipal la da construida en el s. XVII (obras de 1651 y retablo de 1679-1684), frente al XVI del blog"
   },
   {
    "nombre": "Ermita de San Adrián",

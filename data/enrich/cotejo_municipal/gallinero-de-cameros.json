@@ -24,8 +24,20 @@
   {
    "url": "https://www.gallinerodecameros.es/",
    "tipo": "web municipal",
-   "leida": false,
-   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://www.gallinerodecameros.es/monumentos/",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://www.gallinerodecameros.es/casa-nobiliar/",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
   }
  ],
  "lugares": [
@@ -42,9 +54,10 @@
    "nombre": "Palacio de los González de Tejada",
    "accion": "duda",
    "fuentes": [
-    "https://porlarioja.blogspot.com/2025/05/gallinero-de-cameros.html"
+    "https://porlarioja.blogspot.com/2025/05/gallinero-de-cameros.html",
+    "https://www.gallinerodecameros.es/casa-nobiliar/"
    ],
-   "nota": "casa de 1699 según el blog, que no da dirección; el punto cae junto a la parcela de la calle Real, 15 (1791007WM3619S) y no hay forma de confirmar que sea ese edificio"
+   "nota": "casa de 1699 según el blog, que no da dirección; el punto cae junto a la parcela de la calle Real, 15 (1791007WM3619S) y no hay forma de confirmar que sea ese edificio. La web municipal la identifica con la «Casa del Capellán», a la entrada del pueblo, edificada por José González de Tejada, obispo de Durango, pero tampoco da dirección"
   },
   {
    "nombre": "Ermita de la Virgen de la Cuesta",

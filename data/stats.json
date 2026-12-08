@@ -69,11 +69,11 @@
  "por_estilo": [
   [
    "barroco",
-   97
+   96
   ],
   [
    "gótico",
-   63
+   62
   ],
   [
    "románico",
@@ -81,7 +81,7 @@
   ],
   [
    "renacentista",
-   35
+   34
   ],
   [
    "clasicista",
@@ -120,7 +120,7 @@
    1
   ]
  ],
- "sin_estilo": 507,
+ "sin_estilo": 508,
  "por_siglo": [
   [
    5,
@@ -160,7 +160,7 @@
   ],
   [
    15,
-   80
+   81
   ],
   [
    16,
@@ -168,11 +168,11 @@
   ],
   [
    17,
-   244
+   245
   ],
   [
    18,
-   303
+   304
   ]
  ],
  "sin_siglo": 29,
@@ -237,7 +237,7 @@
   ]
  ],
  "con_foto": 173,
- "por_revisar": 510,
+ "por_revisar": 511,
  "municipios_con_piezas": 170,
  "con_en": 0,
  "con_fr": 0,
@@ -430,19 +430,19 @@
   "confianza": [
    [
     "media",
-    478
+    476
    ],
    [
     "alta",
-    203
+    205
    ],
    [
     "baja",
     39
    ]
   ],
-  "siglo_y_estilo": 241,
-  "solo_siglo": 478,
+  "siglo_y_estilo": 240,
+  "solo_siglo": 479,
   "sin_siglo": 29
  }
 }

@@ -32,8 +32,14 @@
   {
    "url": "https://aytoortigosadecameros.larioja.org/",
    "tipo": "web municipal",
-   "leida": false,
-   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytoortigosadecameros.larioja.org/municipio/arte/edificios-religiosos",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
   }
  ],
  "lugares": [
@@ -51,9 +57,10 @@
    "accion": "alta",
    "id": "iglesia-san-martin-ortigosa",
    "fuentes": [
-    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san.html"
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san.html",
+    "https://aytoortigosadecameros.larioja.org/municipio/arte/edificios-religiosos"
    ],
-   "nota": "Iglesia de los ss. XVI y XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99080655, que contiene el punto del blog, en la parcela catastral de uso religioso 5397801WM2659N (plaza de San Martín, 1). Una sola fuente."
+   "nota": "Iglesia de los ss. XVI y XVII (blog Por La Rioja); la web municipal la da del s. XVI, obra de Juan y Lucas de la Mazueca y Pedro García Cariga, con el último cuerpo de la torre y la sacristía añadidos en el XVIII. Coordenadas: centroide del edificio OSM way/99080655, que contiene el punto del blog, "
   },
   {
    "nombre": "Ermita de Santa Lucía",
@@ -86,9 +93,10 @@
    "nombre": "Iglesia de San Miguel",
    "accion": "duda",
    "fuentes": [
-    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san_29.html"
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san_29.html",
+    "https://aytoortigosadecameros.larioja.org/municipio/arte/edificios-religiosos"
    ],
-   "nota": "primera mitad del s. XVI con torre de 1784 según el blog; no hay edificio en OSM y el punto cae en una parcela de uso deportivo"
+   "nota": "primera mitad del s. XVI con torre de 1784 según el blog; no hay edificio en OSM y el punto cae en una parcela de uso deportivo (la web municipal confirma las fechas y la sitúa a la entrada de Barruelo, sin dirección)"
   },
   {
    "nombre": "Puente de Hormigón",
@@ -180,19 +188,27 @@
    "lon": -2.705435,
    "siglos": [
     16,
-    17
+    17,
+    18
    ],
    "estilos": [],
-   "conf": "media",
+   "conf": "alta",
    "src": [
-    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san.html"
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san.html",
+    "https://aytoortigosadecameros.larioja.org/municipio/arte/edificios-religiosos"
    ],
-   "nota": "Iglesia de los ss. XVI y XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99080655, que contiene el punto del blog, en la parcela catastral de uso religioso 5397801WM2659N (plaza de San Martín, 1). Una sola fuente.",
+   "nota": "Iglesia de los ss. XVI y XVII (blog Por La Rioja); la web municipal la da del s. XVI, obra de Juan y Lucas de la Mazueca y Pedro García Cariga, con el último cuerpo de la torre y la sacristía añadidos en el XVIII. Coordenadas: centroide del edificio OSM way/99080655, que contiene el punto del blog, en la parcela catastral de uso religioso 5397801WM2659N (plaza de San Martín, 1). Una sola fuente.",
    "fuentes": [
     {
      "fuente": "blog Por La Rioja",
      "id": null,
      "url": "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytoortigosadecameros.larioja.org",
+     "id": null,
+     "url": "https://aytoortigosadecameros.larioja.org/municipio/arte/edificios-religiosos",
      "licencia": "fuente consultada (solo dato factual)"
     },
     {

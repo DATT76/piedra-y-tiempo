@@ -2,12 +2,12 @@ from t4_head import *
 # Camero Nuevo (1): Almarza, El Rasillo, Gallinero, Lumbreras, Nestares, Nieva, Ortigosa, Pinillos, Pradillo
 
 # Almarza de Cameros
-m=q(M('Almarza de Cameros'),'Almarza de Cameros');web(m,'https://aytoalmarzadecameros.larioja.org/')
+m=q(M('Almarza de Cameros'),'Almarza de Cameros');web(m,'https://aytoalmarzadecameros.larioja.org/',True,NOWEB);webr(m,'https://aytoalmarzadecameros.larioja.org/turism02/arte')
 m.alta('ermita-santiago-almarza','Ermita de Santiago (Almarza de Cameros)','ermita',42.222081,-2.589371,[16,17],[],'media',[U('almarza-de-cameros-ermita-de-santiago')],
  'Ermita de los ss. XVI y XVII (blog Por La Rioja). Coordenadas: elemento OSM node/12695333762 («Ermita de Santiago», historic=wayside_shrine), a 2 m del punto del blog.'+UNA,[osmc('node/12695333762')],osm=['node/12695333762'])
 m.alta('iglesia-campillo-almarza','Iglesia de Nuestra Señora del Campillo (Almarza de Cameros)','iglesia',42.21588,-2.59789,[16],[],'media',[U('almarza-de-cameros')],
  'Templo del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3340002WM3734S (calle Barrus, 1), que contiene el punto del blog, dentro del edificio OSM way/523812156.'+UNA,[catc('3340002WM3734S','CL BARRUS 1'),osmc('way/523812156')],osm=['way/523812156'])
-m.duda('Ermita de Nuestra Señora del Valle','barroca del s. XVIII según el blog, con imagen del XV; el punto cae en una parcela rústica (26012A00300575) sin edificio en OSM ni uso catastral que confirme la ermita',[U('almarza-de-cameros-ermita-de-nuestra')])
+m.duda('Ermita de Nuestra Señora del Valle','barroca del s. XVIII según el blog, con imagen del XV; el punto cae en una parcela rústica (26012A00300575) sin edificio en OSM ni uso catastral que confirme la ermita (la web municipal también la da del s. XVIII, sin ubicación precisa)',[U('almarza-de-cameros-ermita-de-nuestra')])
 m.desc('Fuente','fuente fechada en el s. XIX (1860): fuera de alcance',[U('almarza-de-cameros-fuente')])
 m.save()
 
@@ -21,10 +21,10 @@ m.desc('Fuente de la Plaza','fuente fechada en 1882: fuera de alcance',[U('el-ra
 m.save()
 
 # Gallinero de Cameros
-m=q(M('Gallinero de Cameros'),'Gallinero de Cameros');web(m,'https://www.gallinerodecameros.es/')
+m=q(M('Gallinero de Cameros'),'Gallinero de Cameros');web(m,'https://www.gallinerodecameros.es/',True,NOWEB);webr(m,'https://www.gallinerodecameros.es/monumentos/');webr(m,'https://www.gallinerodecameros.es/casa-nobiliar/')
 m.alta('iglesia-asuncion-gallinero','Iglesia de la Asunción (Gallinero de Cameros)','iglesia',42.17207,-2.61791,[16],[],'media',[U('gallinero-de-cameros-iglesia-de-la')],
  'Iglesia del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 1691402WM3619S (calle Real, 2), que contiene el punto del blog.'+UNA,[catc('1691402WM3619S','CL REAL 2')])
-m.duda('Palacio de los González de Tejada','casa de 1699 según el blog, que no da dirección; el punto cae junto a la parcela de la calle Real, 15 (1791007WM3619S) y no hay forma de confirmar que sea ese edificio',[U('gallinero-de-cameros')])
+m.duda('Palacio de los González de Tejada','casa de 1699 según el blog, que no da dirección; el punto cae junto a la parcela de la calle Real, 15 (1791007WM3619S) y no hay forma de confirmar que sea ese edificio. La web municipal la identifica con la «Casa del Capellán», a la entrada del pueblo, edificada por José González de Tejada, obispo de Durango, pero tampoco da dirección',[U('gallinero-de-cameros'),'https://www.gallinerodecameros.es/casa-nobiliar/'])
 m.desc('Ermita de la Virgen de la Cuesta','reconstruida en 1848: la obra actual queda fuera de alcance',[U('gallinero-de-cameros-ermita-de-la')])
 m.desc('Fuente','fuente de 1885: fuera de alcance',[U('gallinero-de-cameros-fuente')])
 m.save()
@@ -32,11 +32,12 @@ m.save()
 # Lumbreras de Cameros: el conjunto de datos lo llamaba «Lumbreras» (Camero Viejo); el Excel dice «Lumbreras de Cameros» (Camero Nuevo)
 LU={'municipio':'Lumbreras de Cameros','comarca':'Camero Nuevo'}
 MOT='municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo)'
-m=q(M('Lumbreras de Cameros'),'Lumbreras');web(m,'https://aytolumbrerasdecameros.larioja.org/')
+m=q(M('Lumbreras de Cameros'),'Lumbreras');web(m,'https://aytolumbrerasdecameros.larioja.org/',True,NOWEB);webr(m,'https://aytolumbrerasdecameros.larioja.org/lumbreras/patrimonio-cultural')
 m.corr('osm-w-98656247','Iglesia Parroquial de San Bartolomé',MOT,[U('lumbreras-iglesia-de-san-bartolome')],set=LU)
 m.corr('osm-n-14245151601','Ermita de la Luz',MOT,[U('lumbreras-ermita-de-la-virgen-de-la-luz')],set=LU)
 m.corr('Q56190391','Rollo o crucero',MOT,[U('lumbreras-crucero')],set=LU)
-m.corr('Q56190402','Torre fuerte de Lumbreras',MOT,[U('lumbreras')],set=LU)
+m.corr('Q56190402','Torre fuerte de Lumbreras',MOT+'; la web municipal la da construida posiblemente a comienzos del s. XV (la ficha solo tenía el XIV)',[U('lumbreras'),'https://aytolumbrerasdecameros.larioja.org/lumbreras/patrimonio-cultural'],set=dict(LU,segun=SG('Según algunas fuentes, es del s. XIV; según otras, se construyó posiblemente a comienzos del XV.','According to some sources, it dates from the 14th century; according to others, it was possibly built in the early 15th century.','Selon certaines sources, elle date du XIVe siècle ; selon d’autres, elle fut probablement construite au début du XVe.')),
+ datacion=D([14,15],'media',['https://aytolumbrerasdecameros.larioja.org/lumbreras/patrimonio-cultural'],'Torre de planta cuadrangular de sillarejo con contrafuertes circulares en las esquinas, construida posiblemente a comienzos del s. XV según la web municipal; el señorío de Lumbreras se concedió en 1366'))
 m.corr('osm-w-238488371','Ermita de San Martín',MOT+'; el blog la da de finales del s. XVI o principios del XVII (la ficha solo tenía el XVII)',[U('lumbreras-ermita-de-san-martin')],set=LU,
  datacion=D([16,17],'media',[U('lumbreras-ermita-de-san-martin')],'Obra de finales del s. XVI o principios del XVII (blog Por La Rioja)'))
 m.corr('osm-r-3215047','Ermita de La Virgen de la Torre',MOT+'; la ficha la daba como barroca del s. XVII y el blog del XVIII',[U('lumbreras-ermita-de-la-torre')],
@@ -47,11 +48,11 @@ m.alta('casa-meliton-herrero-31-lumbreras','Casa de la calle Melitón Herrero, 3
 m.alta('iglesia-san-juan-el-horcajo','Iglesia de San Juan Bautista (El Horcajo, Lumbreras de Cameros)','iglesia',42.123616,-2.596957,[17],[],'media',[U('el-horcajo-lumbreras')],
  'Iglesia del s. XVII en la aldea de El Horcajo (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/533251786 (building=church), a 9 m del punto del blog, que cae en la parcela catastral de uso religioso 001401200WM36C.'+UNA,[osmc('way/533251786'),catc('001401200WM36C','El Horcajo')],osm=['way/533251786'])
 m.duda('Ermita del Santo Cristo','s. XVII según el blog; el punto cae en la parcela de la calle Vallejuelo, 18, de uso almacén, sin edificio religioso en OSM',[U('lumbreras-ermita-del-santo-cristo')])
-m.duda('Iglesia de San Andrés (aldea de San Andrés)','gótica de los ss. XIV-XV según el blog; el punto cae en una parcela de suelo sin edificar y no hay edificio en OSM que lo confirme',[U('san-andres-lumbreras')])
+m.duda('Iglesia de San Andrés (aldea de San Andrés)','gótica de los ss. XIV-XV según el blog; el punto cae en una parcela de suelo sin edificar y no hay edificio en OSM que lo confirme (la web municipal la da también gótica del XIV o XV, con torre y sacristía del XVII)',[U('san-andres-lumbreras'),'https://aytolumbrerasdecameros.larioja.org/lumbreras/patrimonio-cultural'])
 m.save(nota='encaje con el Excel: el municipio figuraba como «Lumbreras» (Camero Viejo, asignación manual en build.py); se corrige a «Lumbreras de Cameros» (Camero Nuevo) en las 6 fichas')
 
 # Nestares
-m=q(M('Nestares'),'Nestares');web(m,'https://aytonestares.larioja.org/')
+m=q(M('Nestares'),'Nestares');web(m,'https://aytonestares.larioja.org/',True,NOINF)
 m.corr('osm-w-99084731','Iglesia de San Martín','el blog añade la torre de 1742 y la sacristía del s. XVIII (la ficha solo tenía el XVI)',[U('nestares')],
  datacion=D([16,18],'media',[U('nestares')],'Templo del s. XVI; torre de 1742 y sacristía del XVIII (blog Por La Rioja)'))
 m.alta('ermita-monajar-nestares','Ermita de la Virgen de Monajar (Nestares)','ermita',42.271797,-2.621275,[18],[],'baja',[U('nestares-ermita-de-la-virgen-de-monajar')],
@@ -80,23 +81,23 @@ m.desc('Cueva de Peña Miel','sitio natural y arqueológico: fuera de alcance',[
 m.save()
 
 # Ortigosa de Cameros
-m=q(M('Ortigosa de Cameros'),'Ortigosa de Cameros');web(m,'https://aytoortigosadecameros.larioja.org/')
+m=q(M('Ortigosa de Cameros'),'Ortigosa de Cameros');web(m,'https://aytoortigosadecameros.larioja.org/',True,NOWEB);webr(m,'https://aytoortigosadecameros.larioja.org/municipio/arte/edificios-religiosos')
 m.alta('casa-grande-ortigosa','La Casa Grande (Ortigosa de Cameros)','casa_senorial',42.17676,-2.70450,[16],[],'media',[U('ortigosa-de-cameros-la-casa-grande')],
  'Casa de 1550 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5296202WM2659N (calle Mariano Cañada, 7, la dirección del blog), a unos 15 m del punto del blog, que cae en el n.º 5.'+UNA,[catc('5296202WM2659N','CL MARIANO CAÑADA 7')])
-m.alta('iglesia-san-martin-ortigosa','Iglesia de San Martín (Ortigosa de Cameros)','iglesia',42.177434,-2.705435,[16,17],[],'media',[U('ortigosa-de-cameros-iglesia-de-san')],
- 'Iglesia de los ss. XVI y XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99080655, que contiene el punto del blog, en la parcela catastral de uso religioso 5397801WM2659N (plaza de San Martín, 1).'+UNA,[osmc('way/99080655'),catc('5397801WM2659N','PZ SAN MARTIN 1')],osm=['way/99080655'])
+m.alta('iglesia-san-martin-ortigosa','Iglesia de San Martín (Ortigosa de Cameros)','iglesia',42.177434,-2.705435,[16,17,18],[],'alta',[U('ortigosa-de-cameros-iglesia-de-san'),'https://aytoortigosadecameros.larioja.org/municipio/arte/edificios-religiosos'],
+ 'Iglesia de los ss. XVI y XVII (blog Por La Rioja); la web municipal la da del s. XVI, obra de Juan y Lucas de la Mazueca y Pedro García Cariga, con el último cuerpo de la torre y la sacristía añadidos en el XVIII. Coordenadas: centroide del edificio OSM way/99080655, que contiene el punto del blog, en la parcela catastral de uso religioso 5397801WM2659N (plaza de San Martín, 1).'+UNA,[osmc('way/99080655'),catc('5397801WM2659N','PZ SAN MARTIN 1')],osm=['way/99080655'])
 m.corr('osm-w-653995690','Ermita de Santa Lucía','el blog fecha la nave en 1769 (la ficha llegaba al s. XVII)',[U('ortigosa-de-cameros-ermita-de-santa')],
  datacion=D([16,17,18],'media',[U('ortigosa-de-cameros-ermita-de-santa')],'Fábrica de los ss. XVI-XVII; nave de 1769 (blog Por La Rioja)'))
 m.corr('osm-w-653995695','Ermita de San Felices','la ficha la daba de los ss. XVI-XVIII y el blog dice que se reconstruyó en el s. XX',[U('ortigosa-de-cameros-ermita-de-san')],
  set={'segun':SG('Según algunas fuentes, es obra de los ss. XVI-XVIII; según otras, fue reconstruida en el s. XX.','According to some sources, it dates from the 16th-18th centuries; according to others, it was rebuilt in the 20th century.','Selon certaines sources, elle date des XVIe-XVIIIe siècles ; selon d’autres, elle a été reconstruite au XXe siècle.')})
 m.ok('Iglesia del Buen Suceso (Peñaloscintos)','osm-w-99080664',[U('penaloscintos-ortigosa-de-cameros')])
-m.duda('Iglesia de San Miguel','primera mitad del s. XVI con torre de 1784 según el blog; no hay edificio en OSM y el punto cae en una parcela de uso deportivo',[U('ortigosa-de-cameros-iglesia-de-san_29')])
+m.duda('Iglesia de San Miguel','primera mitad del s. XVI con torre de 1784 según el blog; no hay edificio en OSM y el punto cae en una parcela de uso deportivo (la web municipal confirma las fechas y la sitúa a la entrada de Barruelo, sin dirección)',[U('ortigosa-de-cameros-iglesia-de-san_29'),'https://aytoortigosadecameros.larioja.org/municipio/arte/edificios-religiosos'])
 for t,s,n in [('Puente de Hormigón','ortigosa-de-cameros-puente-de-hormigon','obra del s. XX'),('Puente de Hierro','ortigosa-de-cameros-puente-de-hierro','puente de 1910'),('Calvario','ortigosa-de-cameros-calvario','conjunto del s. XX'),('Sagrado Corazón de Jesús','ortigosa-de-cameros-sagrado-corazon-de','escultura de 1929'),('Fuente de la plaza','ortigosa-de-cameros-fuente-de-la-plaza','fuente de 1867'),('Embalse González Lacasa','ortigosa-de-cameros-embalse-gonzalez','embalse del s. XX')]:
     m.desc(t,n+': fuera de alcance',[U(s)])
 m.save()
 
 # Pinillos
-m=q(M('Pinillos'),'Pinillos');web(m,'https://aytopinillos.larioja.org/')
+m=q(M('Pinillos'),'Pinillos');web(m,'https://aytopinillos.larioja.org/',True,NOINF)
 m.alta('iglesia-ascension-pinillos','Iglesia de Nuestra Señora de la Ascensión (Pinillos)','iglesia',42.199053,-2.598842,[16],[],'media',[U('pinillos-iglesia-de-nuestra-senora-de')],
  'Iglesia del s. XVI (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99083224 (amenity=place_of_worship), a 23 m del punto del blog.'+UNA,[osmc('way/99083224')],osm=['way/99083224'])
 m.ok('Ermita de San Roque','osm-w-1443331867',[],'la ficha (OSM) está a 447 m del punto del blog; se mantiene la ficha')
@@ -105,7 +106,7 @@ m.duda('Ermita del Santo Cristo','el punto del blog cae en el casco, junto al de
 m.save()
 
 # Pradillo
-m=q(M('Pradillo'),'Pradillo');web(m,'https://aytopradillo.larioja.org/')
+m=q(M('Pradillo'),'Pradillo');web(m,'https://aytopradillo.larioja.org/',True,NOWEB);webr(m,'https://aytopradillo.larioja.org/pradillo/arte-y-monumentos')
 m.corr('osm-w-513892601','Parroquia de San Martín','el blog la da como obra del s. XVI con reformas del XVIII (la ficha solo tenía el XVIII)',[U('pradillo-iglesia-de-san-martin')],
  datacion=D([16,18],'media',[U('pradillo-iglesia-de-san-martin')],'Obra del s. XVI reformada en el XVIII (blog Por La Rioja)'))
 m.ok('Ermita Nuestra Señora del Villar','osm-w-513899967',[U('pradillo-ermita-de-la-virgen-del-villar')])
