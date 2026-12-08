@@ -1,0 +1,110 @@
+{
+ "municipio": "Ausejo",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://ayuntamientodeausejo.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/1100295770021235 (sin confirmar: agregador)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ayuntamientodeausejo.org; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://ayuntamientodeausejo.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/1100295770021235",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Ausejo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María (Ausejo)",
+   "accion": "alta",
+   "id": "osm-w-95524967",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/ausejo.html"
+   ],
+   "nota": "Iglesia del segundo tercio del s. XVI, de una nave de tres tramos; fachada y sacristía del XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/95524967 («Iglesia parroquial de Santa María»); el punto del blog cae en la parcela catastral de uso religioso 8486301WM6888N (plaza Mayor,"
+  },
+  {
+   "nombre": "Castillo (de origen islámico, desmantelado)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/ausejo-castillo.html"
+   ],
+   "nota": "fue desmantelado para reparar la iglesia; el punto cae en una parcela sin edificar del barrio de bodegas y no hay restos en OSM"
+  },
+  {
+   "nombre": "Ermita de la Virgen de la Antigua",
+   "accion": "existe",
+   "id": "osm-w-1238245003",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita del Crucifijo",
+   "accion": "existe",
+   "id": "osm-w-95524865",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "osm-w-95524967",
+   "nombre": "Iglesia de Santa María (Ausejo)",
+   "tipo": "iglesia",
+   "lat": 42.34537,
+   "lon": -2.169692,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/02/ausejo.html"
+   ],
+   "nota": "Iglesia del segundo tercio del s. XVI, de una nave de tres tramos; fachada y sacristía del XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/95524967 («Iglesia parroquial de Santa María»); el punto del blog cae en la parcela catastral de uso religioso 8486301WM6888N (plaza Mayor, 10). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/02/ausejo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/95524967",
+     "url": "https://www.openstreetmap.org/way/95524967",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (PZ MAYOR 10)",
+     "id": "8486301WM6888N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8486301WM6888N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/95524967"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

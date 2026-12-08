@@ -1,0 +1,111 @@
+{
+ "municipio": "Agoncillo",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://agoncillo.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Ayuntamiento-de-Agoncillo/100068844265390",
+   "instagram": "https://www.instagram.com/aytoagoncillo",
+   "x/twitter": "https://x.com/aytoagoncillo"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.aytoagoncillo.org/"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://agoncillo.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/people/Ayuntamiento-de-Agoncillo/100068844265390",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/aytoagoncillo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/aytoagoncillo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Agoncillo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Castillo de Aguas Mansas (Ayuntamiento)",
+   "accion": "existe",
+   "id": "Q5050358",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/agoncillo-castillo-de-aguas-mansas.html"
+   ],
+   "nota": "ss. XIII-XIV, reconstruido en el XVI: coincide"
+  },
+  {
+   "nombre": "Iglesia de Santa María la Blanca",
+   "accion": "existe",
+   "id": "Q43115969",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/agoncillo-iglesia-de-santa-maria-la.html"
+   ],
+   "nota": "ss. XVI-XVIII: coincide"
+  },
+  {
+   "nombre": "Ermita de la Virgen de los Dolores",
+   "accion": "existe",
+   "id": "osm-w-539309752",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/agoncillo-ermita-de-la-virgen-de-los.html"
+   ],
+   "nota": "s. XVIII, reconstruida hacia 1945 con cemento: coincide (ya anotado)"
+  },
+  {
+   "nombre": "Puente sobre el río Leza (mochones, proyecto del s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/agoncillo-puente-sobre-el-rio-leza.html"
+   ],
+   "nota": "solo quedan los mochones en el cauce; no hay puente en OSM ni parcela que lo recoja"
+  },
+  {
+   "nombre": "Escudo nobiliario (calle Portales, 6)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/agoncillo-escudo-nobiliario.html"
+   ],
+   "nota": "escudo suelto, sin texto ni fecha (no es un edificio datado)"
+  },
+  {
+   "nombre": "Museo Würth y aeropuerto de Logroño-Agoncillo",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/agoncillo-museo-wurth.html",
+    "https://porlarioja.blogspot.com/2025/06/agoncillo-aeropuerto-de-logrono.html"
+   ],
+   "nota": "edificios de 2003-2007"
+  },
+  {
+   "nombre": "Yacimiento de Velilla de Aracanta",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/agoncillo.html"
+   ],
+   "nota": "yacimiento romano y medieval (arqueología, fuera de tipología)"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

@@ -1,0 +1,96 @@
+{
+ "municipio": "Alcanadre",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.alcanadre.es/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.alcanadre.es; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://www.alcanadre.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Alcanadre",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://www.alcanadre.es/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://wikirioja.com/la-rioja-media/alcanadre/",
+   "tipo": "WikiRioja (resumen del buscador)",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de Santa María de Aradón",
+   "accion": "correccion",
+   "id": "osm-w-539114671",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/alcanadre-ermita-de-aradon.html"
+   ],
+   "nota": "nombre completo y con tilde («Ermita Santa Maria de Aradón» en la ficha); el blog la da como conjunto del s. XVIII"
+  },
+  {
+   "nombre": "Iglesia de Santa María (Alcanadre)",
+   "accion": "correccion",
+   "id": "Q20016874",
+   "fuentes": [
+    "https://wikirioja.com/la-rioja-media/alcanadre/",
+    "https://www.urbipedia.org/hoja/Iglesia_de_Santa_Mar%C3%ADa_(Alcanadre)"
+   ],
+   "nota": "obra de 1550-1590 reformada en el s. XVIII según WikiRioja y Urbipedia (resumen del buscador); la ficha solo tenía el s. XVI"
+  },
+  {
+   "nombre": "Acueducto romano",
+   "accion": "descartado",
+   "fuentes": [],
+   "nota": "obra romana (fuera del periodo)"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "osm-w-539114671",
+   "motivo": "nombre completo y con tilde («Ermita Santa Maria de Aradón» en la ficha); el blog la da como conjunto del s. XVIII",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/alcanadre-ermita-de-aradon.html"
+   ],
+   "set": {
+    "nombre": "Ermita de Santa María de Aradón"
+   }
+  },
+  {
+   "id": "Q20016874",
+   "motivo": "obra de 1550-1590 reformada en el s. XVIII según WikiRioja y Urbipedia (resumen del buscador); la ficha solo tenía el s. XVI",
+   "src": [
+    "https://wikirioja.com/la-rioja-media/alcanadre/",
+    "https://www.urbipedia.org/hoja/Iglesia_de_Santa_Mar%C3%ADa_(Alcanadre)"
+   ],
+   "datacion": {
+    "siglos": [
+     16,
+     18
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://wikirioja.com/la-rioja-media/alcanadre/"
+    ],
+    "nota": "Nuevo templo desde 1550, concluido hacia 1590 y reformado en el s. XVIII"
+   }
+  }
+ ]
+}

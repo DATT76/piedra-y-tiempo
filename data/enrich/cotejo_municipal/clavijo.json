@@ -1,0 +1,178 @@
+{
+ "municipio": "Clavijo",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.clavijo.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/AytoClavijo",
+   "instagram": "https://www.instagram.com/aytoclavijo",
+   "x/twitter": "https://x.com/AytoClavijo",
+   "youtube": "https://www.youtube.com/@AytoClavijo",
+   "otras": "https://www.tiktok.com/@aytoclavijo | https://www.whatsapp.com/channel/0029Va7XXmZ2v1InvN7NKa43"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://www.clavijo.es/"
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "https://www.clavijo.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/AytoClavijo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/aytoclavijo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/AytoClavijo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/@AytoClavijo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Clavijo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://www.clavijo.es/monumentos/",
+   "tipo": "web municipal: monumentos",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de Nuestra Señora de San Román (Clavijo)",
+   "accion": "alta",
+   "id": "osm-w-1290484364",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/clavijo-ermita-de-san-roman.html",
+    "https://www.clavijo.es/ermita-de-nuestra-senora-de-san-roman/"
+   ],
+   "nota": "Ermita de los ss. XVII y XVIII, adosada al cementerio, con pórtico y altar barroco muy deteriorado; la imagen de la Virgen de San Román está hoy en la parroquia (blog Por La Rioja y web municipal). Coordenadas: centroide del edificio OSM way/1290484364 (building=church), que contiene el punto del bl"
+  },
+  {
+   "nombre": "Castillo de Clavijo",
+   "accion": "existe",
+   "id": "Q5050375",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/clavijo-castillo.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de la Asunción",
+   "accion": "existe",
+   "id": "osm-w-96958183",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/clavijo.html",
+    "https://www.clavijo.es/iglesia-parroquial-de-la-asuncion/"
+   ],
+   "nota": "primera mitad del s. XVI, terminada en el XVII: coincide"
+  },
+  {
+   "nombre": "Monasterio de San Prudencio de Monte Laturce",
+   "accion": "existe",
+   "id": "Q1775919",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/clavijo-monasterio-de-san-prudencio.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Santa Fe de Palazuelos",
+   "accion": "existe",
+   "id": "osm-w-629467279",
+   "fuentes": [],
+   "nota": "la ficha pasa a Clavijo (corrección anotada en Albelda de Iregua)"
+  },
+  {
+   "nombre": "Templo de Santiago de La Unión",
+   "accion": "descartado",
+   "fuentes": [
+    "https://www.clavijo.es/templo-de-la-union-de-los-tres-ejercitos/"
+   ],
+   "nota": "construido en 1965 (ya excluido)"
+  },
+  {
+   "nombre": "Fuente de Dionisio Cabezón",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/clavijo-fuente-de-dionisio-cabezon.html"
+   ],
+   "nota": "fuente (fuera de tipología)"
+  },
+  {
+   "nombre": "Real Capilla de Santiago",
+   "accion": "existe",
+   "id": "osm-n-2316928841",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "osm-w-1290484364",
+   "nombre": "Ermita de Nuestra Señora de San Román (Clavijo)",
+   "tipo": "ermita",
+   "lat": 42.345989,
+   "lon": -2.427471,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/clavijo-ermita-de-san-roman.html",
+    "https://www.clavijo.es/ermita-de-nuestra-senora-de-san-roman/"
+   ],
+   "nota": "Ermita de los ss. XVII y XVIII, adosada al cementerio, con pórtico y altar barroco muy deteriorado; la imagen de la Virgen de San Román está hoy en la parroquia (blog Por La Rioja y web municipal). Coordenadas: centroide del edificio OSM way/1290484364 (building=church), que contiene el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/clavijo-ermita-de-san-roman.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "clavijo.es",
+     "id": null,
+     "url": "https://www.clavijo.es/ermita-de-nuestra-senora-de-san-roman/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1290484364",
+     "url": "https://www.openstreetmap.org/way/1290484364",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/1290484364"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

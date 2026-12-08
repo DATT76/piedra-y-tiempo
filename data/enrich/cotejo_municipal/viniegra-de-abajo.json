@@ -1,0 +1,219 @@
+{
+ "municipio": "Viniegra de Abajo",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://lasviniegras.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/viniegradeabajo",
+   "instagram": "https://www.instagram.com/viniegradeabajo_",
+   "x/twitter": "https://x.com/viniegradeabajo",
+   "youtube": "https://www.youtube.com/channel/UCejntIJBo66gJTBsYXGhjKg",
+   "otras": "https://www.flickr.com/photos/viniegradeabajo"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.lasviniegras.es/"
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "https://lasviniegras.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/viniegradeabajo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/viniegradeabajo_",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/viniegradeabajo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCejntIJBo66gJTBsYXGhjKg",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://lasviniegras.es/",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "sin textos de patrimonio en la portada; la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Viniegra+de+Abajo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de San Millán",
+   "accion": "existe",
+   "id": "osm-w-365302963",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Santiago",
+   "accion": "existe",
+   "id": "osm-w-861023868",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Soledad",
+   "accion": "existe",
+   "id": "osm-w-103166526",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de la Asunción",
+   "accion": "existe",
+   "id": "osm-w-861023827",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Puente Viejo o del Canto",
+   "accion": "alta",
+   "id": "puente-del-canto-viniegra-abajo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/viniegra-de-abajo-puente-viejo-o-del.html"
+   ],
+   "nota": "Puente de dos arcos de medio punto algo rebajados, de sillería y sillarejo, de finales del s. XVI o comienzos del XVII (blog Por La Rioja). Coordenadas: centroide de OSM way/846219021 («Puente Canto»), a 18 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de la Iglesia (Viniegra de Abajo)",
+   "accion": "alta",
+   "id": "casa-de-la-iglesia-viniegra-abajo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/viniegra-de-abajo-casa-de-la-iglesia.html"
+   ],
+   "nota": "Casa «seguramente del s. XVIII», de primeros dueños desconocidos (blog Por La Rioja). Coordenadas: parcela catastral 9471010WM0697S, dentro del edificio OSM way/861023883. Una sola fuente y datación aproximada."
+  },
+  {
+   "nombre": "Puente del Lavadero (s. XV)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/viniegra-de-abajo-puente-del-lavadero.html"
+   ],
+   "nota": "el blog no da coordenadas"
+  },
+  {
+   "nombre": "Casas de indianos (Pedro Montero, Miguel Montero, Villa Emilia)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/viniegra-de-abajo-casa-de-pedro-montero.html"
+   ],
+   "nota": "sin fecha; arquitectura de indianos, posterior"
+  },
+  {
+   "nombre": "Escuelas públicas",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/viniegra-de-abajo-escuelas-publicas.html"
+   ],
+   "nota": "1907"
+  },
+  {
+   "nombre": "Lavadero y Fuente de los 4 Caños",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/viniegra-de-abajo-lavadero.html"
+   ],
+   "nota": "1945 y 1868"
+  }
+ ],
+ "altas": [
+  {
+   "id": "puente-del-canto-viniegra-abajo",
+   "nombre": "Puente Viejo o del Canto",
+   "tipo": "puente",
+   "lat": 42.153885,
+   "lon": -2.889106,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/viniegra-de-abajo-puente-viejo-o-del.html"
+   ],
+   "nota": "Puente de dos arcos de medio punto algo rebajados, de sillería y sillarejo, de finales del s. XVI o comienzos del XVII (blog Por La Rioja). Coordenadas: centroide de OSM way/846219021 («Puente Canto»), a 18 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/viniegra-de-abajo-puente-viejo-o-del.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/846219021",
+     "url": "https://www.openstreetmap.org/way/846219021",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/846219021"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "casa-de-la-iglesia-viniegra-abajo",
+   "nombre": "Casa de la Iglesia (Viniegra de Abajo)",
+   "tipo": "casa_senorial",
+   "lat": 42.154033,
+   "lon": -2.887706,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/viniegra-de-abajo-casa-de-la-iglesia.html"
+   ],
+   "nota": "Casa «seguramente del s. XVIII», de primeros dueños desconocidos (blog Por La Rioja). Coordenadas: parcela catastral 9471010WM0697S, dentro del edificio OSM way/861023883. Una sola fuente y datación aproximada.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/viniegra-de-abajo-casa-de-la-iglesia.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (junto a la iglesia)",
+     "id": "9471010WM0697S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9471010WM0697S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/861023883",
+     "url": "https://www.openstreetmap.org/way/861023883",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/861023883"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

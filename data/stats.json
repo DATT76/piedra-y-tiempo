@@ -1,21 +1,21 @@
 {
- "total": 567,
+ "total": 653,
  "por_tipo": [
   [
    "iglesia",
-   182
+   209
   ],
   [
    "ermita",
-   171
-  ],
-  [
-   "palacio",
-   42
+   182
   ],
   [
    "casa_senorial",
-   40
+   60
+  ],
+  [
+   "palacio",
+   58
   ],
   [
    "cruz_rollo",
@@ -23,15 +23,15 @@
   ],
   [
    "castillo",
-   28
-  ],
-  [
-   "monasterio",
-   14
+   27
   ],
   [
    "puente",
-   13
+   23
+  ],
+  [
+   "monasterio",
+   16
   ],
   [
    "torre",
@@ -50,11 +50,11 @@
    5
   ],
   [
-   "hospital",
-   4
+   "convento",
+   5
   ],
   [
-   "convento",
+   "hospital",
    4
   ],
   [
@@ -69,23 +69,27 @@
  "por_estilo": [
   [
    "barroco",
-   86
+   96
   ],
   [
    "gótico",
-   56
+   60
   ],
   [
    "románico",
-   49
+   54
   ],
   [
    "renacentista",
-   32
+   33
   ],
   [
    "clasicista",
    12
+  ],
+  [
+   "neoclásico",
+   4
   ],
   [
    "mozárabe",
@@ -93,10 +97,6 @@
   ],
   [
    "mudéjar",
-   3
-  ],
-  [
-   "neoclásico",
    3
   ],
   [
@@ -114,9 +114,13 @@
   [
    "paleocristiano",
    1
+  ],
+  [
+   "rococó",
+   1
   ]
  ],
- "sin_estilo": 356,
+ "sin_estilo": 421,
  "por_siglo": [
   [
    5,
@@ -140,46 +144,50 @@
   ],
   [
    11,
-   9
+   10
   ],
   [
    12,
-   47
+   49
   ],
   [
    13,
-   56
+   61
   ],
   [
    14,
-   37
+   39
   ],
   [
    15,
-   66
+   71
   ],
   [
    16,
-   228
+   272
   ],
   [
    17,
-   173
+   207
   ],
   [
    18,
-   212
+   257
   ]
  ],
- "sin_siglo": 31,
+ "sin_siglo": 29,
  "por_comarca": [
+  [
+   "Logroño",
+   146
+  ],
   [
    "Haro",
    130
   ],
   [
-   "Logroño",
-   88
+   "Anguiano",
+   68
   ],
   [
    "Santo Domingo de la Calzada",
@@ -192,10 +200,6 @@
   [
    "Arnedo",
    45
-  ],
-  [
-   "Anguiano",
-   40
   ],
   [
    "Ezcaray",
@@ -225,7 +229,7 @@
  "proteccion": [
   [
    "ninguna",
-   427
+   513
   ],
   [
    "BIC",
@@ -233,8 +237,8 @@
   ]
  ],
  "con_foto": 173,
- "por_revisar": 356,
- "municipios_con_piezas": 150,
+ "por_revisar": 422,
+ "municipios_con_piezas": 159,
  "con_en": 0,
  "con_fr": 0,
  "fuente_principal": [
@@ -248,7 +252,7 @@
   ],
   [
    "blog Por La Rioja",
-   51
+   136
   ],
   [
    "Mancomunidad Rioja Alta",
@@ -308,6 +312,10 @@
   ],
   [
    "aytobobadilla.larioja.org",
+   1
+  ],
+  [
+   "aytobrievadecameros.larioja.org",
    1
   ],
   [
@@ -418,11 +426,11 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 536,
+  "con_consulta_individual": 624,
   "confianza": [
    [
     "media",
-    326
+    400
    ],
    [
     "alta",
@@ -430,11 +438,11 @@
    ],
    [
     "baja",
-    14
+    28
    ]
   ],
-  "siglo_y_estilo": 211,
-  "solo_siglo": 325,
-  "sin_siglo": 31
+  "siglo_y_estilo": 232,
+  "solo_siglo": 392,
+  "sin_siglo": 29
  }
 }

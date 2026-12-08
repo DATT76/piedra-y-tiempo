@@ -1,0 +1,187 @@
+{
+ "municipio": "Ribafrecha",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoribafrecha.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/AytoRibafrecha/100094015832883",
+   "instagram": "https://www.instagram.com/aytoribafrecha",
+   "otras": "https://www.whatsapp.com/channel/0029VaDXETiIN9ifBS0djT1Q"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ribafrecha.org; el dominio antiguo no responde; web actual en subdominio larioja.org; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytoribafrecha.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/people/AytoRibafrecha/100094015832883",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/aytoribafrecha",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Ribafrecha",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytoribafrecha.larioja.org/ribafrecha/arte-y-patrimonio",
+   "tipo": "web municipal: arte y patrimonio",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Casona de la calle Mayor, 9 (Ribafrecha)",
+   "accion": "alta",
+   "id": "casona-mayor-9-ribafrecha",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/ribafrecha-casona-de-la-calle-mayor.html"
+   ],
+   "nota": "Palacio de tres plantas y altillo del s. XVII, con planta baja de sillería y el resto de ladrillo (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 0696909WM5809N (calle Mayor, 9 B, la dirección del blog), a 3 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Puente Laidiez (Ribafrecha)",
+   "accion": "alta",
+   "id": "puente-laidiez-ribafrecha",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/ribafrecha-puente-laidiez.html",
+    "https://aytoribafrecha.larioja.org/ribafrecha/arte-y-patrimonio"
+   ],
+   "nota": "Puente del s. XVI sobre el río Leza, con dos arcos de medio punto (blog Por La Rioja y web municipal). Coordenadas: centroide del tramo de puente OSM way/1528850158 (bridge=yes), a 5 m del punto del blog."
+  },
+  {
+   "nombre": "Iglesia de San Pedro",
+   "accion": "existe",
+   "id": "Q43118796",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/ribafrecha-iglesia-de-san-pedro.html",
+    "https://aytoribafrecha.larioja.org/ribafrecha/arte-y-patrimonio/iglesia-de-san-pedro-apostol"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Virgen de la Cuesta",
+   "accion": "existe",
+   "id": "Q43119029",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/ribafrecha-ermita-de-la-virgen-de-la.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Nicolás",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/ribafrecha-ermita-de-san-nicolas.html"
+   ],
+   "nota": "sin fecha (hoy es corral) y en una parcela rústica"
+  },
+  {
+   "nombre": "Ermita de Santa María de Beraza",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/ribafrecha-ermita-de-santa-maria-de.html"
+   ],
+   "nota": "sin fecha de construcción; la web municipal dice que solo quedan escasos restos"
+  },
+  {
+   "nombre": "Casona de la calle Florentino Hurtado (s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/ribafrecha-casona-calle-de-florentino.html"
+   ],
+   "nota": "la dirección del blog no da número y no se identifica el edificio"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casona-mayor-9-ribafrecha",
+   "nombre": "Casona de la calle Mayor, 9 (Ribafrecha)",
+   "tipo": "palacio",
+   "lat": 42.35587,
+   "lon": -2.38747,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/ribafrecha-casona-de-la-calle-mayor.html"
+   ],
+   "nota": "Palacio de tres plantas y altillo del s. XVII, con planta baja de sillería y el resto de ladrillo (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 0696909WM5809N (calle Mayor, 9 B, la dirección del blog), a 3 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/ribafrecha-casona-de-la-calle-mayor.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 9(B))",
+     "id": "0696909WM5809N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0696909WM5809N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "puente-laidiez-ribafrecha",
+   "nombre": "Puente Laidiez (Ribafrecha)",
+   "tipo": "puente",
+   "lat": 42.340106,
+   "lon": -2.395274,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/ribafrecha-puente-laidiez.html",
+    "https://aytoribafrecha.larioja.org/ribafrecha/arte-y-patrimonio"
+   ],
+   "nota": "Puente del s. XVI sobre el río Leza, con dos arcos de medio punto (blog Por La Rioja y web municipal). Coordenadas: centroide del tramo de puente OSM way/1528850158 (bridge=yes), a 5 m del punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/ribafrecha-puente-laidiez.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytoribafrecha.larioja.org",
+     "id": null,
+     "url": "https://aytoribafrecha.larioja.org/ribafrecha/arte-y-patrimonio",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1528850158",
+     "url": "https://www.openstreetmap.org/way/1528850158",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/1528850158"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

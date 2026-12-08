@@ -1,0 +1,67 @@
+{
+ "municipio": "Ventosa",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoventosa.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=100006773988318",
+   "instagram": "https://www.instagram.com/ayuntamiento_de_ventosa"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.aytoventosa.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://aytoventosa.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/profile.php?id=100006773988318",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ayuntamiento_de_ventosa",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Ventosa",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytoventosa.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Saturnino",
+   "accion": "existe",
+   "id": "Q5911304",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ventosa-iglesia-de-san-saturnino.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Escultura El Tratante",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/ventosa-escultura-el-tratante.html"
+   ],
+   "nota": "obra contemporánea"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

@@ -1,0 +1,284 @@
+{
+ "municipio": "Robres del Castillo",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytorobresdelcastillo.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.robresdelcastillo.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "https://aytorobresdelcastillo.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Robres+del+Castillo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytorobresdelcastillo.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Casa consistorial de Robres del Castillo",
+   "accion": "correccion",
+   "id": "Q126831034",
+   "fuentes": [
+    "https://www.wikidata.org/wiki/Q126831034"
+   ],
+   "nota": "estaba clasificada como «castillo» solo por el nombre del pueblo; es la casa consistorial (edificio civil)"
+  },
+  {
+   "nombre": "Iglesia de San Miguel (Robres del Castillo)",
+   "accion": "alta",
+   "id": "osm-w-1329226368",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/robres-del-castillo-iglesia-de-san.html"
+   ],
+   "nota": "Portada románica de finales del s. XII, nave de la segunda mitad del XIII, cabecera del XVI y altar mayor romanista del XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329226368 (building=church), a 13 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Puente del barrio de Santa María (Robres del Castillo)",
+   "accion": "alta",
+   "id": "puente-barrio-santa-maria-robres",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/robres-del-castillo-puente-del-barrio.html"
+   ],
+   "nota": "Puente de sillería y sillarejo del s. XVI, de un arco de medio punto de 21 m de luz y pavimento de canto rodado (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/296247077 (bridge=yes), a 4 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de San Vicente (San Vicente de Robres)",
+   "accion": "alta",
+   "id": "iglesia-san-vicente-de-robres",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/san-vicente-de-robres-robres-del.html"
+   ],
+   "nota": "Iglesia gótica de mampostería del s. XV remozada en el XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 000100600WM67G (plaza de la Iglesia, 1, San Vicente), que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de Sansón",
+   "accion": "correccion",
+   "id": "osm-w-1329226364",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/robres-del-castillo-ermita-de-sanson.html"
+   ],
+   "nota": "la ficha no tenía siglo; el blog la da construida en el s. XVII (también llamada de Sansol)"
+  },
+  {
+   "nombre": "Iglesia de Santa María",
+   "accion": "existe",
+   "id": "lr-iglesia-de-santa-maria-de-robres",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/robres-del-castillo-iglesia-de-santa.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Castillo de Robres",
+   "accion": "existe",
+   "id": "Q56190520",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/robres-del-castillo-castillo.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santa Ana (Valtrujal)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/valtrujal-robres-del-castillo-iglesia.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Iglesia de Santa Catalina (Dehesillas)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/altitud-975-metros.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Iglesia de Santiago (Buzarra)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/03/buzarra-robres-del-castillo.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Puente del Barranco (s. XV)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/robres-del-castillo.html"
+   ],
+   "nota": "el blog no da coordenadas"
+  },
+  {
+   "nombre": "Iglesia de San Sebastián (Oliván)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/olivan-robres-del-castillo.html"
+   ],
+   "nota": "sin edificio en OSM ni parcela catastral que confirme el punto del blog"
+  },
+  {
+   "nombre": "Ermita de Nuestra Señora del Rosario (Oliván)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/olivan-robres-del-castillo-ermita-de.html"
+   ],
+   "nota": "obra de los ss. XIX-XX y el punto cae en el término de Munilla"
+  }
+ ],
+ "altas": [
+  {
+   "id": "osm-w-1329226368",
+   "nombre": "Iglesia de San Miguel (Robres del Castillo)",
+   "tipo": "iglesia",
+   "lat": 42.273917,
+   "lon": -2.291435,
+   "siglos": [
+    12,
+    13,
+    16,
+    17
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/robres-del-castillo-iglesia-de-san.html"
+   ],
+   "nota": "Portada románica de finales del s. XII, nave de la segunda mitad del XIII, cabecera del XVI y altar mayor romanista del XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329226368 (building=church), a 13 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/robres-del-castillo-iglesia-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1329226368",
+     "url": "https://www.openstreetmap.org/way/1329226368",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/1329226368"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "puente-barrio-santa-maria-robres",
+   "nombre": "Puente del barrio de Santa María (Robres del Castillo)",
+   "tipo": "puente",
+   "lat": 42.272823,
+   "lon": -2.292336,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/robres-del-castillo-puente-del-barrio.html"
+   ],
+   "nota": "Puente de sillería y sillarejo del s. XVI, de un arco de medio punto de 21 m de luz y pavimento de canto rodado (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/296247077 (bridge=yes), a 4 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/robres-del-castillo-puente-del-barrio.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/296247077",
+     "url": "https://www.openstreetmap.org/way/296247077",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/296247077"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-san-vicente-de-robres",
+   "nombre": "Iglesia de San Vicente (San Vicente de Robres)",
+   "tipo": "iglesia",
+   "lat": 42.26331,
+   "lon": -2.27212,
+   "siglos": [
+    15,
+    18
+   ],
+   "estilos": [
+    "gótico"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/04/san-vicente-de-robres-robres-del.html"
+   ],
+   "nota": "Iglesia gótica de mampostería del s. XV remozada en el XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 000100600WM67G (plaza de la Iglesia, 1, San Vicente), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/04/san-vicente-de-robres-robres-del.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ DE LA IGLESIA-SAN VICENTE 1)",
+     "id": "000100600WM67G",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=000100600WM67G",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q126831034",
+   "motivo": "estaba clasificada como «castillo» solo por el nombre del pueblo; es la casa consistorial (edificio civil)",
+   "src": [
+    "https://www.wikidata.org/wiki/Q126831034"
+   ],
+   "set": {
+    "tipo": "palacio"
+   }
+  },
+  {
+   "id": "osm-w-1329226364",
+   "motivo": "la ficha no tenía siglo; el blog la da construida en el s. XVII (también llamada de Sansol)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/robres-del-castillo-ermita-de-sanson.html"
+   ],
+   "datacion": {
+    "siglos": [
+     17
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/06/robres-del-castillo-ermita-de-sanson.html"
+    ],
+    "nota": "Construida en el s. XVII"
+   }
+  }
+ ]
+}

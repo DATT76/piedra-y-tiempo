@@ -1,0 +1,367 @@
+{
+ "municipio": "Fuenmayor",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.fuenmayor.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/ayuntamiento.defuenmayor",
+   "instagram": "https://www.instagram.com/ayuntamientofuenmayor",
+   "x/twitter": "https://x.com/AytoFuenmayor",
+   "youtube": "https://www.youtube.com/channel/UCChX249-OMeYg5qrKLeGlRg"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.fuenmayor.org; Web en Guía de la Comunicación: www.fuenmayor.es (distinta; se mantiene la verificada)."
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://www.fuenmayor.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/ayuntamiento.defuenmayor",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ayuntamientofuenmayor",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/AytoFuenmayor",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCChX249-OMeYg5qrKLeGlRg",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Fuenmayor",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María",
+   "accion": "existe",
+   "id": "Q5117154",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/fuenmayor.html"
+   ],
+   "nota": "principios del s. XVI a 1560, torre de los XVII-XVIII: coincide"
+  },
+  {
+   "nombre": "Palacio de los marqueses de Terán (Fuenmayor)",
+   "accion": "alta",
+   "id": "palacio-marqueses-teran-fuenmayor",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-palacio-de-los-marqueses-de.html"
+   ],
+   "nota": "Palacio del s. XVIII mandado edificar por Francisco Antonio de Tobía y Ubago, de planta cuadrangular y tres alturas de sillería; fue sede de la Real Junta de Cosecheros de La Rioja (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 6322106WN3062S (calle Palacio, 18, la dirección del"
+  },
+  {
+   "nombre": "Palacio de la calle Mayor Alta, 20 (Fuenmayor)",
+   "accion": "alta",
+   "id": "palacio-mayor-alta-20-fuenmayor",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-palacio-calle-mayor-alta.html"
+   ],
+   "nota": "Edificio de 1530 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 6220221WN3062S (calle Mayor Alta, 20, la dirección del blog), que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Palacio de los Fernández-Bazán (Fuenmayor)",
+   "accion": "alta",
+   "id": "palacio-fernandez-bazan-fuenmayor",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-palacio-de-los-fernandez-bazan.html"
+   ],
+   "nota": "Palacio barroco del s. XVIII de tres plantas de sillería, mandado construir por Antonio Valdés y Fernández Bazán; fue fonda en el s. XX y quedó a medio transformar en sede del Ayuntamiento (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 6119204WN3061N (avenida Ciudad de Cenicero,"
+  },
+  {
+   "nombre": "Ermita de San Martín (Fuenmayor)",
+   "accion": "alta",
+   "id": "ermita-san-martin-fuenmayor",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-ermita-de-san-martin.html"
+   ],
+   "nota": "Ermita de sillería del s. XVI unida al convento de las Hijas de la Cruz (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6121713WN3062S (calle Petra Fernández Bobadilla, 8 B, la dirección del blog), a unos 10 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Puente del Cristo (Fuenmayor)",
+   "accion": "alta",
+   "id": "puente-del-cristo-fuenmayor",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-puente-del-cristo.html"
+   ],
+   "nota": "Puente de sillería del s. XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/286598145 (calle Mayor Baja, bridge=yes), a 5 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Puente de la Plaza (Fuenmayor)",
+   "accion": "alta",
+   "id": "puente-de-la-plaza-fuenmayor",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-puente-de-la-plaza.html"
+   ],
+   "nota": "Puente del s. XVI «que ha tenido muchas reformas» (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/286598149 (calle Mayor Baja, bridge=yes), a 2 m del punto del blog. Una sola fuente y muy reformado."
+  },
+  {
+   "nombre": "Casa Navajas (s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-casa-navajas.html"
+   ],
+   "nota": "la dirección del blog (calle Manjarrés, 15) y su punto (plaza Félix Azpilicueta, 15) quedan a unos 57 m"
+  },
+  {
+   "nombre": "Palacio de la calle Petra Fernández (escudo y balcón del s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-palacio-de-la-calle-petra.html"
+   ],
+   "nota": "sin número en la dirección; el punto cae en la calle Palacio, 1"
+  },
+  {
+   "nombre": "Palacio de los Urbán del Campo (s. XV)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-palacio-de-los-urban-del-campo.html"
+   ],
+   "nota": "el blog no da coordenadas (solo «calle del Río»)"
+  },
+  {
+   "nombre": "Ermita del Carmen (s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-ermita-del-carmen.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Monumento a Antonio Valdés, fuente y cine",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-monumento-antonio-valdes.html"
+   ],
+   "nota": "obras posteriores o fuera de tipología"
+  },
+  {
+   "nombre": "Ermita del Cristo",
+   "accion": "existe",
+   "id": "osm-w-97121205",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "palacio-marqueses-teran-fuenmayor",
+   "nombre": "Palacio de los marqueses de Terán (Fuenmayor)",
+   "tipo": "palacio",
+   "lat": 42.46886,
+   "lon": -2.55954,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-palacio-de-los-marqueses-de.html"
+   ],
+   "nota": "Palacio del s. XVIII mandado edificar por Francisco Antonio de Tobía y Ubago, de planta cuadrangular y tres alturas de sillería; fue sede de la Real Junta de Cosecheros de La Rioja (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 6322106WN3062S (calle Palacio, 18, la dirección del blog), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/fuenmayor-palacio-de-los-marqueses-de.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL PALACIO 18)",
+     "id": "6322106WN3062S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6322106WN3062S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "palacio-mayor-alta-20-fuenmayor",
+   "nombre": "Palacio de la calle Mayor Alta, 20 (Fuenmayor)",
+   "tipo": "palacio",
+   "lat": 42.46714,
+   "lon": -2.56092,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-palacio-calle-mayor-alta.html"
+   ],
+   "nota": "Edificio de 1530 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 6220221WN3062S (calle Mayor Alta, 20, la dirección del blog), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/fuenmayor-palacio-calle-mayor-alta.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR ALTA 20)",
+     "id": "6220221WN3062S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6220221WN3062S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "palacio-fernandez-bazan-fuenmayor",
+   "nombre": "Palacio de los Fernández-Bazán (Fuenmayor)",
+   "tipo": "palacio",
+   "lat": 42.466525,
+   "lon": -2.561838,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-palacio-de-los-fernandez-bazan.html"
+   ],
+   "nota": "Palacio barroco del s. XVIII de tres plantas de sillería, mandado construir por Antonio Valdés y Fernández Bazán; fue fonda en el s. XX y quedó a medio transformar en sede del Ayuntamiento (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 6119204WN3061N (avenida Ciudad de Cenicero, 1, la dirección del blog; Catastro le da el año 1788), a unos 26 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/fuenmayor-palacio-de-los-fernandez-bazan.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (AV CIUDAD DE CENICERO 1)",
+     "id": "6119204WN3061N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6119204WN3061N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-san-martin-fuenmayor",
+   "nombre": "Ermita de San Martín (Fuenmayor)",
+   "tipo": "ermita",
+   "lat": 42.467807,
+   "lon": -2.560579,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-ermita-de-san-martin.html"
+   ],
+   "nota": "Ermita de sillería del s. XVI unida al convento de las Hijas de la Cruz (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6121713WN3062S (calle Petra Fernández Bobadilla, 8 B, la dirección del blog), a unos 10 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/fuenmayor-ermita-de-san-martin.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL PETRA FERNANDEZ BOBADILLA 8(B))",
+     "id": "6121713WN3062S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6121713WN3062S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "puente-del-cristo-fuenmayor",
+   "nombre": "Puente del Cristo (Fuenmayor)",
+   "tipo": "puente",
+   "lat": 42.467135,
+   "lon": -2.557195,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-puente-del-cristo.html"
+   ],
+   "nota": "Puente de sillería del s. XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/286598145 (calle Mayor Baja, bridge=yes), a 5 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/fuenmayor-puente-del-cristo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/286598145",
+     "url": "https://www.openstreetmap.org/way/286598145",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/286598145"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "puente-de-la-plaza-fuenmayor",
+   "nombre": "Puente de la Plaza (Fuenmayor)",
+   "tipo": "puente",
+   "lat": 42.46727,
+   "lon": -2.559377,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/fuenmayor-puente-de-la-plaza.html"
+   ],
+   "nota": "Puente del s. XVI «que ha tenido muchas reformas» (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/286598149 (calle Mayor Baja, bridge=yes), a 2 m del punto del blog. Una sola fuente y muy reformado.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/fuenmayor-puente-de-la-plaza.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/286598149",
+     "url": "https://www.openstreetmap.org/way/286598149",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/286598149"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

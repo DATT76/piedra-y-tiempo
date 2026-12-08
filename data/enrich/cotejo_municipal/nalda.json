@@ -1,0 +1,166 @@
+{
+ "municipio": "Nalda",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://ayto-nalda.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/aytonaldaislallana",
+   "instagram": "https://www.instagram.com/aytonaldaislallana"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ayto-nalda.es/"
+ },
+ "fichas_previas": 8,
+ "fuentes": [
+  {
+   "url": "https://ayto-nalda.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/aytonaldaislallana",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/aytonaldaislallana",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Nalda",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de San Roque (desaparecida; queda la cripta de los condes)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/nalda-ermita-de-san-roque.html"
+   ],
+   "nota": "el blog no da coordenadas válidas y el edificio ha desaparecido"
+  },
+  {
+   "nombre": "Capilla del Cementerio (retablo de mediados del s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/nalda-capilla-del-cementerio.html"
+   ],
+   "nota": "el blog no data el edificio y el punto cae en una parcela pública sin edificio en OSM"
+  },
+  {
+   "nombre": "Puente del Arca (s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/nalda-puente-del-arca.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Eremitorio de Los Palomares (cuevas medievales)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/nalda-eremitorio-de-los-palomares.html"
+   ],
+   "nota": "cuevas sin fecha concreta en una parcela rústica"
+  },
+  {
+   "nombre": "Casa Grande",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/nalda-casa-grande.html"
+   ],
+   "nota": "s. XIX"
+  },
+  {
+   "nombre": "Dólmenes de Peña Guerra I y II",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/nalda-dolmen-de-pena-guerra-i.html",
+    "https://porlarioja.blogspot.com/2025/07/nalda-dolmen-de-pena-guerra-ii.html"
+   ],
+   "nota": "prehistoria (fuera del periodo)"
+  },
+  {
+   "nombre": "Puente de Hierro",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/nalda-puente-de-hierro.html"
+   ],
+   "nota": "1879"
+  },
+  {
+   "nombre": "Nevera La Campana",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/nalda-nevera-la-campana.html"
+   ],
+   "nota": "nevera (fuera de tipología)"
+  },
+  {
+   "nombre": "Arco de la Villa",
+   "accion": "existe",
+   "id": "arco-de-la-villa-nalda",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Castillo de Nalda",
+   "accion": "existe",
+   "id": "Q24568131",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Ermita de San Marcos",
+   "accion": "existe",
+   "id": "osm-n-3077167722",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Ermita de Villavieja",
+   "accion": "existe",
+   "id": "osm-n-3077167723",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Ermita del Cristo",
+   "accion": "existe",
+   "id": "ermita-del-cristo-nalda",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Iglesia de San Pedro Apóstol (Islallana)",
+   "accion": "existe",
+   "id": "osm-w-99086036",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Iglesia de la Virgen de la Asunción",
+   "accion": "existe",
+   "id": "osm-w-99087591",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Monasterio de San Antonio",
+   "accion": "existe",
+   "id": "osm-w-690064505",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  }
+ ],
+ "altas": [],
+ "correcciones": [],
+ "nota": "Repaso ligero."
+}

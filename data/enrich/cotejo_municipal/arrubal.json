@@ -1,0 +1,66 @@
+{
+ "municipio": "Arrúbal",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.arrubal.com/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Ayuntamiento-De-Arrubal/100057177113119"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.arrubal.com"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://www.arrubal.com/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/people/Ayuntamiento-De-Arrubal/100057177113119",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Arrúbal",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia del Salvador",
+   "accion": "correccion",
+   "id": "osm-n-5217600416",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/arrubal.html"
+   ],
+   "nota": "el blog la fecha en la primera mitad del s. XVI, con portada, coro, capillas y sacristía del XVII"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "osm-n-5217600416",
+   "motivo": "el blog la fecha en la primera mitad del s. XVI, con portada, coro, capillas y sacristía del XVII",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/02/arrubal.html"
+   ],
+   "datacion": {
+    "siglos": [
+     16,
+     17
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/02/arrubal.html"
+    ],
+    "nota": "Primera mitad del s. XVI; portada, coro, capillas y sacristía del XVII"
+   }
+  }
+ ]
+}

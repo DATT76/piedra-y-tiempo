@@ -1,0 +1,84 @@
+{
+ "municipio": "El Redal",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://elredal.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://elredal.sedelectronica.es/info.0; Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=El+Redal",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Nuestra Señora de las Virtudes (El Redal)",
+   "accion": "alta",
+   "id": "osm-w-483533484",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/el-redal.html"
+   ],
+   "nota": "Iglesia del s. XVII de sillería con una nave de cuatro tramos (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/483533484 (building=church), a 9 m del punto del blog, que cae en la parcela catastral de uso religioso 5979016WM6857N (calle de la Iglesia, 1, año 1680). Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de San Justo y San Pastor (ruinas, s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/el-redal-ermita-de-san-justo-y-san.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  }
+ ],
+ "altas": [
+  {
+   "id": "osm-w-483533484",
+   "nombre": "Iglesia de Nuestra Señora de las Virtudes (El Redal)",
+   "tipo": "iglesia",
+   "lat": 42.337804,
+   "lon": -2.201494,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/05/el-redal.html"
+   ],
+   "nota": "Iglesia del s. XVII de sillería con una nave de cuatro tramos (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/483533484 (building=church), a 9 m del punto del blog, que cae en la parcela catastral de uso religioso 5979016WM6857N (calle de la Iglesia, 1, año 1680). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/05/el-redal.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/483533484",
+     "url": "https://www.openstreetmap.org/way/483533484",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (CL LA IGLESIA 1)",
+     "id": "5979016WM6857N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5979016WM6857N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/483533484"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

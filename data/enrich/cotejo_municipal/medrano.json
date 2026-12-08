@@ -1,0 +1,66 @@
+{
+ "municipio": "Medrano",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytomedrano.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Ayuntamiento-de-Medrano-La-Rioja/100069321870185 | https://www.facebook.com/profile.php?id=100069321870185"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://aytomedrano.larioja.org/; Web en Guía de la Comunicación: www.aytomedrano.org (distinta; se mantiene la verificada)."
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://aytomedrano.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/people/Ayuntamiento-de-Medrano-La-Rioja/100069321870185",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.facebook.com/profile.php?id=100069321870185",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Medrano",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytomedrano.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Natividad",
+   "accion": "existe",
+   "id": "osm-w-788974695",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/medrano-iglesia-de-la-natividad.html"
+   ],
+   "nota": "finales del s. XV con ampliaciones: coincide"
+  },
+  {
+   "nombre": "Casona (s. XVI, muy reformada)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/medrano-casona.html"
+   ],
+   "nota": "el blog no da dirección; el punto queda a 12 m de un edificio OSM sin nombre en la calle Barrera, 11 (residencial de 1940)"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

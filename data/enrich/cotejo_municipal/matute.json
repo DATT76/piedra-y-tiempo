@@ -1,0 +1,175 @@
+{
+ "municipio": "Matute",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytomatute.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.aytomatute.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytomatute.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytomatute.larioja.org/municipio/edificios-de-interes/iglesia-parroquial-de-san-roman",
+   "tipo": "web municipal: San Román",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytomatute.larioja.org/municipio/edificios-de-interes/42-ermita-de-la-concepcion",
+   "tipo": "web municipal: Concepción",
+   "leida": true
+  },
+  {
+   "url": "https://aytomatute.larioja.org/municipio/edificios-de-interes/ermita-de-san-quirico",
+   "tipo": "web municipal: San Quirico",
+   "leida": true
+  },
+  {
+   "url": "https://aytomatute.larioja.org/municipio/edificios-de-interes/iglesia-de-san-miguel",
+   "tipo": "web municipal: San Miguel",
+   "leida": true
+  },
+  {
+   "url": "http://aytomatute.larioja.org/municipio/historia",
+   "tipo": "web municipal: historia",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Matute",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Román",
+   "accion": "existe",
+   "id": "osm-w-99079928",
+   "fuentes": [
+    "https://aytomatute.larioja.org/municipio/edificios-de-interes/iglesia-parroquial-de-san-roman",
+    "https://porlarioja.blogspot.com/2025/08/matute-iglesia-de-san-roman.html"
+   ],
+   "nota": "fines del XV o comienzos del XVI, torre de 1560: coincide"
+  },
+  {
+   "nombre": "Ermita de San Quilés y Santa Julita (ficha osm-w-621262077)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytomatute.larioja.org/municipio/edificios-de-interes/ermita-de-san-quirico"
+   ],
+   "nota": "la ficha está en Matute, pero el punto cae en el término de Anguiano según Catastro (polígono 1, parcela 1417, «Redonda y Valvanera»); la web de Matute la describe sin fecha. No se cambia el municipio sin otra fuente"
+  },
+  {
+   "nombre": "Priorato de la Granja de Villanueva",
+   "accion": "alta",
+   "id": "priorato-granja-villanueva-matute",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/matute-convento-granja-de-villanueva.html"
+   ],
+   "nota": "Granja conventual edificada en los ss. XVII y XVIII (blog Por La Rioja); OSM la recoge como ruinas de monasterio («Convento de la Granja», fecha de inicio 1715). Coordenadas: centroide de las ruinas OSM way/1279203947, a 36 m del punto del blog."
+  },
+  {
+   "nombre": "Ermita de la Concepción (barroca, s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytomatute.larioja.org/municipio/edificios-de-interes/42-ermita-de-la-concepcion",
+    "https://porlarioja.blogspot.com/2025/07/matute-ermita-de-la-concepcion.html"
+   ],
+   "nota": "el punto cae en una parcela agraria y lo único cercano en OSM es un puente de pista; sin edificio identificable"
+  },
+  {
+   "nombre": "Iglesia de San Miguel (románica, 1169, en ruina)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytomatute.larioja.org/municipio/edificios-de-interes/iglesia-de-san-miguel",
+    "https://porlarioja.blogspot.com/2025/08/matute-ermita-de-san-miguel.html"
+   ],
+   "nota": "web y blog la describen, pero el punto cae en suelo sin edificar y no está en OSM"
+  },
+  {
+   "nombre": "Palacio de los Marqueses (1707)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/matute-palacio-de-los-marqueses.html"
+   ],
+   "nota": "el punto cae dentro de la parcela de la iglesia; sin parcela propia identificable"
+  },
+  {
+   "nombre": "Casa Dávalos y casa de la calle Marqueses (s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/matute-casa-de-la-calle-marqueses_31.html",
+    "https://porlarioja.blogspot.com/2025/08/matute-casa-de-la-calle-marqueses.html"
+   ],
+   "nota": "el blog no da coordenadas ni número"
+  },
+  {
+   "nombre": "Ayuntamiento",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/matute-ayuntamiento.html"
+   ],
+   "nota": "escuela fundada en 1820 (s. XIX)"
+  },
+  {
+   "nombre": "Monumento a Esteban Manuel Villegas",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/matute-monumento-esteban-manuel-villegas.html"
+   ],
+   "nota": "escultura moderna"
+  }
+ ],
+ "altas": [
+  {
+   "id": "priorato-granja-villanueva-matute",
+   "nombre": "Priorato de la Granja de Villanueva",
+   "tipo": "monasterio",
+   "lat": 42.283155,
+   "lon": -2.771371,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/matute-convento-granja-de-villanueva.html"
+   ],
+   "nota": "Granja conventual edificada en los ss. XVII y XVIII (blog Por La Rioja); OSM la recoge como ruinas de monasterio («Convento de la Granja», fecha de inicio 1715). Coordenadas: centroide de las ruinas OSM way/1279203947, a 36 m del punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/matute-convento-granja-de-villanueva.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1279203947",
+     "url": "https://www.openstreetmap.org/way/1279203947",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/1279203947"
+   ],
+   "ruinas": true,
+   "estado": "En ruinas",
+   "segun": {
+    "es": "Según algunas fuentes, se edificó en los ss. XVII y XVIII; según otras, se empezó en 1715.",
+    "en": "According to some sources, it was built in the 17th and 18th centuries; according to others, it was begun in 1715.",
+    "fr": "Selon certaines sources, elle fut construite aux XVIIe et XVIIIe siècles ; selon d’autres, elle fut commencée en 1715."
+   }
+  }
+ ],
+ "correcciones": []
+}

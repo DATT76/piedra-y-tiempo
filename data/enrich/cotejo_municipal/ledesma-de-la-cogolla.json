@@ -1,0 +1,88 @@
+{
+ "municipio": "Ledesma de la Cogolla",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoledesmadelacogolla.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ledesmadelacogolla.org/; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytoledesmadelacogolla.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytoledesmadelacogolla.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "no responde desde esta máquina (error TLS)"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Ledesma+de+la+Cogolla",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María (Ledesma de la Cogolla)",
+   "accion": "alta",
+   "id": "iglesia-santa-maria-ledesma",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ledesma-de-la-cogolla-iglesia-de-santa.html"
+   ],
+   "nota": "Iglesia románica del s. XII cuya techumbre de madera se cubrió con bóvedas de arista en el XVIII; el retablo del taller najerense de Francisco de Gurrea (hacia 1760) casi desapareció en la última restauración (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 325510"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-santa-maria-ledesma",
+   "nombre": "Iglesia de Santa María (Ledesma de la Cogolla)",
+   "tipo": "iglesia",
+   "lat": 42.31985,
+   "lon": -2.71983,
+   "siglos": [
+    12,
+    18
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/ledesma-de-la-cogolla-iglesia-de-santa.html"
+   ],
+   "nota": "Iglesia románica del s. XII cuya techumbre de madera se cubrió con bóvedas de arista en el XVIII; el retablo del taller najerense de Francisco de Gurrea (hacia 1760) casi desapareció en la última restauración (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3255101WM2835N (calle Peña, 27), que contiene el punto del blog y el edificio OSM way/98654632. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ledesma-de-la-cogolla-iglesia-de-santa.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL PEÑA 27, uso religioso)",
+     "id": "3255101WM2835N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3255101WM2835N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/98654632",
+     "url": "https://www.openstreetmap.org/way/98654632",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/98654632"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

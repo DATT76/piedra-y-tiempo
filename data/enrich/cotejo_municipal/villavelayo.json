@@ -1,0 +1,134 @@
+{
+ "municipio": "Villavelayo",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytovillavelayo.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/villavelayo"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.villavelayo.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 5,
+ "fuentes": [
+  {
+   "url": "https://aytovillavelayo.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/villavelayo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://aytovillavelayo.larioja.org/villavelayo/arte/iglesia-parroquial-de-santa-maria-de-la-asuncion",
+   "tipo": "web municipal: iglesia",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytovillavelayo.larioja.org/villavelayo/arte/monumentos-historicos",
+   "tipo": "web municipal: ermita de Santa Áurea",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Villavelayo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia Parroquial de Santa María de la Asunción (Villavelayo)",
+   "accion": "correccion",
+   "id": "osm-w-102873801",
+   "fuentes": [
+    "https://aytovillavelayo.larioja.org/villavelayo/arte/iglesia-parroquial-de-santa-maria-de-la-asuncion",
+    "https://porlarioja.blogspot.com/2025/08/villavelayo-iglesia-de-la-asuncion.html"
+   ],
+   "nota": "la web municipal le atribuye un origen de los ss. VI-VII, reconstrucción románica y bóvedas góticas del Renacimiento; el blog, el primer tercio del s. XVI con materiales románicos"
+  },
+  {
+   "nombre": "Ermita de Santa Áurea",
+   "accion": "existe",
+   "id": "osm-w-791949791",
+   "fuentes": [
+    "https://aytovillavelayo.larioja.org/villavelayo/arte/monumentos-historicos",
+    "https://porlarioja.blogspot.com/2025/08/villavelayo-ermita-de-santa-aurea.html"
+   ],
+   "nota": "s. XVII (reconstruida en 1967): coincide"
+  },
+  {
+   "nombre": "Palacio de Fernán González (Villavelayo)",
+   "accion": "alta",
+   "id": "palacio-fernan-gonzalez-villavelayo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/villavelayo.html"
+   ],
+   "nota": "Palacio de planta cuadrangular, de mampostería con sillares en las esquinas, del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 1345101WM0614N (calle San Roque, 4, la dirección del blog); el punto del blog cae a unos 50 m. Una sola fuente."
+  },
+  {
+   "nombre": "Puente (origen medieval, reformado en el s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villavelayo-puente.html"
+   ],
+   "nota": "el punto cae en una vivienda y no hay puente en OSM"
+  }
+ ],
+ "altas": [
+  {
+   "id": "palacio-fernan-gonzalez-villavelayo",
+   "nombre": "Palacio de Fernán González (Villavelayo)",
+   "tipo": "palacio",
+   "lat": 42.130818,
+   "lon": -2.985215,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/05/villavelayo.html"
+   ],
+   "nota": "Palacio de planta cuadrangular, de mampostería con sillares en las esquinas, del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 1345101WM0614N (calle San Roque, 4, la dirección del blog); el punto del blog cae a unos 50 m. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/05/villavelayo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL SAN ROQUE 4)",
+     "id": "1345101WM0614N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1345101WM0614N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-102873801",
+   "motivo": "la web municipal le atribuye un origen de los ss. VI-VII, reconstrucción románica y bóvedas góticas del Renacimiento; el blog, el primer tercio del s. XVI con materiales románicos",
+   "src": [
+    "https://aytovillavelayo.larioja.org/villavelayo/arte/iglesia-parroquial-de-santa-maria-de-la-asuncion",
+    "https://porlarioja.blogspot.com/2025/08/villavelayo-iglesia-de-la-asuncion.html"
+   ],
+   "set": {
+    "segun": {
+     "es": "Según algunas fuentes, su origen se remonta a los ss. VI-VII, con reconstrucción románica; según otras, se construyó en el primer tercio del s. XVI con materiales de la iglesia románica.",
+     "en": "According to some sources, it dates back to the 6th-7th centuries, with a Romanesque rebuilding; according to others, it was built in the first third of the 16th century with materials from the Romanesque church.",
+     "fr": "Selon certaines sources, elle remonte aux VIe-VIIe siècles, avec une reconstruction romane ; selon d’autres, elle fut bâtie dans le premier tiers du XVIe siècle avec des matériaux de l’église romane."
+    }
+   }
+  }
+ ]
+}

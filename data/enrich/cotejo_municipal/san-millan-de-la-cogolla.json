@@ -1,0 +1,225 @@
+{
+ "municipio": "San Millán de la Cogolla",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.sanmillandelacogolla.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/AyuntamientoSanMillandelaCogolla",
+   "instagram": "https://www.instagram.com/ayto_sanmillandelacogolla",
+   "youtube": "https://www.youtube.com/@SanMillánAyuntamiento/videos"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.sanmillandelacogolla.es/"
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "https://www.sanmillandelacogolla.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/AyuntamientoSanMillandelaCogolla",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ayto_sanmillandelacogolla",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/@SanMillánAyuntamiento/videos",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.sanmillandelacogolla.es/",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://www.sanmillandelacogolla.es/parada/ermita-de-san-roque/",
+   "tipo": "web municipal: San Roque",
+   "leida": true
+  },
+  {
+   "url": "https://www.sanmillandelacogolla.es/parada/iglesia-del-carmen/",
+   "tipo": "web municipal: Iglesia del Carmen",
+   "leida": true
+  },
+  {
+   "url": "https://www.sanmillandelacogolla.es/parada/ermita-de-santa-potamia/",
+   "tipo": "web municipal: Santa Potamia",
+   "leida": false,
+   "nota": "solo título en el buscador"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=San+Millán+de+la+Cogolla",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Monasterio de San Millán de Suso",
+   "accion": "existe",
+   "id": "Q2572709",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/san-millan-de-la-cogolla-monasterio-de.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Millán (Cueva del Santo)",
+   "accion": "existe",
+   "id": "osm-n-9176651401",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/lugar-del-rio-san-millan-de-la-cogolla.html"
+   ],
+   "nota": "sin fecha en las fuentes"
+  },
+  {
+   "nombre": "Monasterio de San Millán de Yuso",
+   "accion": "correccion",
+   "id": "Q1775925",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/san-millan-de-la-cogolla-monasterio-de_9.html"
+   ],
+   "nota": "el blog sitúa el comienzo del monasterio en el s. XI; el edificio actual es de los ss. XVI-XVIII"
+  },
+  {
+   "nombre": "Ermita de Santa Potamia",
+   "accion": "correccion",
+   "id": "osm-w-1009299745",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/san-millan-de-la-cogolla-ermita-de.html"
+   ],
+   "nota": "el blog la da construida a finales del s. XVII sobre el templo anterior (parroquia hasta 1540)"
+  },
+  {
+   "nombre": "Ermita de San Roque (San Millán de la Cogolla)",
+   "accion": "alta",
+   "id": "ermita-san-roque-san-millan",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/san-millan-de-la-cogolla-ermita-de-san.html",
+    "https://www.sanmillandelacogolla.es/parada/ermita-de-san-roque/"
+   ],
+   "nota": "Obra del s. XVIII de ladrillo y sillería, con algunas modificaciones (blog Por La Rioja); en la plaza de San Roque y todavía con culto ordinario (web municipal). Coordenadas: centroide de la parcela catastral 1364103WM1816S (plaza de San Roque, 5, la dirección del blog), a 13 m del punto del blog; C"
+  },
+  {
+   "nombre": "Iglesia del Carmen (Lugar del Río)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.sanmillandelacogolla.es/parada/iglesia-del-carmen/",
+    "https://porlarioja.blogspot.com/2025/08/lugar-del-rio-san-millan-de-la-cogolla.html"
+   ],
+   "nota": "localizada (OSM way/1009339560 y parcela religiosa de Lugar del Río, 39), pero ni la web ni el blog dan fecha"
+  },
+  {
+   "nombre": "Ferrería «El Infierno»",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/lugar-del-rio-san-millan-de-la-cogolla.html"
+   ],
+   "nota": "documentada desde 1856 (s. XIX)"
+  },
+  {
+   "nombre": "Busto de Lorena Ojeda",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/san-millan-de-la-cogolla-busto-de.html"
+   ],
+   "nota": "escultura de 2007"
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-san-roque-san-millan",
+   "nombre": "Ermita de San Roque (San Millán de la Cogolla)",
+   "tipo": "ermita",
+   "lat": 42.328236,
+   "lon": -2.863972,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/san-millan-de-la-cogolla-ermita-de-san.html",
+    "https://www.sanmillandelacogolla.es/parada/ermita-de-san-roque/"
+   ],
+   "nota": "Obra del s. XVIII de ladrillo y sillería, con algunas modificaciones (blog Por La Rioja); en la plaza de San Roque y todavía con culto ordinario (web municipal). Coordenadas: centroide de la parcela catastral 1364103WM1816S (plaza de San Roque, 5, la dirección del blog), a 13 m del punto del blog; Catastro la clasifica como residencial.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/san-millan-de-la-cogolla-ermita-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "sanmillandelacogolla.es",
+     "id": null,
+     "url": "https://www.sanmillandelacogolla.es/parada/ermita-de-san-roque/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ SAN ROQUE 5)",
+     "id": "1364103WM1816S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1364103WM1816S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q1775925",
+   "motivo": "el blog sitúa el comienzo del monasterio en el s. XI; el edificio actual es de los ss. XVI-XVIII",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/san-millan-de-la-cogolla-monasterio-de_9.html"
+   ],
+   "set": {
+    "segun": {
+     "es": "Según algunas fuentes, el monasterio se empezó a construir en el s. XI; el edificio actual es de los ss. XVI-XVIII (iglesia de 1504-1540).",
+     "en": "According to some sources, the monastery was begun in the 11th century; the present building dates from the 16th-18th centuries (church of 1504-1540).",
+     "fr": "Selon certaines sources, le monastère fut commencé au XIe siècle ; l’édifice actuel date des XVIe-XVIIIe siècles (église de 1504-1540)."
+    }
+   }
+  },
+  {
+   "id": "osm-w-1009299745",
+   "motivo": "el blog la da construida a finales del s. XVII sobre el templo anterior (parroquia hasta 1540)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/san-millan-de-la-cogolla-ermita-de.html"
+   ],
+   "set": {
+    "segun": {
+     "es": "Según algunas fuentes, es la antigua iglesia de San Jorge, del s. XII; según otras, el edificio actual es de finales del s. XVII.",
+     "en": "According to some sources, it is the old church of San Jorge, from the 12th century; according to others, the present building dates from the late 17th century.",
+     "fr": "Selon certaines sources, c’est l’ancienne église San Jorge, du XIIe siècle ; selon d’autres, l’édifice actuel date de la fin du XVIIe siècle."
+    }
+   },
+   "datacion": {
+    "siglos": [
+     12,
+     17
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/06/san-millan-de-la-cogolla-ermita-de.html"
+    ],
+    "nota": "Antigua iglesia de San Jorge (s. XII), parroquia hasta 1540-1542; el edificio actual se construyó a finales del s. XVII sobre el templo anterior (blog Por La Rioja)."
+   }
+  }
+ ]
+}

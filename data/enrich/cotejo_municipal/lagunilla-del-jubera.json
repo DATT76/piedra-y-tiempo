@@ -1,0 +1,328 @@
+{
+ "municipio": "Lagunilla del Jubera",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.lagunilladeljubera.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/ayuntamientolagunilla"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.lagunilladeljubera.org/; otra web: https://aytolagunilladeljubera.larioja.org/; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 6,
+ "fuentes": [
+  {
+   "url": "https://www.lagunilladeljubera.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/ayuntamientolagunilla",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Lagunilla+del+Jubera",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Andrés (Lagunilla del Jubera)",
+   "accion": "alta",
+   "id": "osm-w-459865314",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/lagunilla-del-jubera-iglesia-de-san.html"
+   ],
+   "nota": "Iglesia de sillería y mampostería con crucería estrellada y portada de medio punto de estilo Reyes Católicos; el blog no da siglo expreso, la datación en el s. XVI se deduce de ese estilo (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/459865314 (building=church), a 14 m del punto d"
+  },
+  {
+   "nombre": "Antiguo priorato de San Prudencio (Lagunilla del Jubera)",
+   "accion": "alta",
+   "id": "priorato-san-prudencio-lagunilla",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/lagunilla-del-jubera-antiguo-priorato.html"
+   ],
+   "nota": "Edificio de mampostería con esquinas de sillar del s. XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/97901290, que contiene el punto del blog (Catastro: calle Cárcel, 3). Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de la Santa Cruz (Ventas Blancas)",
+   "accion": "alta",
+   "id": "osm-w-97900792",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/ventas-blancas-lagunilla-del-jubera.html"
+   ],
+   "nota": "Templo del s. XVIII de una nave de tres tramos con estribos interiores del XVI; el cuerpo bajo de la torre es obra de Diego del Prado en 1642 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/97900792 (building=church), a 12 m del punto del blog, que cae en la parcela catastral de uso"
+  },
+  {
+   "nombre": "Iglesia de la Asunción (Zenzano)",
+   "accion": "alta",
+   "id": "osm-w-97901103",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/zenzano-lagunilla-del-jubera-iglesia-de.html"
+   ],
+   "nota": "Iglesia en estado ruinoso del s. XIII, con entrada y sacristía del XVI y arco triunfal del XIX (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/97901103 (building=church), a 21 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de San Cristóbal (Lagunilla del Jubera)",
+   "accion": "correccion",
+   "id": "osm-w-1017823949",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/lagunilla-del-jubera-ermita-de-san.html"
+   ],
+   "nota": "el blog la da hacia 1662 y «en ruina total»; nombre sin el añadido «(Restos)» y marcada como ruina"
+  },
+  {
+   "nombre": "Ermita de San Cristóbal (Zenzano)",
+   "accion": "correccion",
+   "id": "osm-w-519662213",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/zenzano-lagunilla-del-jubera-ermita-de.html"
+   ],
+   "nota": "el blog la da del s. XVI, reformada en el XVII y el XIX, y en estado ruinoso"
+  },
+  {
+   "nombre": "Ermita del Santo Cristo (quizá del s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/lagunilla-del-jubera-ermita-del-santo.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de San Gregorio (Ventas Blancas, 1756-1757)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ventas-blancas-lagunilla-del-jubera_25.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Esclavitud (Villanueva de San Prudencio, ruinas, ss. XVI-XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villanueva-de-san-prudencio-lagunilla_15.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de la Virgen de los Dolores (Villanueva de San Prudencio, s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villanueva-de-san-prudencio-lagunilla.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Dolina La Covaza",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/zenzano-lagunilla-del-jubera-dolina-la.html"
+   ],
+   "nota": "elemento natural"
+  },
+  {
+   "nombre": "Ermita de Santa Bárbara",
+   "accion": "existe",
+   "id": "osm-w-672972109",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Santa María de Rute",
+   "accion": "existe",
+   "id": "lr-santa-maria-de-rute",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Santiago",
+   "accion": "existe",
+   "id": "osm-w-672972117",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Villavieja",
+   "accion": "existe",
+   "id": "osm-w-672972122",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "osm-w-459865314",
+   "nombre": "Iglesia de San Andrés (Lagunilla del Jubera)",
+   "tipo": "iglesia",
+   "lat": 42.333773,
+   "lon": -2.321963,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/lagunilla-del-jubera-iglesia-de-san.html"
+   ],
+   "nota": "Iglesia de sillería y mampostería con crucería estrellada y portada de medio punto de estilo Reyes Católicos; el blog no da siglo expreso, la datación en el s. XVI se deduce de ese estilo (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/459865314 (building=church), a 14 m del punto del blog. Una sola fuente y datación indirecta.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/lagunilla-del-jubera-iglesia-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/459865314",
+     "url": "https://www.openstreetmap.org/way/459865314",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/459865314"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "priorato-san-prudencio-lagunilla",
+   "nombre": "Antiguo priorato de San Prudencio (Lagunilla del Jubera)",
+   "tipo": "monasterio",
+   "lat": 42.334308,
+   "lon": -2.321297,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/lagunilla-del-jubera-antiguo-priorato.html"
+   ],
+   "nota": "Edificio de mampostería con esquinas de sillar del s. XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/97901290, que contiene el punto del blog (Catastro: calle Cárcel, 3). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/lagunilla-del-jubera-antiguo-priorato.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/97901290",
+     "url": "https://www.openstreetmap.org/way/97901290",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/97901290"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "osm-w-97900792",
+   "nombre": "Iglesia de la Santa Cruz (Ventas Blancas)",
+   "tipo": "iglesia",
+   "lat": 42.349478,
+   "lon": -2.300358,
+   "siglos": [
+    16,
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/ventas-blancas-lagunilla-del-jubera.html"
+   ],
+   "nota": "Templo del s. XVIII de una nave de tres tramos con estribos interiores del XVI; el cuerpo bajo de la torre es obra de Diego del Prado en 1642 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/97900792 (building=church), a 12 m del punto del blog, que cae en la parcela catastral de uso religioso 7790801WM5879S (plaza de la Iglesia, 6). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/ventas-blancas-lagunilla-del-jubera.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/97900792",
+     "url": "https://www.openstreetmap.org/way/97900792",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (PZ IGLESIA-AG VENT 6)",
+     "id": "7790801WM5879S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7790801WM5879S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/97900792"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "osm-w-97901103",
+   "nombre": "Iglesia de la Asunción (Zenzano)",
+   "tipo": "iglesia",
+   "lat": 42.312472,
+   "lon": -2.368915,
+   "siglos": [
+    13,
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/zenzano-lagunilla-del-jubera-iglesia-de.html"
+   ],
+   "nota": "Iglesia en estado ruinoso del s. XIII, con entrada y sacristía del XVI y arco triunfal del XIX (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/97901103 (building=church), a 21 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/zenzano-lagunilla-del-jubera-iglesia-de.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/97901103",
+     "url": "https://www.openstreetmap.org/way/97901103",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/97901103"
+   ],
+   "ruinas": true,
+   "estado": "En ruinas"
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-1017823949",
+   "motivo": "el blog la da hacia 1662 y «en ruina total»; nombre sin el añadido «(Restos)» y marcada como ruina",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/lagunilla-del-jubera-ermita-de-san.html"
+   ],
+   "set": {
+    "nombre": "Ermita de San Cristóbal",
+    "ruinas": true
+   }
+  },
+  {
+   "id": "osm-w-519662213",
+   "motivo": "el blog la da del s. XVI, reformada en el XVII y el XIX, y en estado ruinoso",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/zenzano-lagunilla-del-jubera-ermita-de.html"
+   ],
+   "set": {
+    "ruinas": true
+   }
+  }
+ ]
+}

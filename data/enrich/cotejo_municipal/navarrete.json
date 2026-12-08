@@ -1,0 +1,149 @@
+{
+ "municipio": "Navarrete",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.navarrete.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/Ayuntamiento-de-Navarrete-107717709569474",
+   "x/twitter": "https://x.com/aytonavarrete"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ayuntamientonavarrete.org"
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "https://www.navarrete.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/Ayuntamiento-de-Navarrete-107717709569474",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/aytonavarrete",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Navarrete",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://www.navarrete.es/turismo/que-ver/conjunto-historico-artistico",
+   "tipo": "web municipal: conjunto histórico-artístico",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María de la Asunción (Navarrete)",
+   "accion": "correccion",
+   "id": "Q20966083",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/navarrete-iglesia-de-la-asuncion.html",
+    "https://www.navarrete.es/turismo/que-ver/conjunto-historico-artistico",
+    "https://www.openstreetmap.org/way/40027863"
+   ],
+   "nota": "el punto de la ficha quedaba a unos 75 m del templo; se usa el centroide del edificio OSM way/40027863 (wikidata Q20966083), que contiene el punto del blog; la web municipal da el inicio en 1533"
+  },
+  {
+   "nombre": "Ermita de Santa María de Jesús",
+   "accion": "correccion",
+   "id": "osm-w-119226124",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/navarrete-ermita-de-santa-maria-de-jesus.html",
+    "https://www.navarrete.es/turismo/que-ver/conjunto-historico-artistico"
+   ],
+   "nota": "obra de comienzos del s. XVII que aprovecha muros de una ermita anterior del XVI (blog y web municipal)"
+  },
+  {
+   "nombre": "Hospital de San Juan de Acre",
+   "accion": "existe",
+   "id": "osm-n-8993784130",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/navarrete-hospital-de-peregrinos-san.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Santa María del Buen Suceso",
+   "accion": "existe",
+   "id": "osm-n-6702698753",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/navarrete-ermita-de-santa-maria-del.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Portada del Cementerio (románica, s. XIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/navarrete-portada-del-cementerio.html"
+   ],
+   "nota": "procede del hospital de San Juan de Acre y se trasladó en 1887: ya está recogida en la ficha del hospital; no se da de alta aparte"
+  },
+  {
+   "nombre": "Ayuntamiento y Casa de Cultura (palacio de mediados del s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.navarrete.es/turismo/que-ver/conjunto-historico-artistico"
+   ],
+   "nota": "no hay entrada del blog con coordenadas ni edificio identificado en OSM"
+  },
+  {
+   "nombre": "Esculturas",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/navarrete-escultura-homenaje-al-alfarero.html",
+    "https://porlarioja.blogspot.com/2025/07/navarrete-escultura-por-agua-la-fuente.html",
+    "https://porlarioja.blogspot.com/2025/11/navarrete-escultura-donantes-de-sangre.html"
+   ],
+   "nota": "obras contemporáneas"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "Q20966083",
+   "motivo": "el punto de la ficha quedaba a unos 75 m del templo; se usa el centroide del edificio OSM way/40027863 (wikidata Q20966083), que contiene el punto del blog; la web municipal da el inicio en 1533",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/navarrete-iglesia-de-la-asuncion.html",
+    "https://www.navarrete.es/turismo/que-ver/conjunto-historico-artistico",
+    "https://www.openstreetmap.org/way/40027863"
+   ],
+   "set": {
+    "lat": 42.429698,
+    "lon": -2.56125
+   }
+  },
+  {
+   "id": "osm-w-119226124",
+   "motivo": "obra de comienzos del s. XVII que aprovecha muros de una ermita anterior del XVI (blog y web municipal)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/navarrete-ermita-de-santa-maria-de-jesus.html",
+    "https://www.navarrete.es/turismo/que-ver/conjunto-historico-artistico"
+   ],
+   "datacion": {
+    "siglos": [
+     16,
+     17
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/09/navarrete-ermita-de-santa-maria-de-jesus.html"
+    ],
+    "nota": "De comienzos del s. XVII, con muros de una ermita anterior del XVI"
+   }
+  }
+ ]
+}

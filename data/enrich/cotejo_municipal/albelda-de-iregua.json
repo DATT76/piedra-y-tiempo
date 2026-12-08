@@ -1,0 +1,93 @@
+{
+ "municipio": "Albelda de Iregua",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://albelda.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/albelda.org"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.albelda.org"
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "https://albelda.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/albelda.org",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Albelda+de+Iregua",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de Santa Fe de Palazuelos",
+   "accion": "correccion",
+   "id": "osm-w-629467279",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/albelda-de-iregua-ermita-de-santa-fe-de.html"
+   ],
+   "nota": "estaba asignada a Albelda de Iregua; el blog la sitúa en un «enclave dentro del término municipal de Clavijo» y el punto cae en Clavijo según Catastro"
+  },
+  {
+   "nombre": "Ermita de Santa Isabel (s. XVIII, reconstruida en los años 1970)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/albelda-de-iregua-ermita-de-santa-isabel.html"
+   ],
+   "nota": "reconstruida y sin uso religioso; el punto cae en una parcela de la calle Santa Isabel, 15 que no coincide con la dirección del blog (Constitución, 1)"
+  },
+  {
+   "nombre": "Iglesia de San Martín (2012), Teologado de Los Frailes (1928), esculturas y monumento a la Virgen Reina",
+   "accion": "descartado",
+   "fuentes": [],
+   "nota": "obras de los ss. XX-XXI"
+  },
+  {
+   "nombre": "Ermita Nuestra Señora de Bueyo",
+   "accion": "existe",
+   "id": "osm-w-725980154",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Monasterio de San Martín de Albelda",
+   "accion": "existe",
+   "id": "Q7414883",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Scriptorium rupestre de San Martín de Albelda",
+   "accion": "existe",
+   "id": "scriptorium-albelda-de-iregua",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "osm-w-629467279",
+   "motivo": "estaba asignada a Albelda de Iregua; el blog la sitúa en un «enclave dentro del término municipal de Clavijo» y el punto cae en Clavijo según Catastro",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/albelda-de-iregua-ermita-de-santa-fe-de.html"
+   ],
+   "set": {
+    "municipio": "Clavijo"
+   }
+  }
+ ],
+ "nota": "Repaso ligero."
+}

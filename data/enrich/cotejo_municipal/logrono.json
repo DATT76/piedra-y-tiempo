@@ -1,0 +1,684 @@
+{
+ "municipio": "Logroño",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://logrono.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/AytoLogrono",
+   "instagram": "https://www.instagram.com/aytologrono",
+   "x/twitter": "https://x.com/aytologrono",
+   "youtube": "https://www.youtube.com/channel/UCS3NNV-DpVZLP8K4OoUW8ng"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://logrono.es/"
+ },
+ "fichas_previas": 16,
+ "fuentes": [
+  {
+   "url": "https://logrono.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/AytoLogrono",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/aytologrono",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/aytologrono",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCS3NNV-DpVZLP8K4OoUW8ng",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Logroño",
+   "tipo": "blog Por La Rioja",
+   "leida": true,
+   "nota": "182 entradas de Logroño, Varea y El Cortijo revisadas una a una"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Antigua Tabacalera, exconvento de la Merced (Parlamento y Biblioteca de La Rioja)",
+   "accion": "existe",
+   "id": "ide-337142",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/logrono-parlamento-de-la-rioja.html",
+    "https://porlarioja.blogspot.com/2025/08/logrono-biblioteca-de-la-rioja.html"
+   ],
+   "nota": "convento del s. XVI sobre una iglesia anterior: coincide"
+  },
+  {
+   "nombre": "Concatedral de Santa María de la Redonda",
+   "accion": "existe",
+   "id": "Q1627991",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/logrono-concatedral-de-santa-maria-de.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Bartolomé",
+   "accion": "existe",
+   "id": "Q5117082",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-iglesia-de-san-bartolome.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santiago el Real",
+   "accion": "existe",
+   "id": "Q5912161",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-iglesia-de-santiago-el-real.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Palacio del Espartero (Museo de La Rioja)",
+   "accion": "existe",
+   "id": "Q57305557",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-museo-de-la-rioja.html"
+   ],
+   "nota": "1752, Pedro Ruiz de la Porta: coincide"
+  },
+  {
+   "nombre": "Palacio de los Chapiteles",
+   "accion": "existe",
+   "id": "Q36667627",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-palacio-de-los-chapiteles.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Palacio del Marqués de Monesterio",
+   "accion": "existe",
+   "id": "Q106612098",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2026/12/logrono-palacio-monesterio.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Palacio Legarda (Colegio de Arquitectos)",
+   "accion": "existe",
+   "id": "osm-w-490973094",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-palacio-de-los-marqueses.html"
+   ],
+   "nota": "s. XVIII, quizá ya existente en el XVI: coincide"
+  },
+  {
+   "nombre": "Iglesia de San Cosme y San Damián (Varea)",
+   "accion": "existe",
+   "id": "osm-w-93795654",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/varea-logrono-iglesia-de-san-cosme-y.html"
+   ],
+   "nota": "gótica, hacia 1490: coincide"
+  },
+  {
+   "nombre": "Palacio de los Orive (Archivo Histórico Provincial)",
+   "accion": "alta",
+   "id": "Q43179359",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-archivo-historico-provincial.html"
+   ],
+   "nota": "Edificio neoclásico del último tercio del s. XVIII diseñado por Valerio de Ascorbe y Beitia para la familia Orive; hoy Archivo Histórico Provincial (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5920901WM4052S (calle Rodríguez Paterna, 24, la dirección del blog), que contiene el"
+  },
+  {
+   "nombre": "Ermita del Cristo del Humilladero (Logroño)",
+   "accion": "alta",
+   "id": "ermita-cristo-humilladero-logrono",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-ermita-del-cristo-del.html"
+   ],
+   "nota": "Ermita edificada en el s. XVII; sus muros se restauraron en 1878 y entre 1880 y 1890 se le añadió el pórtico y se prolongó el vestíbulo (blog Por La Rioja). Coordenadas: centroide del elemento OSM way/1292414318 («Ermita del Cristo»), a 11 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Puente de Mantible (tramo riojano)",
+   "accion": "alta",
+   "id": "Q3754535",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/el-cortijo-logrono-puente-mantible.html"
+   ],
+   "nota": "Puente de sillería del que quedan dos de sus siete arcos. Se tuvo por romano (s. II), pero tras la restauración del tramo riojano y el estudio arqueológico se piensa que pudiera ser del s. XI (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/1040561726 («Puente Mantible (zona Riojana"
+  },
+  {
+   "nombre": "Casa de los Cabredo (Logroño)",
+   "accion": "alta",
+   "id": "casa-de-los-cabredo-logrono",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-los-cabredo.html"
+   ],
+   "nota": "Edificio datado en el s. XVI, cuando lo adquirió Rodrigo de Cabredo, quizá anterior; fachada restaurada y balcones de comienzos del s. XX (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5720127WN4052S (calle Marqués de San Nicolás, 46, la dirección del blog), que contiene el punt"
+  },
+  {
+   "nombre": "Casa de la Virgen (Logroño)",
+   "accion": "alta",
+   "id": "casa-de-la-virgen-logrono",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-la-virgen.html"
+   ],
+   "nota": "Edificio de mediados del s. XVI de la familia de mercaderes Yanguas (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5620929WN4052S (calle Mercaderes, 9, la dirección del blog), a unos 33 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa palacio de los Salazar (Logroño)",
+   "accion": "alta",
+   "id": "casa-palacio-salazar-logrono",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-palacio-de-los-salazar.html"
+   ],
+   "nota": "Edificio levantado en el s. XVIII sobre los restos de otro del XVI; sede del Colegio de Aparejadores (COAATR) desde 2008 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5820108WN4052S (calle Herrerías, 39, la dirección del blog; uso oficinas, 2008). Las coordenadas del blog están"
+  },
+  {
+   "nombre": "Casa palacio de Juan de Vergara (Logroño)",
+   "accion": "alta",
+   "id": "casa-palacio-juan-de-vergara-logrono",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-palacio-de-juan-de-vergara.html"
+   ],
+   "nota": "Ruinas consideradas las del edificio civil más antiguo de la ciudad, de hacia el año 1500, de la familia de Juan de Vergara (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5721816WN4052S (calle Ruavieja, 7, la dirección del blog; suelo sin edificar), a unos 15 m del punto del blo"
+  },
+  {
+   "nombre": "Casa de la Imagen (Logroño)",
+   "accion": "alta",
+   "id": "casa-de-la-imagen-logrono",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-la-imagen.html"
+   ],
+   "nota": "Edificio de hacia 1700, rehabilitado como sede de la Casa de la Imagen en 2006 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5820714WN4051N (calle San Bartolomé, 3; uso cultural), que contiene el punto del blog (plaza de San Bartolomé, 3). Una sola fuente y datación aproximada."
+  },
+  {
+   "nombre": "Casa de los Periodistas (Logroño)",
+   "accion": "alta",
+   "id": "casa-de-los-periodistas-logrono",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-los-periodistas.html"
+   ],
+   "nota": "Edificio de origen medieval con reformas en los ss. XVII, XIX y comienzos del XX; sede de la Asociación de la Prensa de La Rioja desde 1999 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5820713WN4052S (calle San Bartolomé, 5, que corresponde a la plaza de San Bartolomé, 5 del b"
+  },
+  {
+   "nombre": "Casa de los Anguiano (hacia 1500)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-los-anguiano.html"
+   ],
+   "nota": "Catastro no tiene el n.º 24 de la calle Herrerías; el punto cae en la parcela del n.º 17"
+  },
+  {
+   "nombre": "Casa palacio del marqués de Covarrubias (1780-1795)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-palacio-del-marques-de.html"
+   ],
+   "nota": "el punto del blog cae en otra parcela y el n.º 109 de Marqués de San Nicolás es una parcela cultural grande que también recoge otros edificios"
+  },
+  {
+   "nombre": "Albergue municipal de peregrinos (s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-albergue-municipal-de-peregrinos.html"
+   ],
+   "nota": "la parcela de la calle Ruavieja, 3 queda a unos 150 m del punto del blog"
+  },
+  {
+   "nombre": "Soportales de la calle Rodríguez Paterna (restos de principios del s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-soportales-de-la-calle.html"
+   ],
+   "nota": "restos de varias edificaciones (n.º 6-12); no es un edificio concreto"
+  },
+  {
+   "nombre": "Prisión Correccional (restos de un edificio hospitalario del s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/logrono-prision-correccional.html"
+   ],
+   "nota": "el punto cae en la parcela del Hospital Provincial (avenida de Viana, 1) y no se distinguen los restos"
+  },
+  {
+   "nombre": "Espacio Lagares (lagares de los ss. XVI-XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/logrono-espacio-lagares.html"
+   ],
+   "nota": "lagares hallados en un derribo y hoy museo; es del mismo tipo que las bodegas antiguas, que siguen fuera por la consulta pendiente"
+  },
+  {
+   "nombre": "Iglesia de Madre de Dios",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-iglesia-de-madre-de-dios.html"
+   ],
+   "nota": "el convento de 1527-1531 ardió en 1936 y la iglesia se reedificó desde 1969 (ya excluida)"
+  },
+  {
+   "nombre": "Huerta de las Bolas",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-huerta-de-las-bolas.html"
+   ],
+   "nota": "finca de los ss. XVII-XVIII cuya puerta se trasladó en 2008; no es un edificio de la tipología"
+  },
+  {
+   "nombre": "Escudos, dintel conopial y hornacinas",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-escudo-colegios-profesionales.html",
+    "https://porlarioja.blogspot.com/2025/08/logrono-escudo-imperial.html",
+    "https://porlarioja.blogspot.com/2025/08/logrono-dintel-conopial.html",
+    "https://porlarioja.blogspot.com/2025/08/logrono-hornacina-de-san-agustin.html",
+    "https://porlarioja.blogspot.com/2025/06/logrono-hornacina-del-cristo.html"
+   ],
+   "nota": "elementos sueltos (escudo de Antonio del Águila del s. XVI, escudo imperial de Carlos I, dintel del s. XV) u obras de 1877 y 1969"
+  },
+  {
+   "nombre": "Yacimiento de Valbuena y yacimiento romano de Varea",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/logrono-yacimiento-de-valbuena.html"
+   ],
+   "nota": "arqueología"
+  },
+  {
+   "nombre": "Ermita de Santa María la Blanca (Varea)",
+   "accion": "descartado",
+   "fuentes": [],
+   "nota": "«pudiera ser de 1859»"
+  },
+  {
+   "nombre": "Edificios de los ss. XIX-XXI",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-antiguo-palacio-de-correos.html"
+   ],
+   "nota": "Hospital Provincial (1866), Banco de España (1957), Palacio de Correos (1927), Escuela de Diseño (1915), puentes de Piedra y de Hierro, iglesias modernas, Ayuntamiento, Riojaforum y otros"
+  },
+  {
+   "nombre": "Esculturas, bustos, monumentos y murales",
+   "accion": "descartado",
+   "fuentes": [],
+   "nota": "obras contemporáneas"
+  },
+  {
+   "nombre": "El Cubo del Revellín (Logroño)",
+   "accion": "existe",
+   "id": "Q91014456",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Gregorio",
+   "accion": "existe",
+   "id": "osm-n-2404820139",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santa Marina (El Cortijo)",
+   "accion": "existe",
+   "id": "osm-w-98054474",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santa María de Palacio",
+   "accion": "existe",
+   "id": "Q5117160",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Muralla de Logroño",
+   "accion": "existe",
+   "id": "Q56190363",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Muralla del Revellín",
+   "accion": "existe",
+   "id": "Q6032863",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Puente antigua N-120",
+   "accion": "existe",
+   "id": "osm-n-9310719747",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "Q43179359",
+   "nombre": "Palacio de los Orive (Archivo Histórico Provincial)",
+   "tipo": "palacio",
+   "lat": 42.467811,
+   "lon": -2.442527,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "neoclásico"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-archivo-historico-provincial.html"
+   ],
+   "nota": "Edificio neoclásico del último tercio del s. XVIII diseñado por Valerio de Ascorbe y Beitia para la familia Orive; hoy Archivo Histórico Provincial (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5920901WM4052S (calle Rodríguez Paterna, 24, la dirección del blog), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/logrono-archivo-historico-provincial.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL RODRIGUEZ PATERNA 24)",
+     "id": "5920901WM4052S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5920901WM4052S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false,
+   "wikidata": "Q43179359"
+  },
+  {
+   "id": "ermita-cristo-humilladero-logrono",
+   "nombre": "Ermita del Cristo del Humilladero (Logroño)",
+   "tipo": "ermita",
+   "lat": 42.474767,
+   "lon": -2.466065,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-ermita-del-cristo-del.html"
+   ],
+   "nota": "Ermita edificada en el s. XVII; sus muros se restauraron en 1878 y entre 1880 y 1890 se le añadió el pórtico y se prolongó el vestíbulo (blog Por La Rioja). Coordenadas: centroide del elemento OSM way/1292414318 («Ermita del Cristo»), a 11 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/logrono-ermita-del-cristo-del.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1292414318",
+     "url": "https://www.openstreetmap.org/way/1292414318",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/1292414318"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "Q3754535",
+   "nombre": "Puente de Mantible (tramo riojano)",
+   "tipo": "puente",
+   "lat": 42.510005,
+   "lon": -2.507916,
+   "siglos": [
+    11
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/el-cortijo-logrono-puente-mantible.html"
+   ],
+   "nota": "Puente de sillería del que quedan dos de sus siete arcos. Se tuvo por romano (s. II), pero tras la restauración del tramo riojano y el estudio arqueológico se piensa que pudiera ser del s. XI (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/1040561726 («Puente Mantible (zona Riojana)»), a 30 m del punto del blog; el tramo alavés queda fuera. Una sola fuente y datación discutida.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/el-cortijo-logrono-puente-mantible.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1040561726",
+     "url": "https://www.openstreetmap.org/way/1040561726",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/1040561726"
+   ],
+   "ruinas": true,
+   "estado": "En ruinas",
+   "segun": {
+    "es": "Según algunas fuentes, es un puente romano del s. II; según otras, tras el estudio arqueológico reciente, del s. XI.",
+    "en": "According to some sources, it is a 2nd-century Roman bridge; according to others, following recent archaeological study, it dates from the 11th century.",
+    "fr": "Selon certaines sources, c’est un pont romain du IIe siècle ; selon d’autres, après l’étude archéologique récente, il daterait du XIe siècle."
+   },
+   "wikidata": "Q3754535"
+  },
+  {
+   "id": "casa-de-los-cabredo-logrono",
+   "nombre": "Casa de los Cabredo (Logroño)",
+   "tipo": "casa_senorial",
+   "lat": 42.467762,
+   "lon": -2.445173,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-los-cabredo.html"
+   ],
+   "nota": "Edificio datado en el s. XVI, cuando lo adquirió Rodrigo de Cabredo, quizá anterior; fachada restaurada y balcones de comienzos del s. XX (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5720127WN4052S (calle Marqués de San Nicolás, 46, la dirección del blog), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-los-cabredo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MARQUES DE SAN NICOLAS 46)",
+     "id": "5720127WN4052S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5720127WN4052S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-de-la-virgen-logrono",
+   "nombre": "Casa de la Virgen (Logroño)",
+   "tipo": "casa_senorial",
+   "lat": 42.467731,
+   "lon": -2.445857,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-la-virgen.html"
+   ],
+   "nota": "Edificio de mediados del s. XVI de la familia de mercaderes Yanguas (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5620929WN4052S (calle Mercaderes, 9, la dirección del blog), a unos 33 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-la-virgen.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MERCADERES 9)",
+     "id": "5620929WN4052S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5620929WN4052S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-palacio-salazar-logrono",
+   "nombre": "Casa palacio de los Salazar (Logroño)",
+   "tipo": "palacio",
+   "lat": 42.468076,
+   "lon": -2.443439,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-palacio-de-los-salazar.html"
+   ],
+   "nota": "Edificio levantado en el s. XVIII sobre los restos de otro del XVI; sede del Colegio de Aparejadores (COAATR) desde 2008 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5820108WN4052S (calle Herrerías, 39, la dirección del blog; uso oficinas, 2008). Las coordenadas del blog están mal escritas. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/logrono-casa-palacio-de-los-salazar.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL HERRERIAS 39)",
+     "id": "5820108WN4052S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5820108WN4052S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-palacio-juan-de-vergara-logrono",
+   "nombre": "Casa palacio de Juan de Vergara (Logroño)",
+   "tipo": "casa_senorial",
+   "lat": 42.467886,
+   "lon": -2.446228,
+   "siglos": [
+    15,
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-palacio-de-juan-de-vergara.html"
+   ],
+   "nota": "Ruinas consideradas las del edificio civil más antiguo de la ciudad, de hacia el año 1500, de la familia de Juan de Vergara (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5721816WN4052S (calle Ruavieja, 7, la dirección del blog; suelo sin edificar), a unos 15 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/logrono-casa-palacio-de-juan-de-vergara.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL RUAVIEJA 7)",
+     "id": "5721816WN4052S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5721816WN4052S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": true,
+   "estado": "En ruinas"
+  },
+  {
+   "id": "casa-de-la-imagen-logrono",
+   "nombre": "Casa de la Imagen (Logroño)",
+   "tipo": "casa_senorial",
+   "lat": 42.467037,
+   "lon": -2.443968,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-la-imagen.html"
+   ],
+   "nota": "Edificio de hacia 1700, rehabilitado como sede de la Casa de la Imagen en 2006 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5820714WN4051N (calle San Bartolomé, 3; uso cultural), que contiene el punto del blog (plaza de San Bartolomé, 3). Una sola fuente y datación aproximada.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-la-imagen.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL SAN BARTOLOME 3)",
+     "id": "5820714WN4051N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5820714WN4051N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-de-los-periodistas-logrono",
+   "nombre": "Casa de los Periodistas (Logroño)",
+   "tipo": "casa_senorial",
+   "lat": 42.467123,
+   "lon": -2.443977,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-los-periodistas.html"
+   ],
+   "nota": "Edificio de origen medieval con reformas en los ss. XVII, XIX y comienzos del XX; sede de la Asociación de la Prensa de La Rioja desde 1999 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5820713WN4052S (calle San Bartolomé, 5, que corresponde a la plaza de San Bartolomé, 5 del blog), a unos 18 m del punto del blog. Una sola fuente; el siglo de origen no consta.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-los-periodistas.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL SAN BARTOLOME 5)",
+     "id": "5820713WN4052S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5820713WN4052S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

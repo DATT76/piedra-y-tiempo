@@ -1,0 +1,342 @@
+{
+ "municipio": "Ventrosa",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.ventrosa.net/",
+  "redes": {
+   "facebook": "https://www.facebook.com/ventrosa",
+   "x/twitter": "https://x.com/ventrosa",
+   "youtube": "https://www.youtube.com/ventrosa",
+   "otras": "https://www.flickr.com/photos/ventrosa_net"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ventrosa.net"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://www.ventrosa.net/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/ventrosa",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/ventrosa",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/ventrosa",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.ventrosa.net/monumentos/iglesia/",
+   "tipo": "web municipal: iglesia",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://www.ventrosa.net/monumentos/ermita-de-villarrica/",
+   "tipo": "web municipal: Villarrica",
+   "leida": true
+  },
+  {
+   "url": "https://www.ventrosa.net/monumentos/puente-de-hiedra/",
+   "tipo": "web municipal: puente de Hiedra",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Ventrosa",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de Villarrica",
+   "accion": "correccion",
+   "id": "osm-w-847734539",
+   "fuentes": [
+    "https://www.ventrosa.net/monumentos/ermita-de-villarrica/",
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-ermita-de.html"
+   ],
+   "nota": "nombre incompleto en OSM («Ermita Villarrica»); s. XVIII coincide"
+  },
+  {
+   "nombre": "Ermita del Cristo",
+   "accion": "existe",
+   "id": "osm-w-985862470",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-ermita-del-cristo.html"
+   ],
+   "nota": "sin fecha del edificio (restaurada en 1924; crucifijo del s. XVII)"
+  },
+  {
+   "nombre": "Iglesia de San Pedro y San Pablo (Ventrosa)",
+   "accion": "correccion",
+   "id": "osm-w-377106186",
+   "fuentes": [
+    "https://www.ventrosa.net/monumentos/iglesia/",
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-iglesia-de-san.html"
+   ],
+   "nota": "la web da la nave de comienzos del s. XVI y capillas del crucero fechadas en 1752 y 1779; nombre completo"
+  },
+  {
+   "nombre": "Puente de la Hiedra",
+   "accion": "alta",
+   "id": "puente-de-la-hiedra-ventrosa",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-puente-de-la.html",
+    "https://www.ventrosa.net/monumentos/puente-de-hiedra/"
+   ],
+   "nota": "Puente de sillería de 32 m sobre el Najerilla, del s. XIV (blog Por La Rioja); la web municipal lo sitúa entre la ermita de Villarrica y la venta de Goyo, sin fecha. Coordenadas: centroide de OSM way/833496047 («Puente de la Hiedra»), a 13 m del punto del blog."
+  },
+  {
+   "nombre": "Casa consistorial de Ventrosa (casa de los Muñoz)",
+   "accion": "alta",
+   "id": "casa-consistorial-ventrosa",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-ayuntamiento.html"
+   ],
+   "nota": "Casa solariega de la segunda mitad del s. XVIII que perteneció a la familia Muñoz; hoy Ayuntamiento (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2474802WM1627S (plaza del Ayuntamiento, 1), donde cae el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de la plaza del Ayuntamiento, 3 (Ventrosa)",
+   "accion": "alta",
+   "id": "casa-plaza-ayuntamiento-3-ventrosa",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-casa-de-la-plaza.html"
+   ],
+   "nota": "Caserón rococó de mediados del s. XVIII con escudo de armas de Ruiz Martínez y Sánchez Alesanco (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2575007WM1627N (plaza del Ayuntamiento, 3). Una sola fuente."
+  },
+  {
+   "nombre": "Casa de la calle Placita, 2 (Ventrosa)",
+   "accion": "alta",
+   "id": "casa-placita-2-ventrosa",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-casa-calle.html"
+   ],
+   "nota": "Casa edificada en 1770 (blog Por La Rioja). Coordenadas: parcela catastral 2574413WM1627S (calle Placita, 2), dentro del edificio OSM way/101814053. Una sola fuente."
+  },
+  {
+   "nombre": "Picota («parece del s. XVI»)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-picota.html"
+   ],
+   "nota": "el punto cae en una vivienda de 2002 y no hay picota en OSM"
+  },
+  {
+   "nombre": "Torre del Reloj",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/ventrosa-de-la-sierra-torre-del-reloj.html"
+   ],
+   "nota": "donada en 1954"
+  },
+  {
+   "nombre": "Lavadero",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-lavadero.html"
+   ],
+   "nota": "lavadero (fuera de tipología)"
+  }
+ ],
+ "altas": [
+  {
+   "id": "puente-de-la-hiedra-ventrosa",
+   "nombre": "Puente de la Hiedra",
+   "tipo": "puente",
+   "lat": 42.18325,
+   "lon": -2.860623,
+   "siglos": [
+    14
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-puente-de-la.html",
+    "https://www.ventrosa.net/monumentos/puente-de-hiedra/"
+   ],
+   "nota": "Puente de sillería de 32 m sobre el Najerilla, del s. XIV (blog Por La Rioja); la web municipal lo sitúa entre la ermita de Villarrica y la venta de Goyo, sin fecha. Coordenadas: centroide de OSM way/833496047 («Puente de la Hiedra»), a 13 m del punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-puente-de-la.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "ventrosa.net",
+     "id": null,
+     "url": "https://www.ventrosa.net/monumentos/puente-de-hiedra/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/833496047",
+     "url": "https://www.openstreetmap.org/way/833496047",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/833496047"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "casa-consistorial-ventrosa",
+   "nombre": "Casa consistorial de Ventrosa (casa de los Muñoz)",
+   "tipo": "casa_senorial",
+   "lat": 42.157152,
+   "lon": -2.850819,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-ayuntamiento.html"
+   ],
+   "nota": "Casa solariega de la segunda mitad del s. XVIII que perteneció a la familia Muñoz; hoy Ayuntamiento (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2474802WM1627S (plaza del Ayuntamiento, 1), donde cae el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-ayuntamiento.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ AYUNTAMIENTO 1)",
+     "id": "2474802WM1627S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2474802WM1627S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-plaza-ayuntamiento-3-ventrosa",
+   "nombre": "Casa de la plaza del Ayuntamiento, 3 (Ventrosa)",
+   "tipo": "casa_senorial",
+   "lat": 42.15724,
+   "lon": -2.85059,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "rococó"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-casa-de-la-plaza.html"
+   ],
+   "nota": "Caserón rococó de mediados del s. XVIII con escudo de armas de Ruiz Martínez y Sánchez Alesanco (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2575007WM1627N (plaza del Ayuntamiento, 3). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-casa-de-la-plaza.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ AYUNTAMIENTO 3)",
+     "id": "2575007WM1627N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2575007WM1627N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-placita-2-ventrosa",
+   "nombre": "Casa de la calle Placita, 2 (Ventrosa)",
+   "tipo": "casa_senorial",
+   "lat": 42.1576,
+   "lon": -2.84911,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-casa-calle.html"
+   ],
+   "nota": "Casa edificada en 1770 (blog Por La Rioja). Coordenadas: parcela catastral 2574413WM1627S (calle Placita, 2), dentro del edificio OSM way/101814053. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-casa-calle.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL PLACITA 2)",
+     "id": "2574413WM1627S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2574413WM1627S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/101814053",
+     "url": "https://www.openstreetmap.org/way/101814053",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/101814053"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-847734539",
+   "motivo": "nombre incompleto en OSM («Ermita Villarrica»); s. XVIII coincide",
+   "src": [
+    "https://www.ventrosa.net/monumentos/ermita-de-villarrica/",
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-ermita-de.html"
+   ],
+   "set": {
+    "nombre": "Ermita de Villarrica"
+   }
+  },
+  {
+   "id": "osm-w-377106186",
+   "motivo": "la web da la nave de comienzos del s. XVI y capillas del crucero fechadas en 1752 y 1779; nombre completo",
+   "src": [
+    "https://www.ventrosa.net/monumentos/iglesia/",
+    "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-iglesia-de-san.html"
+   ],
+   "set": {
+    "nombre": "Iglesia de San Pedro y San Pablo"
+   },
+   "datacion": {
+    "siglos": [
+     16,
+     18
+    ],
+    "estilos": [],
+    "conf": "alta",
+    "src": [
+     "https://www.ventrosa.net/monumentos/iglesia/",
+     "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-iglesia-de-san.html"
+    ],
+    "nota": "Nave iniciada a comienzos del s. XVI y terminada unas décadas después; capillas del crucero de 1752 y 1779; retablo mayor renacentista (web municipal y blog Por La Rioja)."
+   }
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "municipio": "Sorzano",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://ayuntamientosorzano.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/ayuntamientosorzano (sin confirmar: agregador globgov)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://ayuntamientosorzano.org/; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://ayuntamientosorzano.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/ayuntamientosorzano",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Sorzano",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Martín",
+   "accion": "existe",
+   "id": "osm-w-102217210",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/sorzano-iglesia-de-san-martin.html"
+   ],
+   "nota": "iniciada en 1538: coincide"
+  },
+  {
+   "nombre": "Ermita de la Virgen del Roble",
+   "accion": "existe",
+   "id": "osm-w-606825661",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/sorzano.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Hermedaña (anterior a 1398)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/sorzano-hermita-de-la-hermedana.html"
+   ],
+   "nota": "el punto y el elemento OSM node/11642951684 («Ermita de La Hermedaña») caen en el término de Viguera según Catastro; se deja para la comarca de Viguera"
+  },
+  {
+   "nombre": "Chopo de la Plaza y estatua de Juan Calvo Estefanía",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/sorzano-chopo-de-la-plaza.html",
+    "https://porlarioja.blogspot.com/2025/06/sorzano-estatua-de-juan-calvo-estefania.html"
+   ],
+   "nota": "árbol y estatua contemporánea"
+  },
+  {
+   "nombre": "Ermita de Santo Tomás",
+   "accion": "existe",
+   "id": "osm-w-1462865195",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

@@ -966,6 +966,84 @@
     "por_revisar": true,
     "ruinas": false,
     "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Alberite)",
+    "municipio": "Alberite",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-jose-maria-trevijano-1-alberite",
+    "nombre": "Palacio de la plaza de José María Trevijano, 1 (Alberite)",
+    "tipo": "palacio",
+    "lat": 42.405877,
+    "lon": -2.441255,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/alberite-palacio.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ JOSE M TREVIJANO 1)",
+        "id": "6051501WM4965S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6051501WM4965S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Alberite)",
+    "municipio": "Alberite",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-palacio-plaza-espana-2-alberite",
+    "nombre": "Casa palacio de la plaza de España, 2 (Alberite)",
+    "tipo": "casa_senorial",
+    "lat": 42.405846,
+    "lon": -2.441126,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/alberite-casa-palacio_27.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ ESPAÑA 2)",
+        "id": "6051502WM4965S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6051502WM4965S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
     "comarca": "Nájera",
     "comarca_metodo": "excel_directorio",
     "motivo": "ficha añadida en el cotejo municipal (Alesanco)",
@@ -1035,6 +1113,123 @@
         "fuente": "blog Por La Rioja (coordenadas 42.572282,-2.898058)",
         "id": null,
         "url": "https://porlarioja.blogspot.com/2025/07/anguciana-ermita-de-la-concepcion.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Anguiano)",
+    "municipio": "Anguiano",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-real-20-anguiano",
+    "nombre": "Casa solariega de la calle Real, 20 (Anguiano)",
+    "tipo": "casa_senorial",
+    "lat": 42.261856,
+    "lon": -2.764724,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/anguiano-casa-solariega-en-calle-real-n.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL REAL 20)",
+        "id": "9590306WM1799S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9590306WM1799S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Anguiano)",
+    "municipio": "Anguiano",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-real-23-anguiano",
+    "nombre": "Casa solariega de la calle Real, 23 (Anguiano)",
+    "tipo": "casa_senorial",
+    "lat": 42.26191,
+    "lon": -2.76507,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/anguiano-casa-solariega-en-calle-real-n_15.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL REAL 23)",
+        "id": "9490502WM1799S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9490502WM1799S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Anguiano)",
+    "municipio": "Anguiano",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-hermanos-sanchez-torres-12-anguiano",
+    "nombre": "Casa solariega de la calle Hermanos Sánchez Torres, 12",
+    "tipo": "casa_senorial",
+    "lat": 42.260396,
+    "lon": -2.765578,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/anguiano-casa-en-la-calle-hermanos.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL HERMANOS SANCHEZ TORRES 12)",
+        "id": "9488306WM1798N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9488306WM1798N",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
@@ -1174,6 +1369,53 @@
     "foto": null,
     "por_revisar": true,
     "ruinas": false,
+    "osm": [
+      "way/95524967"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ausejo)",
+    "municipio": "Ausejo",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-95524967",
+    "nombre": "Iglesia de Santa María (Ausejo)",
+    "tipo": "iglesia",
+    "lat": 42.34537,
+    "lon": -2.169692,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/02/ausejo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/95524967",
+        "url": "https://www.openstreetmap.org/way/95524967",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (PZ MAYOR 10)",
+        "id": "8486301WM6888N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8486301WM6888N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
     "osm": [],
     "comarca": "Nájera",
     "comarca_metodo": "excel_directorio",
@@ -1236,6 +1478,201 @@
         "fuente": "Catastro (CL OBISPO 1)",
         "id": "5907001WM1950N",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5907001WM1950N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Baños de Río Tobía)",
+    "municipio": "Baños de Río Tobía",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-pelayo-banos-rio-tobia",
+    "nombre": "Iglesia de San Pelayo",
+    "tipo": "iglesia",
+    "lat": 42.33374,
+    "lon": -2.75858,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/banos-de-rio-tobia-iglesia-de-san-pelayo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ JUAN PABLO II 10, uso religioso)",
+        "id": "9970603WM1897S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9970603WM1897S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Baños de Río Tobía)",
+    "municipio": "Baños de Río Tobía",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-rosario-banos-rio-tobia",
+    "nombre": "Ermita de la Virgen del Rosario (Baños de Río Tobía)",
+    "tipo": "ermita",
+    "lat": 42.334217,
+    "lon": -2.76122,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/banos-de-rio-tobia-ermita-de-la-virgen_19.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL BARRANCO 2, uso religioso)",
+        "id": "9871117WM1897S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9871117WM1897S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Baños de Río Tobía)",
+    "municipio": "Baños de Río Tobía",
+    "estilos": [],
+    "siglos": [],
+    "id": "ayuntamiento-banos-rio-tobia",
+    "nombre": "Casa consistorial (antigua alhóndiga) de Baños de Río Tobía",
+    "tipo": "palacio",
+    "lat": 42.33481,
+    "lon": -2.76146,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/banos-de-rio-tobia-ayuntamiento.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ DEL AYUNTAMIENTO 1)",
+        "id": "9771408WM1897S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9771408WM1897S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Baños de Río Tobía)",
+    "municipio": "Baños de Río Tobía",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-plaza-ayuntamiento-3-banos-rio-tobia",
+    "nombre": "Casa solariega de la plaza del Ayuntamiento, 3 (Baños de Río Tobía)",
+    "tipo": "casa_senorial",
+    "lat": 42.33499,
+    "lon": -2.76135,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/11/banos-de-rio-tobia-casa-plaza.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ DEL AYUNTAMIENTO 3)",
+        "id": "9872908WM1897S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9872908WM1897S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Baños de Río Tobía)",
+    "municipio": "Baños de Río Tobía",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-salazar-banos-rio-tobia",
+    "nombre": "Palacio de los Salazar",
+    "tipo": "palacio",
+    "lat": 42.334055,
+    "lon": -2.761576,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/03/banos-de-rio-tobia.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL PRESIDENTE CALVO SOTELO 24)",
+        "id": "9771810WM1897S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9771810WM1897S",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
@@ -1340,6 +1777,188 @@
         "fuente": "OpenStreetMap",
         "id": "way/96075166",
         "url": "https://www.openstreetmap.org/way/96075166",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/95830762"
+    ],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Brieva de Cameros)",
+    "municipio": "Brieva de Cameros",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-miguel-brieva",
+    "nombre": "Iglesia de San Miguel (Brieva de Cameros)",
+    "tipo": "iglesia",
+    "lat": 42.16499,
+    "lon": -2.79478,
+    "fuentes": [
+      {
+        "fuente": "aytobrievadecameros.larioja.org",
+        "id": null,
+        "url": "https://aytobrievadecameros.larioja.org/brieva-de-cameros/arte/iglesia-parroquial-de-san-miguel",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-iglesia-de-san-miguel.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ D PEDRO DURO 1, uso religioso)",
+        "id": "7183001WM1678S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7183001WM1678S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/95830762",
+        "url": "https://www.openstreetmap.org/way/95830762",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/282348557"
+    ],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Brieva de Cameros)",
+    "municipio": "Brieva de Cameros",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-barruso-brieva",
+    "nombre": "Puente de Barruso",
+    "tipo": "puente",
+    "lat": 42.164902,
+    "lon": -2.798288,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-puente-de-barruso.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/282348557",
+        "url": "https://www.openstreetmap.org/way/282348557",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/511109066"
+    ],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Brieva de Cameros)",
+    "municipio": "Brieva de Cameros",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-del-fronton-brieva",
+    "nombre": "Puente del Frontón",
+    "tipo": "puente",
+    "lat": 42.164208,
+    "lon": -2.794889,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/03/brieva-de-cameros.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/511109066",
+        "url": "https://www.openstreetmap.org/way/511109066",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/95830687"
+    ],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Brieva de Cameros)",
+    "municipio": "Brieva de Cameros",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-angel-sanchez-8-brieva",
+    "nombre": "Casa de la calle Ángel Sánchez, 8 (Brieva de Cameros)",
+    "tipo": "casa_senorial",
+    "lat": 42.16493,
+    "lon": -2.79557,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-casa-en-calle-angel.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL ANGEL SCHEZ EST 8)",
+        "id": "6983635WM1668S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6983635WM1668S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/95830687",
+        "url": "https://www.openstreetmap.org/way/95830687",
         "licencia": "ODbL"
       }
     ]
@@ -1581,6 +2200,126 @@
         "fuente": "Catastro (PZ IGLESIA 2, uso religioso)",
         "id": "2993807WM2829S",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2993807WM2829S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Canales de la Sierra)",
+    "municipio": "Canales de la Sierra",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-andres-teatro-canales",
+    "nombre": "Antigua iglesia de San Andrés (Teatro de Canales)",
+    "tipo": "iglesia",
+    "lat": 42.14127,
+    "lon": -3.02395,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-teatro.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL S ANDRES 1)",
+        "id": "8157003VM9685N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8157003VM9685N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [
+      "way/95831014"
+    ],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Canales de la Sierra)",
+    "municipio": "Canales de la Sierra",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-fernan-gonzalez-canales",
+    "nombre": "Palacio de Fernán González (Canales de la Sierra)",
+    "tipo": "palacio",
+    "lat": 42.144172,
+    "lon": -3.024821,
+    "estado": "En ruinas",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-palacio-de-fernan.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/95831014",
+        "url": "https://www.openstreetmap.org/way/95831014",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Canales de la Sierra)",
+    "municipio": "Canales de la Sierra",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-felix-iturriaga-12-canales",
+    "nombre": "Casa de la calle Félix Iturriaga, 12 (Canales de la Sierra)",
+    "tipo": "casa_senorial",
+    "lat": 42.140735,
+    "lon": -3.024057,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-casa-calle-felix.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL FELIX ITURRIAGA 12)",
+        "id": "8156019VM9685N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8156019VM9685N",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
@@ -2113,6 +2852,123 @@
     "proteccion": "ninguna",
     "proteccion_extra": [],
     "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Cenicero)",
+    "municipio": "Cenicero",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-valdeosera-tejada-cenicero",
+    "nombre": "Palacio de Valdeosera y Tejada (Cenicero)",
+    "tipo": "palacio",
+    "lat": 42.482308,
+    "lon": -2.641731,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/12/cenicero-palacio-de-valdeosera-y-tejada.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL SAN ROQUE 6)",
+        "id": "9535206WN2093N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9535206WN2093N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Cenicero)",
+    "municipio": "Cenicero",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-ruiz-azcarraga-cenicero",
+    "nombre": "Palacio de Bernardino Ruiz de Azcárraga (calle de la Victoria, 19)",
+    "tipo": "palacio",
+    "lat": 42.481559,
+    "lon": -2.643198,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/cenicero-palacio.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL LA VICTORIA 19)",
+        "id": "9435619WN2093N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9435619WN2093N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Cenicero)",
+    "municipio": "Cenicero",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-de-las-monjas-cenicero",
+    "nombre": "Casa de las Monjas (Cenicero)",
+    "tipo": "palacio",
+    "lat": 42.481152,
+    "lon": -2.642513,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/cenicero-casa-de-las-monjas.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL LA VICTORIA 36)",
+        "id": "9434905WN2093S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9434905WN2093S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
     "wikidata": "Q43115940",
     "wikipedia_es": null,
     "foto": null,
@@ -2156,6 +3012,53 @@
         "id": null,
         "url": "https://porlarioja.blogspot.com/2025/06/cihuri-puente-del-priorato.html",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1290484364"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Clavijo)",
+    "municipio": "Clavijo",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-1290484364",
+    "nombre": "Ermita de Nuestra Señora de San Román (Clavijo)",
+    "tipo": "ermita",
+    "lat": 42.345989,
+    "lon": -2.427471,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/clavijo-ermita-de-san-roman.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "clavijo.es",
+        "id": null,
+        "url": "https://www.clavijo.es/ermita-de-nuestra-senora-de-san-roman/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1290484364",
+        "url": "https://www.openstreetmap.org/way/1290484364",
+        "licencia": "ODbL"
       }
     ]
   },
@@ -2384,6 +3287,211 @@
         "fuente": "Catastro (CL MAYOR 2)",
         "id": "3001010WN0130S",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3001010WN0130S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Daroca de Rioja)",
+    "municipio": "Daroca de Rioja",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-san-lorenzo-daroca",
+    "nombre": "Ermita de San Lorenzo (Daroca de Rioja)",
+    "tipo": "ermita",
+    "lat": 42.3729,
+    "lon": -2.58319,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/daroca-de-rioja-ermita-de-san-lorenzo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (DS DAROCA 5)",
+        "id": "001500100WM39A",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001500100WM39A",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Daroca de Rioja)",
+    "municipio": "Daroca de Rioja",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-patrocinio-daroca",
+    "nombre": "Iglesia de Nuestra Señora del Patrocinio (Daroca de Rioja)",
+    "tipo": "iglesia",
+    "lat": 42.37108,
+    "lon": -2.581876,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/05/daroca-de-rioja.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ MAYOR 3)",
+        "id": "4513822WM3941S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4513822WM3941S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/483533484"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (El Redal)",
+    "municipio": "El Redal",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-483533484",
+    "nombre": "Iglesia de Nuestra Señora de las Virtudes (El Redal)",
+    "tipo": "iglesia",
+    "lat": 42.337804,
+    "lon": -2.201494,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/05/el-redal.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/483533484",
+        "url": "https://www.openstreetmap.org/way/483533484",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (CL LA IGLESIA 1)",
+        "id": "5979016WM6857N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5979016WM6857N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/96957899"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Entrena)",
+    "municipio": "Entrena",
+    "estilos": [],
+    "siglos": [],
+    "id": "convento-santa-clara-entrena",
+    "nombre": "Convento de Santa Clara (Entrena)",
+    "tipo": "convento",
+    "lat": 42.389262,
+    "lon": -2.53359,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/entrena-convento-de-santa-clara.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/96957899",
+        "url": "https://www.openstreetmap.org/way/96957899",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Estollo)",
+    "municipio": "Estollo",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-andres-del-valle",
+    "nombre": "Iglesia de San Andrés (San Andrés del Valle)",
+    "tipo": "iglesia",
+    "lat": 42.33325,
+    "lon": -2.84903,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/03/san-andres-del-valle-estollo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ DE LA IGLESIA-SAN ANDRES 4, uso religioso)",
+        "id": "2569404WM1826N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2569404WM1826N",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
@@ -3002,6 +4110,369 @@
     "foto": null,
     "por_revisar": true,
     "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Fuenmayor)",
+    "municipio": "Fuenmayor",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-marqueses-teran-fuenmayor",
+    "nombre": "Palacio de los marqueses de Terán (Fuenmayor)",
+    "tipo": "palacio",
+    "lat": 42.46886,
+    "lon": -2.55954,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/fuenmayor-palacio-de-los-marqueses-de.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL PALACIO 18)",
+        "id": "6322106WN3062S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6322106WN3062S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Fuenmayor)",
+    "municipio": "Fuenmayor",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-mayor-alta-20-fuenmayor",
+    "nombre": "Palacio de la calle Mayor Alta, 20 (Fuenmayor)",
+    "tipo": "palacio",
+    "lat": 42.46714,
+    "lon": -2.56092,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/fuenmayor-palacio-calle-mayor-alta.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAYOR ALTA 20)",
+        "id": "6220221WN3062S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6220221WN3062S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Fuenmayor)",
+    "municipio": "Fuenmayor",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-fernandez-bazan-fuenmayor",
+    "nombre": "Palacio de los Fernández-Bazán (Fuenmayor)",
+    "tipo": "palacio",
+    "lat": 42.466525,
+    "lon": -2.561838,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/fuenmayor-palacio-de-los-fernandez-bazan.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (AV CIUDAD DE CENICERO 1)",
+        "id": "6119204WN3061N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6119204WN3061N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Fuenmayor)",
+    "municipio": "Fuenmayor",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-san-martin-fuenmayor",
+    "nombre": "Ermita de San Martín (Fuenmayor)",
+    "tipo": "ermita",
+    "lat": 42.467807,
+    "lon": -2.560579,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/fuenmayor-ermita-de-san-martin.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL PETRA FERNANDEZ BOBADILLA 8(B))",
+        "id": "6121713WN3062S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6121713WN3062S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/286598145"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Fuenmayor)",
+    "municipio": "Fuenmayor",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-del-cristo-fuenmayor",
+    "nombre": "Puente del Cristo (Fuenmayor)",
+    "tipo": "puente",
+    "lat": 42.467135,
+    "lon": -2.557195,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/fuenmayor-puente-del-cristo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/286598145",
+        "url": "https://www.openstreetmap.org/way/286598145",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/286598149"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Fuenmayor)",
+    "municipio": "Fuenmayor",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-de-la-plaza-fuenmayor",
+    "nombre": "Puente de la Plaza (Fuenmayor)",
+    "tipo": "puente",
+    "lat": 42.46727,
+    "lon": -2.559377,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/fuenmayor-puente-de-la-plaza.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/286598149",
+        "url": "https://www.openstreetmap.org/way/286598149",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Galilea)",
+    "municipio": "Galilea",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-vicente-galilea",
+    "nombre": "Iglesia de San Vicente (Galilea)",
+    "tipo": "iglesia",
+    "lat": 42.34773,
+    "lon": -2.23712,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/05/galilea.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ FERNANDO MUÑOZ SERRANO 1)",
+        "id": "2887501WM6828N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2887501WM6828N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/460637507"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Galilea)",
+    "municipio": "Galilea",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-460637507",
+    "nombre": "Ermita de la Virgen de Gracia (Galilea)",
+    "tipo": "ermita",
+    "lat": 42.350883,
+    "lon": -2.233018,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/galilea-ermita-de-la-virgen-de-gracia.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/460637507",
+        "url": "https://www.openstreetmap.org/way/460637507",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (CL ALBERTO VILLANUEVA 75)",
+        "id": "3291401WM6839S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3291401WM6839S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Galilea)",
+    "municipio": "Galilea",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-del-arzobispo-galilea",
+    "nombre": "Casa del Arzobispo (Galilea)",
+    "tipo": "casa_senorial",
+    "lat": 42.34793,
+    "lon": -2.23692,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/galilea-casa-del-arzobispo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL ALBERTO VILLANUEVA 3)",
+        "id": "2988515WM6828N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2988515WM6828N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
     "osm": [
       "way/464760429"
     ],
@@ -3334,6 +4805,341 @@
     "por_revisar": true,
     "ruinas": false,
     "osm": [
+      "way/459865314"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Lagunilla del Jubera)",
+    "municipio": "Lagunilla del Jubera",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-459865314",
+    "nombre": "Iglesia de San Andrés (Lagunilla del Jubera)",
+    "tipo": "iglesia",
+    "lat": 42.333773,
+    "lon": -2.321963,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/lagunilla-del-jubera-iglesia-de-san.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/459865314",
+        "url": "https://www.openstreetmap.org/way/459865314",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/97901290"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Lagunilla del Jubera)",
+    "municipio": "Lagunilla del Jubera",
+    "estilos": [],
+    "siglos": [],
+    "id": "priorato-san-prudencio-lagunilla",
+    "nombre": "Antiguo priorato de San Prudencio (Lagunilla del Jubera)",
+    "tipo": "monasterio",
+    "lat": 42.334308,
+    "lon": -2.321297,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/lagunilla-del-jubera-antiguo-priorato.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/97901290",
+        "url": "https://www.openstreetmap.org/way/97901290",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/97900792"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Lagunilla del Jubera)",
+    "municipio": "Lagunilla del Jubera",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-97900792",
+    "nombre": "Iglesia de la Santa Cruz (Ventas Blancas)",
+    "tipo": "iglesia",
+    "lat": 42.349478,
+    "lon": -2.300358,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/ventas-blancas-lagunilla-del-jubera.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/97900792",
+        "url": "https://www.openstreetmap.org/way/97900792",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (PZ IGLESIA-AG VENT 6)",
+        "id": "7790801WM5879S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7790801WM5879S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [
+      "way/97901103"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Lagunilla del Jubera)",
+    "municipio": "Lagunilla del Jubera",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-97901103",
+    "nombre": "Iglesia de la Asunción (Zenzano)",
+    "tipo": "iglesia",
+    "lat": 42.312472,
+    "lon": -2.368915,
+    "estado": "En ruinas",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/zenzano-lagunilla-del-jubera-iglesia-de.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/97901103",
+        "url": "https://www.openstreetmap.org/way/97901103",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Lardero)",
+    "municipio": "Lardero",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-gallarza-19-lardero",
+    "nombre": "Casa de la calle González Gallarza, 19 (Lardero)",
+    "tipo": "casa_senorial",
+    "lat": 42.42718,
+    "lon": -2.46309,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/lardero-casa-de-la-calle-gallarza-n-19.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL GONZALEZ GALLARZA 19)",
+        "id": "4275611WM4947N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4275611WM4947N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Lardero)",
+    "municipio": "Lardero",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-gallarza-13-lardero",
+    "nombre": "Casa de la calle González Gallarza, 13 (Lardero)",
+    "tipo": "casa_senorial",
+    "lat": 42.42711,
+    "lon": -2.46346,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/lardero-casa-de-la-calle-gallarza-n-13.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL GONZALEZ GALLARZA 13)",
+        "id": "4275907WM4947N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4275907WM4947N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Lardero)",
+    "municipio": "Lardero",
+    "estilos": [],
+    "siglos": [],
+    "id": "basilica-san-marcial-lardero",
+    "nombre": "Basílica de San Marcial (Lardero)",
+    "tipo": "iglesia",
+    "lat": 42.42464,
+    "lon": -2.46519,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/lardero-basilica-de-san-marcial.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (AV ENTRENA 20(A))",
+        "id": "4173304WM4947S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4173304WM4947S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/98654632"
+    ],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ledesma de la Cogolla)",
+    "municipio": "Ledesma de la Cogolla",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-santa-maria-ledesma",
+    "nombre": "Iglesia de Santa María (Ledesma de la Cogolla)",
+    "tipo": "iglesia",
+    "lat": 42.31985,
+    "lon": -2.71983,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ledesma-de-la-cogolla-iglesia-de-santa.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL PEÑA 27, uso religioso)",
+        "id": "3255101WM2835N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3255101WM2835N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/98654632",
+        "url": "https://www.openstreetmap.org/way/98654632",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
       "way/98654980"
     ],
     "comarca": "Santo Domingo de la Calzada",
@@ -3469,6 +5275,363 @@
     "proteccion": "ninguna",
     "proteccion_extra": [],
     "codigo_bic": [],
+    "wikidata": "Q43179359",
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Logroño)",
+    "municipio": "Logroño",
+    "estilos": [],
+    "siglos": [],
+    "id": "Q43179359",
+    "nombre": "Palacio de los Orive (Archivo Histórico Provincial)",
+    "tipo": "palacio",
+    "lat": 42.467811,
+    "lon": -2.442527,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/logrono-archivo-historico-provincial.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL RODRIGUEZ PATERNA 24)",
+        "id": "5920901WM4052S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5920901WM4052S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1292414318"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Logroño)",
+    "municipio": "Logroño",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-cristo-humilladero-logrono",
+    "nombre": "Ermita del Cristo del Humilladero (Logroño)",
+    "tipo": "ermita",
+    "lat": 42.474767,
+    "lon": -2.466065,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/logrono-ermita-del-cristo-del.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1292414318",
+        "url": "https://www.openstreetmap.org/way/1292414318",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": "Q3754535",
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [
+      "way/1040561726"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Logroño)",
+    "municipio": "Logroño",
+    "estilos": [],
+    "siglos": [],
+    "id": "Q3754535",
+    "nombre": "Puente de Mantible (tramo riojano)",
+    "tipo": "puente",
+    "lat": 42.510005,
+    "lon": -2.507916,
+    "estado": "En ruinas",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/el-cortijo-logrono-puente-mantible.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1040561726",
+        "url": "https://www.openstreetmap.org/way/1040561726",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Logroño)",
+    "municipio": "Logroño",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-de-los-cabredo-logrono",
+    "nombre": "Casa de los Cabredo (Logroño)",
+    "tipo": "casa_senorial",
+    "lat": 42.467762,
+    "lon": -2.445173,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-los-cabredo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MARQUES DE SAN NICOLAS 46)",
+        "id": "5720127WN4052S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5720127WN4052S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Logroño)",
+    "municipio": "Logroño",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-de-la-virgen-logrono",
+    "nombre": "Casa de la Virgen (Logroño)",
+    "tipo": "casa_senorial",
+    "lat": 42.467731,
+    "lon": -2.445857,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-la-virgen.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MERCADERES 9)",
+        "id": "5620929WN4052S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5620929WN4052S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Logroño)",
+    "municipio": "Logroño",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-palacio-salazar-logrono",
+    "nombre": "Casa palacio de los Salazar (Logroño)",
+    "tipo": "palacio",
+    "lat": 42.468076,
+    "lon": -2.443439,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/logrono-casa-palacio-de-los-salazar.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL HERRERIAS 39)",
+        "id": "5820108WN4052S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5820108WN4052S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Logroño)",
+    "municipio": "Logroño",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-palacio-juan-de-vergara-logrono",
+    "nombre": "Casa palacio de Juan de Vergara (Logroño)",
+    "tipo": "casa_senorial",
+    "lat": 42.467886,
+    "lon": -2.446228,
+    "estado": "En ruinas",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/logrono-casa-palacio-de-juan-de-vergara.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL RUAVIEJA 7)",
+        "id": "5721816WN4052S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5721816WN4052S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Logroño)",
+    "municipio": "Logroño",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-de-la-imagen-logrono",
+    "nombre": "Casa de la Imagen (Logroño)",
+    "tipo": "casa_senorial",
+    "lat": 42.467037,
+    "lon": -2.443968,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-la-imagen.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL SAN BARTOLOME 3)",
+        "id": "5820714WN4051N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5820714WN4051N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Logroño)",
+    "municipio": "Logroño",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-de-los-periodistas-logrono",
+    "nombre": "Casa de los Periodistas (Logroño)",
+    "tipo": "casa_senorial",
+    "lat": 42.467123,
+    "lon": -2.443977,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/logrono-casa-de-los-periodistas.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL SAN BARTOLOME 5)",
+        "id": "5820713WN4052S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5820713WN4052S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
     "wikidata": null,
     "wikipedia_es": null,
     "foto": null,
@@ -3544,6 +5707,48 @@
         "fuente": "OpenStreetMap",
         "id": "way/99076702",
         "url": "https://www.openstreetmap.org/way/99076702",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [
+      "way/1279203947"
+    ],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Matute)",
+    "municipio": "Matute",
+    "estilos": [],
+    "siglos": [],
+    "id": "priorato-granja-villanueva-matute",
+    "nombre": "Priorato de la Granja de Villanueva",
+    "tipo": "monasterio",
+    "lat": 42.283155,
+    "lon": -2.771371,
+    "estado": "En ruinas",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/matute-convento-granja-de-villanueva.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1279203947",
+        "url": "https://www.openstreetmap.org/way/1279203947",
         "licencia": "ODbL"
       }
     ]
@@ -3686,6 +5891,331 @@
         "id": null,
         "url": "https://porlarioja.blogspot.com/2025/07/ochanduri-ermita-de-la-virgen-de-legarda.html",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ocón)",
+    "municipio": "Ocón",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-santa-lucia-ocon",
+    "nombre": "Iglesia de Santa Lucía (Santa Lucía de Ocón)",
+    "tipo": "iglesia",
+    "lat": 42.31226,
+    "lon": -2.26338,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/11/santa-lucia-ocon-iglesia-de-santa-lucia.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL REAL-SANTA LUCIA 2)",
+        "id": "0849403WM6804N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0849403WM6804N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [
+      "way/1458538427"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ocón)",
+    "municipio": "Ocón",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-1458538427",
+    "nombre": "Iglesia de San Lorenzo (Oteruelo)",
+    "tipo": "iglesia",
+    "lat": 42.298128,
+    "lon": -2.204683,
+    "estado": "En ruinas",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/oteruelo-ocon-iglesia-de-san-lorenzo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1458538427",
+        "url": "https://www.openstreetmap.org/way/1458538427",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ocón)",
+    "municipio": "Ocón",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-santa-barbara-las-ruedas",
+    "nombre": "Iglesia de Santa Bárbara (Las Ruedas de Ocón)",
+    "tipo": "iglesia",
+    "lat": 42.2914,
+    "lon": -2.22127,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/02/las-ruedas-de-ocon-ocon.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL ARRIBA-LAS RUEDAS 1)",
+        "id": "4226501WM6842N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4226501WM6842N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ocón)",
+    "municipio": "Ocón",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-miguel-la-villa-ocon",
+    "nombre": "Iglesia de San Miguel (La Villa de Ocón)",
+    "tipo": "iglesia",
+    "lat": 42.29899,
+    "lon": -2.24455,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/la-villa-de-ocon-ocon-iglesia-de-san.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL PEDRERA-LA VILLA 11)",
+        "id": "2333302WM6823S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2333302WM6823S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ocón)",
+    "municipio": "Ocón",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-soledad-pipaona",
+    "nombre": "Ermita de la Soledad (Pipaona)",
+    "tipo": "ermita",
+    "lat": 42.31097,
+    "lon": -2.224,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/pipaona-ocon-ermita-de-la-soledad.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (Polígono 6 Parcela 286 LA SOLEDAD)",
+        "id": "26097A00600286",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26097A00600286",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ocón)",
+    "municipio": "Ocón",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-cristo-aldealobos",
+    "nombre": "Ermita del Cristo (Aldealobos)",
+    "tipo": "ermita",
+    "lat": 42.30752,
+    "lon": -2.19998,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/aldealobos-ocon-ermita-del-cristo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL LA ERMITA-ALDEALOBOS 19(A))",
+        "id": "26097A02100002",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26097A02100002",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/98658546"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ocón)",
+    "municipio": "Ocón",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-pedro-aldealobos",
+    "nombre": "Iglesia de San Pedro (Aldealobos)",
+    "tipo": "iglesia",
+    "lat": 42.30952,
+    "lon": -2.20151,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/02/aldealobos-ocon.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL ERAS-ALDEALOBOS 1)",
+        "id": "5946801WM6854N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5946801WM6854N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/98658546",
+        "url": "https://www.openstreetmap.org/way/98658546",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1458533118"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ocón)",
+    "municipio": "Ocón",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-santa-maria-velilla-ocon",
+    "nombre": "Ermita de Santa María de Velilla (Los Molinos de Ocón)",
+    "tipo": "ermita",
+    "lat": 42.314507,
+    "lon": -2.204459,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/los-molinos-de-ocon-ocon-ermita-de.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1458533118",
+        "url": "https://www.openstreetmap.org/way/1458533118",
+        "licencia": "ODbL"
       }
     ]
   },
@@ -3889,6 +6419,213 @@
     "foto": null,
     "por_revisar": true,
     "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ribafrecha)",
+    "municipio": "Ribafrecha",
+    "estilos": [],
+    "siglos": [],
+    "id": "casona-mayor-9-ribafrecha",
+    "nombre": "Casona de la calle Mayor, 9 (Ribafrecha)",
+    "tipo": "palacio",
+    "lat": 42.35587,
+    "lon": -2.38747,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/ribafrecha-casona-de-la-calle-mayor.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAYOR 9(B))",
+        "id": "0696909WM5809N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0696909WM5809N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1528850158"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ribafrecha)",
+    "municipio": "Ribafrecha",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-laidiez-ribafrecha",
+    "nombre": "Puente Laidiez (Ribafrecha)",
+    "tipo": "puente",
+    "lat": 42.340106,
+    "lon": -2.395274,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/ribafrecha-puente-laidiez.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytoribafrecha.larioja.org",
+        "id": null,
+        "url": "https://aytoribafrecha.larioja.org/ribafrecha/arte-y-patrimonio",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1528850158",
+        "url": "https://www.openstreetmap.org/way/1528850158",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1329226368"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Robres del Castillo)",
+    "municipio": "Robres del Castillo",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-1329226368",
+    "nombre": "Iglesia de San Miguel (Robres del Castillo)",
+    "tipo": "iglesia",
+    "lat": 42.273917,
+    "lon": -2.291435,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/robres-del-castillo-iglesia-de-san.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1329226368",
+        "url": "https://www.openstreetmap.org/way/1329226368",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/296247077"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Robres del Castillo)",
+    "municipio": "Robres del Castillo",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-barrio-santa-maria-robres",
+    "nombre": "Puente del barrio de Santa María (Robres del Castillo)",
+    "tipo": "puente",
+    "lat": 42.272823,
+    "lon": -2.292336,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/robres-del-castillo-puente-del-barrio.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/296247077",
+        "url": "https://www.openstreetmap.org/way/296247077",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Robres del Castillo)",
+    "municipio": "Robres del Castillo",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-vicente-de-robres",
+    "nombre": "Iglesia de San Vicente (San Vicente de Robres)",
+    "tipo": "iglesia",
+    "lat": 42.26331,
+    "lon": -2.27212,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/04/san-vicente-de-robres-robres-del.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ DE LA IGLESIA-SAN VICENTE 1)",
+        "id": "000100600WM67G",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=000100600WM67G",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
     "osm": [
       "way/823853686"
     ],
@@ -4071,6 +6808,51 @@
         "fuente": "Catastro (CL OLMO 4)",
         "id": "3453305WN0135S",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3453305WN0135S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (San Millán de la Cogolla)",
+    "municipio": "San Millán de la Cogolla",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-san-roque-san-millan",
+    "nombre": "Ermita de San Roque (San Millán de la Cogolla)",
+    "tipo": "ermita",
+    "lat": 42.328236,
+    "lon": -2.863972,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/san-millan-de-la-cogolla-ermita-de-san.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "sanmillandelacogolla.es",
+        "id": null,
+        "url": "https://www.sanmillandelacogolla.es/parada/ermita-de-san-roque/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ SAN ROQUE 5)",
+        "id": "1364103WM1816S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1364103WM1816S",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
@@ -4289,6 +7071,252 @@
         "id": null,
         "url": "https://porlarioja.blogspot.com/2025/06/rivas-de-tereso-san-vicente-de-la.html",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santa Engracia del Jubera)",
+    "municipio": "Santa Engracia del Jubera",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-santa-engracia",
+    "nombre": "Iglesia de Santa Engracia (Santa Engracia del Jubera)",
+    "tipo": "iglesia",
+    "lat": 42.31534,
+    "lon": -2.30661,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/santa-engracia-del-jubera-iglesia-de.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL LA IGLESIA 15)",
+        "id": "7351303WM5875S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7351303WM5875S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santa Engracia del Jubera)",
+    "municipio": "Santa Engracia del Jubera",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-san-juan-bautista-santa-engracia",
+    "nombre": "Ermita de San Juan Bautista (Santa Engracia del Jubera)",
+    "tipo": "ermita",
+    "lat": 42.31463,
+    "lon": -2.30163,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/santa-engracia-del-jubera-ermita-de-san.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (Polígono 27 Parcela 194 SAN JUAN)",
+        "id": "26135A02700194",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26135A02700194",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/99202233"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santa Engracia del Jubera)",
+    "municipio": "Santa Engracia del Jubera",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-99202233",
+    "nombre": "Iglesia de San Bartolomé (San Bartolomé de Jubera)",
+    "tipo": "iglesia",
+    "lat": 42.312695,
+    "lon": -2.303685,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/san-bartolome-de-jubera-santa-engracia_17.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/99202233",
+        "url": "https://www.openstreetmap.org/way/99202233",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (CL REAL-SAN BARTOLOME 9)",
+        "id": "7549901WM5874N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7549901WM5874N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santa Engracia del Jubera)",
+    "municipio": "Santa Engracia del Jubera",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-santa-marina-santa-engracia",
+    "nombre": "Iglesia de Santa Marina (Santa Marina)",
+    "tipo": "iglesia",
+    "lat": 42.24583,
+    "lon": -2.35848,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/04/santa-marina-santa-engracia-del-jubera.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL STA MARINA REAL-STA MARIN 5)",
+        "id": "000400500WM57G",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=000400500WM57G",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/99202533"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santa Engracia del Jubera)",
+    "municipio": "Santa Engracia del Jubera",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-juan-bautista-el-collado",
+    "nombre": "Iglesia de San Juan Bautista (El Collado)",
+    "tipo": "iglesia",
+    "lat": 42.27358,
+    "lon": -2.341528,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/el-collado-santa-engracia-del-jubera.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/99202533",
+        "url": "https://www.openstreetmap.org/way/99202533",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/973627558"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santa Engracia del Jubera)",
+    "municipio": "Santa Engracia del Jubera",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-viejo-jubera",
+    "nombre": "Puente Viejo (Jubera)",
+    "tipo": "puente",
+    "lat": 42.300716,
+    "lon": -2.295913,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/jubera-santa-engracia-del-jubera-puente.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/973627558",
+        "url": "https://www.openstreetmap.org/way/973627558",
+        "licencia": "ODbL"
       }
     ]
   },
@@ -4724,6 +7752,149 @@
     "por_revisar": true,
     "ruinas": false,
     "osm": [
+      "way/101816826"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Sotés)",
+    "municipio": "Sotés",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-martin-sotes",
+    "nombre": "Iglesia de San Martín (Sotés)",
+    "tipo": "iglesia",
+    "lat": 42.40015,
+    "lon": -2.60228,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/sotes-iglesia-de-san-martin.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytosotes.larioja.org",
+        "id": null,
+        "url": "https://aytosotes.larioja.org/el-municipio/arte",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL IGLESIA)",
+        "id": "2844301WM3924S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2844301WM3924S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/101816826",
+        "url": "https://www.openstreetmap.org/way/101816826",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Sotés)",
+    "municipio": "Sotés",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-marques-castelflorite-sotes",
+    "nombre": "Palacio del marqués de Castelflorite (Sotés)",
+    "tipo": "palacio",
+    "lat": 42.3994,
+    "lon": -2.60257,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/04/sotes.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytosotes.larioja.org",
+        "id": null,
+        "url": "https://aytosotes.larioja.org/el-municipio/arte",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL CONDE GARAY 25)",
+        "id": "2844101WM3924S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2844101WM3924S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Sotés)",
+    "municipio": "Sotés",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacete-aleson-sotes",
+    "nombre": "Palacete de Alesón (Sotés)",
+    "tipo": "casa_senorial",
+    "lat": 42.399726,
+    "lon": -2.602976,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/sotes-palacete-de-aleson.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytosotes.larioja.org",
+        "id": null,
+        "url": "https://aytosotes.larioja.org/el-municipio/arte",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL IGLESIA 9)",
+        "id": "2744601WM3924S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2744601WM3924S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
       "way/78510406"
     ],
     "comarca": "Haro",
@@ -4800,6 +7971,65 @@
         "id": null,
         "url": "https://porlarioja.blogspot.com/2025/10/tirgo-palacio-calle-la-paz.html",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "node/11875142425"
+    ],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Tobía)",
+    "municipio": "Tobía",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-n-11875142425",
+    "nombre": "Iglesia de Nuestra Señora de los Ángeles (Tobía)",
+    "tipo": "iglesia",
+    "lat": 42.298108,
+    "lon": -2.815591,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/tobia-iglesia-de-nuestra-senora-de-los.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/04/tobia.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "tobia.es",
+        "id": null,
+        "url": "https://www.tobia.es/el-pueblo/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL REAL DE ABAJO 9, uso religioso)",
+        "id": "5330303WM1853S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5330303WM1853S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "node/11875142425",
+        "url": "https://www.openstreetmap.org/node/11875142425",
+        "licencia": "ODbL"
       }
     ]
   },
@@ -4939,6 +8169,178 @@
         "id": "4552802VM9845S",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4552802VM9845S",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/833496047"
+    ],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ventrosa)",
+    "municipio": "Ventrosa",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-de-la-hiedra-ventrosa",
+    "nombre": "Puente de la Hiedra",
+    "tipo": "puente",
+    "lat": 42.18325,
+    "lon": -2.860623,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-puente-de-la.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "ventrosa.net",
+        "id": null,
+        "url": "https://www.ventrosa.net/monumentos/puente-de-hiedra/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/833496047",
+        "url": "https://www.openstreetmap.org/way/833496047",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ventrosa)",
+    "municipio": "Ventrosa",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-consistorial-ventrosa",
+    "nombre": "Casa consistorial de Ventrosa (casa de los Muñoz)",
+    "tipo": "casa_senorial",
+    "lat": 42.157152,
+    "lon": -2.850819,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-ayuntamiento.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ AYUNTAMIENTO 1)",
+        "id": "2474802WM1627S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2474802WM1627S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ventrosa)",
+    "municipio": "Ventrosa",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-plaza-ayuntamiento-3-ventrosa",
+    "nombre": "Casa de la plaza del Ayuntamiento, 3 (Ventrosa)",
+    "tipo": "casa_senorial",
+    "lat": 42.15724,
+    "lon": -2.85059,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-casa-de-la-plaza.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ AYUNTAMIENTO 3)",
+        "id": "2575007WM1627N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2575007WM1627N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/101814053"
+    ],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ventrosa)",
+    "municipio": "Ventrosa",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-placita-2-ventrosa",
+    "nombre": "Casa de la calle Placita, 2 (Ventrosa)",
+    "tipo": "casa_senorial",
+    "lat": 42.1576,
+    "lon": -2.84911,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ventrosa-de-la-sierra-casa-calle.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL PLACITA 2)",
+        "id": "2574413WM1627S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2574413WM1627S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/101814053",
+        "url": "https://www.openstreetmap.org/way/101814053",
+        "licencia": "ODbL"
       }
     ]
   },
@@ -5121,6 +8523,174 @@
         "id": null,
         "url": "https://porlarioja.blogspot.com/2021/03/quintanar-de-rioja-villarta-quintana.html",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Villavelayo)",
+    "municipio": "Villavelayo",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-fernan-gonzalez-villavelayo",
+    "nombre": "Palacio de Fernán González (Villavelayo)",
+    "tipo": "palacio",
+    "lat": 42.130818,
+    "lon": -2.985215,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/05/villavelayo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL SAN ROQUE 4)",
+        "id": "1345101WM0614N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1345101WM0614N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/102872631"
+    ],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Villaverde de Rioja)",
+    "municipio": "Villaverde de Rioja",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-asuncion-villaverde-rioja",
+    "nombre": "Iglesia de la Asunción (Villaverde de Rioja)",
+    "tipo": "iglesia",
+    "lat": 42.31992,
+    "lon": -2.813927,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/05/villaverde-de-rioja.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/102872631",
+        "url": "https://www.openstreetmap.org/way/102872631",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/846219021"
+    ],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Viniegra de Abajo)",
+    "municipio": "Viniegra de Abajo",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-del-canto-viniegra-abajo",
+    "nombre": "Puente Viejo o del Canto",
+    "tipo": "puente",
+    "lat": 42.153885,
+    "lon": -2.889106,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/viniegra-de-abajo-puente-viejo-o-del.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/846219021",
+        "url": "https://www.openstreetmap.org/way/846219021",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/861023883"
+    ],
+    "comarca": "Anguiano",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Viniegra de Abajo)",
+    "municipio": "Viniegra de Abajo",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-de-la-iglesia-viniegra-abajo",
+    "nombre": "Casa de la Iglesia (Viniegra de Abajo)",
+    "tipo": "casa_senorial",
+    "lat": 42.154033,
+    "lon": -2.887706,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/viniegra-de-abajo-casa-de-la-iglesia.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (junto a la iglesia)",
+        "id": "9471010WM0697S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9471010WM0697S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/861023883",
+        "url": "https://www.openstreetmap.org/way/861023883",
+        "licencia": "ODbL"
       }
     ]
   },

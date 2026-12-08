@@ -1,0 +1,486 @@
+{
+ "municipio": "Ocón",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://elvalledeocon.larioja.org/",
+  "redes": {
+   "otras": "Sede electrónica: https://ocon.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.elvalledeocon.org; el dominio antiguo no responde; web actual en subdominio larioja.org; Municipio oficial «Ocón»; ayuntamiento «El Valle de Ocón». Dominio antiguo elvalledeocon.org no responde."
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "https://elvalledeocon.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Ocón",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://elvalledeocon.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa Lucía (Santa Lucía de Ocón)",
+   "accion": "alta",
+   "id": "iglesia-santa-lucia-ocon",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santa-lucia-ocon-iglesia-de-santa-lucia.html"
+   ],
+   "nota": "Iglesia de la segunda mitad del s. XVI de una nave de cuatro tramos, con torre de cuatro cuerpos (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 0849403WM6804N (calle Real, 2), que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de San Lorenzo (Oteruelo)",
+   "accion": "alta",
+   "id": "osm-w-1458538427",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/oteruelo-ocon-iglesia-de-san-lorenzo.html"
+   ],
+   "nota": "Iglesia en ruinas construida por los Alzaga entre 1590 y 1610, abovedada unos sesenta años después; el último tramo de la torre es de 1690 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1458538427 (building=church), a unos 16 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de Santa Bárbara (Las Ruedas de Ocón)",
+   "accion": "alta",
+   "id": "iglesia-santa-barbara-las-ruedas",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/las-ruedas-de-ocon-ocon.html"
+   ],
+   "nota": "Iglesia barroca de los ss. XVII y XVIII de mampostería y ladrillo; altar mayor clasicista de comienzos del XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4226501WM6842N (calle de Arriba, 1, la dirección del blog), que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de San Miguel (La Villa de Ocón)",
+   "accion": "alta",
+   "id": "iglesia-san-miguel-la-villa-ocon",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/la-villa-de-ocon-ocon-iglesia-de-san.html"
+   ],
+   "nota": "La parte baja de la torre parece románico tardío del s. XIII; los muros y los tramos centrales son de comienzos del XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 2333302WM6823S (calle Pedrera, 11), que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de la Soledad (Pipaona)",
+   "accion": "alta",
+   "id": "ermita-soledad-pipaona",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/pipaona-ocon-ermita-de-la-soledad.html"
+   ],
+   "nota": "Obra barroca del s. XVIII con parte de los muros del XVI; retablo clasicista de mediados del XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 26097A00600286 (paraje La Soledad), que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita del Cristo (Aldealobos)",
+   "accion": "alta",
+   "id": "ermita-cristo-aldealobos",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/aldealobos-ocon-ermita-del-cristo.html"
+   ],
+   "nota": "Edificio de tapial cuya construcción «puede remontar al s. XVIII» y que ha sido rehecho recientemente (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 26097A02100002 (calle La Ermita, 19 A), que contiene el punto del blog. Una sola fuente y datación aproximada."
+  },
+  {
+   "nombre": "Iglesia de San Pedro (Aldealobos)",
+   "accion": "alta",
+   "id": "iglesia-san-pedro-aldealobos",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/aldealobos-ocon.html"
+   ],
+   "nota": "Iglesia de sillería del primer tercio del s. XVI con abovedado del XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 5946801WM6854N (calle de las Eras, 1, la dirección del blog); el edificio OSM way/98658546 (building=church) está a 12 m del punto del blog. U"
+  },
+  {
+   "nombre": "Ermita de Santa María de Velilla (Los Molinos de Ocón)",
+   "accion": "alta",
+   "id": "ermita-santa-maria-velilla-ocon",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/los-molinos-de-ocon-ocon-ermita-de.html"
+   ],
+   "nota": "Edificio de tapial «probablemente del s. XVI, rehecho en el XVIII y posteriormente», con retablo renacentista de mediados del XVI (blog Por La Rioja). Coordenadas: centroide del elemento OSM way/1458533118 («Santa María de Velilla»), a 16 m del punto del blog. Una sola fuente y datación aproximada."
+  },
+  {
+   "nombre": "Ermita de San Bartolomé (1742)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/la-villa-de-ocon-ocon-ermita-de-san.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de San Juan (románica del s. XIII, muy rehecha)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/la-villa-de-ocon-ocon.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de San Julián (Las Ruedas)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/las-ruedas-de-ocon-ocon-ermita-de-san.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de la Virgen del Carmen (Santa Lucía)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santa-lucia-ocon-ermita-de-la-virgen.html"
+   ],
+   "nota": "sin edificio en OSM ni parcela catastral que confirme el punto del blog"
+  },
+  {
+   "nombre": "Iglesia de Santa María (La Villa)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/la-villa-de-ocon-ocon-iglesia-de-santa.html"
+   ],
+   "nota": "sin edificio en OSM ni parcela catastral que confirme el punto del blog"
+  },
+  {
+   "nombre": "Casa de los Manrique de Lara",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/la-villa-de-ocon-ocon-casa-de-los.html"
+   ],
+   "nota": "sin edificio en OSM ni parcela catastral que confirme el punto del blog"
+  },
+  {
+   "nombre": "Ermita de Santo Domingo",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/la-villa-de-ocon-ocon-ermita-de-santo.html"
+   ],
+   "nota": "sin edificio en OSM ni parcela catastral que confirme el punto del blog"
+  },
+  {
+   "nombre": "Acueducto, molino, fuente de los Mártires y yacimiento de Parpalinas",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/las-ruedas-de-ocon-ocon-acueducto.html",
+    "https://porlarioja.blogspot.com/2021/04/santa-lucia-ocon.html",
+    "https://porlarioja.blogspot.com/2025/08/la-villa-de-ocon-ocon-fuente-de-los.html",
+    "https://porlarioja.blogspot.com/2025/12/pipaona-ocon-yacimiento-de-parpalinas.html"
+   ],
+   "nota": "obras hidráulicas, fuente y arqueología (fuera de tipología)"
+  },
+  {
+   "nombre": "Castillo de Ocón",
+   "accion": "existe",
+   "id": "Q56190486",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Eremitorio Santa Lucía de Ocón",
+   "accion": "existe",
+   "id": "osm-w-1356512672",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia Parroquial de San Babil",
+   "accion": "existe",
+   "id": "osm-w-460252549",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia Parroquial de Santa Catalina",
+   "accion": "existe",
+   "id": "osm-w-483535453",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-santa-lucia-ocon",
+   "nombre": "Iglesia de Santa Lucía (Santa Lucía de Ocón)",
+   "tipo": "iglesia",
+   "lat": 42.31226,
+   "lon": -2.26338,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/11/santa-lucia-ocon-iglesia-de-santa-lucia.html"
+   ],
+   "nota": "Iglesia de la segunda mitad del s. XVI de una nave de cuatro tramos, con torre de cuatro cuerpos (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 0849403WM6804N (calle Real, 2), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/11/santa-lucia-ocon-iglesia-de-santa-lucia.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL REAL-SANTA LUCIA 2)",
+     "id": "0849403WM6804N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0849403WM6804N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "osm-w-1458538427",
+   "nombre": "Iglesia de San Lorenzo (Oteruelo)",
+   "tipo": "iglesia",
+   "lat": 42.298128,
+   "lon": -2.204683,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/oteruelo-ocon-iglesia-de-san-lorenzo.html"
+   ],
+   "nota": "Iglesia en ruinas construida por los Alzaga entre 1590 y 1610, abovedada unos sesenta años después; el último tramo de la torre es de 1690 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1458538427 (building=church), a unos 16 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/oteruelo-ocon-iglesia-de-san-lorenzo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1458538427",
+     "url": "https://www.openstreetmap.org/way/1458538427",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/1458538427"
+   ],
+   "ruinas": true,
+   "estado": "En ruinas"
+  },
+  {
+   "id": "iglesia-santa-barbara-las-ruedas",
+   "nombre": "Iglesia de Santa Bárbara (Las Ruedas de Ocón)",
+   "tipo": "iglesia",
+   "lat": 42.2914,
+   "lon": -2.22127,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/02/las-ruedas-de-ocon-ocon.html"
+   ],
+   "nota": "Iglesia barroca de los ss. XVII y XVIII de mampostería y ladrillo; altar mayor clasicista de comienzos del XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4226501WM6842N (calle de Arriba, 1, la dirección del blog), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/02/las-ruedas-de-ocon-ocon.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL ARRIBA-LAS RUEDAS 1)",
+     "id": "4226501WM6842N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4226501WM6842N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-san-miguel-la-villa-ocon",
+   "nombre": "Iglesia de San Miguel (La Villa de Ocón)",
+   "tipo": "iglesia",
+   "lat": 42.29899,
+   "lon": -2.24455,
+   "siglos": [
+    13,
+    16
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/la-villa-de-ocon-ocon-iglesia-de-san.html"
+   ],
+   "nota": "La parte baja de la torre parece románico tardío del s. XIII; los muros y los tramos centrales son de comienzos del XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 2333302WM6823S (calle Pedrera, 11), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/la-villa-de-ocon-ocon-iglesia-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL PEDRERA-LA VILLA 11)",
+     "id": "2333302WM6823S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2333302WM6823S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-soledad-pipaona",
+   "nombre": "Ermita de la Soledad (Pipaona)",
+   "tipo": "ermita",
+   "lat": 42.31097,
+   "lon": -2.224,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/pipaona-ocon-ermita-de-la-soledad.html"
+   ],
+   "nota": "Obra barroca del s. XVIII con parte de los muros del XVI; retablo clasicista de mediados del XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 26097A00600286 (paraje La Soledad), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/pipaona-ocon-ermita-de-la-soledad.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (Polígono 6 Parcela 286 LA SOLEDAD)",
+     "id": "26097A00600286",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26097A00600286",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-cristo-aldealobos",
+   "nombre": "Ermita del Cristo (Aldealobos)",
+   "tipo": "ermita",
+   "lat": 42.30752,
+   "lon": -2.19998,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/aldealobos-ocon-ermita-del-cristo.html"
+   ],
+   "nota": "Edificio de tapial cuya construcción «puede remontar al s. XVIII» y que ha sido rehecho recientemente (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 26097A02100002 (calle La Ermita, 19 A), que contiene el punto del blog. Una sola fuente y datación aproximada.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/aldealobos-ocon-ermita-del-cristo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL LA ERMITA-ALDEALOBOS 19(A))",
+     "id": "26097A02100002",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26097A02100002",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-san-pedro-aldealobos",
+   "nombre": "Iglesia de San Pedro (Aldealobos)",
+   "tipo": "iglesia",
+   "lat": 42.30952,
+   "lon": -2.20151,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/02/aldealobos-ocon.html"
+   ],
+   "nota": "Iglesia de sillería del primer tercio del s. XVI con abovedado del XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 5946801WM6854N (calle de las Eras, 1, la dirección del blog); el edificio OSM way/98658546 (building=church) está a 12 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/02/aldealobos-ocon.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL ERAS-ALDEALOBOS 1)",
+     "id": "5946801WM6854N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5946801WM6854N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/98658546",
+     "url": "https://www.openstreetmap.org/way/98658546",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/98658546"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-santa-maria-velilla-ocon",
+   "nombre": "Ermita de Santa María de Velilla (Los Molinos de Ocón)",
+   "tipo": "ermita",
+   "lat": 42.314507,
+   "lon": -2.204459,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/los-molinos-de-ocon-ocon-ermita-de.html"
+   ],
+   "nota": "Edificio de tapial «probablemente del s. XVI, rehecho en el XVIII y posteriormente», con retablo renacentista de mediados del XVI (blog Por La Rioja). Coordenadas: centroide del elemento OSM way/1458533118 («Santa María de Velilla»), a 16 m del punto del blog. Una sola fuente y datación aproximada.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/los-molinos-de-ocon-ocon-ermita-de.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1458533118",
+     "url": "https://www.openstreetmap.org/way/1458533118",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/1458533118"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

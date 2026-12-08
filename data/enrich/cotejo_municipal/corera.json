@@ -1,0 +1,73 @@
+{
+ "municipio": "Corera",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "www.corera.org (según Guía de la Comunicación; no responde desde aquí)",
+  "redes": {
+   "facebook": "https://www.facebook.com/224352091256761 (sin confirmar: agregador)",
+   "otras": "Sede electrónica: https://corera.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.corera.org; Solo sede electrónica (Gestiona) localizada; Web de la Guía de la Comunicación no verificable (no responde). Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://www.facebook.com/224352091256761",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Corera",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "http://www.corera.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "no responde"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Sebastián",
+   "accion": "existe",
+   "id": "osm-w-97120311",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/corera.html"
+   ],
+   "nota": "barroca de los ss. XVII y XVIII: coincide"
+  },
+  {
+   "nombre": "Crucero de Corera",
+   "accion": "existe",
+   "id": "Q56190080",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/corera-crucero.html"
+   ],
+   "nota": "obra de 1655: coincide"
+  },
+  {
+   "nombre": "Ermita de Santa Bárbara (barroca, s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/corera-ermita-de-santa-barbara.html"
+   ],
+   "nota": "la parcela del barrio Bodegas, 32 (la dirección del blog) es un pequeño edificio residencial de 25 m² a unos 50 m del punto; ni la parcela ni OSM confirman la ermita"
+  },
+  {
+   "nombre": "Casa del marqués de Vargas",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/corera-casa-del-marques-de-vargas.html"
+   ],
+   "nota": "el texto la da por «inaugurada» en 1832 (s. XIX); el retablo del XVIII no data el edificio"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

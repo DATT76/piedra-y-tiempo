@@ -1,0 +1,75 @@
+{
+ "municipio": "Berceo",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytodeberceo.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/819731838133482 (sin confirmar: agregador exa.ai)",
+   "otras": "Sede electrónica: https://berceo.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ayuntamientodeberceo.org; el dominio antiguo no responde; web actual en subdominio larioja.org; Web encontrada por buscador y verificada (200)."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytodeberceo.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/819731838133482",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "http://aytodeberceo.larioja.org/turismoberceo/edificios-de-interes",
+   "tipo": "web municipal: edificios de interés",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytodeberceo.larioja.org/historiaytradiciones/historia",
+   "tipo": "web municipal: historia",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Berceo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa Eulalia de Mérida",
+   "accion": "descartado",
+   "fuentes": [
+    "http://aytodeberceo.larioja.org/turismoberceo/edificios-de-interes",
+    "https://porlarioja.blogspot.com/2025/03/berceo.html"
+   ],
+   "nota": "consagrada en 1886 (web municipal); ya excluida"
+  },
+  {
+   "nombre": "Ayuntamiento y antiguas escuelas",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/berceo-ayuntamiento.html"
+   ],
+   "nota": "finales del s. XIX (web municipal y blog)"
+  },
+  {
+   "nombre": "Casa Grande (calle Gonzalo de Berceo, 2)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/berceo-casa-grande.html",
+    "http://aytodeberceo.larioja.org/turismoberceo/edificios-de-interes"
+   ],
+   "nota": "el blog la fecha a finales del s. XVIII, pero la web municipal parece llamar «Casa Grande» al edificio del Ayuntamiento, del XIX; el punto del blog cae en el n.º 32"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

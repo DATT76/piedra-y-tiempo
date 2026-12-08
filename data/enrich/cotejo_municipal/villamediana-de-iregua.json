@@ -1,0 +1,65 @@
+{
+ "municipio": "Villamediana de Iregua",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://villamedianadeiregua.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.villamedianadeiregua.org/; Sin redes enlazadas; el libro de fiestas 2024 anuncia canal de WhatsApp del Ayuntamiento y comunicacion@villamedianadeiregua.org."
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://villamedianadeiregua.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Villamediana+de+Iregua",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Asunción",
+   "accion": "correccion",
+   "id": "osm-w-101429020",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villamediana-de-iregua-iglesia-de-la.html"
+   ],
+   "nota": "nombre con tilde («Asuncion» en la ficha)"
+  },
+  {
+   "nombre": "Caserón con escudo abacial (s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villamediana-de-iregua-caseron.html"
+   ],
+   "nota": "el blog no da dirección; el punto cae en la avenida de Cameros, 15 sin más datos que lo confirmen"
+  },
+  {
+   "nombre": "Ermita de Santa Eufemia",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ermita-de-santa-eufemia.html"
+   ],
+   "nota": "réplica de principios del s. XXI"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "osm-w-101429020",
+   "motivo": "nombre con tilde («Asuncion» en la ficha)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/villamediana-de-iregua-iglesia-de-la.html"
+   ],
+   "set": {
+    "nombre": "Iglesia de Nuestra Señora de la Asunción"
+   }
+  }
+ ]
+}

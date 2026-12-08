@@ -1,0 +1,57 @@
+{
+ "municipio": "Torremontalbo",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://torremontalbo.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://torremontalbo.sedelectronica.es/info.0; Solo sede electrónica (Gestiona) localizada"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Torremontalbo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Torre de Torremontalbo",
+   "accion": "existe",
+   "id": "Q56190563",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santo Domingo de Silos (finales del s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/torremontalbo-iglesia-de-santo-domingo.html"
+   ],
+   "nota": "el punto del blog cae dentro de un edificio OSM industrial y de una parcela de la plaza Condal, 3 sin uso religioso; no se identifica el templo"
+  },
+  {
+   "nombre": "Puente (finales del s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/torremontalbo-puente.html"
+   ],
+   "nota": "el único puente OSM cercano es el de la carretera N-232; no se identifica el puente antiguo"
+  },
+  {
+   "nombre": "Casona",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/torremontalbo-casona.html"
+   ],
+   "nota": "s. XIX"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

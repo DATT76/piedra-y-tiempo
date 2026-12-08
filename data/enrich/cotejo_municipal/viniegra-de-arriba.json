@@ -1,0 +1,97 @@
+{
+ "municipio": "Viniegra de Arriba",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoviniegradearriba.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.viniegradearriba.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytoviniegradearriba.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytoviniegradearriba.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "no responde desde esta máquina (error TLS)"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Viniegra+de+Arriba",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de Santa María Magdalena (Viniegra de Arriba)",
+   "accion": "correccion",
+   "id": "osm-n-7880522431",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/viniegra-de-arriba-ermita-de-la.html"
+   ],
+   "nota": "errata en el nombre («Magadalena»)"
+  },
+  {
+   "nombre": "Iglesia de la Asunción (Viniegra de Arriba)",
+   "accion": "correccion",
+   "id": "osm-w-103166723",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/viniegra-de-arriba-iglesia-de-la.html"
+   ],
+   "nota": "el blog añade capilla mayor y sacristía del s. XVIII; nombre con mayúscula indebida"
+  },
+  {
+   "nombre": "Puentes del río Castejón y de San Lorenzo (s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/viniegra-de-arriba-puente-del-rio.html",
+    "https://porlarioja.blogspot.com/2025/08/viniegra-de-arriba-puente-de-san-lorenzo.html"
+   ],
+   "nota": "los puntos caen en calles y no hay puentes en OSM"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "osm-n-7880522431",
+   "motivo": "errata en el nombre («Magadalena»)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/viniegra-de-arriba-ermita-de-la.html"
+   ],
+   "set": {
+    "nombre": "Ermita de Santa María Magdalena"
+   }
+  },
+  {
+   "id": "osm-w-103166723",
+   "motivo": "el blog añade capilla mayor y sacristía del s. XVIII; nombre con mayúscula indebida",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/viniegra-de-arriba-iglesia-de-la.html"
+   ],
+   "set": {
+    "nombre": "Iglesia de la Asunción"
+   },
+   "datacion": {
+    "siglos": [
+     15,
+     18
+    ],
+    "estilos": [
+     "gótico"
+    ],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/08/viniegra-de-arriba-iglesia-de-la.html"
+    ],
+    "nota": "Obra gótica del s. XV; capilla mayor y sacristía del XVIII (blog Por La Rioja)."
+   }
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "municipio": "Baños de Río Tobía",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.ayunbrt.es/",
+  "redes": {
+   "otras": "App Bandomovil: https://www.bandomovil.com/banosderiotobia"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ayunbrt.es/; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://www.ayunbrt.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.ayunbrt.es/",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "sin datos de patrimonio con fecha"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Baños+de+Río+Tobía",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Pelayo",
+   "accion": "alta",
+   "id": "iglesia-san-pelayo-banos-rio-tobia",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/banos-de-rio-tobia-iglesia-de-san-pelayo.html"
+   ],
+   "nota": "Templo de sillería y sillarejo de finales del s. XVI, con torre levantada en 1570 por Juan de Elorriga y Juan de Baquelúa; reconstruido recientemente (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9970603WM1897S (plaza Juan Pablo II, 10), que contiene el punto d"
+  },
+  {
+   "nombre": "Ermita de la Virgen del Rosario (Baños de Río Tobía)",
+   "accion": "alta",
+   "id": "ermita-rosario-banos-rio-tobia",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/banos-de-rio-tobia-ermita-de-la-virgen_19.html"
+   ],
+   "nota": "Ermita barroca de sillería del s. XVII, de una nave de cuatro tramos, costeada por fray Benito de Salazar (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9871117WM1897S (calle Barranco, 2), la dirección que da el blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa consistorial (antigua alhóndiga) de Baños de Río Tobía",
+   "accion": "alta",
+   "id": "ayuntamiento-banos-rio-tobia",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/banos-de-rio-tobia-ayuntamiento.html"
+   ],
+   "nota": "Palacio de sillería del s. XVI construido como alhóndiga por el obispo de Barcelona fray Benito de Salazar, cuyos escudos luce; reformado en 1929 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9771408WM1897S (plaza del Ayuntamiento, 1). Una sola fuente."
+  },
+  {
+   "nombre": "Casa solariega de la plaza del Ayuntamiento, 3 (Baños de Río Tobía)",
+   "accion": "alta",
+   "id": "casa-plaza-ayuntamiento-3-banos-rio-tobia",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/banos-de-rio-tobia-casa-plaza.html"
+   ],
+   "nota": "Casa solariega del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9872908WM1897S (plaza del Ayuntamiento, 3). Una sola fuente."
+  },
+  {
+   "nombre": "Palacio de los Salazar",
+   "accion": "alta",
+   "id": "palacio-salazar-banos-rio-tobia",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/03/banos-de-rio-tobia.html"
+   ],
+   "nota": "Palacio del s. XVII de la familia Salazar, de tres alturas con galería de arcos de medio punto en la última (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9771810WM1897S (calle Presidente Calvo Sotelo, 24, la dirección del blog); el blog copia por error unas coordenadas de Baños"
+  },
+  {
+   "nombre": "Ermita de la Virgen de los Parrales",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/banos-de-rio-tobia-ermita-de-la-virgen.html"
+   ],
+   "nota": "edificio de 1975"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-pelayo-banos-rio-tobia",
+   "nombre": "Iglesia de San Pelayo",
+   "tipo": "iglesia",
+   "lat": 42.33374,
+   "lon": -2.75858,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/banos-de-rio-tobia-iglesia-de-san-pelayo.html"
+   ],
+   "nota": "Templo de sillería y sillarejo de finales del s. XVI, con torre levantada en 1570 por Juan de Elorriga y Juan de Baquelúa; reconstruido recientemente (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9970603WM1897S (plaza Juan Pablo II, 10), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/banos-de-rio-tobia-iglesia-de-san-pelayo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ JUAN PABLO II 10, uso religioso)",
+     "id": "9970603WM1897S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9970603WM1897S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-rosario-banos-rio-tobia",
+   "nombre": "Ermita de la Virgen del Rosario (Baños de Río Tobía)",
+   "tipo": "ermita",
+   "lat": 42.334217,
+   "lon": -2.76122,
+   "siglos": [
+    17
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/banos-de-rio-tobia-ermita-de-la-virgen_19.html"
+   ],
+   "nota": "Ermita barroca de sillería del s. XVII, de una nave de cuatro tramos, costeada por fray Benito de Salazar (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9871117WM1897S (calle Barranco, 2), la dirección que da el blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/banos-de-rio-tobia-ermita-de-la-virgen_19.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL BARRANCO 2, uso religioso)",
+     "id": "9871117WM1897S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9871117WM1897S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "ayuntamiento-banos-rio-tobia",
+   "nombre": "Casa consistorial (antigua alhóndiga) de Baños de Río Tobía",
+   "tipo": "palacio",
+   "lat": 42.33481,
+   "lon": -2.76146,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/banos-de-rio-tobia-ayuntamiento.html"
+   ],
+   "nota": "Palacio de sillería del s. XVI construido como alhóndiga por el obispo de Barcelona fray Benito de Salazar, cuyos escudos luce; reformado en 1929 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9771408WM1897S (plaza del Ayuntamiento, 1). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/banos-de-rio-tobia-ayuntamiento.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ DEL AYUNTAMIENTO 1)",
+     "id": "9771408WM1897S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9771408WM1897S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-plaza-ayuntamiento-3-banos-rio-tobia",
+   "nombre": "Casa solariega de la plaza del Ayuntamiento, 3 (Baños de Río Tobía)",
+   "tipo": "casa_senorial",
+   "lat": 42.33499,
+   "lon": -2.76135,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/11/banos-de-rio-tobia-casa-plaza.html"
+   ],
+   "nota": "Casa solariega del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9872908WM1897S (plaza del Ayuntamiento, 3). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/11/banos-de-rio-tobia-casa-plaza.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ DEL AYUNTAMIENTO 3)",
+     "id": "9872908WM1897S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9872908WM1897S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "palacio-salazar-banos-rio-tobia",
+   "nombre": "Palacio de los Salazar",
+   "tipo": "palacio",
+   "lat": 42.334055,
+   "lon": -2.761576,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/03/banos-de-rio-tobia.html"
+   ],
+   "nota": "Palacio del s. XVII de la familia Salazar, de tres alturas con galería de arcos de medio punto en la última (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9771810WM1897S (calle Presidente Calvo Sotelo, 24, la dirección del blog); el blog copia por error unas coordenadas de Baños de Rioja. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/03/banos-de-rio-tobia.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL PRESIDENTE CALVO SOTELO 24)",
+     "id": "9771810WM1897S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9771810WM1897S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

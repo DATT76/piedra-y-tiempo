@@ -1,0 +1,88 @@
+{
+ "municipio": "Villaverde de Rioja",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytovillaverdederioja.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://aytovillaverdederioja.larioja.org; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytovillaverdederioja.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytovillaverdederioja.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "no responde desde esta máquina (error TLS)"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Villaverde+de+Rioja",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Asunción (Villaverde de Rioja)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-villaverde-rioja",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/villaverde-de-rioja.html"
+   ],
+   "nota": "Iglesia comenzada en el s. XVI y acabada en el XVII (blog Por La Rioja). Coordenadas: centroide de la iglesia OSM way/102872631, a 15 m del punto del blog (parcela de la calle La Iglesia, 2). Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de San Antón",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villaverde-de-rioja-ermita-de-san-anton.html"
+   ],
+   "nota": "construida en 1999"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-asuncion-villaverde-rioja",
+   "nombre": "Iglesia de la Asunción (Villaverde de Rioja)",
+   "tipo": "iglesia",
+   "lat": 42.31992,
+   "lon": -2.813927,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/05/villaverde-de-rioja.html"
+   ],
+   "nota": "Iglesia comenzada en el s. XVI y acabada en el XVII (blog Por La Rioja). Coordenadas: centroide de la iglesia OSM way/102872631, a 15 m del punto del blog (parcela de la calle La Iglesia, 2). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/05/villaverde-de-rioja.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/102872631",
+     "url": "https://www.openstreetmap.org/way/102872631",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/102872631"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

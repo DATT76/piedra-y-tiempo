@@ -1,0 +1,131 @@
+{
+ "municipio": "Daroca de Rioja",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytodarocaderioja.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.darocaderioja.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytodarocaderioja.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Daroca+de+Rioja",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytodarocaderioja.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de San Lorenzo (Daroca de Rioja)",
+   "accion": "alta",
+   "id": "ermita-san-lorenzo-daroca",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/daroca-de-rioja-ermita-de-san-lorenzo.html"
+   ],
+   "nota": "Edificio del s. XVI de mampostería y planta rectangular, con varias modificaciones (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 001500100WM39A, que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de Nuestra Señora del Patrocinio (Daroca de Rioja)",
+   "accion": "alta",
+   "id": "iglesia-patrocinio-daroca",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/daroca-de-rioja.html"
+   ],
+   "nota": "Iglesia de sillería y ladrillo de una nave de dos tramos, con cabecera cuadrangular y torre a los pies; el texto del blog la sitúa entre los ss. XVI y XVIII. Las coordenadas del blog son erróneas (caen en Cornago); se usa el centroide de la parcela catastral de uso religioso 4513822WM3941S (plaza Ma"
+  },
+  {
+   "nombre": "Ermita de San Lamberto",
+   "accion": "duda",
+   "fuentes": [],
+   "nota": "sin edificio en OSM ni parcela catastral que confirme el punto del blog"
+  },
+  {
+   "nombre": "Moral",
+   "accion": "descartado",
+   "fuentes": [],
+   "nota": "árbol"
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-san-lorenzo-daroca",
+   "nombre": "Ermita de San Lorenzo (Daroca de Rioja)",
+   "tipo": "ermita",
+   "lat": 42.3729,
+   "lon": -2.58319,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/daroca-de-rioja-ermita-de-san-lorenzo.html"
+   ],
+   "nota": "Edificio del s. XVI de mampostería y planta rectangular, con varias modificaciones (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 001500100WM39A, que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/daroca-de-rioja-ermita-de-san-lorenzo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (DS DAROCA 5)",
+     "id": "001500100WM39A",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001500100WM39A",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-patrocinio-daroca",
+   "nombre": "Iglesia de Nuestra Señora del Patrocinio (Daroca de Rioja)",
+   "tipo": "iglesia",
+   "lat": 42.37108,
+   "lon": -2.581876,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/05/daroca-de-rioja.html"
+   ],
+   "nota": "Iglesia de sillería y ladrillo de una nave de dos tramos, con cabecera cuadrangular y torre a los pies; el texto del blog la sitúa entre los ss. XVI y XVIII. Las coordenadas del blog son erróneas (caen en Cornago); se usa el centroide de la parcela catastral de uso religioso 4513822WM3941S (plaza Mayor, 3), contigua a la dirección del blog (plaza Mayor, 2). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/05/daroca-de-rioja.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ MAYOR 3)",
+     "id": "4513822WM3941S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4513822WM3941S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

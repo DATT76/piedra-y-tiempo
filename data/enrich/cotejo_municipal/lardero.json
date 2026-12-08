@@ -1,0 +1,213 @@
+{
+ "municipio": "Lardero",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.aytolardero.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/AyuntamientodeLardero",
+   "instagram": "https://www.instagram.com/aytolardero",
+   "x/twitter": "https://x.com/AytoLardero",
+   "otras": "https://www.whatsapp.com/channel/0029VaE8hOlL7UVTBO22J120"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.aytolardero.org/"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://www.aytolardero.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/AyuntamientodeLardero",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/aytolardero",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/AytoLardero",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Lardero",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://www.aytolardero.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Casa de la calle González Gallarza, 19 (Lardero)",
+   "accion": "alta",
+   "id": "casa-gallarza-19-lardero",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/lardero-casa-de-la-calle-gallarza-n-19.html"
+   ],
+   "nota": "Casa con entrada en arco de medio punto del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4275611WM4947N (calle González Gallarza, 19, la dirección del blog), que contiene el punto del blog. Una sola fuente y texto breve."
+  },
+  {
+   "nombre": "Casa de la calle González Gallarza, 13 (Lardero)",
+   "accion": "alta",
+   "id": "casa-gallarza-13-lardero",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/lardero-casa-de-la-calle-gallarza-n-13.html"
+   ],
+   "nota": "Casa de mampostería, sillería y adobe del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4275907WM4947N (calle González Gallarza, 13, la dirección del blog), que contiene el punto del blog. Una sola fuente y texto breve."
+  },
+  {
+   "nombre": "Basílica de San Marcial (Lardero)",
+   "accion": "alta",
+   "id": "basilica-san-marcial-lardero",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/lardero-basilica-de-san-marcial.html"
+   ],
+   "nota": "Templo construido hacia 1716 por Gregorio de Alzola, de una nave de dos tramos con crucero y cúpula; puertas y reja del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 4173304WM4947S (avenida de Entrena, 20 A), que contiene el punto del blog. Una sola fu"
+  },
+  {
+   "nombre": "Humilladero crucero",
+   "accion": "existe",
+   "id": "Q56190320",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/lardero-humilladero-crucero.html"
+   ],
+   "nota": "contratado en 1548 y ampliado desde 1628: coincide"
+  },
+  {
+   "nombre": "Iglesia de San Pedro",
+   "accion": "existe",
+   "id": "osm-w-98052891",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/lardero-iglesia-de-san-pedro.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Esculturas y murales",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/lardero-escultura-vaso-osmotico.html",
+    "https://porlarioja.blogspot.com/2025/07/lardero-escultura-pareja-de-danzantes.html",
+    "https://porlarioja.blogspot.com/2025/06/lardero-mural-lardero-por-la-igualdad.html",
+    "https://porlarioja.blogspot.com/2025/11/lardero-mural-frutos-de-la-tierra-manos.html"
+   ],
+   "nota": "obras de los ss. XX-XXI"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-gallarza-19-lardero",
+   "nombre": "Casa de la calle González Gallarza, 19 (Lardero)",
+   "tipo": "casa_senorial",
+   "lat": 42.42718,
+   "lon": -2.46309,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/lardero-casa-de-la-calle-gallarza-n-19.html"
+   ],
+   "nota": "Casa con entrada en arco de medio punto del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4275611WM4947N (calle González Gallarza, 19, la dirección del blog), que contiene el punto del blog. Una sola fuente y texto breve.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/lardero-casa-de-la-calle-gallarza-n-19.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL GONZALEZ GALLARZA 19)",
+     "id": "4275611WM4947N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4275611WM4947N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-gallarza-13-lardero",
+   "nombre": "Casa de la calle González Gallarza, 13 (Lardero)",
+   "tipo": "casa_senorial",
+   "lat": 42.42711,
+   "lon": -2.46346,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/lardero-casa-de-la-calle-gallarza-n-13.html"
+   ],
+   "nota": "Casa de mampostería, sillería y adobe del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4275907WM4947N (calle González Gallarza, 13, la dirección del blog), que contiene el punto del blog. Una sola fuente y texto breve.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/lardero-casa-de-la-calle-gallarza-n-13.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL GONZALEZ GALLARZA 13)",
+     "id": "4275907WM4947N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4275907WM4947N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "basilica-san-marcial-lardero",
+   "nombre": "Basílica de San Marcial (Lardero)",
+   "tipo": "iglesia",
+   "lat": 42.42464,
+   "lon": -2.46519,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/lardero-basilica-de-san-marcial.html"
+   ],
+   "nota": "Templo construido hacia 1716 por Gregorio de Alzola, de una nave de dos tramos con crucero y cúpula; puertas y reja del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 4173304WM4947S (avenida de Entrena, 20 A), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/lardero-basilica-de-san-marcial.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (AV ENTRENA 20(A))",
+     "id": "4173304WM4947S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4173304WM4947S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

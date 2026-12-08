@@ -1,0 +1,68 @@
+{
+ "municipio": "Sojuela",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://sojuela.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/p/Ayuntamiento-de-Sojuela-100072521044251/ (sin confirmar: página «Ayuntamiento de Sojuela» hallada en buscador)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.sojuela.es/"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://sojuela.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/p/Ayuntamiento-de-Sojuela-100072521044251/",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Sojuela",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://sojuela.es/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María del Pópulo",
+   "accion": "existe",
+   "id": "osm-w-102217687",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/sojuela-iglesia-de-santa-maria-del.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Monasterio de San Julián (muros de la primera mitad del s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/sojuela-monasterio-de-san-julian.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Neveras",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/sojuela-neveras.html"
+   ],
+   "nota": "neveras (fuera de tipología)"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

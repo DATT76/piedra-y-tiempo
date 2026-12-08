@@ -1,0 +1,302 @@
+{
+ "municipio": "Canales de la Sierra",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://canalesdelasierra.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org); Solo sede electrónica (Gestiona) localizada"
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "https://canalesdelasierra.sedelectronica.es/info.0",
+   "tipo": "sede electrónica (sin patrimonio)",
+   "leida": false,
+   "nota": "el Excel no da web municipal"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Canales+de+la+Sierra",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María",
+   "accion": "existe",
+   "id": "osm-w-791949790",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-iglesia-de-santa.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Antón",
+   "accion": "existe",
+   "id": "osm-w-95830971",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-ermita-de-san.html"
+   ],
+   "nota": "1634: coincide"
+  },
+  {
+   "nombre": "Ermita de la Soledad (Canales de la Sierra)",
+   "accion": "correccion",
+   "id": "osm-w-100475012",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-ermita-de-la.html"
+   ],
+   "nota": "nombre con mayúsculas indebidas («De La»)"
+  },
+  {
+   "nombre": "Ermita de San Cristóbal (Canales de la Sierra)",
+   "accion": "correccion",
+   "id": "Q43114938",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-iglesia-de-san.html"
+   ],
+   "nota": "el blog la remonta al s. XII y la da por rematada en el XVII; es la única ermita porticada de La Rioja"
+  },
+  {
+   "nombre": "Crucero de Canales",
+   "accion": "correccion",
+   "id": "Q56190040",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-crucero.html"
+   ],
+   "nota": "estaba asignado a Villavelayo; el punto cae en Canales de la Sierra (Catastro: calle Félix Iturriaga, 2)"
+  },
+  {
+   "nombre": "Ermita de San Juan de Mata",
+   "accion": "correccion",
+   "id": "osm-w-231618784",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-ermita-de-san-juan.html"
+   ],
+   "nota": "estaba asignada a Villavelayo; el punto cae en Canales de la Sierra (Catastro: polígono 4, parcela 919, San Juan); nombre completo según el blog (levantada en 1767)"
+  },
+  {
+   "nombre": "Antigua iglesia de San Andrés (Teatro de Canales)",
+   "accion": "alta",
+   "id": "iglesia-san-andres-teatro-canales",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-teatro.html"
+   ],
+   "nota": "Antigua iglesia de San Andrés del s. XIII, después ermita, convertida en teatro en 1771 (el más antiguo de La Rioja); cerrado en 1988 por su deterioro (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 8157003VM9685N (calle San Andrés, 1, la dirección del blog). Una sola fuente."
+  },
+  {
+   "nombre": "Palacio de Fernán González (Canales de la Sierra)",
+   "accion": "alta",
+   "id": "palacio-fernan-gonzalez-canales",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-palacio-de-fernan.html"
+   ],
+   "nota": "Edificio de dos plantas de mampostería con esquinas de sillería, del s. XVII (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/95831014 («Ruinas del Palacio de Fernán González»), a 10 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de la calle Félix Iturriaga, 12 (Canales de la Sierra)",
+   "accion": "alta",
+   "id": "casa-felix-iturriaga-12-canales",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-casa-calle-felix.html"
+   ],
+   "nota": "Casa del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 8156019VM9685N (calle Félix Iturriaga, 12), a unos 12 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de la calle San Cristóbal, 12 («posiblemente del s. XVIII»)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-casa-calle-san.html"
+   ],
+   "nota": "Catastro no encuentra el n.º 12; el punto cae en el n.º 14"
+  },
+  {
+   "nombre": "Puente de Barbullón (s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-puente-de-barbullon.html"
+   ],
+   "nota": "el blog no da coordenadas y no hay puente identificable en OSM"
+  },
+  {
+   "nombre": "Puente de la Iglesia (s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-puente-de-la.html"
+   ],
+   "nota": "el blog no da coordenadas y no hay puente identificable en OSM"
+  },
+  {
+   "nombre": "Puente del Ayuntamiento (s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/canales-de-la-sierra.html"
+   ],
+   "nota": "el blog no da coordenadas y no hay puente identificable en OSM"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-andres-teatro-canales",
+   "nombre": "Antigua iglesia de San Andrés (Teatro de Canales)",
+   "tipo": "iglesia",
+   "lat": 42.14127,
+   "lon": -3.02395,
+   "siglos": [
+    13,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-teatro.html"
+   ],
+   "nota": "Antigua iglesia de San Andrés del s. XIII, después ermita, convertida en teatro en 1771 (el más antiguo de La Rioja); cerrado en 1988 por su deterioro (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 8157003VM9685N (calle San Andrés, 1, la dirección del blog). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-teatro.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL S ANDRES 1)",
+     "id": "8157003VM9685N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8157003VM9685N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "palacio-fernan-gonzalez-canales",
+   "nombre": "Palacio de Fernán González (Canales de la Sierra)",
+   "tipo": "palacio",
+   "lat": 42.144172,
+   "lon": -3.024821,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-palacio-de-fernan.html"
+   ],
+   "nota": "Edificio de dos plantas de mampostería con esquinas de sillería, del s. XVII (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/95831014 («Ruinas del Palacio de Fernán González»), a 10 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-palacio-de-fernan.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/95831014",
+     "url": "https://www.openstreetmap.org/way/95831014",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/95831014"
+   ],
+   "ruinas": true,
+   "estado": "En ruinas"
+  },
+  {
+   "id": "casa-felix-iturriaga-12-canales",
+   "nombre": "Casa de la calle Félix Iturriaga, 12 (Canales de la Sierra)",
+   "tipo": "casa_senorial",
+   "lat": 42.140735,
+   "lon": -3.024057,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-casa-calle-felix.html"
+   ],
+   "nota": "Casa del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 8156019VM9685N (calle Félix Iturriaga, 12), a unos 12 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-casa-calle-felix.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL FELIX ITURRIAGA 12)",
+     "id": "8156019VM9685N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8156019VM9685N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-100475012",
+   "motivo": "nombre con mayúsculas indebidas («De La»)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-ermita-de-la.html"
+   ],
+   "set": {
+    "nombre": "Ermita de la Soledad"
+   }
+  },
+  {
+   "id": "Q43114938",
+   "motivo": "el blog la remonta al s. XII y la da por rematada en el XVII; es la única ermita porticada de La Rioja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-iglesia-de-san.html"
+   ],
+   "set": {
+    "nombre": "Ermita de San Cristóbal"
+   },
+   "datacion": {
+    "siglos": [
+     12,
+     17
+    ],
+    "estilos": [
+     "románico"
+    ],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-iglesia-de-san.html"
+    ],
+    "nota": "Construcción iniciada en el s. XII y rematada en el XVII; una nave de cinco tramos con dos pórticos (blog Por La Rioja)."
+   }
+  },
+  {
+   "id": "Q56190040",
+   "motivo": "estaba asignado a Villavelayo; el punto cae en Canales de la Sierra (Catastro: calle Félix Iturriaga, 2)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-crucero.html"
+   ],
+   "set": {
+    "municipio": "Canales de la Sierra"
+   }
+  },
+  {
+   "id": "osm-w-231618784",
+   "motivo": "estaba asignada a Villavelayo; el punto cae en Canales de la Sierra (Catastro: polígono 4, parcela 919, San Juan); nombre completo según el blog (levantada en 1767)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/canales-de-la-sierra-ermita-de-san-juan.html"
+   ],
+   "set": {
+    "municipio": "Canales de la Sierra",
+    "nombre": "Ermita de San Juan de Mata"
+   }
+  }
+ ]
+}

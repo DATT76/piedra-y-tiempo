@@ -1,0 +1,117 @@
+{
+ "municipio": "Tobía",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.tobia.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/tobia.larioja"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.tobia.es"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://www.tobia.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/tobia.larioja",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.tobia.es/el-pueblo/",
+   "tipo": "web municipal: el pueblo",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/2021/04/tobia.html",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Nuestra Señora de los Ángeles (Tobía)",
+   "accion": "alta",
+   "id": "osm-n-11875142425",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/tobia-iglesia-de-nuestra-senora-de-los.html",
+    "https://porlarioja.blogspot.com/2021/04/tobia.html",
+    "https://www.tobia.es/el-pueblo/"
+   ],
+   "nota": "Iglesia de una nave de tres tramos en sillarejo y sillería, con torre de dos cuerpos, «en estilo Reyes Católicos» de comienzos del s. XVI (blog Por La Rioja); la web municipal la describe sin fecha. Coordenadas: centroide de la parcela catastral de uso religioso 5330303WM1853S (calle Real de Abajo, "
+  },
+  {
+   "nombre": "Fuente, lavadero y Fuente Manantona",
+   "accion": "descartado",
+   "fuentes": [
+    "https://www.tobia.es/el-pueblo/"
+   ],
+   "nota": "fuentes y lavadero (fuera de tipología)"
+  }
+ ],
+ "altas": [
+  {
+   "id": "osm-n-11875142425",
+   "nombre": "Iglesia de Nuestra Señora de los Ángeles (Tobía)",
+   "tipo": "iglesia",
+   "lat": 42.298108,
+   "lon": -2.815591,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/tobia-iglesia-de-nuestra-senora-de-los.html",
+    "https://porlarioja.blogspot.com/2021/04/tobia.html",
+    "https://www.tobia.es/el-pueblo/"
+   ],
+   "nota": "Iglesia de una nave de tres tramos en sillarejo y sillería, con torre de dos cuerpos, «en estilo Reyes Católicos» de comienzos del s. XVI (blog Por La Rioja); la web municipal la describe sin fecha. Coordenadas: centroide de la parcela catastral de uso religioso 5330303WM1853S (calle Real de Abajo, 9, la dirección del blog), junto al nodo OSM node/11875142425 (antes excluido por tipo desconocido; nombre mal escrito en OSM).",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/tobia-iglesia-de-nuestra-senora-de-los.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/04/tobia.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "tobia.es",
+     "id": null,
+     "url": "https://www.tobia.es/el-pueblo/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL REAL DE ABAJO 9, uso religioso)",
+     "id": "5330303WM1853S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5330303WM1853S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "node/11875142425",
+     "url": "https://www.openstreetmap.org/node/11875142425",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "node/11875142425"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

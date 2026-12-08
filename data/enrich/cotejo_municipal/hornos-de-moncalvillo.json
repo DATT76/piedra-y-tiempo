@@ -1,0 +1,44 @@
+{
+ "municipio": "Hornos de Moncalvillo",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://ayuntamientohornosdemoncalvillo.multiespaciosweb.com/",
+  "redes": {
+   "otras": "Sede electrónica: https://hornosdemoncalvillo.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://ayuntamientohornosdemoncalvillo.multiespaciosweb.com/; Enlace oficial larioja.org; responde 403 a robots, no se pudo leer.; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://ayuntamientohornosdemoncalvillo.multiespaciosweb.com/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Hornos+de+Moncalvillo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita del Cristo",
+   "accion": "descartado",
+   "fuentes": [],
+   "nota": "construcción reciente (1994) sobre restos de otra (ya excluida)"
+  },
+  {
+   "nombre": "Iglesia de la Asunción",
+   "accion": "existe",
+   "id": "osm-w-98048271",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

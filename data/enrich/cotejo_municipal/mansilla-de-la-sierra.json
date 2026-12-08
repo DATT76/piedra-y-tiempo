@@ -1,0 +1,79 @@
+{
+ "municipio": "Mansilla de la Sierra",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytomansilladelasierra.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.mansilla.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytomansilladelasierra.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytomansilladelasierra.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "no responde desde esta máquina (error TLS)"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Mansilla+de+la+Sierra",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de Santa Catalina (Mansilla de la Sierra)",
+   "accion": "correccion",
+   "id": "Q137885140",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/mansilla-de-la-sierra-ermita-de-santa.html"
+   ],
+   "nota": "estaba asignada a Villavelayo; el punto cae en Mansilla de la Sierra (Catastro: polígono 8, parcela 90)"
+  },
+  {
+   "nombre": "Iglesia de la Concepción",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/mansilla-de-la-sierra-iglesia-de-la.html"
+   ],
+   "nota": "construida en 1960 al trasladar el pueblo"
+  },
+  {
+   "nombre": "Antiguo pueblo sumergido",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/mansilla-de-la-sierra-antiguo-pueblo.html"
+   ],
+   "nota": "núcleo anegado en los años 60 del s. XX; no es un edificio concreto"
+  },
+  {
+   "nombre": "Puente de Suso (s. XVI, trasladado en 2000)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/mansilla-de-la-sierra.html"
+   ],
+   "nota": "el punto cae en una parcela de la calle Carretera y no hay puente en OSM"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "Q137885140",
+   "motivo": "estaba asignada a Villavelayo; el punto cae en Mansilla de la Sierra (Catastro: polígono 8, parcela 90)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/mansilla-de-la-sierra-ermita-de-santa.html"
+   ],
+   "set": {
+    "municipio": "Mansilla de la Sierra"
+   }
+  }
+ ]
+}

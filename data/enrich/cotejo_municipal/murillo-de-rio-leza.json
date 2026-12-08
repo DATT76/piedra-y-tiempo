@@ -1,0 +1,70 @@
+{
+ "municipio": "Murillo de Río Leza",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.murilloderioleza.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.murilloderioleza.org"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://www.murilloderioleza.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Murillo+de+Río+Leza",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Esteban",
+   "accion": "existe",
+   "id": "Q5117088",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/murillo-de-rio-leza-iglesia-de-san.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Casa blasonada de la calle Mayor (arcos del s. XVII, cuerpo del XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/murillo-de-rio-leza-casa-blasonada.html"
+   ],
+   "nota": "la dirección del blog no da número; el punto cae en la calle Mayor, 58"
+  },
+  {
+   "nombre": "Ermita de Santa Ana (crucero del s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/murillo-de-rio-leza-ermita-de-santa-ana.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de San Vicente (restos del s. XIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/murillo-de-rio-leza-ermita-de-san.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación; solo queda parte del hastial sur"
+  },
+  {
+   "nombre": "Ermita de la Virgen del Cortijo (ss. XVI-XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/murillo-de-rio-leza.html"
+   ],
+   "nota": "el punto cae en una parcela rústica de uso industrial agrario, sin ermita en OSM"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

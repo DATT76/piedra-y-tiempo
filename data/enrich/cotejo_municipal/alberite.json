@@ -1,0 +1,174 @@
+{
+ "municipio": "Alberite",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.alberite.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/ayuntamientoalberite",
+   "instagram": "https://www.instagram.com/ayuntamiento_alberite",
+   "x/twitter": "https://x.com/aytoalberite"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://alberite.org/; Web en Guía de la Comunicación: www.ayuntamientodealberite.org (distinta; se mantiene la verificada)."
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://www.alberite.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/ayuntamientoalberite",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ayuntamiento_alberite",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/aytoalberite",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Alberite",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Martín",
+   "accion": "existe",
+   "id": "Q5910729",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/alberite-iglesia-de-san-martin.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Palacio de la plaza de José María Trevijano, 1 (Alberite)",
+   "accion": "alta",
+   "id": "palacio-jose-maria-trevijano-1-alberite",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/alberite-palacio.html"
+   ],
+   "nota": "Palacio renacentista del s. XVI de cuatro plantas, las dos primeras de sillería y las superiores de ladrillo (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 6051501WM4965S (plaza José M. Trevijano, 1, la dirección del blog); el punto del blog cae en el n.º 2, a unos 29 m. Una sol"
+  },
+  {
+   "nombre": "Casa palacio de la plaza de España, 2 (Alberite)",
+   "accion": "alta",
+   "id": "casa-palacio-plaza-espana-2-alberite",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/alberite-casa-palacio_27.html"
+   ],
+   "nota": "Casa del s. XVI con planta baja de sillería y escudo del s. XVII de la casa y solar de Sáez de Medrano (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 6051502WM4965S (plaza de España, 2, la dirección del blog), a unos 20 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa palacio de la plaza de España, 1 (quizá de Pedro de Aguilera, s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/alberite-casa-palacio.html"
+   ],
+   "nota": "la dirección del blog (plaza de España, 1) y su punto no coinciden con la misma parcela; el punto cae junto a la iglesia"
+  },
+  {
+   "nombre": "Torre fuerte de doña Urraca (s. XII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/alberite.html"
+   ],
+   "nota": "sobre sus restos se ha construido una vivienda; el punto cae en la calle Torre, 10 (parcela residencial) y no se distingue resto visible"
+  },
+  {
+   "nombre": "Ermita de la Antigua",
+   "accion": "descartado",
+   "fuentes": [],
+   "nota": "inaugurada en 2009 (ya excluida)"
+  },
+  {
+   "nombre": "Esculturas",
+   "accion": "descartado",
+   "fuentes": [],
+   "nota": "obras contemporáneas"
+  }
+ ],
+ "altas": [
+  {
+   "id": "palacio-jose-maria-trevijano-1-alberite",
+   "nombre": "Palacio de la plaza de José María Trevijano, 1 (Alberite)",
+   "tipo": "palacio",
+   "lat": 42.405877,
+   "lon": -2.441255,
+   "siglos": [
+    16
+   ],
+   "estilos": [
+    "renacentista"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/alberite-palacio.html"
+   ],
+   "nota": "Palacio renacentista del s. XVI de cuatro plantas, las dos primeras de sillería y las superiores de ladrillo (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 6051501WM4965S (plaza José M. Trevijano, 1, la dirección del blog); el punto del blog cae en el n.º 2, a unos 29 m. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/alberite-palacio.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ JOSE M TREVIJANO 1)",
+     "id": "6051501WM4965S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6051501WM4965S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-palacio-plaza-espana-2-alberite",
+   "nombre": "Casa palacio de la plaza de España, 2 (Alberite)",
+   "tipo": "casa_senorial",
+   "lat": 42.405846,
+   "lon": -2.441126,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/alberite-casa-palacio_27.html"
+   ],
+   "nota": "Casa del s. XVI con planta baja de sillería y escudo del s. XVII de la casa y solar de Sáez de Medrano (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 6051502WM4965S (plaza de España, 2, la dirección del blog), a unos 20 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/alberite-casa-palacio_27.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ ESPAÑA 2)",
+     "id": "6051502WM4965S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6051502WM4965S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

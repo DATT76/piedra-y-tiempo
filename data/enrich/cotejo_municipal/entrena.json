@@ -1,0 +1,117 @@
+{
+ "municipio": "Entrena",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoentrena.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Ayuntamiento-de-Entrena/100069822176239"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.entrena.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://aytoentrena.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/people/Ayuntamiento-de-Entrena/100069822176239",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Entrena",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytoentrena.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Convento de Santa Clara (Entrena)",
+   "accion": "alta",
+   "id": "convento-santa-clara-entrena",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/entrena-convento-de-santa-clara.html"
+   ],
+   "nota": "Convento de estilo Reyes Católicos fundado en 1513 por Carlos Ramírez de Arellano y Juana de Zúñiga, condes de Aguilar y señores de Cameros; retablo mayor barroco del s. XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/96957899, que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa blasonada de la plaza del Coso (s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/entrena-casa-blasonada.html"
+   ],
+   "nota": "sin número en la dirección; ni la parcela ni OSM permiten identificar el edificio"
+  },
+  {
+   "nombre": "Crucero de Entrena",
+   "accion": "existe",
+   "id": "Q56190194",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Santa Ana",
+   "accion": "existe",
+   "id": "osm-n-6702698736",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "iglesia de San Martín (Entrena)",
+   "accion": "existe",
+   "id": "Q5117113",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "convento-santa-clara-entrena",
+   "nombre": "Convento de Santa Clara (Entrena)",
+   "tipo": "convento",
+   "lat": 42.389262,
+   "lon": -2.53359,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/entrena-convento-de-santa-clara.html"
+   ],
+   "nota": "Convento de estilo Reyes Católicos fundado en 1513 por Carlos Ramírez de Arellano y Juana de Zúñiga, condes de Aguilar y señores de Cameros; retablo mayor barroco del s. XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/96957899, que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/entrena-convento-de-santa-clara.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/96957899",
+     "url": "https://www.openstreetmap.org/way/96957899",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/96957899"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

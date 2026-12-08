@@ -1,0 +1,318 @@
+{
+ "municipio": "Brieva de Cameros",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytobrievadecameros.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Brieva-de-Cameros/100063592686003"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.brieva.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "https://aytobrievadecameros.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/people/Brieva-de-Cameros/100063592686003",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://aytobrievadecameros.larioja.org/brieva-de-cameros/arte/iglesia-parroquial-de-san-miguel",
+   "tipo": "web municipal: San Miguel",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytobrievadecameros.larioja.org/brieva-de-cameros/arte/iglesia-de-santa-maria-de-barruso",
+   "tipo": "web municipal: Barruso, Soledad, crucero",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Brieva+de+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María de Barruso",
+   "accion": "existe",
+   "id": "osm-w-793422983",
+   "fuentes": [
+    "https://aytobrievadecameros.larioja.org/brieva-de-cameros/arte/iglesia-de-santa-maria-de-barruso",
+    "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-iglesia-de-santa.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Crucero de Brieva",
+   "accion": "existe",
+   "id": "Q56190007",
+   "fuentes": [
+    "https://aytobrievadecameros.larioja.org/brieva-de-cameros/arte/iglesia-de-santa-maria-de-barruso"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Soledad (Brieva de Cameros)",
+   "accion": "correccion",
+   "id": "osm-n-7780758955",
+   "fuentes": [
+    "https://aytobrievadecameros.larioja.org/brieva-de-cameros/arte/iglesia-de-santa-maria-de-barruso",
+    "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-ermita-de-la-soledad.html"
+   ],
+   "nota": "la web y el blog le dan origen en el s. XVI con reconstrucciones o añadidos del XVIII; nombre con minúscula"
+  },
+  {
+   "nombre": "Iglesia de San Miguel (Brieva de Cameros)",
+   "accion": "alta",
+   "id": "iglesia-san-miguel-brieva",
+   "fuentes": [
+    "https://aytobrievadecameros.larioja.org/brieva-de-cameros/arte/iglesia-parroquial-de-san-miguel",
+    "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-iglesia-de-san-miguel.html"
+   ],
+   "nota": "Parroquia de finales del s. XV y comienzos del XVI, de sillarejo y sillería, con dos naves y crucerías estrelladas; pórtico del XVII y retablo mayor neoclásico de 1805-1808 (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 7183001WM1678S (plaza Pedr"
+  },
+  {
+   "nombre": "Puente de Barruso",
+   "accion": "alta",
+   "id": "puente-barruso-brieva",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-puente-de-barruso.html"
+   ],
+   "nota": "Puente de los ss. XV y XVI, con alguna modificación posterior (blog Por La Rioja). Coordenadas: centroide del puente OSM way/282348557, a 4 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Puente del Frontón",
+   "accion": "alta",
+   "id": "puente-del-fronton-brieva",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/03/brieva-de-cameros.html"
+   ],
+   "nota": "Puente de sillería del s. XVI, reformado con mampostería en el XVII y reforzado con hormigón en el XX (blog Por La Rioja). Coordenadas: centroide del puente OSM way/511109066 (calle Brieva), a 2 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de la calle Ángel Sánchez, 8 (Brieva de Cameros)",
+   "accion": "alta",
+   "id": "casa-angel-sanchez-8-brieva",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-casa-en-calle-angel.html"
+   ],
+   "nota": "Casa con escudo del s. XVIII en la fachada (blog Por La Rioja). Coordenadas: parcela catastral 6983635WM1668S (calle Ángel Sánchez Esteban, 8), dentro del edificio OSM way/95830687. Una sola fuente."
+  },
+  {
+   "nombre": "Humilladero (s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-humilladero.html",
+    "https://aytobrievadecameros.larioja.org/brieva-de-cameros/arte/iglesia-de-santa-maria-de-barruso"
+   ],
+   "nota": "el blog le da el mismo punto que a un crucero, a 250 m del crucero de la ficha; la web lo sitúa junto a la columna del crucero, en el camino de Anguiano"
+  },
+  {
+   "nombre": "Casa de la plaza Marquesa de la Felguera, 2 (escudo rococó, s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-casa-en-plaza.html"
+   ],
+   "nota": "Catastro no encuentra la dirección y el punto cae en la calle Real, 2"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-miguel-brieva",
+   "nombre": "Iglesia de San Miguel (Brieva de Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.16499,
+   "lon": -2.79478,
+   "siglos": [
+    15,
+    16,
+    17
+   ],
+   "estilos": [
+    "gótico"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://aytobrievadecameros.larioja.org/brieva-de-cameros/arte/iglesia-parroquial-de-san-miguel",
+    "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-iglesia-de-san-miguel.html"
+   ],
+   "nota": "Parroquia de finales del s. XV y comienzos del XVI, de sillarejo y sillería, con dos naves y crucerías estrelladas; pórtico del XVII y retablo mayor neoclásico de 1805-1808 (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 7183001WM1678S (plaza Pedro Duro, 1), junto a la iglesia de OSM way/95830762.",
+   "fuentes": [
+    {
+     "fuente": "aytobrievadecameros.larioja.org",
+     "id": null,
+     "url": "https://aytobrievadecameros.larioja.org/brieva-de-cameros/arte/iglesia-parroquial-de-san-miguel",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-iglesia-de-san-miguel.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ D PEDRO DURO 1, uso religioso)",
+     "id": "7183001WM1678S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7183001WM1678S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/95830762",
+     "url": "https://www.openstreetmap.org/way/95830762",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/95830762"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "puente-barruso-brieva",
+   "nombre": "Puente de Barruso",
+   "tipo": "puente",
+   "lat": 42.164902,
+   "lon": -2.798288,
+   "siglos": [
+    15,
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-puente-de-barruso.html"
+   ],
+   "nota": "Puente de los ss. XV y XVI, con alguna modificación posterior (blog Por La Rioja). Coordenadas: centroide del puente OSM way/282348557, a 4 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-puente-de-barruso.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/282348557",
+     "url": "https://www.openstreetmap.org/way/282348557",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/282348557"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "puente-del-fronton-brieva",
+   "nombre": "Puente del Frontón",
+   "tipo": "puente",
+   "lat": 42.164208,
+   "lon": -2.794889,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/03/brieva-de-cameros.html"
+   ],
+   "nota": "Puente de sillería del s. XVI, reformado con mampostería en el XVII y reforzado con hormigón en el XX (blog Por La Rioja). Coordenadas: centroide del puente OSM way/511109066 (calle Brieva), a 2 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/03/brieva-de-cameros.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/511109066",
+     "url": "https://www.openstreetmap.org/way/511109066",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/511109066"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "casa-angel-sanchez-8-brieva",
+   "nombre": "Casa de la calle Ángel Sánchez, 8 (Brieva de Cameros)",
+   "tipo": "casa_senorial",
+   "lat": 42.16493,
+   "lon": -2.79557,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-casa-en-calle-angel.html"
+   ],
+   "nota": "Casa con escudo del s. XVIII en la fachada (blog Por La Rioja). Coordenadas: parcela catastral 6983635WM1668S (calle Ángel Sánchez Esteban, 8), dentro del edificio OSM way/95830687. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-casa-en-calle-angel.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL ANGEL SCHEZ EST 8)",
+     "id": "6983635WM1668S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6983635WM1668S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/95830687",
+     "url": "https://www.openstreetmap.org/way/95830687",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/95830687"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-n-7780758955",
+   "motivo": "la web y el blog le dan origen en el s. XVI con reconstrucciones o añadidos del XVIII; nombre con minúscula",
+   "src": [
+    "https://aytobrievadecameros.larioja.org/brieva-de-cameros/arte/iglesia-de-santa-maria-de-barruso",
+    "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-ermita-de-la-soledad.html"
+   ],
+   "set": {
+    "nombre": "Ermita de la Soledad"
+   },
+   "datacion": {
+    "siglos": [
+     16,
+     18
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://aytobrievadecameros.larioja.org/brieva-de-cameros/arte/iglesia-de-santa-maria-de-barruso",
+     "https://porlarioja.blogspot.com/2025/07/brieva-de-cameros-ermita-de-la-soledad.html"
+    ],
+    "nota": "Parece remontarse al s. XVI, con reconstrucciones del XVIII (web municipal y blog Por La Rioja)."
+   }
+  }
+ ]
+}

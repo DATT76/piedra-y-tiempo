@@ -1,0 +1,186 @@
+{
+ "municipio": "Galilea",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://galilea.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/Galilea-1637921099779103",
+   "instagram": "https://www.instagram.com/octaviolea_galilea"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.galilea.es"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://galilea.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/Galilea-1637921099779103",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/octaviolea_galilea",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Galilea",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://galilea.es/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Vicente (Galilea)",
+   "accion": "alta",
+   "id": "iglesia-san-vicente-galilea",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/galilea.html"
+   ],
+   "nota": "Iglesia comenzada en la primera mitad del s. XVI y terminada a fines de ese siglo o comienzos del XVII, con capillas barrocas del XVII y del XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 2887501WM6828N, que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de la Virgen de Gracia (Galilea)",
+   "accion": "alta",
+   "id": "osm-w-460637507",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/galilea-ermita-de-la-virgen-de-gracia.html"
+   ],
+   "nota": "Ermita de mampostería y ladrillo del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la capilla OSM way/460637507, a 16 m del punto del blog, que cae en la parcela catastral de uso religioso 3291401WM6839S (calle Alberto Villanueva, 75, la dirección del blog). Una sola fuente."
+  },
+  {
+   "nombre": "Casa del Arzobispo (Galilea)",
+   "accion": "alta",
+   "id": "casa-del-arzobispo-galilea",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/galilea-casa-del-arzobispo.html"
+   ],
+   "nota": "Casa mandada construir en 1663 por el arzobispo Diego de Tejada (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2988515WM6828N (calle Alberto Villanueva, 3, la dirección del blog), que contiene el punto del blog. Una sola fuente."
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-vicente-galilea",
+   "nombre": "Iglesia de San Vicente (Galilea)",
+   "tipo": "iglesia",
+   "lat": 42.34773,
+   "lon": -2.23712,
+   "siglos": [
+    16,
+    17,
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/05/galilea.html"
+   ],
+   "nota": "Iglesia comenzada en la primera mitad del s. XVI y terminada a fines de ese siglo o comienzos del XVII, con capillas barrocas del XVII y del XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 2887501WM6828N, que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/05/galilea.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ FERNANDO MUÑOZ SERRANO 1)",
+     "id": "2887501WM6828N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2887501WM6828N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "osm-w-460637507",
+   "nombre": "Ermita de la Virgen de Gracia (Galilea)",
+   "tipo": "ermita",
+   "lat": 42.350883,
+   "lon": -2.233018,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/galilea-ermita-de-la-virgen-de-gracia.html"
+   ],
+   "nota": "Ermita de mampostería y ladrillo del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la capilla OSM way/460637507, a 16 m del punto del blog, que cae en la parcela catastral de uso religioso 3291401WM6839S (calle Alberto Villanueva, 75, la dirección del blog). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/galilea-ermita-de-la-virgen-de-gracia.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/460637507",
+     "url": "https://www.openstreetmap.org/way/460637507",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (CL ALBERTO VILLANUEVA 75)",
+     "id": "3291401WM6839S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3291401WM6839S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/460637507"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "casa-del-arzobispo-galilea",
+   "nombre": "Casa del Arzobispo (Galilea)",
+   "tipo": "casa_senorial",
+   "lat": 42.34793,
+   "lon": -2.23692,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/galilea-casa-del-arzobispo.html"
+   ],
+   "nota": "Casa mandada construir en 1663 por el arzobispo Diego de Tejada (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2988515WM6828N (calle Alberto Villanueva, 3, la dirección del blog), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/galilea-casa-del-arzobispo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL ALBERTO VILLANUEVA 3)",
+     "id": "2988515WM6828N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2988515WM6828N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

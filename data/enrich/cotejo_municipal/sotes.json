@@ -1,0 +1,203 @@
+{
+ "municipio": "Sotés",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytosotes.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ayuntamientosotes.com; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytosotes.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Sotés",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytosotes.larioja.org/el-municipio/arte",
+   "tipo": "web municipal: arte",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Martín (Sotés)",
+   "accion": "alta",
+   "id": "iglesia-san-martin-sotes",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/sotes-iglesia-de-san-martin.html",
+    "https://aytosotes.larioja.org/el-municipio/arte"
+   ],
+   "nota": "Obra tardogótica de 1510 (portada y capilla mayor), torre de la segunda mitad del XVI, pórtico de Pedro de Aguilera de 1644 y nave y capillas barrocas de hacia 1713; el cuerpo alto de la torre se rehízo en 1943 (blog Por La Rioja; la web municipal la describe como renacentista con pórtico gótico-fla"
+  },
+  {
+   "nombre": "Palacio del marqués de Castelflorite (Sotés)",
+   "accion": "alta",
+   "id": "palacio-marques-castelflorite-sotes",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/sotes.html",
+    "https://aytosotes.larioja.org/el-municipio/arte"
+   ],
+   "nota": "Casa de dos plantas del s. XVIII, la baja de sillería y la alta de ladrillo; hoy bodega y albergue (blog Por La Rioja, que escribe «Caltelflorite», y web municipal). Coordenadas: centroide de la parcela catastral 2844101WM3924S (calle Conde de Garay, 25, la dirección del blog), que contiene el punto"
+  },
+  {
+   "nombre": "Palacete de Alesón (Sotés)",
+   "accion": "alta",
+   "id": "palacete-aleson-sotes",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/sotes-palacete-de-aleson.html",
+    "https://aytosotes.larioja.org/el-municipio/arte"
+   ],
+   "nota": "Palacio de sillería; el blog lo da del s. XVIII con orígenes en el XVI (habitado por los Alesón en 1580) y la web municipal de los ss. XVI-XVII; hoy casa rural. Coordenadas: centroide de la parcela catastral 2744601WM3924S (calle Iglesia, 9, la dirección del blog), a unos 10 m del punto del blog."
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-martin-sotes",
+   "nombre": "Iglesia de San Martín (Sotés)",
+   "tipo": "iglesia",
+   "lat": 42.40015,
+   "lon": -2.60228,
+   "siglos": [
+    16,
+    17,
+    18
+   ],
+   "estilos": [
+    "gótico",
+    "barroco"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/sotes-iglesia-de-san-martin.html",
+    "https://aytosotes.larioja.org/el-municipio/arte"
+   ],
+   "nota": "Obra tardogótica de 1510 (portada y capilla mayor), torre de la segunda mitad del XVI, pórtico de Pedro de Aguilera de 1644 y nave y capillas barrocas de hacia 1713; el cuerpo alto de la torre se rehízo en 1943 (blog Por La Rioja; la web municipal la describe como renacentista con pórtico gótico-flamígero). Coordenadas: centroide de la parcela catastral de uso religioso 2844301WM3924S (calle Iglesia), a 7 m del punto del blog; el edificio OSM way/101816826 está a 21 m.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/sotes-iglesia-de-san-martin.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytosotes.larioja.org",
+     "id": null,
+     "url": "https://aytosotes.larioja.org/el-municipio/arte",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL IGLESIA)",
+     "id": "2844301WM3924S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2844301WM3924S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/101816826",
+     "url": "https://www.openstreetmap.org/way/101816826",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/101816826"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "palacio-marques-castelflorite-sotes",
+   "nombre": "Palacio del marqués de Castelflorite (Sotés)",
+   "tipo": "palacio",
+   "lat": 42.3994,
+   "lon": -2.60257,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/04/sotes.html",
+    "https://aytosotes.larioja.org/el-municipio/arte"
+   ],
+   "nota": "Casa de dos plantas del s. XVIII, la baja de sillería y la alta de ladrillo; hoy bodega y albergue (blog Por La Rioja, que escribe «Caltelflorite», y web municipal). Coordenadas: centroide de la parcela catastral 2844101WM3924S (calle Conde de Garay, 25, la dirección del blog), que contiene el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/04/sotes.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytosotes.larioja.org",
+     "id": null,
+     "url": "https://aytosotes.larioja.org/el-municipio/arte",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL CONDE GARAY 25)",
+     "id": "2844101WM3924S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2844101WM3924S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "palacete-aleson-sotes",
+   "nombre": "Palacete de Alesón (Sotés)",
+   "tipo": "casa_senorial",
+   "lat": 42.399726,
+   "lon": -2.602976,
+   "siglos": [
+    16,
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/sotes-palacete-de-aleson.html",
+    "https://aytosotes.larioja.org/el-municipio/arte"
+   ],
+   "nota": "Palacio de sillería; el blog lo da del s. XVIII con orígenes en el XVI (habitado por los Alesón en 1580) y la web municipal de los ss. XVI-XVII; hoy casa rural. Coordenadas: centroide de la parcela catastral 2744601WM3924S (calle Iglesia, 9, la dirección del blog), a unos 10 m del punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/sotes-palacete-de-aleson.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytosotes.larioja.org",
+     "id": null,
+     "url": "https://aytosotes.larioja.org/el-municipio/arte",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL IGLESIA 9)",
+     "id": "2744601WM3924S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2744601WM3924S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false,
+   "segun": {
+    "es": "Según algunas fuentes, el palacio es de los ss. XVI-XVII; según otras, del s. XVIII, con orígenes en el XVI.",
+    "en": "According to some sources, the palace dates from the 16th-17th centuries; according to others, from the 18th century, with 16th-century origins.",
+    "fr": "Selon certaines sources, le palais date des XVIe-XVIIe siècles ; selon d’autres, du XVIIIe siècle, avec des origines au XVIe."
+   }
+  }
+ ],
+ "correcciones": []
+}

@@ -1,0 +1,207 @@
+{
+ "municipio": "Cenicero",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "cenicero.org (listada en larioja.org; no responde en dic-2026)",
+  "redes": {
+   "facebook": "https://www.facebook.com/1063870053647056 (sin confirmar: agregador) | https://www.facebook.com/ceniceroturismo (sin confirmar: Oficina de Turismo de Cenicero)",
+   "instagram": "https://www.instagram.com/ceniceroturismo (sin confirmar: Cenicero Turismo)",
+   "otras": "Sede electrónica: https://cenicero.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.cenicero.org; Email de la Guía de la Comunicación de larioja.org (visto en buscador)."
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://www.facebook.com/1063870053647056",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.facebook.com/ceniceroturismo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ceniceroturismo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Cenicero",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Palacio de Valdeosera y Tejada (Cenicero)",
+   "accion": "alta",
+   "id": "palacio-valdeosera-tejada-cenicero",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/12/cenicero-palacio-de-valdeosera-y-tejada.html"
+   ],
+   "nota": "Palacio barroco del s. XVIII con fachada de sillería de dos plantas y dos escudos, uno de la casa de Valdeosera (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9535206WN2093N (calle San Roque, 6, la dirección del blog), a unos 17 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Palacio de Bernardino Ruiz de Azcárraga (calle de la Victoria, 19)",
+   "accion": "alta",
+   "id": "palacio-ruiz-azcarraga-cenicero",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cenicero-palacio.html"
+   ],
+   "nota": "Palacio mandado construir por Bernardino Ruiz de Azcárraga en el s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9435619WN2093N (calle de la Victoria, 19, la dirección del blog), a unos 22 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de las Monjas (Cenicero)",
+   "accion": "alta",
+   "id": "casa-de-las-monjas-cenicero",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cenicero-casa-de-las-monjas.html"
+   ],
+   "nota": "Palacio del s. XVIII con escudo del XVII en la fachada; hoy Casa de Cultura (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9434905WN2093S (calle de la Victoria, 36, la dirección del blog). Una sola fuente."
+  },
+  {
+   "nombre": "Picota o rollo (1797, restaurada en 1902)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/cenicero.html"
+   ],
+   "nota": "no hay rollo en OSM y el punto cae en una parcela de la calle de la Victoria, 2, a 11 m de su centro; sin ubicación verificable"
+  },
+  {
+   "nombre": "Relieve",
+   "accion": "descartado",
+   "fuentes": [],
+   "nota": "obra decorativa sin edificio"
+  },
+  {
+   "nombre": "Crucero de Cenicero",
+   "accion": "existe",
+   "id": "Q56190049",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Virgen del Valle (Cenicero)",
+   "accion": "existe",
+   "id": "Q5836580",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia parroquial de San Martín",
+   "accion": "existe",
+   "id": "osm-w-95693700",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "palacio-valdeosera-tejada-cenicero",
+   "nombre": "Palacio de Valdeosera y Tejada (Cenicero)",
+   "tipo": "palacio",
+   "lat": 42.482308,
+   "lon": -2.641731,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/12/cenicero-palacio-de-valdeosera-y-tejada.html"
+   ],
+   "nota": "Palacio barroco del s. XVIII con fachada de sillería de dos plantas y dos escudos, uno de la casa de Valdeosera (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9535206WN2093N (calle San Roque, 6, la dirección del blog), a unos 17 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/12/cenicero-palacio-de-valdeosera-y-tejada.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL SAN ROQUE 6)",
+     "id": "9535206WN2093N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9535206WN2093N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "palacio-ruiz-azcarraga-cenicero",
+   "nombre": "Palacio de Bernardino Ruiz de Azcárraga (calle de la Victoria, 19)",
+   "tipo": "palacio",
+   "lat": 42.481559,
+   "lon": -2.643198,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/cenicero-palacio.html"
+   ],
+   "nota": "Palacio mandado construir por Bernardino Ruiz de Azcárraga en el s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9435619WN2093N (calle de la Victoria, 19, la dirección del blog), a unos 22 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/cenicero-palacio.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL LA VICTORIA 19)",
+     "id": "9435619WN2093N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9435619WN2093N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-de-las-monjas-cenicero",
+   "nombre": "Casa de las Monjas (Cenicero)",
+   "tipo": "palacio",
+   "lat": 42.481152,
+   "lon": -2.642513,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/cenicero-casa-de-las-monjas.html"
+   ],
+   "nota": "Palacio del s. XVIII con escudo del XVII en la fachada; hoy Casa de Cultura (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9434905WN2093S (calle de la Victoria, 36, la dirección del blog). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/cenicero-casa-de-las-monjas.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL LA VICTORIA 36)",
+     "id": "9434905WN2093S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9434905WN2093S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

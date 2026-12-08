@@ -1,0 +1,92 @@
+{
+ "municipio": "Pedroso",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytopedroso.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.aytopedroso.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytopedroso.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytopedroso.larioja.org/pedroso/arte-y-monumentos",
+   "tipo": "web municipal: arte y monumentos",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Pedroso",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia Parroquial de El Salvador",
+   "accion": "existe",
+   "id": "Q43115795",
+   "fuentes": [
+    "https://aytopedroso.larioja.org/pedroso/arte-y-monumentos",
+    "https://porlarioja.blogspot.com/2025/06/pedroso-iglesia-de-el-salvador_18.html"
+   ],
+   "nota": "1498-1650: coincide"
+  },
+  {
+   "nombre": "Iglesia de San Juan de Letrán",
+   "accion": "correccion",
+   "id": "Q67914545",
+   "fuentes": [
+    "https://aytopedroso.larioja.org/pedroso/arte-y-monumentos"
+   ],
+   "nota": "la web municipal la da en ruinas (clasicista del s. XVII)"
+  },
+  {
+   "nombre": "Ermita de Nuestra Señora del Patrocinio (2.ª mitad del XVII, reedificada en el XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytopedroso.larioja.org/pedroso/arte-y-monumentos",
+    "https://porlarioja.blogspot.com/2025/06/pedroso-ermita-de-nuestra-senora-del.html"
+   ],
+   "nota": "web y blog la describen, pero el punto cae en una parcela agraria sin edificio en OSM"
+  },
+  {
+   "nombre": "Ermita de Santa Marina (s. XVI, rehecha en el XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytopedroso.larioja.org/pedroso/arte-y-monumentos",
+    "https://porlarioja.blogspot.com/2025/06/pedroso.html"
+   ],
+   "nota": "el punto cae en una parcela agraria sin edificio en OSM"
+  },
+  {
+   "nombre": "Ermita de Santa Teodosia (comienzos del XVI, reedificada en 1643)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/pedroso-ermita-de-santa-teodosia.html"
+   ],
+   "nota": "el blog no da coordenadas"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "Q67914545",
+   "motivo": "la web municipal la da en ruinas (clasicista del s. XVII)",
+   "src": [
+    "https://aytopedroso.larioja.org/pedroso/arte-y-monumentos"
+   ],
+   "set": {
+    "ruinas": true,
+    "estado": "En ruinas"
+   }
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "municipio": "Santa Engracia del Jubera",
+ "comarca": "Logroño",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://santaengraciadeljubera.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://santaengraciadeljubera.org/"
+ },
+ "fichas_previas": 7,
+ "fuentes": [
+  {
+   "url": "https://santaengraciadeljubera.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Santa+Engracia+del+Jubera",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Nicolás (Jubera)",
+   "accion": "correccion",
+   "id": "osm-w-99202034",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/jubera-santa-engracia-del-jubera_16.html"
+   ],
+   "nota": "la ficha «Iglesia parroquial» es la iglesia de San Nicolás de Jubera (el blog la sitúa en la plaza de Jubera, 1, a 22 m): muros de la nave y portada románicos del s. XIII y cabecera con crucería estrellada"
+  },
+  {
+   "nombre": "Ermita de San Cristóbal",
+   "accion": "correccion",
+   "id": "osm-n-3000432041",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/santa-engracia-deljubera-ermita-de-san.html"
+   ],
+   "nota": "nombre con tilde («San Cristobal» en la ficha)"
+  },
+  {
+   "nombre": "Iglesia de Santa Engracia (Santa Engracia del Jubera)",
+   "accion": "alta",
+   "id": "iglesia-santa-engracia",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/santa-engracia-del-jubera-iglesia-de.html"
+   ],
+   "nota": "Templo del s. XVI de mampostería y sillería restaurado en el XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 7351303WM5875S (calle La Iglesia, 15), que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de San Juan Bautista (Santa Engracia del Jubera)",
+   "accion": "alta",
+   "id": "ermita-san-juan-bautista-santa-engracia",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/santa-engracia-del-jubera-ermita-de-san.html"
+   ],
+   "nota": "Ermita barroca del s. XVIII de mampostería y ladrillo, con retablo barroco de la segunda mitad del XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 26135A02700194 (paraje San Juan), que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de San Bartolomé (San Bartolomé de Jubera)",
+   "accion": "alta",
+   "id": "osm-w-99202233",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/san-bartolome-de-jubera-santa-engracia_17.html"
+   ],
+   "nota": "Iglesia de sillarejo de estilo Reyes Católicos de comienzos del s. XVI, restaurada en 2006; su retablo mayor pasó a Ventas Blancas (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99202233 (building=church), que contiene el punto del blog (parcela catastral de uso religioso 7549901WM"
+  },
+  {
+   "nombre": "Iglesia de Santa Marina (Santa Marina)",
+   "accion": "alta",
+   "id": "iglesia-santa-marina-santa-engracia",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/santa-marina-santa-engracia-del-jubera.html"
+   ],
+   "nota": "Iglesia de mampostería de una nave de dos tramos, del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 000400500WM57G, que contiene el punto del blog. Una sola fuente y texto breve."
+  },
+  {
+   "nombre": "Iglesia de San Juan Bautista (El Collado)",
+   "accion": "alta",
+   "id": "iglesia-san-juan-bautista-el-collado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/el-collado-santa-engracia-del-jubera.html"
+   ],
+   "nota": "Templo del s. XIV de sillarejo y mampostería, al que en el XVI se añadieron sacristía, pórtico y dos capillas; sus objetos pasaron al Museo de La Rioja en 1971 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99202533, que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Puente Viejo (Jubera)",
+   "accion": "alta",
+   "id": "puente-viejo-jubera",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/jubera-santa-engracia-del-jubera-puente.html"
+   ],
+   "nota": "Puente antiguo de Jubera fechado por el blog entre los ss. XV y XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/973627558 (bridge=yes), a 10 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de Santa Juliana (s. XVIII, abandonada)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/santa-engracia-del-jubera-ermita-de.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de San Miguel Arcángel (Jubera, s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/jubera-santa-engracia-del-jubera-ermita.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de San Andrés (San Martín de Jubera)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/san-martin-santa-engracia-del-jubera.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de Santa Marina (Santa Cecilia)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santa-cecilia-santa-engracia-del-jubera.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita del Santo Cristo (El Collado, sin texto)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/el-collado-santa-engracia-del-jubera.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de Santa Elena (El Collado, sin texto)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/el-collado-santa-engracia-del-jubera.html"
+   ],
+   "nota": "el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Iglesia de San Martín (San Martín de Jubera, ruinas, 1554-1572)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/san-martin-de-jubera-santa-engracia-del.html"
+   ],
+   "nota": "el punto cae en una parcela deportiva de 1990 y no hay templo en OSM"
+  },
+  {
+   "nombre": "Puente sobre el río Riajo (Santa Cecilia)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santa-cecilia-santa-engracia-del-jubera_2.html"
+   ],
+   "nota": "sin edificio en OSM ni parcela catastral que confirme el punto del blog"
+  },
+  {
+   "nombre": "Puente de Reinares",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/reinares-santa-engracia-del-jubera.html"
+   ],
+   "nota": "sin edificio en OSM ni parcela catastral que confirme el punto del blog"
+  },
+  {
+   "nombre": "Iglesia de San Miguel (Reinares)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/reinares-santa-engracia-del-jubera.html"
+   ],
+   "nota": "sin edificio en OSM ni parcela catastral que confirme el punto del blog"
+  },
+  {
+   "nombre": "Iglesia de Santa Cecilia",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/santa-cecilia-santa-engracia-del-jubera.html"
+   ],
+   "nota": "sin edificio en OSM ni parcela catastral que confirme el punto del blog"
+  },
+  {
+   "nombre": "San Martín (ruinas)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/san-martin-santa-engracia-del-jubera.html"
+   ],
+   "nota": "sin edificio en OSM ni parcela catastral que confirme el punto del blog"
+  },
+  {
+   "nombre": "Puente Nuevo",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/12/jubera-santa-engracia-del-jubera-puente.html"
+   ],
+   "nota": "1956"
+  },
+  {
+   "nombre": "Minas, fuente de la Plaza (1934), moral y columbario de San Miguel",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/jubera-santa-engracia-del-jubera-minas.html",
+    "https://porlarioja.blogspot.com/2025/07/jubera-santa-engracia-del-jubera-fuente.html",
+    "https://porlarioja.blogspot.com/2025/07/jubera-santa-engracia-del-jubera-moral.html",
+    "https://porlarioja.blogspot.com/2025/07/jubera-santa-engracia-del-jubera.html"
+   ],
+   "nota": "fuera de tipología"
+  },
+  {
+   "nombre": "Iglesia de Santa María (Bucesta) y ermita de la Virgen de la Penilla",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/bucesta-santa-engracia-del-jubera_8.html",
+    "https://porlarioja.blogspot.com/2025/07/san-bartolome-de-jubera-santa-engracia.html"
+   ],
+   "nota": "obras del s. XIX o sin edificio datado"
+  },
+  {
+   "nombre": "Castillo de Jubera",
+   "accion": "existe",
+   "id": "Q141257559",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Juan de Agriones",
+   "accion": "existe",
+   "id": "osm-w-672972108",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Santiago",
+   "accion": "existe",
+   "id": "osm-n-3000432042",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Virgen del Prado",
+   "accion": "existe",
+   "id": "osm-w-296247055",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santa María",
+   "accion": "existe",
+   "id": "osm-w-672972111",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-santa-engracia",
+   "nombre": "Iglesia de Santa Engracia (Santa Engracia del Jubera)",
+   "tipo": "iglesia",
+   "lat": 42.31534,
+   "lon": -2.30661,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/santa-engracia-del-jubera-iglesia-de.html"
+   ],
+   "nota": "Templo del s. XVI de mampostería y sillería restaurado en el XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 7351303WM5875S (calle La Iglesia, 15), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/santa-engracia-del-jubera-iglesia-de.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL LA IGLESIA 15)",
+     "id": "7351303WM5875S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7351303WM5875S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-san-juan-bautista-santa-engracia",
+   "nombre": "Ermita de San Juan Bautista (Santa Engracia del Jubera)",
+   "tipo": "ermita",
+   "lat": 42.31463,
+   "lon": -2.30163,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/santa-engracia-del-jubera-ermita-de-san.html"
+   ],
+   "nota": "Ermita barroca del s. XVIII de mampostería y ladrillo, con retablo barroco de la segunda mitad del XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 26135A02700194 (paraje San Juan), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/santa-engracia-del-jubera-ermita-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (Polígono 27 Parcela 194 SAN JUAN)",
+     "id": "26135A02700194",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26135A02700194",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "osm-w-99202233",
+   "nombre": "Iglesia de San Bartolomé (San Bartolomé de Jubera)",
+   "tipo": "iglesia",
+   "lat": 42.312695,
+   "lon": -2.303685,
+   "siglos": [
+    16
+   ],
+   "estilos": [
+    "gótico"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/san-bartolome-de-jubera-santa-engracia_17.html"
+   ],
+   "nota": "Iglesia de sillarejo de estilo Reyes Católicos de comienzos del s. XVI, restaurada en 2006; su retablo mayor pasó a Ventas Blancas (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99202233 (building=church), que contiene el punto del blog (parcela catastral de uso religioso 7549901WM5874N). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/san-bartolome-de-jubera-santa-engracia_17.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/99202233",
+     "url": "https://www.openstreetmap.org/way/99202233",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (CL REAL-SAN BARTOLOME 9)",
+     "id": "7549901WM5874N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7549901WM5874N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/99202233"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-santa-marina-santa-engracia",
+   "nombre": "Iglesia de Santa Marina (Santa Marina)",
+   "tipo": "iglesia",
+   "lat": 42.24583,
+   "lon": -2.35848,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/04/santa-marina-santa-engracia-del-jubera.html"
+   ],
+   "nota": "Iglesia de mampostería de una nave de dos tramos, del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 000400500WM57G, que contiene el punto del blog. Una sola fuente y texto breve.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/04/santa-marina-santa-engracia-del-jubera.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL STA MARINA REAL-STA MARIN 5)",
+     "id": "000400500WM57G",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=000400500WM57G",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-san-juan-bautista-el-collado",
+   "nombre": "Iglesia de San Juan Bautista (El Collado)",
+   "tipo": "iglesia",
+   "lat": 42.27358,
+   "lon": -2.341528,
+   "siglos": [
+    14,
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/el-collado-santa-engracia-del-jubera.html"
+   ],
+   "nota": "Templo del s. XIV de sillarejo y mampostería, al que en el XVI se añadieron sacristía, pórtico y dos capillas; sus objetos pasaron al Museo de La Rioja en 1971 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99202533, que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/el-collado-santa-engracia-del-jubera.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/99202533",
+     "url": "https://www.openstreetmap.org/way/99202533",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/99202533"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "puente-viejo-jubera",
+   "nombre": "Puente Viejo (Jubera)",
+   "tipo": "puente",
+   "lat": 42.300716,
+   "lon": -2.295913,
+   "siglos": [
+    15,
+    16
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/jubera-santa-engracia-del-jubera-puente.html"
+   ],
+   "nota": "Puente antiguo de Jubera fechado por el blog entre los ss. XV y XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/973627558 (bridge=yes), a 10 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/jubera-santa-engracia-del-jubera-puente.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/973627558",
+     "url": "https://www.openstreetmap.org/way/973627558",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/973627558"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-99202034",
+   "motivo": "la ficha «Iglesia parroquial» es la iglesia de San Nicolás de Jubera (el blog la sitúa en la plaza de Jubera, 1, a 22 m): muros de la nave y portada románicos del s. XIII y cabecera con crucería estrellada",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/jubera-santa-engracia-del-jubera_16.html"
+   ],
+   "set": {
+    "nombre": "Iglesia de San Nicolás (Jubera)"
+   },
+   "datacion": {
+    "siglos": [
+     13,
+     16
+    ],
+    "estilos": [
+     "románico"
+    ],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/07/jubera-santa-engracia-del-jubera_16.html"
+    ],
+    "nota": "Muros de la nave y portada románicos del s. XIII; cabecera con crucería estrellada (s. XVI)"
+   }
+  },
+  {
+   "id": "osm-n-3000432041",
+   "motivo": "nombre con tilde («San Cristobal» en la ficha)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/santa-engracia-deljubera-ermita-de-san.html"
+   ],
+   "set": {
+    "nombre": "Ermita de San Cristóbal"
+   }
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "municipio": "Anguiano",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoanguiano.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=100022943801130",
+   "instagram": "https://www.instagram.com/ayuntamiento.anguiano"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ayuntamientodeanguiano.org/; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 8,
+ "fuentes": [
+  {
+   "url": "https://aytoanguiano.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/profile.php?id=100022943801130",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ayuntamiento.anguiano",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://aytoanguiano.larioja.org/",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "portada y sección «Arte» sin textos de patrimonio; la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Anguiano",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Casona de la Calle Real, 25",
+   "accion": "existe",
+   "id": "casona-calle-real-25-anguiano",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Ermita de la Magdalena",
+   "accion": "existe",
+   "id": "osm-w-1493851476",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Iglesia de San Pedro de Cuevas",
+   "accion": "existe",
+   "id": "iglesia-san-pedro-de-cuevas",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Monasterio de Valvanera",
+   "accion": "existe",
+   "id": "Q11693418",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Puente de Madre de Dios",
+   "accion": "existe",
+   "id": "puente-madre-de-dios-anguiano",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Iglesia de San Andrés",
+   "accion": "existe",
+   "id": "Q5909828",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Crucero",
+   "accion": "existe",
+   "id": "osm-n-1882390653",
+   "fuentes": [],
+   "nota": "coincide con la ficha (repaso ligero)"
+  },
+  {
+   "nombre": "Ermita del Cristo (Valvanera)",
+   "accion": "existe",
+   "id": "osm-w-694040896",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/anguiano-ermita-del-cristo.html"
+   ],
+   "nota": "coincide (s. XVIII); OSM la llama «Ermita de la Fuente», ya anotado en la ficha"
+  },
+  {
+   "nombre": "Casa solariega de la calle Real, 20 (Anguiano)",
+   "accion": "alta",
+   "id": "casa-real-20-anguiano",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/anguiano-casa-solariega-en-calle-real-n.html"
+   ],
+   "nota": "Casa con escudo de los Sáenz y Delgado Lezama fechado en 1771; la parte baja «podría ser del s. XVI» (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9590306WM1799S (calle Real, 20), 42.261856,-2.764724. Una sola fuente."
+  },
+  {
+   "nombre": "Casa solariega de la calle Real, 23 (Anguiano)",
+   "accion": "alta",
+   "id": "casa-real-23-anguiano",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/anguiano-casa-solariega-en-calle-real-n_15.html"
+   ],
+   "nota": "Edificio con escudo nobiliario «posiblemente del s. XVII» (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9490502WM1799S (calle Real, 23), 42.26191,-2.76507. Una sola fuente y datación aproximada."
+  },
+  {
+   "nombre": "Casa solariega de la calle Hermanos Sánchez Torres, 12",
+   "accion": "alta",
+   "id": "casa-hermanos-sanchez-torres-12-anguiano",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/anguiano-casa-en-la-calle-hermanos.html"
+   ],
+   "nota": "Casa solariega con dos escudos: el de la fachada, del s. XVII, y el de la esquina, del XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9488306WM1798N (calle Hermanos Sánchez Torres, 12), 42.260396,-2.765578; el blog da un punto a unos 10 m. Una sola fuente."
+  },
+  {
+   "nombre": "Hospital de Anguiano",
+   "accion": "correccion",
+   "id": "osm-n-2335194160",
+   "fuentes": [
+    "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26014A00600187"
+   ],
+   "nota": "estaba asignado a Brieva de Cameros, pero el punto cae en el término de Anguiano (Catastro: polígono 6, parcela 187, La Balacha, Anguiano)"
+  },
+  {
+   "nombre": "Fuente intermitente de Santa María Magdalena",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/anguiano-fuente-intermitente-de-santa.html"
+   ],
+   "nota": "fuente (fuera de tipología)"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-real-20-anguiano",
+   "nombre": "Casa solariega de la calle Real, 20 (Anguiano)",
+   "tipo": "casa_senorial",
+   "lat": 42.261856,
+   "lon": -2.764724,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/anguiano-casa-solariega-en-calle-real-n.html"
+   ],
+   "nota": "Casa con escudo de los Sáenz y Delgado Lezama fechado en 1771; la parte baja «podría ser del s. XVI» (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9590306WM1799S (calle Real, 20), 42.261856,-2.764724. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/anguiano-casa-solariega-en-calle-real-n.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL REAL 20)",
+     "id": "9590306WM1799S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9590306WM1799S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false,
+   "segun": {
+    "es": "Según algunas fuentes, la parte baja de la casa podría ser del s. XVI; el escudo está fechado en 1771.",
+    "en": "According to some sources, the lower part of the house may date from the 16th century; the coat of arms is dated 1771.",
+    "fr": "Selon certaines sources, la partie basse de la maison pourrait dater du XVIe siècle ; le blason est daté de 1771."
+   }
+  },
+  {
+   "id": "casa-real-23-anguiano",
+   "nombre": "Casa solariega de la calle Real, 23 (Anguiano)",
+   "tipo": "casa_senorial",
+   "lat": 42.26191,
+   "lon": -2.76507,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/anguiano-casa-solariega-en-calle-real-n_15.html"
+   ],
+   "nota": "Edificio con escudo nobiliario «posiblemente del s. XVII» (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9490502WM1799S (calle Real, 23), 42.26191,-2.76507. Una sola fuente y datación aproximada.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/anguiano-casa-solariega-en-calle-real-n_15.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL REAL 23)",
+     "id": "9490502WM1799S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9490502WM1799S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-hermanos-sanchez-torres-12-anguiano",
+   "nombre": "Casa solariega de la calle Hermanos Sánchez Torres, 12",
+   "tipo": "casa_senorial",
+   "lat": 42.260396,
+   "lon": -2.765578,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/anguiano-casa-en-la-calle-hermanos.html"
+   ],
+   "nota": "Casa solariega con dos escudos: el de la fachada, del s. XVII, y el de la esquina, del XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9488306WM1798N (calle Hermanos Sánchez Torres, 12), 42.260396,-2.765578; el blog da un punto a unos 10 m. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/anguiano-casa-en-la-calle-hermanos.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL HERMANOS SANCHEZ TORRES 12)",
+     "id": "9488306WM1798N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9488306WM1798N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-n-2335194160",
+   "motivo": "estaba asignado a Brieva de Cameros, pero el punto cae en el término de Anguiano (Catastro: polígono 6, parcela 187, La Balacha, Anguiano)",
+   "src": [
+    "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26014A00600187"
+   ],
+   "set": {
+    "municipio": "Anguiano"
+   }
+  }
+ ],
+ "nota": "Repaso ligero (municipio revisado en tareas anteriores)."
+}

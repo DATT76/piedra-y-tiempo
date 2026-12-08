@@ -1,0 +1,123 @@
+{
+ "municipio": "Estollo",
+ "comarca": "Anguiano",
+ "tanda": "3",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoestollo.larioja.org/",
+  "redes": {},
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org)"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytoestollo.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytoestollo.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "no responde desde esta máquina (error TLS) y el buscador no tiene páginas indexadas"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Estollo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de San Blas",
+   "accion": "existe",
+   "id": "osm-n-11366716546",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/san-andres-del-valle-estollo-ermita-de.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Isidro (Estollo)",
+   "accion": "correccion",
+   "id": "osm-w-758944439",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/estollo-ermita-de-san-isidro.html"
+   ],
+   "nota": "el blog la fecha «quizá del s. XVIII» y su retablo es clasicista del XVII"
+  },
+  {
+   "nombre": "Iglesia de San Andrés (San Andrés del Valle)",
+   "accion": "alta",
+   "id": "iglesia-san-andres-del-valle",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/san-andres-del-valle-estollo.html"
+   ],
+   "nota": "Iglesia levantada entre los ss. XVI (cabecera) y XVIII (nave), de mampostería y sillarejo, con retablo barroco de 1660 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 2569404WM1826N (plaza de la Iglesia-San Andrés, 4). Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Expectación (barroca, s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/estollo.html"
+   ],
+   "nota": "la parcela de la calle de la Iglesia, 1 figura en Catastro como suelo sin edificar y no hay templo en OSM"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-andres-del-valle",
+   "nombre": "Iglesia de San Andrés (San Andrés del Valle)",
+   "tipo": "iglesia",
+   "lat": 42.33325,
+   "lon": -2.84903,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/03/san-andres-del-valle-estollo.html"
+   ],
+   "nota": "Iglesia levantada entre los ss. XVI (cabecera) y XVIII (nave), de mampostería y sillarejo, con retablo barroco de 1660 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 2569404WM1826N (plaza de la Iglesia-San Andrés, 4). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/03/san-andres-del-valle-estollo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ DE LA IGLESIA-SAN ANDRES 4, uso religioso)",
+     "id": "2569404WM1826N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2569404WM1826N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-758944439",
+   "motivo": "el blog la fecha «quizá del s. XVIII» y su retablo es clasicista del XVII",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/estollo-ermita-de-san-isidro.html"
+   ],
+   "datacion": {
+    "siglos": [
+     18
+    ],
+    "estilos": [],
+    "conf": "baja",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/06/estollo-ermita-de-san-isidro.html"
+    ],
+    "nota": "Edificio de mampostería y ladrillo, «quizá del s. XVIII», con caja de retablo clasicista del XVII (blog Por La Rioja)."
+   }
+  }
+ ]
+}
