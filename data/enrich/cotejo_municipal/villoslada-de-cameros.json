@@ -149,12 +149,13 @@
   },
   {
    "nombre": "Real Fábrica de Telas",
-   "accion": "duda",
+   "accion": "alta",
    "fuentes": [
     "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-real-fabrica-de.html",
     "https://villosladadecameros.org/historia-arte-villoslada"
    ],
-   "nota": "fábrica del s. XVII, en ruinas (blog y web municipal); la parcela de la calle San Roque, 4 es de uso industrial. No se da de alta: es el mismo caso que la Real Fábrica de Paños de Ezcaray, que sigue fuera por decisión del usuario"
+   "nota": "incluida por decisión del usuario (8-12-2026). Monumental fábrica de telas y lavadero de lanas de más de 2.000 m² en tres plantas, construida en el s. XVII, con hasta 32 telares a mediados del XVIII; la actividad textil desapareció a finales del s. XIX y hoy está en ruinas (web municipal, audioguía municipal y blog Por La Rioja). En manos particulares desde 1850. Coordenadas: centroide del edificio catastral de la parcela de uso industrial 7324601WM2672S (calle San Roque, 4), 42.112201,-2.672011; el punto del blog, 42.112042,-2.672127, cae dentro del edificio. Se incluye por decisión del usuar",
+   "id": "real-fabrica-telas-villoslada"
   },
   {
    "nombre": "Ermita de San Miguel",
@@ -409,6 +410,51 @@
    ],
    "osm": [],
    "ruinas": false
+  },
+  {
+   "id": "real-fabrica-telas-villoslada",
+   "nombre": "Real Fábrica de Telas (Villoslada de Cameros)",
+   "tipo": "edificio_civil",
+   "lat": 42.112201,
+   "lon": -2.672011,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-real-fabrica-de.html",
+    "https://villosladadecameros.org/historia-arte-villoslada",
+    "https://villosladadecameros.org/audioguia/antigua-fabrica-de-panos"
+   ],
+   "nota": "Monumental fábrica de telas y lavadero de lanas de más de 2.000 m² en tres plantas, construida en el s. XVII, con hasta 32 telares a mediados del XVIII; la actividad textil desapareció a finales del s. XIX y hoy está en ruinas (web municipal, audioguía municipal y blog Por La Rioja). En manos particulares desde 1850. Coordenadas: centroide del edificio catastral de la parcela de uso industrial 7324601WM2672S (calle San Roque, 4), 42.112201,-2.672011; el punto del blog, 42.112042,-2.672127, cae dentro del edificio. Se incluye por decisión del usuario como edificio civil.",
+   "ruinas": true,
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-real-fabrica-de.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "villosladadecameros.org",
+     "id": null,
+     "url": "https://villosladadecameros.org/historia-arte-villoslada",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "villosladadecameros.org",
+     "id": null,
+     "url": "https://villosladadecameros.org/audioguia/antigua-fabrica-de-panos",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL SAN ROQUE 4)",
+     "id": "7324601WM2672S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7324601WM2672S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ]
   }
  ],
  "correcciones": [

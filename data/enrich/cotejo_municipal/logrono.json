@@ -258,11 +258,12 @@
   },
   {
    "nombre": "Espacio Lagares (lagares de los ss. XVI-XVIII)",
-   "accion": "duda",
+   "accion": "alta",
    "fuentes": [
     "https://porlarioja.blogspot.com/2025/07/logrono-espacio-lagares.html"
    ],
-   "nota": "lagares hallados en un derribo y hoy museo; es del mismo tipo que las bodegas antiguas, que siguen fuera por la consulta pendiente"
+   "nota": "incluida por decisión del usuario (8-12-2026). Lagares (calle Ruavieja, 18-20) donde se elaboraba el vino de los vecinos. El blog Por La Rioja los data entre los ss. XVI y XVIII; el Ayuntamiento de Logroño, entre los ss. XVI y XIX, y su periódico municipal (n.º 1450, 2019) distingue una zona oriental de los ss. XVI-XVII y otra meridional de los ss. XVIII-XIX. Aparecieron al derribar un edificio en 2005 y en 2011 se creó el museo Espacio Lagares, rehabilitado con una sala de usos múltiples. Coordenadas: centroide del edificio OSM way/491165610 («Espacio Lagares», calle Ruavieja 18-20), que coin",
+   "id": "espacio-lagares-logrono"
   },
   {
    "nombre": "Iglesia de Madre de Dios",
@@ -678,6 +679,60 @@
    ],
    "osm": [],
    "ruinas": false
+  },
+  {
+   "id": "espacio-lagares-logrono",
+   "nombre": "Espacio Lagares (Logroño)",
+   "tipo": "edificio_civil",
+   "lat": 42.46795,
+   "lon": -2.445541,
+   "siglos": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/logrono-espacio-lagares.html",
+    "https://logrono.es/-/oficina-de-turismo-de-logrono-la-rioja-duplicar-1"
+   ],
+   "nota": "Lagares (calle Ruavieja, 18-20) donde se elaboraba el vino de los vecinos. El blog Por La Rioja los data entre los ss. XVI y XVIII; el Ayuntamiento de Logroño, entre los ss. XVI y XIX, y su periódico municipal (n.º 1450, 2019) distingue una zona oriental de los ss. XVI-XVII y otra meridional de los ss. XVIII-XIX. Aparecieron al derribar un edificio en 2005 y en 2011 se creó el museo Espacio Lagares, rehabilitado con una sala de usos múltiples. Coordenadas: centroide del edificio OSM way/491165610 («Espacio Lagares», calle Ruavieja 18-20), que coincide con el edificio catastral de la parcela 5720134WN4052S (calle Mercaderes, 10); el punto del blog, 42.468135,-2.445487, queda a 21 m, en la calle. Se incluye por decisión del usuario como edificio civil (lagares antiguos).",
+   "segun": {
+    "es": "Según algunas fuentes, los lagares son de los ss. XVI-XVIII; según otras, se usaron entre los ss. XVI y XIX. Ha tenido intervenciones posteriores: los lagares aparecieron al derribar un edificio en 2005 y en 2011 se habilitó el museo Espacio Lagares.",
+    "en": "According to some sources, the wine presses date from the 16th-18th centuries; according to others, they were used between the 16th and 19th centuries. It underwent later interventions: the presses came to light when a building was demolished in 2005, and in 2011 the Espacio Lagares museum was opened.",
+    "fr": "Selon certaines sources, les pressoirs datent des XVIe-XVIIIe siècles ; selon d’autres, ils furent utilisés entre les XVIe et XIXe siècles. Il a connu des interventions postérieures : les pressoirs apparurent lors de la démolition d’un bâtiment en 2005, et le musée Espacio Lagares fut aménagé en 2011."
+   },
+   "osm": [
+    "way/491165610"
+   ],
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/logrono-espacio-lagares.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "logrono.es",
+     "id": null,
+     "url": "https://logrono.es/-/oficina-de-turismo-de-logrono-la-rioja-duplicar-1",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/491165610",
+     "url": "https://www.openstreetmap.org/way/491165610",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (CL MERCADERES 10)",
+     "id": "5720134WN4052S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5720134WN4052S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ]
   }
  ],
  "correcciones": []

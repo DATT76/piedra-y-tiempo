@@ -1,6 +1,6 @@
 # Estadísticas
 
-Total: 748
+Total: 753
 
 ## Tipo
 - iglesia: 242
@@ -10,13 +10,14 @@ Total: 748
 - puente: 40
 - cruz_rollo: 33
 - castillo: 28
-- monasterio: 16
+- monasterio: 17
 - torre: 11
 - muralla_puerta: 9
 - santuario: 6
 - capilla: 5
 - convento: 5
 - hospital: 4
+- edificio_civil: 4
 - catedral: 3
 - colegiata: 1
 
@@ -44,31 +45,31 @@ Total: 748
 - s. 11: 10
 - s. 12: 52
 - s. 13: 62
-- s. 14: 45
-- s. 15: 81
-- s. 16: 315
-- s. 17: 245
-- s. 18: 304
+- s. 14: 46
+- s. 15: 82
+- s. 16: 316
+- s. 17: 247
+- s. 18: 306
 
 ## Comarca (aprox.)
-- Logroño: 148
-- Haro: 130
+- Logroño: 149
+- Haro: 132
 - Arnedo: 74
+- Camero Nuevo: 68
 - Anguiano: 68
-- Camero Nuevo: 67
 - Santo Domingo de la Calzada: 60
 - Nájera: 54
 - Camero Viejo: 48
-- Ezcaray: 35
+- Ezcaray: 36
 - Cervera: 29
 - Calahorra: 23
 - Alfaro: 12
 
 ## Protección
-- ninguna: 608
-- BIC: 140
+- ninguna: 612
+- BIC: 141
 
-Con foto: 173 · por_revisar: 511 · municipios con piezas: 170/174 · nombre EN: 0 · nombre FR: 0
+Con foto: 173 · por_revisar: 516 · municipios con piezas: 170/174 · nombre EN: 0 · nombre FR: 0
 
 ## Licencias de foto
 - CC BY-SA 4.0: 90
@@ -83,6 +84,6 @@ Con foto: 173 · por_revisar: 511 · municipios con piezas: 170/174 · nombre EN
 - CC BY 4.0: 1
 
 ## Enriquecimiento (consulta individual)
-- piezas con datación consultada una a una: 720 (confianza: media 476, alta 205, baja 39)
-- con siglo y estilo: 240 · solo siglo: 479 · sin siglo: 29
+- piezas con datación consultada una a una: 725 (confianza: media 479, alta 207, baja 39)
+- con siglo y estilo: 240 · solo siglo: 484 · sin siglo: 29
 - por_revisar queda activo si falta siglo o estilo documentado, o la confianza es baja

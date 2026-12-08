@@ -34,11 +34,12 @@
  "lugares": [
   {
    "nombre": "Monasterio de La Estrella",
-   "accion": "duda",
+   "accion": "alta",
    "fuentes": [
     "https://porlarioja.blogspot.com/2025/10/san-asensio-monasterio-de-la-estrella.html"
    ],
-   "nota": "el blog lo da del s. XV (obras acabadas hacia 1430); se excluyó antes como edificio neo y el Catastro fecha la construcción en 1945: revisar"
+   "nota": "incluida por decisión del usuario (8-12-2026). Monasterio jerónimo del s. XV: las obras de la iglesia, costeadas por el arcediano Diego Fernández de Entrena, se iniciaron en 1423 y se prolongaron hasta 1430 (Wikipedia; el blog Por La Rioja da las obras por concluidas hacia 1430). Desamortizado en 1835 y abandonado durante décadas; hacia 1944 la iglesia y parte del monasterio estaban derribados. Los Hermanos de La Salle lo compraron en 1951 y lo reconstruyeron entre 1954 y 1958, en estilo neogótico y bajo la dirección del arquitecto Pedro Ispizua; del monasterio medieval solo quedan en pie el c",
+   "id": "Q6121558"
   },
   {
    "nombre": "Casa calle Horno Nuevo, 11 (s. XVIII)",
@@ -67,7 +68,59 @@
    "nota": "coincide con la ficha"
   }
  ],
- "altas": [],
+ "altas": [
+  {
+   "id": "Q6121558",
+   "nombre": "Monasterio de La Estrella (San Asensio)",
+   "tipo": "monasterio",
+   "lat": 42.517293,
+   "lon": -2.750078,
+   "siglos": [
+    15
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/san-asensio-monasterio-de-la-estrella.html",
+    "https://es.wikipedia.org/wiki/Santuario_de_Santa_Mar%C3%ADa_de_la_Estrella",
+    "https://www.larioja.com/culturas/201504/19/santuario-20150419005202-v.html"
+   ],
+   "nota": "Monasterio jerónimo del s. XV: las obras de la iglesia, costeadas por el arcediano Diego Fernández de Entrena, se iniciaron en 1423 y se prolongaron hasta 1430 (Wikipedia; el blog Por La Rioja da las obras por concluidas hacia 1430). Desamortizado en 1835 y abandonado durante décadas; hacia 1944 la iglesia y parte del monasterio estaban derribados. Los Hermanos de La Salle lo compraron en 1951 y lo reconstruyeron entre 1954 y 1958, en estilo neogótico y bajo la dirección del arquitecto Pedro Ispizua; del monasterio medieval solo quedan en pie el claustro y la bodega (Wikipedia; La Rioja, 2015). Se había excluido como edificio neo. Coordenadas: centroide del edificio principal con claustro de la parcela catastral de uso religioso 0773901WN2005C (calle Monasterio Estrella, 1), 42.517293,-2.750078; el blog da 42.517588,-2.750287 (a 12 m del edificio) y el punto está dentro de la parcela.",
+   "segun": {
+    "es": "Monasterio del s. XV, reconstruido casi por completo en estilo neogótico entre 1954 y 1958 por los Hermanos de La Salle, que conservaron el claustro y la bodega medievales. Ha tenido intervenciones en siglos posteriores.",
+    "en": "A 15th-century monastery, almost completely rebuilt in neo-Gothic style between 1954 and 1958 by the De La Salle Brothers, who kept the medieval cloister and wine cellar. It underwent interventions in later centuries.",
+    "fr": "Monastère du XVe siècle, presque entièrement reconstruit en style néogothique entre 1954 et 1958 par les Frères de La Salle, qui conservèrent le cloître et la cave médiévaux. Il a connu des interventions aux siècles suivants."
+   },
+   "wikidata": "Q6121558",
+   "osm": [],
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/san-asensio-monasterio-de-la-estrella.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "es.wikipedia.org",
+     "id": null,
+     "url": "https://es.wikipedia.org/wiki/Santuario_de_Santa_Mar%C3%ADa_de_la_Estrella",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "larioja.com",
+     "id": null,
+     "url": "https://www.larioja.com/culturas/201504/19/santuario-20150419005202-v.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MONASTERIO ESTRELLA 1)",
+     "id": "0773901WN2005C",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0773901WN2005C",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ]
+  }
+ ],
  "correcciones": [],
  "nota": "Municipio revisado en una tarea anterior; repaso ligero contra el blog Por La Rioja, OSM y Catastro."
 }

@@ -964,6 +964,57 @@
     "wikipedia_es": null,
     "foto": null,
     "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ábalos)",
+    "municipio": "Ábalos",
+    "estilos": [],
+    "siglos": [],
+    "id": "bodega-real-divisa-abalos",
+    "nombre": "Bodega de la Real Divisa (Ábalos)",
+    "tipo": "edificio_civil",
+    "lat": 42.57315,
+    "lon": -2.708919,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/abalos-bodega-de-la-real-divisa.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "realdivisa.com",
+        "id": null,
+        "url": "http://www.realdivisa.com/01_02historia.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytoabalos.larioja.org",
+        "id": null,
+        "url": "https://aytoabalos.larioja.org/wp-content/uploads/2024/12/Abalos-GUIA-Bodegas-para-la-WEB.pdf",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL REAL DIVISA 7)",
+        "id": "3936503WN2133N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3936503WN2133N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
     "ruinas": true,
     "osm": [
       "way/1287455459"
@@ -5407,6 +5458,71 @@
     "nombre_en": null,
     "nombre_fr": null,
     "fecha_fuente": null,
+    "proteccion": "BIC",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": "Q18924117",
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/755539253"
+    ],
+    "comarca": "Ezcaray",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ezcaray)",
+    "municipio": "Ezcaray",
+    "estilos": [],
+    "siglos": [],
+    "id": "Q18924117",
+    "nombre": "Real Fábrica de Paños de Ezcaray",
+    "tipo": "edificio_civil",
+    "lat": 42.327724,
+    "lon": -3.013723,
+    "fuentes": [
+      {
+        "fuente": "ezcaray.org",
+        "id": null,
+        "url": "https://www.ezcaray.org/plano-turistico/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-real-fabrica-de-panos-el-fuerte.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "elturistatranquil.com",
+        "id": null,
+        "url": "https://www.elturistatranquil.com/real-fabrica-de-panos-de-santa-barbara-ezcaray-la-rioja/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ CONSTITUCION)",
+        "id": "9064008VM9896S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9064008VM9896S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/755539253",
+        "url": "https://www.openstreetmap.org/way/755539253",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Wikidata",
+        "id": "Q18924117",
+        "url": "https://www.wikidata.org/wiki/Q18924117",
+        "licencia": "CC0"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
     "proteccion": "ninguna",
     "proteccion_extra": [],
     "codigo_bic": [],
@@ -7461,6 +7577,59 @@
         "fuente": "Catastro (CL SAN BARTOLOME 5)",
         "id": "5820713WN4052S",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5820713WN4052S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/491165610"
+    ],
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Logroño)",
+    "municipio": "Logroño",
+    "estilos": [],
+    "siglos": [],
+    "id": "espacio-lagares-logrono",
+    "nombre": "Espacio Lagares (Logroño)",
+    "tipo": "edificio_civil",
+    "lat": 42.46795,
+    "lon": -2.445541,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/logrono-espacio-lagares.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "logrono.es",
+        "id": null,
+        "url": "https://logrono.es/-/oficina-de-turismo-de-logrono-la-rioja-duplicar-1",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/491165610",
+        "url": "https://www.openstreetmap.org/way/491165610",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (CL MERCADERES 10)",
+        "id": "5720134WN4052S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5720134WN4052S",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
@@ -9588,6 +9757,57 @@
         "fuente": "Catastro (CL OLMO 4)",
         "id": "3453305WN0135S",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3453305WN0135S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": "Q6121558",
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (San Asensio)",
+    "municipio": "San Asensio",
+    "estilos": [],
+    "siglos": [],
+    "id": "Q6121558",
+    "nombre": "Monasterio de La Estrella (San Asensio)",
+    "tipo": "monasterio",
+    "lat": 42.517293,
+    "lon": -2.750078,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/san-asensio-monasterio-de-la-estrella.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "es.wikipedia.org",
+        "id": null,
+        "url": "https://es.wikipedia.org/wiki/Santuario_de_Santa_Mar%C3%ADa_de_la_Estrella",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "larioja.com",
+        "id": null,
+        "url": "https://www.larioja.com/culturas/201504/19/santuario-20150419005202-v.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MONASTERIO ESTRELLA 1)",
+        "id": "0773901WN2005C",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0773901WN2005C",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
@@ -12603,6 +12823,57 @@
         "fuente": "Catastro (Villoslada de Cameros)",
         "id": "7324901WM2672S",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7324901WM2672S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [],
+    "comarca": "Camero Nuevo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Villoslada de Cameros)",
+    "municipio": "Villoslada de Cameros",
+    "estilos": [],
+    "siglos": [],
+    "id": "real-fabrica-telas-villoslada",
+    "nombre": "Real Fábrica de Telas (Villoslada de Cameros)",
+    "tipo": "edificio_civil",
+    "lat": 42.112201,
+    "lon": -2.672011,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-real-fabrica-de.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "villosladadecameros.org",
+        "id": null,
+        "url": "https://villosladadecameros.org/historia-arte-villoslada",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "villosladadecameros.org",
+        "id": null,
+        "url": "https://villosladadecameros.org/audioguia/antigua-fabrica-de-panos",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL SAN ROQUE 4)",
+        "id": "7324601WM2672S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7324601WM2672S",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]

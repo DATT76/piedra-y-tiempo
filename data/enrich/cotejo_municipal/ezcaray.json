@@ -286,12 +286,13 @@
   },
   {
    "nombre": "Real Fábrica de Paños (1752, BIC), «El Fuerte», Edificio del Tinte y Puerta de los Antiguos Tintes (s. XVIII)",
-   "accion": "duda",
+   "accion": "alta",
    "fuentes": [
     "https://www.ezcaray.org/plano-turistico/",
     "https://porlarioja.blogspot.com/2025/08/ezcaray-real-fabrica-de-panos-el-fuerte.html"
    ],
-   "nota": "edificios fabriles; se excluyeron antes por tipo (fábrica). ¿Entran como edificio civil? Pendiente de criterio"
+   "nota": "incluida por decisión del usuario (8-12-2026). Real Fábrica de Paños (también «El Fuerte»): el plano municipal la data en 1752 y dice que se amplió en 1773; declarada BIC el 29-10-1992 (plano municipal y blog Por La Rioja). Cesó la actividad fabril en 1845. Tras la declaración de BIC se rehabilitó y hoy acoge el Ayuntamiento, el Albergue de la Real Fábrica y el Real Teatro de Ezcaray. El plano municipal señala aparte «El Fuerte. Edificio del Tinte. S. XVIII» (construido tras el incendio de 1785) y la «Puerta sur de La Real Fábrica. S. XVIII», sin coordenadas propias. Coordenadas: centroide del",
+   "id": "Q18924117"
   },
   {
    "nombre": "Crucero de Ezcaray (Q56190208)",
@@ -819,6 +820,72 @@
     "way/1174960083"
    ],
    "ruinas": false
+  },
+  {
+   "id": "Q18924117",
+   "nombre": "Real Fábrica de Paños de Ezcaray",
+   "tipo": "edificio_civil",
+   "lat": 42.327724,
+   "lon": -3.013723,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-real-fabrica-de-panos-el-fuerte.html",
+    "https://www.elturistatranquil.com/real-fabrica-de-panos-de-santa-barbara-ezcaray-la-rioja/"
+   ],
+   "nota": "Real Fábrica de Paños (también «El Fuerte»): el plano municipal la data en 1752 y dice que se amplió en 1773; declarada BIC el 29-10-1992 (plano municipal y blog Por La Rioja). Cesó la actividad fabril en 1845. Tras la declaración de BIC se rehabilitó y hoy acoge el Ayuntamiento, el Albergue de la Real Fábrica y el Real Teatro de Ezcaray. El plano municipal señala aparte «El Fuerte. Edificio del Tinte. S. XVIII» (construido tras el incendio de 1785) y la «Puerta sur de La Real Fábrica. S. XVIII», sin coordenadas propias. Coordenadas: centroide del edificio catastral de la parcela 9064008VM9896S (plaza de la Constitución; uso hotelero, el albergue), que coincide con el edificio OSM way/755539253 («Antigua Real Fábrica de Telas») y con el punto de Wikidata Q18924117; el blog da 42.327482,-3.013870 (a 21 m del borde del edificio). Se había excluido por tipo (fábrica); se incluye por decisión del usuario como edificio civil.",
+   "segun": {
+    "es": "Real Fábrica de Paños de 1752, ampliada en 1773. Ha tenido intervenciones posteriores: tras su declaración como BIC en 1992 se rehabilitó y hoy acoge el Ayuntamiento, el Albergue de la Real Fábrica y el Real Teatro de Ezcaray.",
+    "en": "Royal cloth factory of 1752, extended in 1773. It underwent later interventions: after being listed as a BIC in 1992 it was rehabilitated and now houses the Town Hall, the Albergue de la Real Fábrica and the Real Teatro de Ezcaray.",
+    "fr": "Manufacture royale de draps de 1752, agrandie en 1773. Elle a connu des interventions postérieures : après son classement BIC en 1992, elle a été réhabilitée et abrite aujourd’hui la mairie, l’Albergue de la Real Fábrica et le Real Teatro de Ezcaray."
+   },
+   "wikidata": "Q18924117",
+   "osm": [
+    "way/755539253"
+   ],
+   "proteccion": "BIC",
+   "fuentes": [
+    {
+     "fuente": "ezcaray.org",
+     "id": null,
+     "url": "https://www.ezcaray.org/plano-turistico/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-real-fabrica-de-panos-el-fuerte.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "elturistatranquil.com",
+     "id": null,
+     "url": "https://www.elturistatranquil.com/real-fabrica-de-panos-de-santa-barbara-ezcaray-la-rioja/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ CONSTITUCION)",
+     "id": "9064008VM9896S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9064008VM9896S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/755539253",
+     "url": "https://www.openstreetmap.org/way/755539253",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Wikidata",
+     "id": "Q18924117",
+     "url": "https://www.wikidata.org/wiki/Q18924117",
+     "licencia": "CC0"
+    }
+   ]
   }
  ],
  "correcciones": [

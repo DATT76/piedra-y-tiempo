@@ -1,5 +1,5 @@
 {
- "total": 748,
+ "total": 753,
  "por_tipo": [
   [
    "iglesia",
@@ -31,7 +31,7 @@
   ],
   [
    "monasterio",
-   16
+   17
   ],
   [
    "torre",
@@ -55,6 +55,10 @@
   ],
   [
    "hospital",
+   4
+  ],
+  [
+   "edificio_civil",
    4
   ],
   [
@@ -120,7 +124,7 @@
    1
   ]
  ],
- "sin_estilo": 508,
+ "sin_estilo": 513,
  "por_siglo": [
   [
    5,
@@ -156,46 +160,46 @@
   ],
   [
    14,
-   45
+   46
   ],
   [
    15,
-   81
+   82
   ],
   [
    16,
-   315
+   316
   ],
   [
    17,
-   245
+   247
   ],
   [
    18,
-   304
+   306
   ]
  ],
  "sin_siglo": 29,
  "por_comarca": [
   [
    "Logroño",
-   148
+   149
   ],
   [
    "Haro",
-   130
+   132
   ],
   [
    "Arnedo",
    74
   ],
   [
-   "Anguiano",
+   "Camero Nuevo",
    68
   ],
   [
-   "Camero Nuevo",
-   67
+   "Anguiano",
+   68
   ],
   [
    "Santo Domingo de la Calzada",
@@ -211,7 +215,7 @@
   ],
   [
    "Ezcaray",
-   35
+   36
   ],
   [
    "Cervera",
@@ -229,15 +233,15 @@
  "proteccion": [
   [
    "ninguna",
-   608
+   612
   ],
   [
    "BIC",
-   140
+   141
   ]
  ],
  "con_foto": 173,
- "por_revisar": 511,
+ "por_revisar": 516,
  "municipios_con_piezas": 170,
  "con_en": 0,
  "con_fr": 0,
@@ -248,18 +252,18 @@
   ],
   [
    "blog Por La Rioja",
-   231
+   235
   ],
   [
    "Wikidata",
    192
   ],
   [
-   "Mancomunidad Rioja Alta",
-   7
+   "ezcaray.org",
+   8
   ],
   [
-   "ezcaray.org",
+   "Mancomunidad Rioja Alta",
    7
   ],
   [
@@ -426,15 +430,15 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 720,
+  "con_consulta_individual": 725,
   "confianza": [
    [
     "media",
-    476
+    479
    ],
    [
     "alta",
-    205
+    207
    ],
    [
     "baja",
@@ -442,7 +446,7 @@
    ]
   ],
   "siglo_y_estilo": 240,
-  "solo_siglo": 479,
+  "solo_siglo": 484,
   "sin_siglo": 29
  }
 }

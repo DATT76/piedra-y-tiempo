@@ -262,6 +262,7 @@ export const TIPOS: Record<string, { es: string; esPl: string; g: "m" | "f"; en:
   muralla_puerta: { es: "Muralla o puerta", esPl: "Murallas y puertas", g: "f", en: "Wall or gate", fr: "Rempart ou porte", frG: "m", group: "militar" },
   palacio: { es: "Palacio", esPl: "Palacios", g: "m", en: "Palace", fr: "Palais", frG: "m", group: "civil" },
   casa_senorial: { es: "Casa señorial", esPl: "Casas señoriales", g: "f", en: "Manor house", fr: "Demeure seigneuriale", frG: "f", group: "civil" },
+  edificio_civil: { es: "Edificio civil", esPl: "Edificios civiles", g: "m", en: "Civil building", fr: "Édifice civil", frG: "m", group: "civil" },
   hospital: { es: "Hospital", esPl: "Hospitales", g: "m", en: "Hospital", fr: "Hôpital", frG: "m", group: "civil" },
   puente: { es: "Puente", esPl: "Puentes", g: "m", en: "Bridge", fr: "Pont", frG: "m", group: "civil" },
   cruz_rollo: { es: "Cruz o rollo", esPl: "Cruces y rollos", g: "f", en: "Wayside cross or pillory", fr: "Croix ou pilori", frG: "f", group: "civil" },

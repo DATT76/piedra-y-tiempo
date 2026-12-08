@@ -92,11 +92,12 @@
   },
   {
    "nombre": "Bodega de la Real Divisa (s. XIV)",
-   "accion": "duda",
+   "accion": "alta",
    "fuentes": [
     "https://porlarioja.blogspot.com/2025/06/abalos-bodega-de-la-real-divisa.html"
    ],
-   "nota": "bodega: falta decidir si entra como edificio civil"
+   "nota": "incluida por decisión del usuario (8-12-2026). Bodega que data de 1367, de las más antiguas de Europa aún en producción; el edificio, de sillería, es del s. XIV (blog Por La Rioja, web de la bodega y guía municipal de bodegas). Sobre el arco de entrada luce el emblema de la Jarra o Terraza con azucenas. Coordenadas: centroide del edificio catastral de la parcela 3936503WN2133N (calle Real Divisa, 7, la dirección del blog y de la bodega), 42.573150,-2.708919; el punto del blog, 42.573007,-2.709246, queda a 6 m del borde del edificio. Se incluye por decisión del usuario como edificio civil (bode",
+   "id": "bodega-real-divisa-abalos"
   },
   {
    "nombre": "Ermita de San Felices",
@@ -222,6 +223,50 @@
    ],
    "osm": [],
    "ruinas": false
+  },
+  {
+   "id": "bodega-real-divisa-abalos",
+   "nombre": "Bodega de la Real Divisa (Ábalos)",
+   "tipo": "edificio_civil",
+   "lat": 42.57315,
+   "lon": -2.708919,
+   "siglos": [
+    14
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-bodega-de-la-real-divisa.html",
+    "http://www.realdivisa.com/01_02historia.html",
+    "https://aytoabalos.larioja.org/wp-content/uploads/2024/12/Abalos-GUIA-Bodegas-para-la-WEB.pdf"
+   ],
+   "nota": "Bodega que data de 1367, de las más antiguas de Europa aún en producción; el edificio, de sillería, es del s. XIV (blog Por La Rioja, web de la bodega y guía municipal de bodegas). Sobre el arco de entrada luce el emblema de la Jarra o Terraza con azucenas. Coordenadas: centroide del edificio catastral de la parcela 3936503WN2133N (calle Real Divisa, 7, la dirección del blog y de la bodega), 42.573150,-2.708919; el punto del blog, 42.573007,-2.709246, queda a 6 m del borde del edificio. Se incluye por decisión del usuario como edificio civil (bodega antigua).",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/abalos-bodega-de-la-real-divisa.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "realdivisa.com",
+     "id": null,
+     "url": "http://www.realdivisa.com/01_02historia.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytoabalos.larioja.org",
+     "id": null,
+     "url": "https://aytoabalos.larioja.org/wp-content/uploads/2024/12/Abalos-GUIA-Bodegas-para-la-WEB.pdf",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL REAL DIVISA 7)",
+     "id": "3936503WN2133N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3936503WN2133N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ]
   }
  ],
  "correcciones": [],
