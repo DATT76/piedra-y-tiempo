@@ -1,0 +1,71 @@
+{
+ "municipio": "El Villar de Arnedo",
+ "comarca": "Calahorra",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoelvillardearnedo.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/1260658927281879 (sin confirmar: agregador)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.elvillardearnedo.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytoelvillardearnedo.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/1260658927281879",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=El+Villar+de+Arnedo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytoelvillardearnedo.larioja.org/turismo/edificios-de-interes",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita del Santo Cristo de los Buenos Temporales",
+   "accion": "existe",
+   "id": "osm-w-100894598",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/el-villar-de-arnedo-ermita-del-cristo.html",
+    "https://aytoelvillardearnedo.larioja.org/turismo/edificios-de-interes"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Anunciación",
+   "accion": "existe",
+   "id": "osm-w-472156899",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/el-villar-de-arnedo.html",
+    "https://aytoelvillardearnedo.larioja.org/turismo/edificios-de-interes"
+   ],
+   "nota": "coincide con la ficha (el blog la llama «de la Asunción» y la web municipal «de Santa María»; de principios del s. XVI)"
+  },
+  {
+   "nombre": "El Chozo del Cura",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/el-villar-de-arnedo-el-chozo-del-cura.html"
+   ],
+   "nota": "guardaviñas de finales del s. XIX: fuera de alcance"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

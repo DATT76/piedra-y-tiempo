@@ -1,0 +1,205 @@
+{
+ "municipio": "Autol",
+ "comarca": "Calahorra",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoautol.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/ayuntamientodeautol"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.autol.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 6,
+ "fuentes": [
+  {
+   "url": "https://aytoautol.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/ayuntamientodeautol",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Autol",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytoautol.larioja.org/turismo/la-iglesia-de-san-adrian-y-santa-natalia",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytoautol.larioja.org/turismo/otros-monumentos",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytoautol.larioja.org/turismo/el-monasterio-de-yerga",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Castillo de Autol",
+   "accion": "existe",
+   "id": "Q126617920",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/autol-castillo.html",
+    "https://aytoautol.larioja.org/turismo/otros-monumentos"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Santa María de Yerga",
+   "accion": "existe",
+   "id": "Q52858421",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/autol-ermita-de-santa-maria-de-yerga.html",
+    "https://porlarioja.blogspot.com/2025/07/autol-nevera-del-monte-yerga.html",
+    "https://aytoautol.larioja.org/turismo/el-monasterio-de-yerga"
+   ],
+   "nota": "coincide con la ficha (la entrada del blog titulada «Nevera del monte Yerga» describe en realidad esta ermita)"
+  },
+  {
+   "nombre": "Ermita de la Virgen de la Cueva de Autol",
+   "accion": "existe",
+   "id": "osm-n-6900941702",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/autol-ermita-de-la-virgen-de-la-cueva.html",
+    "https://aytoautol.larioja.org/turismo/otros-monumentos"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Vírgen de Nieva",
+   "accion": "existe",
+   "id": "osm-w-95674691",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/autol-ermita-de-nuestra-senora-de-nieva.html",
+    "https://aytoautol.larioja.org/turismo/otros-monumentos"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita del Ángel",
+   "accion": "existe",
+   "id": "osm-w-645708538",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/autol-ermita-del-angel.html",
+    "https://aytoautol.larioja.org/turismo/otros-monumentos"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "iglesia de San Adrián y Santa Natalia",
+   "accion": "existe",
+   "id": "Q110255032",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/autol-iglesia-de-san-adrian-y-santa.html",
+    "https://aytoautol.larioja.org/turismo/la-iglesia-de-san-adrian-y-santa-natalia"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Puente Romano (Autol)",
+   "accion": "alta",
+   "id": "puente-romano-autol",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/autol.html",
+    "https://aytoautol.larioja.org/turismo/otros-monumentos"
+   ],
+   "nota": "Puente llamado «romano»; según unas fuentes es de origen romano y según otras del s. XVI; restaurado en 1836 (blog Por La Rioja; la web municipal lo cita como «Puente Romano»). Coordenadas: centroide del puente OSM way/645700243 («Puente Romano», bridge=yes), a 7 m del punto del blog. Confianza baja"
+  },
+  {
+   "nombre": "Casa de Cultura",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/autol-casa-de-cultura.html"
+   ],
+   "nota": "edificio del s. XVII muy reformado según el blog (calle Carasol, 10); esa parcela figura en el Catastro como suelo sin edificar y el punto del blog cae en la de enfrente (Carasol, 9), así que no se puede fijar el edificio"
+  },
+  {
+   "nombre": "Ermita del Carmen",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/autol-ermita-del-carmen.html"
+   ],
+   "nota": "de finales del s. XIX: fuera de alcance"
+  },
+  {
+   "nombre": "El Picuezo y la Picueza",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/autol-el-picuezo-y-la-picueza.html"
+   ],
+   "nota": "formaciones geológicas: fuera de alcance"
+  },
+  {
+   "nombre": "Capilla del Indiano",
+   "accion": "descartado",
+   "fuentes": [
+    "https://aytoautol.larioja.org/turismo/otros-monumentos"
+   ],
+   "nota": "obra moderna según la web municipal: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "puente-romano-autol",
+   "nombre": "Puente Romano (Autol)",
+   "tipo": "puente",
+   "lat": 42.214378,
+   "lon": -2.010522,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/02/autol.html",
+    "https://aytoautol.larioja.org/turismo/otros-monumentos"
+   ],
+   "nota": "Puente llamado «romano»; según unas fuentes es de origen romano y según otras del s. XVI; restaurado en 1836 (blog Por La Rioja; la web municipal lo cita como «Puente Romano»). Coordenadas: centroide del puente OSM way/645700243 («Puente Romano», bridge=yes), a 7 m del punto del blog. Confianza baja por la datación dudosa.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/02/autol.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytoautol.larioja.org",
+     "id": null,
+     "url": "https://aytoautol.larioja.org/turismo/otros-monumentos",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/645700243",
+     "url": "https://www.openstreetmap.org/way/645700243",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/645700243"
+   ],
+   "ruinas": false,
+   "segun": {
+    "es": "Según algunas fuentes, es de origen romano; según otras, del s. XVI. Fue restaurado en 1836.",
+    "en": "According to some sources, it is of Roman origin; according to others, it dates from the 16th century. It was restored in 1836.",
+    "fr": "Selon certaines sources, il est d’origine romaine ; selon d’autres, il date du XVIe siècle. Il fut restauré en 1836."
+   }
+  }
+ ],
+ "correcciones": []
+}

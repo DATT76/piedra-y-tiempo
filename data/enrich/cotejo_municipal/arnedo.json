@@ -1,0 +1,571 @@
+{
+ "municipio": "Arnedo",
+ "comarca": "Arnedo",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.arnedo.com/",
+  "redes": {
+   "facebook": "https://www.facebook.com/aytoarnedo",
+   "instagram": "https://www.instagram.com/aytoarnedo",
+   "x/twitter": "https://x.com/aytoarnedo",
+   "youtube": "https://www.youtube.com/user/ayuntamientoarnedo"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.arnedo.com/"
+ },
+ "fichas_previas": 8,
+ "fuentes": [
+  {
+   "url": "https://www.arnedo.com/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/aytoarnedo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/aytoarnedo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/aytoarnedo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/user/ayuntamientoarnedo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Arnedo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://www.arnedo.com/turismo/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://historia.arnedo.com/vienes/conoceras/ruta-monumental/palacio_del_arzobispo_argaiz",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "leída con el buscador"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Castillo de Arnedo",
+   "accion": "existe",
+   "id": "Q5394033",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-castillo.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santo Tomás",
+   "accion": "existe",
+   "id": "osm-w-654602469",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-iglesia-de-santo-tomas.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santa Eulalia",
+   "accion": "existe",
+   "id": "osm-w-654602473",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-iglesia-de-santa-eulalia.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Cosme y San Damián",
+   "accion": "existe",
+   "id": "osm-w-95527786",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-iglesia-de-san-cosme-y-san-damian.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santa María (Turruncún)",
+   "accion": "existe",
+   "id": "Q131002340",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/turruncun-arnedo-iglesia-de-santa-maria.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia reformada de Vico",
+   "accion": "existe",
+   "id": "osm-n-6349365275",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-monasterio-de-vico.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Capilla (monasterio de Vico)",
+   "accion": "existe",
+   "id": "osm-n-6349363315",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-monasterio-de-vico.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "monasterio de Nuestra Señora de Vico (Q3320318)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-monasterio-de-vico.html"
+   ],
+   "nota": "la ficha de Wikidata sitúa el monasterio en el casco urbano (42.2263, -2.10293), a unos 2 km del monasterio real de Vico, que ya tiene dos fichas (iglesia y capilla); parece un duplicado con coordenadas erróneas, pero conviene confirmarlo antes de tocarla"
+  },
+  {
+   "nombre": "Ermita de las Vírgenes (Turruncún)",
+   "accion": "alta",
+   "id": "ermita-virgenes-turruncun",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/turruncun-arnedo-ermita-de-las-virgenes.html"
+   ],
+   "nota": "Ermita de los ss. XVII-XVIII, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/84038094 («Ermita de Turruncún», building=ruins), a 7 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de San Marcos, la vieja (Arnedo)",
+   "accion": "alta",
+   "id": "ermita-san-marcos-vieja-arnedo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-ermita-de-san-marcos-vieja.html"
+   ],
+   "nota": "Ermita del s. XVII, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/657702308 («Antigua Ermita de San Marcos», building=ruins), a 15 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa del virrey de Lizana (Arnedo)",
+   "accion": "alta",
+   "id": "casa-virrey-lizana-arnedo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-casa-del-virrey-de-lizana.html"
+   ],
+   "nota": "Casa del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4256411WM7745N (calle Palacio, 8), la dirección que da el blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa Bobadilla (Arnedo)",
+   "accion": "alta",
+   "id": "casa-bobadilla-arnedo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-casa-bobadilla.html"
+   ],
+   "nota": "Casa de finales del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4256412WM7745N (calle Palacio, 10), la dirección que da el blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de los Antillones o del conde de Rodezno (Arnedo)",
+   "accion": "alta",
+   "id": "casa-antillones-arnedo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-casa-de-los-antillones-o-conde.html"
+   ],
+   "nota": "Casa del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4457120WM7745N (calle Mayor, 12), la dirección que da el blog. Una sola fuente."
+  },
+  {
+   "nombre": "Palacio del arzobispo Argaiz (Arnedo)",
+   "accion": "alta",
+   "id": "palacio-argaiz-arnedo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-palacio-del-arzobispo-argaiz.html",
+    "https://historia.arnedo.com/vienes/conoceras/ruta-monumental/palacio_del_arzobispo_argaiz"
+   ],
+   "nota": "Casa palacio renacentista de ladrillo mandada construir por el arzobispo de Granada Argaiz, hacia 1658; desde 1989 es la Casa de Cultura (blog Por La Rioja y web municipal, leída con el buscador). Coordenadas: centroide de la parcela catastral 4257503WM7745N (calle Santiago Milla, 15), la dirección "
+  },
+  {
+   "nombre": "Casa Sopranis",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-casa-sopranis.html"
+   ],
+   "nota": "casa de 1770 según el blog, que no da número de calle; no se puede fijar el edificio"
+  },
+  {
+   "nombre": "Puerta del Cinto",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/arnedo.html"
+   ],
+   "nota": "puerta de la muralla de los ss. XIII-XIV según el blog; no hay elemento en OSM ni parcela que la sitúe con precisión"
+  },
+  {
+   "nombre": "Eremitorio de San Fluchos",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-eremitorio-de-san-fluchos.html"
+   ],
+   "nota": "eremitorio rupestre sin fecha precisa"
+  },
+  {
+   "nombre": "Eremitorio de la Virgen de Cienta",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-eremitorio-de-la-virgen-de-cienta.html"
+   ],
+   "nota": "eremitorio rupestre sin fecha precisa"
+  },
+  {
+   "nombre": "Iglesia cueva de la Yasa de Vico",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-iglesia-cueva-de-la-yasa-de-vico.html"
+   ],
+   "nota": "iglesia rupestre sin fecha precisa"
+  },
+  {
+   "nombre": "Mural Homenaje a los toreros",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2026/01/arnedo-mural-homenaje-los-toreros-de.html"
+   ],
+   "nota": "mural actual: fuera de alcance"
+  },
+  {
+   "nombre": "Mural homenaje a José Luis Cuerda",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2026/01/arnedo-mural-homenaje-jose-luis-cuerda.html"
+   ],
+   "nota": "mural actual: fuera de alcance"
+  },
+  {
+   "nombre": "Mural Callahan",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/12/arnedo-mural-callahan.html"
+   ],
+   "nota": "mural actual: fuera de alcance"
+  },
+  {
+   "nombre": "Mural homenaje a las trabajadoras del calzado",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/12/arnedo-mural-homenaje-las-trabajadoras.html"
+   ],
+   "nota": "mural actual: fuera de alcance"
+  },
+  {
+   "nombre": "Escultura Homenaje al Zapatero",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/12/arnedo-escultura-homenaje-al-zapatero.html"
+   ],
+   "nota": "escultura actual: fuera de alcance"
+  },
+  {
+   "nombre": "Escultura Niño jugando al balón",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/arnedo-escultura-nino-jugando-al-balon.html"
+   ],
+   "nota": "escultura actual: fuera de alcance"
+  },
+  {
+   "nombre": "Escultura Mujer vendiendo verdura",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/arnedo-escultura-mujer-vendiendo-verdura.html"
+   ],
+   "nota": "escultura actual: fuera de alcance"
+  },
+  {
+   "nombre": "Escultura Niño jugando a las canicas",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-escultura-nino-jugando-las.html"
+   ],
+   "nota": "escultura actual: fuera de alcance"
+  },
+  {
+   "nombre": "Bulevar del Calzado",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/arnedo-bulevar-del-calzado.html"
+   ],
+   "nota": "espacio urbano actual: fuera de alcance"
+  },
+  {
+   "nombre": "Arnedo Arena",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-arnedo-arena.html"
+   ],
+   "nota": "edificio actual: fuera de alcance"
+  },
+  {
+   "nombre": "Palacio de la Baronesa",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-palacio-de-la-baronesa.html"
+   ],
+   "nota": "edificio de 1901: fuera de alcance (ya en excluidos)"
+  },
+  {
+   "nombre": "Ermita de Santa Cecilia",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-ermita-de-santa-cecilia.html"
+   ],
+   "nota": "obra del s. XIX: fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de San Marcos (nueva)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-ermita-de-san-marcos-nueva.html"
+   ],
+   "nota": "obra de 2002: fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de la Virgen de Vico",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-ermita-de-la-virgen-de-vico.html"
+   ],
+   "nota": "obra de 2003: fuera de alcance"
+  },
+  {
+   "nombre": "Acueducto de San Marcos",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-acueducto-de-san-marcos.html"
+   ],
+   "nota": "acueducto: tipo fuera de alcance"
+  },
+  {
+   "nombre": "monasterio de Nuestra Señora de Vico",
+   "accion": "existe",
+   "id": "Q3320318",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-virgenes-turruncun",
+   "nombre": "Ermita de las Vírgenes (Turruncún)",
+   "tipo": "ermita",
+   "lat": 42.155504,
+   "lon": -2.113932,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/turruncun-arnedo-ermita-de-las-virgenes.html"
+   ],
+   "nota": "Ermita de los ss. XVII-XVIII, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/84038094 («Ermita de Turruncún», building=ruins), a 7 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/turruncun-arnedo-ermita-de-las-virgenes.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/84038094",
+     "url": "https://www.openstreetmap.org/way/84038094",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/84038094"
+   ],
+   "ruinas": true,
+   "estado": "En ruinas"
+  },
+  {
+   "id": "ermita-san-marcos-vieja-arnedo",
+   "nombre": "Ermita de San Marcos, la vieja (Arnedo)",
+   "tipo": "ermita",
+   "lat": 42.188833,
+   "lon": -2.137005,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-ermita-de-san-marcos-vieja.html"
+   ],
+   "nota": "Ermita del s. XVII, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/657702308 («Antigua Ermita de San Marcos», building=ruins), a 15 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/arnedo-ermita-de-san-marcos-vieja.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/657702308",
+     "url": "https://www.openstreetmap.org/way/657702308",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/657702308"
+   ],
+   "ruinas": true,
+   "estado": "En ruinas"
+  },
+  {
+   "id": "casa-virrey-lizana-arnedo",
+   "nombre": "Casa del virrey de Lizana (Arnedo)",
+   "tipo": "casa_senorial",
+   "lat": 42.227713,
+   "lon": -2.101034,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-casa-del-virrey-de-lizana.html"
+   ],
+   "nota": "Casa del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4256411WM7745N (calle Palacio, 8), la dirección que da el blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/arnedo-casa-del-virrey-de-lizana.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL PALACIO 8)",
+     "id": "4256411WM7745N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4256411WM7745N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-bobadilla-arnedo",
+   "nombre": "Casa Bobadilla (Arnedo)",
+   "tipo": "casa_senorial",
+   "lat": 42.227598,
+   "lon": -2.101195,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-casa-bobadilla.html"
+   ],
+   "nota": "Casa de finales del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4256412WM7745N (calle Palacio, 10), la dirección que da el blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/arnedo-casa-bobadilla.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL PALACIO 10)",
+     "id": "4256412WM7745N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4256412WM7745N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-antillones-arnedo",
+   "nombre": "Casa de los Antillones o del conde de Rodezno (Arnedo)",
+   "tipo": "casa_senorial",
+   "lat": 42.22881,
+   "lon": -2.099545,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-casa-de-los-antillones-o-conde.html"
+   ],
+   "nota": "Casa del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4457120WM7745N (calle Mayor, 12), la dirección que da el blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/arnedo-casa-de-los-antillones-o-conde.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 12)",
+     "id": "4457120WM7745N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4457120WM7745N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "palacio-argaiz-arnedo",
+   "nombre": "Palacio del arzobispo Argaiz (Arnedo)",
+   "tipo": "palacio",
+   "lat": 42.228333,
+   "lon": -2.10124,
+   "siglos": [
+    17
+   ],
+   "estilos": [
+    "renacentista"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-palacio-del-arzobispo-argaiz.html",
+    "https://historia.arnedo.com/vienes/conoceras/ruta-monumental/palacio_del_arzobispo_argaiz"
+   ],
+   "nota": "Casa palacio renacentista de ladrillo mandada construir por el arzobispo de Granada Argaiz, hacia 1658; desde 1989 es la Casa de Cultura (blog Por La Rioja y web municipal, leída con el buscador). Coordenadas: centroide de la parcela catastral 4257503WM7745N (calle Santiago Milla, 15), la dirección que da el blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/arnedo-palacio-del-arzobispo-argaiz.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "historia.arnedo.com",
+     "id": null,
+     "url": "https://historia.arnedo.com/vienes/conoceras/ruta-monumental/palacio_del_arzobispo_argaiz",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL SANTIAGO MILLA 15)",
+     "id": "4257503WM7745N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4257503WM7745N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

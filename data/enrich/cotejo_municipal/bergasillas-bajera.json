@@ -1,0 +1,142 @@
+{
+ "municipio": "Bergasillas Bajera",
+ "comarca": "Arnedo",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.bergasillasbajera.com/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://www.bergasillasbajera.com/"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://www.bergasillasbajera.com/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Bergasillas",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://www.bergasillasbajera.com/arte-y-cultura/",
+   "tipo": "web municipal",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Magdalena",
+   "accion": "existe",
+   "id": "osm-w-95831701",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/03/bergasillas-somera-bergasillas-bajera.html",
+    "https://www.bergasillasbajera.com/arte-y-cultura/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santiago (Bergasillas Bajera)",
+   "accion": "alta",
+   "id": "iglesia-santiago-bergasillas-bajera",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/03/bergasillas-bajera.html",
+    "https://www.bergasillasbajera.com/arte-y-cultura/"
+   ],
+   "nota": "Construcción iniciada en el s. XVI, continuada en el XVII y terminada a comienzos del XVIII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9474301WM6797S (carretera de Bergasa, 2), que contiene el punto del blog."
+  },
+  {
+   "nombre": "Ermita del Cementerio (Bergasillas Somera)",
+   "accion": "alta",
+   "id": "ermita-cementerio-bergasillas-somera",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/bergasillas-bajera-ermita-del-cementerio.html"
+   ],
+   "nota": "Ermita románica del s. XII, posiblemente dedicada a Santiago; solo se conserva la cabecera, con ábside semicircular y presbiterio rectangular (blog Por La Rioja; la web municipal cita restos de una iglesia del s. XII junto a la Magdalena). Coordenadas: centroide del edificio OSM way/95831706 (buildi"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-santiago-bergasillas-bajera",
+   "nombre": "Iglesia de Santiago (Bergasillas Bajera)",
+   "tipo": "iglesia",
+   "lat": 42.24462,
+   "lon": -2.15907,
+   "siglos": [
+    16,
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/03/bergasillas-bajera.html",
+    "https://www.bergasillasbajera.com/arte-y-cultura/"
+   ],
+   "nota": "Construcción iniciada en el s. XVI, continuada en el XVII y terminada a comienzos del XVIII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9474301WM6797S (carretera de Bergasa, 2), que contiene el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/03/bergasillas-bajera.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "bergasillasbajera.com",
+     "id": null,
+     "url": "https://www.bergasillasbajera.com/arte-y-cultura/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CR BERGASA 2)",
+     "id": "9474301WM6797S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9474301WM6797S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-cementerio-bergasillas-somera",
+   "nombre": "Ermita del Cementerio (Bergasillas Somera)",
+   "tipo": "ermita",
+   "lat": 42.237307,
+   "lon": -2.161481,
+   "siglos": [
+    12
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/bergasillas-bajera-ermita-del-cementerio.html"
+   ],
+   "nota": "Ermita románica del s. XII, posiblemente dedicada a Santiago; solo se conserva la cabecera, con ábside semicircular y presbiterio rectangular (blog Por La Rioja; la web municipal cita restos de una iglesia del s. XII junto a la Magdalena). Coordenadas: centroide del edificio OSM way/95831706 (building=chapel), a 20 m del punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/bergasillas-bajera-ermita-del-cementerio.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/95831706",
+     "url": "https://www.openstreetmap.org/way/95831706",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/95831706"
+   ],
+   "ruinas": true,
+   "estado": "Solo se conserva la cabecera"
+  }
+ ],
+ "correcciones": []
+}

@@ -1,0 +1,178 @@
+{
+ "municipio": "Aguilar del Río Alhama",
+ "comarca": "Cervera",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoaguilar-inestrillas.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/969936393104326 (sin confirmar: agregador)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.aguilar-inestrillas.org/; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 6,
+ "fuentes": [
+  {
+   "url": "https://aytoaguilar-inestrillas.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/969936393104326",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Aguilar+del+Río+Alhama",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytoaguilar-inestrillas.larioja.org/aguilar-del-rio-alhama/arte",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita Nuestra Señora de la Antigua",
+   "accion": "existe",
+   "id": "osm-w-1260701998",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/aguilar-del-rio-alhama-ermita-de-santa.html",
+    "https://aytoaguilar-inestrillas.larioja.org/aguilar-del-rio-alhama/arte"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Antonio (Inestrillas)",
+   "accion": "existe",
+   "id": "osm-w-1286453226",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/inestrillas-aguilar-del-rio-alhama_42.html",
+    "https://aytoaguilar-inestrillas.larioja.org/aguilar-del-rio-alhama/arte"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Virgen del Prado",
+   "accion": "existe",
+   "id": "osm-w-528557986",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/inestrillas-aguilar-del-rio-alhama_10.html",
+    "https://aytoaguilar-inestrillas.larioja.org/aguilar-del-rio-alhama/arte"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de la Natividad (Inestrillas)",
+   "accion": "existe",
+   "id": "osm-w-1097676445",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/inestrillas-aguilar-del-rio-alhama_14.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "La Iglesia de la Asunción",
+   "accion": "existe",
+   "id": "osm-w-1097680972",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/aguilar-del-rio-alhama.html",
+    "https://aytoaguilar-inestrillas.larioja.org/aguilar-del-rio-alhama/arte"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Palacio de Inestrillas",
+   "accion": "existe",
+   "id": "Q6058043",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Castillo de Aguilar del Río Alhama",
+   "accion": "alta",
+   "id": "castillo-aguilar-rio-alhama",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/aguilar-del-rio-alhama-castillo.html"
+   ],
+   "nota": "Castillo de planta trapezoidal levantado en mampostería en el s. XII; quedan parte de la muralla y la torre del homenaje, del XIV. Bien de Interés Cultural (blog Por La Rioja). Coordenadas: centroide del recinto OSM way/1287455459 («Castillo de Aguilar del Río Alhama»), a 5 m del punto del blog. Una"
+  },
+  {
+   "nombre": "Torre medieval (Inestrillas)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/inestrillas-aguilar-del-rio-alhama_22.html"
+   ],
+   "nota": "torre de los ss. X-XIII según el blog; está a 17 m del elemento OSM «Palacio de Inestrillas» (node/3825608458), mientras que la ficha del palacio (Q6058043) está a unos 330 m; hay que aclarar si torre y palacio son el mismo edificio antes de dar alta o mover la ficha"
+  },
+  {
+   "nombre": "Ermita de la Virgen de los Remedios (Gutur)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/gutur-aguilar-del-rio-alhama.html",
+    "https://aytoaguilar-inestrillas.larioja.org/aguilar-del-rio-alhama/arte"
+   ],
+   "nota": "del s. XVIII según el blog y la web municipal; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Viviendas rupestres (Inestrillas)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/inestrillas-aguilar-del-rio-alhama_5.html"
+   ],
+   "nota": "viviendas excavadas en la roca: no es un edificio del alcance"
+  },
+  {
+   "nombre": "Contrebia Leukade",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/inestrillas-aguilar-del-rio-alhama.html"
+   ],
+   "nota": "yacimiento arqueológico celtíbero y romano: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "castillo-aguilar-rio-alhama",
+   "nombre": "Castillo de Aguilar del Río Alhama",
+   "tipo": "castillo",
+   "lat": 41.959405,
+   "lon": -1.995428,
+   "siglos": [
+    12,
+    14
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/aguilar-del-rio-alhama-castillo.html"
+   ],
+   "nota": "Castillo de planta trapezoidal levantado en mampostería en el s. XII; quedan parte de la muralla y la torre del homenaje, del XIV. Bien de Interés Cultural (blog Por La Rioja). Coordenadas: centroide del recinto OSM way/1287455459 («Castillo de Aguilar del Río Alhama»), a 5 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/aguilar-del-rio-alhama-castillo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1287455459",
+     "url": "https://www.openstreetmap.org/way/1287455459",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/1287455459"
+   ],
+   "ruinas": true,
+   "estado": "En ruinas"
+  }
+ ],
+ "correcciones": []
+}

@@ -1,0 +1,103 @@
+{
+ "municipio": "Bergasa",
+ "comarca": "Arnedo",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytobergasa.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.aytobergasa.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytobergasa.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Bergasa",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytobergasa.larioja.org/bergasa/arte/iglesia-parroquial-de-ntra-sra-de-la-asuncion",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytobergasa.larioja.org/bergasa/ermita-de-santa-maria-de-los-dolores",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Asunción (Carbonera)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-carbonera",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/carbonera-bergasa.html"
+   ],
+   "nota": "Iglesia del s. XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/95831742, que contiene el punto del blog; el edificio no tiene nombre ni uso en OSM: confianza baja. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Asunción (Bergasa)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/03/bergasa.html",
+    "https://aytobergasa.larioja.org/bergasa/arte/iglesia-parroquial-de-ntra-sra-de-la-asuncion"
+   ],
+   "nota": "iglesia del s. XVII con torre de 1668 según la web municipal y el blog, pero el punto del blog cae en una parcela residencial y no hay iglesia en OSM que lo confirme"
+  },
+  {
+   "nombre": "Ermita de Santa María de los Dolores",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/bergasa-ermita-de-santa-maria-de-los.html",
+    "https://aytobergasa.larioja.org/bergasa/ermita-de-santa-maria-de-los-dolores"
+   ],
+   "nota": "ermita de planta de cruz griega de los ss. XVII-XVIII según la web municipal; el punto cae en la parcela rústica 26028A50605001 («ermita») sin uso catastral ni edificio en OSM que lo confirme"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-asuncion-carbonera",
+   "nombre": "Iglesia de la Asunción (Carbonera)",
+   "tipo": "iglesia",
+   "lat": 42.283222,
+   "lon": -2.179436,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/04/carbonera-bergasa.html"
+   ],
+   "nota": "Iglesia del s. XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/95831742, que contiene el punto del blog; el edificio no tiene nombre ni uso en OSM: confianza baja. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/04/carbonera-bergasa.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/95831742",
+     "url": "https://www.openstreetmap.org/way/95831742",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/95831742"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

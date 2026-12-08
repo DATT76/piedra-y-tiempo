@@ -1,0 +1,485 @@
+{
+ "municipio": "Calahorra",
+ "comarca": "Calahorra",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://calahorra.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/ayto.calahorra",
+   "instagram": "https://www.instagram.com/aytocalahorra",
+   "x/twitter": "https://x.com/aytocalahorra",
+   "otras": "https://www.t.me/Calahorra_LaRioja"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ayto-calahorra.es"
+ },
+ "fichas_previas": 8,
+ "fuentes": [
+  {
+   "url": "https://calahorra.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/ayto.calahorra",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/aytocalahorra",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/aytocalahorra",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Calahorra",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://calahorra.es/lugar/iglesia-de-santiago/",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://calahorra.es/lugar/templos-de-la-ciudad/",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://calahorra.es/wp-content/uploads/0_12404_1.pdf",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web (catálogo del Plan General Municipal)"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Catedral de Santa María de Calahorra",
+   "accion": "correccion",
+   "id": "Q2942608",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-catedral-de-santa-maria.html"
+   ],
+   "nota": "el blog da la fachada principal de 1680-1704 (obra de los Raón); la ficha solo tenía el s. XV del comienzo de las obras"
+  },
+  {
+   "nombre": "Parroquia de San Andrés",
+   "accion": "correccion",
+   "id": "osm-n-1641633283",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-iglesia-de-san-andres.html",
+    "https://calahorra.es/wp-content/uploads/0_12404_1.pdf"
+   ],
+   "nota": "el catálogo municipal y el blog la datan entre los ss. XV y XVIII (planta gótica del XVI, torre desde 1583, retablo rococó); la ficha solo tenía el XVI"
+  },
+  {
+   "nombre": "Ermita de la Concepción",
+   "accion": "existe",
+   "id": "osm-w-1565325335",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-ermita-de-la-concepcion.html",
+    "https://calahorra.es/lugar/templos-de-la-ciudad/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Monasterio de San José",
+   "accion": "existe",
+   "id": "osm-r-21503752",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-convento-de-san-jose.html",
+    "https://calahorra.es/lugar/templos-de-la-ciudad/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Rollo de Calahorra",
+   "accion": "existe",
+   "id": "Q26941663",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-royo-jurisdiccional-la-moza.html"
+   ],
+   "nota": "coincide con la ficha (el blog lo llama «Royo jurisdiccional La Moza»)"
+  },
+  {
+   "nombre": "Santuario del Carmen",
+   "accion": "existe",
+   "id": "osm-w-1298891859",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calaorra-santuario-del-carmen.html",
+    "https://calahorra.es/lugar/templos-de-la-ciudad/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "iglesia de San Francisco",
+   "accion": "existe",
+   "id": "Q51155377",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-iglesia-de-san-francisco.html",
+    "https://calahorra.es/wp-content/uploads/0_12404_1.pdf"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "iglesia de Santiago",
+   "accion": "existe",
+   "id": "Q77745179",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-iglesia-de-santiago.html",
+    "https://calahorra.es/lugar/iglesia-de-santiago/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Palacio Episcopal (Calahorra)",
+   "accion": "alta",
+   "id": "palacio-episcopal-calahorra",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-palacio-episcopal.html"
+   ],
+   "nota": "Edificio del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 5937909WM8853N (plaza Cardenal Cascajares, 1), la dirección que da el blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de los Curas (Calahorra)",
+   "accion": "alta",
+   "id": "casa-curas-calahorra",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-los-curas.html"
+   ],
+   "nota": "Edificio de ladrillo del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5839711WM8853N (calle Mayor, 26), la dirección que da el blog, a 9 m de su punto. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de la baronesa de Benasque (Calahorra)",
+   "accion": "alta",
+   "id": "casa-baronesa-benasque-calahorra",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-la-baronesa-de.html"
+   ],
+   "nota": "Casa del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5640606WM8854S (calle Grande, 3), la dirección que da el blog, a 29 m de su punto. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de Carramiñana (Calahorra)",
+   "accion": "alta",
+   "id": "casa-carraminana-calahorra",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-carraminana.html"
+   ],
+   "nota": "Casa construida entre los ss. XV y XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5939317WM8853N (calle San Andrés, 37), la dirección que da el blog, que contiene su punto. Una sola fuente."
+  },
+  {
+   "nombre": "Seminario Viejo",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-seminario-viejo.html",
+    "https://calahorra.es/wp-content/uploads/0_12404_1.pdf"
+   ],
+   "nota": "de 1776-1781 según el blog, que solo da «Paseo de las Bolas» sin número; el punto cae entre dos parcelas de la calle Arrabal (una sin edificar) y no hay edificio en OSM"
+  },
+  {
+   "nombre": "Humilladero",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-humilladero.html"
+   ],
+   "nota": "de 1547 según el blog; el punto cae en una parcela rústica sin edificio en OSM"
+  },
+  {
+   "nombre": "Casa de los Deanes",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-los-deanes.html"
+   ],
+   "nota": "palacio de ladrillo de los ss. XVI-XVII según el blog, en la calle Mediavilla, 63; el Catastro no tiene ese número y el punto cae en la parcela de la calle Palacio, 12"
+  },
+  {
+   "nombre": "Iglesia de Santa María (Murillo de Calahorra)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/murillo-de-calhorra-calahorra.html",
+    "https://calahorra.es/wp-content/uploads/0_12404_1.pdf"
+   ],
+   "nota": "del s. XVI reconstruida en el XVIII según el blog; el punto cae en una parcela rústica sin edificio en OSM"
+  },
+  {
+   "nombre": "Yacimiento de la Clínica",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-yacimiento-de-la-clinica.html"
+   ],
+   "nota": "yacimiento romano: fuera de alcance"
+  },
+  {
+   "nombre": "Torreón romano",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-torreon-romano.html"
+   ],
+   "nota": "resto romano: fuera de alcance"
+  },
+  {
+   "nombre": "Circo romano",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-circo-romano.html"
+   ],
+   "nota": "resto romano: fuera de alcance"
+  },
+  {
+   "nombre": "Arco romano de San Andrés",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-arco-romano-de-san-andres.html"
+   ],
+   "nota": "resto romano: fuera de alcance"
+  },
+  {
+   "nombre": "Acueducto romano",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-acueducto-romano.html"
+   ],
+   "nota": "acueducto romano: fuera de alcance"
+  },
+  {
+   "nombre": "Teatro Ideal",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-teatro-ideal.html"
+   ],
+   "nota": "de 1925, rehecho en 2007: fuera de alcance"
+  },
+  {
+   "nombre": "Plaza de Toros",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-plaza-de-toros.html"
+   ],
+   "nota": "de 1924: fuera de alcance"
+  },
+  {
+   "nombre": "Fuente de los Trece Caños",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-fuente-de-los-trece-canos.html"
+   ],
+   "nota": "fuente de 1872: fuera de alcance"
+  },
+  {
+   "nombre": "Casa Díaz",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-diaz.html"
+   ],
+   "nota": "de 1916: fuera de alcance"
+  },
+  {
+   "nombre": "Casa de Telégrafos",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-telegrafos.html"
+   ],
+   "nota": "neomudéjar del s. XX, derribada en 2025: fuera de alcance"
+  },
+  {
+   "nombre": "Casa de las Cariátides",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-las-cariatides.html"
+   ],
+   "nota": "modernista de comienzos del s. XX: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "palacio-episcopal-calahorra",
+   "nombre": "Palacio Episcopal (Calahorra)",
+   "tipo": "palacio",
+   "lat": 42.29933,
+   "lon": -1.95831,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-palacio-episcopal.html"
+   ],
+   "nota": "Edificio del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 5937909WM8853N (plaza Cardenal Cascajares, 1), la dirección que da el blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/calahorra-palacio-episcopal.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ CARDENAL CASCAJARES 1)",
+     "id": "5937909WM8853N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5937909WM8853N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-curas-calahorra",
+   "nombre": "Casa de los Curas (Calahorra)",
+   "tipo": "casa_senorial",
+   "lat": 42.300836,
+   "lon": -1.959709,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-los-curas.html"
+   ],
+   "nota": "Edificio de ladrillo del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5839711WM8853N (calle Mayor, 26), la dirección que da el blog, a 9 m de su punto. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-los-curas.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 26)",
+     "id": "5839711WM8853N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5839711WM8853N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-baronesa-benasque-calahorra",
+   "nombre": "Casa de la baronesa de Benasque (Calahorra)",
+   "tipo": "casa_senorial",
+   "lat": 42.301717,
+   "lon": -1.961923,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-la-baronesa-de.html"
+   ],
+   "nota": "Casa del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5640606WM8854S (calle Grande, 3), la dirección que da el blog, a 29 m de su punto. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-la-baronesa-de.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL GRANDE 3)",
+     "id": "5640606WM8854S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5640606WM8854S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-carraminana-calahorra",
+   "nombre": "Casa de Carramiñana (Calahorra)",
+   "tipo": "casa_senorial",
+   "lat": 42.30162,
+   "lon": -1.95778,
+   "siglos": [
+    15,
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-carraminana.html"
+   ],
+   "nota": "Casa construida entre los ss. XV y XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5939317WM8853N (calle San Andrés, 37), la dirección que da el blog, que contiene su punto. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-carraminana.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL SAN ANDRES 37)",
+     "id": "5939317WM8853N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5939317WM8853N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q2942608",
+   "motivo": "el blog da la fachada principal de 1680-1704 (obra de los Raón); la ficha solo tenía el s. XV del comienzo de las obras",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-catedral-de-santa-maria.html"
+   ],
+   "datacion": {
+    "siglos": [
+     15,
+     17,
+     18
+    ],
+    "estilos": [
+     "gótico"
+    ],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/07/calahorra-catedral-de-santa-maria.html"
+    ],
+    "nota": "Templo de sillería comenzado en 1484; fachada principal de 1680-1704, obra de los Raón; torre de origen medieval (blog Por La Rioja)"
+   }
+  },
+  {
+   "id": "osm-n-1641633283",
+   "motivo": "el catálogo municipal y el blog la datan entre los ss. XV y XVIII (planta gótica del XVI, torre desde 1583, retablo rococó); la ficha solo tenía el XVI",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-iglesia-de-san-andres.html",
+    "https://calahorra.es/wp-content/uploads/0_12404_1.pdf"
+   ],
+   "datacion": {
+    "siglos": [
+     15,
+     16,
+     17,
+     18
+    ],
+    "estilos": [
+     "gótico",
+     "rococó"
+    ],
+    "conf": "alta",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/07/calahorra-iglesia-de-san-andres.html",
+     "https://calahorra.es/wp-content/uploads/0_12404_1.pdf"
+    ],
+    "nota": "Iglesia de los ss. XV-XVIII (catálogo del Plan General Municipal); planta gótica del s. XVI, torre comenzada en 1583 y retablo mayor rococó de Manuel Adán (blog Por La Rioja)"
+   }
+  }
+ ]
+}

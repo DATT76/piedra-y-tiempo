@@ -1,0 +1,134 @@
+{
+ "municipio": "Zarzosa",
+ "comarca": "Arnedo",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytozarzosa.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://aytozarzosa.larioja.org/"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://aytozarzosa.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Zarzosa",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytozarzosa.larioja.org/zarzosa/patrimonio",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de Canalejas",
+   "accion": "correccion",
+   "id": "osm-w-1329243611",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/zarzosa-ermita-de-canalejas-nueva.html",
+    "https://porlarioja.blogspot.com/2025/08/zarzosa-ermita-de-canalejas.html"
+   ],
+   "nota": "el blog la da realizada en el s. XVII y rehecha en el XVIII, con retablo mayor de 1782; la ficha solo tenía el XVIII"
+  },
+  {
+   "nombre": "Iglesia de Santa María del Villar (Zarzosa)",
+   "accion": "alta",
+   "id": "iglesia-santa-maria-villar-zarzosa",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/zarzosa-iglesia-de-santa-maria-del.html",
+    "https://aytozarzosa.larioja.org/zarzosa/patrimonio"
+   ],
+   "nota": "Iglesia del s. XVI (web municipal y blog Por La Rioja). Coordenadas: centroide del edificio OSM way/102218211 («Iglesia Santa Maria del Villar»), a 9 m del punto del blog, sobre la parcela catastral 4304701WM5740S."
+  },
+  {
+   "nombre": "Oratorio de Nuestra Señora de las Angustias",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/zarzosa-oratorio-de-nuestra-senora-de.html"
+   ],
+   "nota": "«parece obra actual» según el blog: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-santa-maria-villar-zarzosa",
+   "nombre": "Iglesia de Santa María del Villar (Zarzosa)",
+   "tipo": "iglesia",
+   "lat": 42.182203,
+   "lon": -2.342508,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/zarzosa-iglesia-de-santa-maria-del.html",
+    "https://aytozarzosa.larioja.org/zarzosa/patrimonio"
+   ],
+   "nota": "Iglesia del s. XVI (web municipal y blog Por La Rioja). Coordenadas: centroide del edificio OSM way/102218211 («Iglesia Santa Maria del Villar»), a 9 m del punto del blog, sobre la parcela catastral 4304701WM5740S.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/zarzosa-iglesia-de-santa-maria-del.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytozarzosa.larioja.org",
+     "id": null,
+     "url": "https://aytozarzosa.larioja.org/zarzosa/patrimonio",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/102218211",
+     "url": "https://www.openstreetmap.org/way/102218211",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (Zarzosa)",
+     "id": "4304701WM5740S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4304701WM5740S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/102218211"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-1329243611",
+   "motivo": "el blog la da realizada en el s. XVII y rehecha en el XVIII, con retablo mayor de 1782; la ficha solo tenía el XVIII",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/zarzosa-ermita-de-canalejas-nueva.html",
+    "https://porlarioja.blogspot.com/2025/08/zarzosa-ermita-de-canalejas.html"
+   ],
+   "datacion": {
+    "siglos": [
+     17,
+     18
+    ],
+    "estilos": [
+     "barroco"
+    ],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/08/zarzosa-ermita-de-canalejas-nueva.html"
+    ],
+    "nota": "Nave de cinco tramos de mampostería y sillarejo, realizada en el s. XVII y rehecha en el XVIII; retablo mayor de 1782 (blog Por La Rioja)"
+   }
+  }
+ ]
+}

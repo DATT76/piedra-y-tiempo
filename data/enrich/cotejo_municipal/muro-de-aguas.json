@@ -1,0 +1,182 @@
+{
+ "municipio": "Muro de Aguas",
+ "comarca": "Arnedo",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytomurodeaguas.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.murodeaguas.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 8,
+ "fuentes": [
+  {
+   "url": "https://aytomurodeaguas.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Muro+de+Aguas",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytomurodeaguas.larioja.org/muro-de-aguas/arte",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Antigua iglesia (castillo)",
+   "accion": "existe",
+   "id": "osm-w-82648417",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/muro-de-aguas-iglesia-de-santa-maria.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Millán",
+   "accion": "existe",
+   "id": "osm-w-40854389",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/muro-de-aguas-ermita-de-san-millan.html",
+    "https://aytomurodeaguas.larioja.org/muro-de-aguas/arte"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita del Santo Cristo de Ambas Aguas",
+   "accion": "existe",
+   "id": "osm-w-82413376",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/ambas-aguas-muro-de-aguas-ermita-del.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Fortaleza",
+   "accion": "existe",
+   "id": "osm-w-82648420",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/muro-de-aguas-torre-fuerte.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Ambas Aguas",
+   "accion": "existe",
+   "id": "osm-w-82414020",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/ambas-aguas-muro-de-aguas-iglesia-de.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Asunción",
+   "accion": "existe",
+   "id": "osm-w-82650451",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/muro-de-aguas-iglesia-de-santa-maria-de.html",
+    "https://aytomurodeaguas.larioja.org/muro-de-aguas/arte"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Rollo de Muro de Aguas",
+   "accion": "existe",
+   "id": "Q56190465",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/muro-de-aguas-rollo.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Crucero de Muro de Aguas",
+   "accion": "correccion",
+   "id": "Q56190455",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/muro-de-aguas-crucero.html"
+   ],
+   "nota": "el blog fecha el templete que lo cubre en 1751-1752; la ficha solo tenía el s. XVI de la inscripción de la cruz"
+  },
+  {
+   "nombre": "Puente de Ambas Aguas (Muro de Aguas)",
+   "accion": "alta",
+   "id": "puente-ambas-aguas",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/ambas-aguas-muro-de-aguas-puente.html"
+   ],
+   "nota": "Puente de un arco de medio punto de 14 m de luz, en sillería y mampostería, de los ss. XIV-XV; unía Ambas Aguas con Perillo (blog Por La Rioja). Coordenadas: centroide del puente OSM way/37379153 (bridge=yes), a 6 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Fuente",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/muro-de-aguas-fuente.html"
+   ],
+   "nota": "fuente reconstruida en 1902: tipo fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "puente-ambas-aguas",
+   "nombre": "Puente de Ambas Aguas (Muro de Aguas)",
+   "tipo": "puente",
+   "lat": 42.120625,
+   "lon": -2.164972,
+   "siglos": [
+    14,
+    15
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/ambas-aguas-muro-de-aguas-puente.html"
+   ],
+   "nota": "Puente de un arco de medio punto de 14 m de luz, en sillería y mampostería, de los ss. XIV-XV; unía Ambas Aguas con Perillo (blog Por La Rioja). Coordenadas: centroide del puente OSM way/37379153 (bridge=yes), a 6 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/ambas-aguas-muro-de-aguas-puente.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/37379153",
+     "url": "https://www.openstreetmap.org/way/37379153",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/37379153"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q56190455",
+   "motivo": "el blog fecha el templete que lo cubre en 1751-1752; la ficha solo tenía el s. XVI de la inscripción de la cruz",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/muro-de-aguas-crucero.html"
+   ],
+   "datacion": {
+    "siglos": [
+     16,
+     18
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/06/muro-de-aguas-crucero.html"
+    ],
+    "nota": "Cruz con la inscripción «P. Sáenz de Muro me hizo. Año 1572»; el templete de planta rectangular que la cubre se construyó en 1751-1752 (blog Por La Rioja)"
+   }
+  }
+ ]
+}

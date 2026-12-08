@@ -1,0 +1,474 @@
+{
+ "municipio": "Enciso",
+ "comarca": "Arnedo",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoenciso.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Ayuntamiento-de-Enciso/61550987441881",
+   "instagram": "https://www.instagram.com/ayuntamiento_enciso"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://aytoenciso.larioja.org/"
+ },
+ "fichas_previas": 8,
+ "fuentes": [
+  {
+   "url": "https://aytoenciso.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/people/Ayuntamiento-de-Enciso/61550987441881",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ayuntamiento_enciso",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Enciso",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytoenciso.larioja.org/enciso/iglesia-de-san-pedro",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytoenciso.larioja.org/enciso/iglesia-de-santa-maria-de-la-estrella",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytoenciso.larioja.org/enciso/ermita-de-la-virgen-del-campo",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytoenciso.larioja.org/enciso/ermita-de-la-concepcion-siglo-xvi",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Castillo de Enciso",
+   "accion": "existe",
+   "id": "Q56190159",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/enciso-castillo.html",
+    "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Crucero de la Concepción",
+   "accion": "existe",
+   "id": "Q56190165",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/enciso-crucero.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Esteban",
+   "accion": "existe",
+   "id": "osm-w-452090763",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/enciso-ermita-de-san-esteban.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Concepción",
+   "accion": "existe",
+   "id": "osm-w-451972462",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/enciso-ermita-de-la-concepcion.html",
+    "https://aytoenciso.larioja.org/enciso/ermita-de-la-concepcion-siglo-xvi"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Virgen del Campo",
+   "accion": "existe",
+   "id": "osm-w-452066901",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/enciso-ermita-de-la-virgen-del-campo.html",
+    "https://aytoenciso.larioja.org/enciso/ermita-de-la-virgen-del-campo"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Horca de Enciso",
+   "accion": "existe",
+   "id": "Q56190182",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/enciso-picota.html",
+    "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio"
+   ],
+   "nota": "coincide con la ficha (el blog la llama «Picota»; la web municipal cita el rollo de los ss. XVI-XVII)"
+  },
+  {
+   "nombre": "Iglesia de San Pedro Apóstol",
+   "accion": "existe",
+   "id": "Q43111738",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/enciso-iglesia-de-san-pedro.html",
+    "https://porlarioja.blogspot.com/2025/08/enciso-ermita-de-san-emeterio-y-san.html",
+    "https://aytoenciso.larioja.org/enciso/iglesia-de-san-pedro"
+   ],
+   "nota": "coincide con la ficha; la ermita de San Emeterio y San Celedonio que cita el blog está adosada a esta iglesia (web municipal) y no es un edificio aparte"
+  },
+  {
+   "nombre": "Iglesia de Santa María de la Estrella",
+   "accion": "existe",
+   "id": "Q43111726",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/enciso-iglesia-de-santa-maria-de-la.html",
+    "https://aytoenciso.larioja.org/enciso/iglesia-de-santa-maria-de-la-estrella"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Virgen de los Dolores (Navalsaz)",
+   "accion": "alta",
+   "id": "ermita-dolores-navalsaz",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/navalsaz-enciso-ermita-de-la-virgen-de.html"
+   ],
+   "nota": "Ermita de nave rectangular de mampostería, edificada en el s. XVI (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329151748 (building=church), a 12 m del punto del blog, sobre la parcela catastral de uso religioso 001109300WM66D. Una sola fuente."
+  },
+  {
+   "nombre": "Puente de la Concepción (Enciso)",
+   "accion": "alta",
+   "id": "puente-concepcion-enciso",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/enciso-puente-de-la-concepcion.html",
+    "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio"
+   ],
+   "nota": "Puente del s. XVI con reformas del XVIII (web municipal y blog Por La Rioja). Coordenadas: centroide del puente OSM way/454862492 (bridge=yes), a 1 m del punto del blog."
+  },
+  {
+   "nombre": "Iglesia de Santa Ana (La Escurquilla)",
+   "accion": "alta",
+   "id": "iglesia-santa-ana-escurquilla",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/la-escurquilla-enciso-iglesia-de-santa.html"
+   ],
+   "nota": "Iglesia de los ss. XVII-XVIII, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/1329168194 («Iglesia Santa Ana de La Escurquilla», building=ruins), a 6 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Puente de Santa Bárbara (Enciso)",
+   "accion": "alta",
+   "id": "puente-santa-barbara-enciso",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/enciso.html",
+    "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio"
+   ],
+   "nota": "Puente de mampostería de los ss. XVII-XVIII según el blog Por La Rioja; la web municipal lo cita sin fecha. Coordenadas: centroide del puente OSM way/452066938 (bridge=yes), a 4 m del punto del blog. Confianza baja: datación de una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de El Salvador (El Villar de Enciso)",
+   "accion": "alta",
+   "id": "iglesia-salvador-el-villar-enciso",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/el-villar-enciso.html"
+   ],
+   "nota": "Iglesia de los ss. XV y XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 002308000WM66E, que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de la Concepción (Poyales)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/poyales-enciso-iglesia-de-la-concepcion.html"
+   ],
+   "nota": "de finales del s. XVI o principios del XVII según el blog; el punto cae en un solar sin edificar (001401900WM66C) y no hay iglesia en OSM"
+  },
+  {
+   "nombre": "Ermita del Cristo del Valle (Poyales)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/poyales-enciso-ermita-del-cristo-del.html"
+   ],
+   "nota": "de los ss. XVI-XVIII según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de Santa Bárbara",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/enciso-ermita-de-santa-barbara.html"
+   ],
+   "nota": "de los ss. XVIII-XIX según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de San Sebastián (El Villar)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/el-villar-enciso-ermita-de-san-sebastian.html"
+   ],
+   "nota": "ruinas del s. XVII según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Iglesia de San Pedro (Garranzo)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/garranzo-enciso-iglesia-de-san-pedro.html"
+   ],
+   "nota": "del s. XVI, abandonada, según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de San Antonio (Garranzo)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/altitud-1.html"
+   ],
+   "nota": "del s. XVII según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de Santa Ana (Valdevigas)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/valdevigas-enciso.html"
+   ],
+   "nota": "obra del s. XVIII sobre un origen del XIII según el blog; el punto cae en una parcela sin edificio ni elemento OSM"
+  },
+  {
+   "nombre": "Iglesia de Santiago (Navalsaz)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/navalsaz-enciso.html"
+   ],
+   "nota": "las únicas ruinas en OSM están a 28 m del punto del blog: demasiado lejos para confirmarlas"
+  },
+  {
+   "nombre": "Portada de la iglesia de la Virgen de los Remedios (Las Ruedas)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/las-ruedas-de-enciso-enciso.html"
+   ],
+   "nota": "solo se conserva la portada del s. XVII, trasladada a Enciso: no es un edificio en su sitio"
+  },
+  {
+   "nombre": "Nevero",
+   "accion": "descartado",
+   "fuentes": [
+    "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio"
+   ],
+   "nota": "nevero: tipo fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-dolores-navalsaz",
+   "nombre": "Ermita de la Virgen de los Dolores (Navalsaz)",
+   "tipo": "ermita",
+   "lat": 42.122019,
+   "lon": -2.208206,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/navalsaz-enciso-ermita-de-la-virgen-de.html"
+   ],
+   "nota": "Ermita de nave rectangular de mampostería, edificada en el s. XVI (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329151748 (building=church), a 12 m del punto del blog, sobre la parcela catastral de uso religioso 001109300WM66D. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/navalsaz-enciso-ermita-de-la-virgen-de.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1329151748",
+     "url": "https://www.openstreetmap.org/way/1329151748",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (DS ENCISO 661)",
+     "id": "001109300WM66D",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001109300WM66D",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/1329151748"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "puente-concepcion-enciso",
+   "nombre": "Puente de la Concepción (Enciso)",
+   "tipo": "puente",
+   "lat": 42.15273,
+   "lon": -2.264435,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/enciso-puente-de-la-concepcion.html",
+    "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio"
+   ],
+   "nota": "Puente del s. XVI con reformas del XVIII (web municipal y blog Por La Rioja). Coordenadas: centroide del puente OSM way/454862492 (bridge=yes), a 1 m del punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/enciso-puente-de-la-concepcion.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytoenciso.larioja.org",
+     "id": null,
+     "url": "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/454862492",
+     "url": "https://www.openstreetmap.org/way/454862492",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/454862492"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-santa-ana-escurquilla",
+   "nombre": "Iglesia de Santa Ana (La Escurquilla)",
+   "tipo": "iglesia",
+   "lat": 42.158275,
+   "lon": -2.286794,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/la-escurquilla-enciso-iglesia-de-santa.html"
+   ],
+   "nota": "Iglesia de los ss. XVII-XVIII, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/1329168194 («Iglesia Santa Ana de La Escurquilla», building=ruins), a 6 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/la-escurquilla-enciso-iglesia-de-santa.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1329168194",
+     "url": "https://www.openstreetmap.org/way/1329168194",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/1329168194"
+   ],
+   "ruinas": true,
+   "estado": "En ruinas"
+  },
+  {
+   "id": "puente-santa-barbara-enciso",
+   "nombre": "Puente de Santa Bárbara (Enciso)",
+   "tipo": "puente",
+   "lat": 42.14763,
+   "lon": -2.271412,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/05/enciso.html",
+    "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio"
+   ],
+   "nota": "Puente de mampostería de los ss. XVII-XVIII según el blog Por La Rioja; la web municipal lo cita sin fecha. Coordenadas: centroide del puente OSM way/452066938 (bridge=yes), a 4 m del punto del blog. Confianza baja: datación de una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/05/enciso.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytoenciso.larioja.org",
+     "id": null,
+     "url": "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/452066938",
+     "url": "https://www.openstreetmap.org/way/452066938",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/452066938"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-salvador-el-villar-enciso",
+   "nombre": "Iglesia de El Salvador (El Villar de Enciso)",
+   "tipo": "iglesia",
+   "lat": 42.13622,
+   "lon": -2.24183,
+   "siglos": [
+    15,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/05/el-villar-enciso.html"
+   ],
+   "nota": "Iglesia de los ss. XV y XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 002308000WM66E, que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/05/el-villar-enciso.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (El Villar, Enciso)",
+     "id": "002308000WM66E",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=002308000WM66E",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

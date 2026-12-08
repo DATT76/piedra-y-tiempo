@@ -1,0 +1,71 @@
+{
+ "municipio": "Valdemadera",
+ "comarca": "Cervera",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://valdemadera.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://valdemadera.sedelectronica.es/info.0; Solo sede electrónica (Gestiona) localizada"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Valdemadera",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Valdemadera",
+   "tipo": "Wikipedia",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María de la Concepción",
+   "accion": "correccion",
+   "id": "osm-w-100893504",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/valdemadera.html"
+   ],
+   "nota": "el blog la da construida entre los ss. XIII y XV, cuando se acabó; la ficha solo tenía XIII-XIV"
+  },
+  {
+   "nombre": "Ermita de San Pelayo",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/valdemadera-ermita-de-san-pelayo.html"
+   ],
+   "nota": "del s. XVIII según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "osm-w-100893504",
+   "motivo": "el blog la da construida entre los ss. XIII y XV, cuando se acabó; la ficha solo tenía XIII-XIV",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/05/valdemadera.html"
+   ],
+   "datacion": {
+    "siglos": [
+     13,
+     14,
+     15
+    ],
+    "estilos": [
+     "románico"
+    ],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2021/05/valdemadera.html"
+    ],
+    "nota": "Comprende desde el s. XIII hasta el XV, cuando se acabó; mampostería y sillería, torre de tres cuerpos con el último de ladrillo (blog Por La Rioja); origen a finales del XIII o en el XIV según un estudio de la Universidad de La Rioja"
+   }
+  }
+ ]
+}

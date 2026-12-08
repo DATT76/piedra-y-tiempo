@@ -1,0 +1,190 @@
+{
+ "municipio": "Grávalos",
+ "comarca": "Arnedo",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytogravalos.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.gravalos.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytogravalos.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Grávalos",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytogravalos.larioja.org/turismo2/iglesia-parroquial-de-santa-maria-de-la-antigua",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytogravalos.larioja.org/municipio/arte",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María de la Antigua (Grávalos)",
+   "accion": "alta",
+   "id": "iglesia-antigua-gravalos",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/gravalos-iglesia-de-santa-maria-de-la.html",
+    "https://aytogravalos.larioja.org/turismo2/iglesia-parroquial-de-santa-maria-de-la-antigua"
+   ],
+   "nota": "Iglesia del s. XVI remodelada en el XVIII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 2625501WM8622F, que coincide con el edificio OSM way/97239535 (building=church), a 20 m del punto del blog."
+  },
+  {
+   "nombre": "Ermita del Humilladero (Grávalos)",
+   "accion": "alta",
+   "id": "ermita-humilladero-gravalos",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/gravalos-ermita-del-humilladero.html",
+    "https://aytogravalos.larioja.org/municipio/arte"
+   ],
+   "nota": "Ermita del s. XVIII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3024810WM8632C (calle Elorza Aristorena, 21), que coincide con el edificio OSM way/222910198 (building=church), a 7 m del punto del blog."
+  },
+  {
+   "nombre": "Ermita de Santa Bárbara",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/gravalos-ermita-de-santa-barbara.html",
+    "https://aytogravalos.larioja.org/municipio/arte"
+   ],
+   "nota": "barroca del s. XVIII según el blog y en ruinas según la web municipal; el punto cae en suelo sin edificar y no hay elemento OSM"
+  },
+  {
+   "nombre": "Posada",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/gravalos.html"
+   ],
+   "nota": "casa del s. XVII según el blog, que no da coordenadas ni dirección"
+  },
+  {
+   "nombre": "La Cámara",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/gravalos-la-camara.html"
+   ],
+   "nota": "edificio del s. XVII según el blog, que no da coordenadas ni dirección"
+  },
+  {
+   "nombre": "Balneario",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/gravalos-balneario.html"
+   ],
+   "nota": "balneario de 1839: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-antigua-gravalos",
+   "nombre": "Iglesia de Santa María de la Antigua (Grávalos)",
+   "tipo": "iglesia",
+   "lat": 42.10863,
+   "lon": -2.00129,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/gravalos-iglesia-de-santa-maria-de-la.html",
+    "https://aytogravalos.larioja.org/turismo2/iglesia-parroquial-de-santa-maria-de-la-antigua"
+   ],
+   "nota": "Iglesia del s. XVI remodelada en el XVIII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 2625501WM8622F, que coincide con el edificio OSM way/97239535 (building=church), a 20 m del punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/gravalos-iglesia-de-santa-maria-de-la.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytogravalos.larioja.org",
+     "id": null,
+     "url": "https://aytogravalos.larioja.org/turismo2/iglesia-parroquial-de-santa-maria-de-la-antigua",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (Grávalos)",
+     "id": "2625501WM8622F",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2625501WM8622F",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/97239535",
+     "url": "https://www.openstreetmap.org/way/97239535",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/97239535"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-humilladero-gravalos",
+   "nombre": "Ermita del Humilladero (Grávalos)",
+   "tipo": "ermita",
+   "lat": 42.10781,
+   "lon": -1.99709,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/gravalos-ermita-del-humilladero.html",
+    "https://aytogravalos.larioja.org/municipio/arte"
+   ],
+   "nota": "Ermita del s. XVIII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3024810WM8632C (calle Elorza Aristorena, 21), que coincide con el edificio OSM way/222910198 (building=church), a 7 m del punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/gravalos-ermita-del-humilladero.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytogravalos.larioja.org",
+     "id": null,
+     "url": "https://aytogravalos.larioja.org/municipio/arte",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL ELORZA ARISTORENA 21)",
+     "id": "3024810WM8632C",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3024810WM8632C",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/222910198",
+     "url": "https://www.openstreetmap.org/way/222910198",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/222910198"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

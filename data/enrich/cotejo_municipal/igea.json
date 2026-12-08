@@ -1,0 +1,206 @@
+{
+ "municipio": "Igea",
+ "comarca": "Cervera",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoigea.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/1580529332273345 (sin confirmar: agregador)",
+   "otras": "App «Appyuntamiento de Igea» (App Store)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.aytoigea.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 6,
+ "fuentes": [
+  {
+   "url": "https://aytoigea.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/1580529332273345",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Igea",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytoigea.larioja.org/arte/arquitectura-civil/palacio-del-marques-de-casa-torre",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytoigea.larioja.org/arte/arquitectura-religiosa/iglesia-parroquial-de-la-asuncion",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de San Roque",
+   "accion": "existe",
+   "id": "osm-w-1482732250",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/igea-ermita-de-san-roque.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Santa Ana",
+   "accion": "existe",
+   "id": "osm-w-526448408",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/igea-ermita-de-santa-ana.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Vírgen del Pilar",
+   "accion": "existe",
+   "id": "osm-w-1482710557",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/igea-ermita-de-la-virgen-del-pilar.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Asunción",
+   "accion": "existe",
+   "id": "osm-w-97238192",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/igea-iglesia-de-la-asuncion.html",
+    "https://aytoigea.larioja.org/arte/arquitectura-religiosa/iglesia-parroquial-de-la-asuncion"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Palacio del Marqués de Casa Torre",
+   "accion": "existe",
+   "id": "Q43117564",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/igea-palacio-de-los-marqueses-de.html",
+    "https://aytoigea.larioja.org/arte/arquitectura-civil/palacio-del-marques-de-casa-torre"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Santuario de la Virgen del Villar",
+   "accion": "existe",
+   "id": "osm-w-1482710575",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/igea-ermita-de-la-virgen-del-villar.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Casa de la plaza del Arzobispo Minguella, 23 (Igea)",
+   "accion": "alta",
+   "id": "casa-plaza-minguella-23-igea",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/igea-casa-de-la-plaza-del-arzobispo.html"
+   ],
+   "nota": "Casa de cuatro plantas, la primera de alabastro y mampostería y las demás de ladrillo, con escudo de Manuel Cruz González; todo del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2083214WM8528C (plaza Obispo Minguella, 23), la dirección que da el blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de la calle de la Iglesia, 20 (Igea)",
+   "accion": "alta",
+   "id": "casa-calle-iglesia-20-igea",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/igea-casa-de-la-calle-de-la-iglesia-n3.html",
+    "https://porlarioja.blogspot.com/2021/02/igea.html"
+   ],
+   "nota": "Casa del s. XVII de tres plantas, la primera de mampostería y sillarejo y el resto de ladrillo, con escudo de alabastro del XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2083401WM8528C (calle Iglesia, 20), la dirección que da el blog, a 17 m de su punto. Una sola fuente."
+  },
+  {
+   "nombre": "Puente medieval",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/igea-puente-medieval.html"
+   ],
+   "nota": "el blog no da fecha ni descripción; el único elemento OSM cercano es la carretera Igea-Grávalos"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-plaza-minguella-23-igea",
+   "nombre": "Casa de la plaza del Arzobispo Minguella, 23 (Igea)",
+   "tipo": "casa_senorial",
+   "lat": 42.070977,
+   "lon": -2.009664,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/igea-casa-de-la-plaza-del-arzobispo.html"
+   ],
+   "nota": "Casa de cuatro plantas, la primera de alabastro y mampostería y las demás de ladrillo, con escudo de Manuel Cruz González; todo del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2083214WM8528C (plaza Obispo Minguella, 23), la dirección que da el blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/igea-casa-de-la-plaza-del-arzobispo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ OBISPO MINGUELLA 23)",
+     "id": "2083214WM8528C",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2083214WM8528C",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-calle-iglesia-20-igea",
+   "nombre": "Casa de la calle de la Iglesia, 20 (Igea)",
+   "tipo": "casa_senorial",
+   "lat": 42.070802,
+   "lon": -2.009127,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/igea-casa-de-la-calle-de-la-iglesia-n3.html",
+    "https://porlarioja.blogspot.com/2021/02/igea.html"
+   ],
+   "nota": "Casa del s. XVII de tres plantas, la primera de mampostería y sillarejo y el resto de ladrillo, con escudo de alabastro del XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2083401WM8528C (calle Iglesia, 20), la dirección que da el blog, a 17 m de su punto. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/igea-casa-de-la-calle-de-la-iglesia-n3.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/02/igea.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL IGLESIA 20)",
+     "id": "2083401WM8528C",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2083401WM8528C",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

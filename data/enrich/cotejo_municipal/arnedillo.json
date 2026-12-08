@@ -1,0 +1,345 @@
+{
+ "municipio": "Arnedillo",
+ "comarca": "Arnedo",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.arnedillo.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=100076697270998",
+   "instagram": "https://www.instagram.com/arnedillolarioja"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.arnedillo.org"
+ },
+ "fichas_previas": 6,
+ "fuentes": [
+  {
+   "url": "https://www.arnedillo.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/profile.php?id=100076697270998",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/arnedillolarioja",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Arnedillo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://www.arnedillo.org/",
+   "tipo": "web municipal",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Castillo de Arnedillo",
+   "accion": "existe",
+   "id": "Q56189977",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-castillo-de-los-lombera.html"
+   ],
+   "nota": "coincide con la ficha (el blog lo llama «Castillo de los Lombera»; su punto está a 18 m)"
+  },
+  {
+   "nombre": "Ermita de Peñalva",
+   "accion": "existe",
+   "id": "osm-w-66526213",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-ermita-de-nuestra-senora-de.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Andrés",
+   "accion": "existe",
+   "id": "osm-w-95679744",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-ermita-de-san-andres-y-san.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Miguel",
+   "accion": "existe",
+   "id": "osm-w-66526786",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-ermita-de-san-miguel.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Tirso",
+   "accion": "existe",
+   "id": "osm-w-1126964088",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-ermita-de-san-tirso.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia Parroquial de San Servando y San Germán",
+   "accion": "existe",
+   "id": "Q43118768",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-iglesia-de-san-servando-y-san.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Puente de Santiago (Arnedillo)",
+   "accion": "alta",
+   "id": "puente-santiago-arnedillo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-puente-de-santiago.html"
+   ],
+   "nota": "Puente del s. XVI (blog Por La Rioja). Coordenadas: centroide del puente OSM way/675810057 (bridge=yes), a 8 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Puente de San Andrés (Arnedillo)",
+   "accion": "alta",
+   "id": "puente-san-andres-arnedillo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-puente-de-san-andres.html"
+   ],
+   "nota": "Puente de los ss. XVII-XVIII (blog Por La Rioja). Coordenadas: centroide del puente OSM way/169827480 (bridge=yes), a 6 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de Santa Eulalia Mártir (Santa Eulalia Somera)",
+   "accion": "alta",
+   "id": "iglesia-santa-eulalia-somera",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/santa-eulalia-somera-arnedillo.html"
+   ],
+   "nota": "Obra del s. XVIII en mampostería y sillería (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329206052 (building=church), a 11 m del punto del blog, que cae en la parcela catastral de uso religioso 6437903WM6763N. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de la plaza Félix Merino, 16 (Arnedillo)",
+   "accion": "alta",
+   "id": "casa-felix-merino-16-arnedillo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-casa-plaza-felix-merino-n-16.html"
+   ],
+   "nota": "Casa de 1760 (blog Por La Rioja); el Catastro da el mismo año de construcción. Coordenadas: centroide de la parcela catastral 3238703WM6733N (plaza Félix Merino, 16), la dirección que da el blog. Una sola fuente."
+  },
+  {
+   "nombre": "Eremitorio del Ajedrezado",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santa-eulalia-somera-arnedillo.html"
+   ],
+   "nota": "eremitorio rupestre altomedieval según el blog, sin fecha precisa; las cuevas no son un edificio que se pueda situar con precisión"
+  },
+  {
+   "nombre": "Trujal",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-trujal.html"
+   ],
+   "nota": "trujal (instalación de aceite): tipo fuera de alcance"
+  },
+  {
+   "nombre": "Nevera",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-nevera.html"
+   ],
+   "nota": "nevera: tipo fuera de alcance"
+  },
+  {
+   "nombre": "Ermita del Sagrado Corazón",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-ermita-del-sagrado-corazon.html"
+   ],
+   "nota": "obra de 1939: fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de Santiago",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-ermita-de-santiago.html"
+   ],
+   "nota": "ermita de construcción reciente: fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de la Virgen de la Torre",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-ermita-de-la-virgen-de-la.html"
+   ],
+   "nota": "reconstruida en los años 70 del s. XX: fuera de alcance"
+  },
+  {
+   "nombre": "Balneario",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-balneario.html"
+   ],
+   "nota": "balneario del s. XIX-XX: fuera de alcance"
+  },
+  {
+   "nombre": "Túnel del ferrocarril",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/arnedillo.html"
+   ],
+   "nota": "obra ferroviaria del s. XX: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "puente-santiago-arnedillo",
+   "nombre": "Puente de Santiago (Arnedillo)",
+   "tipo": "puente",
+   "lat": 42.217465,
+   "lon": -2.228581,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-puente-de-santiago.html"
+   ],
+   "nota": "Puente del s. XVI (blog Por La Rioja). Coordenadas: centroide del puente OSM way/675810057 (bridge=yes), a 8 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/arnedillo-puente-de-santiago.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/675810057",
+     "url": "https://www.openstreetmap.org/way/675810057",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/675810057"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "puente-san-andres-arnedillo",
+   "nombre": "Puente de San Andrés (Arnedillo)",
+   "tipo": "puente",
+   "lat": 42.213421,
+   "lon": -2.234192,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-puente-de-san-andres.html"
+   ],
+   "nota": "Puente de los ss. XVII-XVIII (blog Por La Rioja). Coordenadas: centroide del puente OSM way/169827480 (bridge=yes), a 6 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/arnedillo-puente-de-san-andres.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/169827480",
+     "url": "https://www.openstreetmap.org/way/169827480",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/169827480"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-santa-eulalia-somera",
+   "nombre": "Iglesia de Santa Eulalia Mártir (Santa Eulalia Somera)",
+   "tipo": "iglesia",
+   "lat": 42.210978,
+   "lon": -2.195952,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/04/santa-eulalia-somera-arnedillo.html"
+   ],
+   "nota": "Obra del s. XVIII en mampostería y sillería (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329206052 (building=church), a 11 m del punto del blog, que cae en la parcela catastral de uso religioso 6437903WM6763N. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/04/santa-eulalia-somera-arnedillo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1329206052",
+     "url": "https://www.openstreetmap.org/way/1329206052",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (Santa Eulalia Somera)",
+     "id": "6437903WM6763N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6437903WM6763N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/1329206052"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "casa-felix-merino-16-arnedillo",
+   "nombre": "Casa de la plaza Félix Merino, 16 (Arnedillo)",
+   "tipo": "casa_senorial",
+   "lat": 42.212024,
+   "lon": -2.235325,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-casa-plaza-felix-merino-n-16.html"
+   ],
+   "nota": "Casa de 1760 (blog Por La Rioja); el Catastro da el mismo año de construcción. Coordenadas: centroide de la parcela catastral 3238703WM6733N (plaza Félix Merino, 16), la dirección que da el blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/arnedillo-casa-plaza-felix-merino-n-16.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ FELIX MERINO 16)",
+     "id": "3238703WM6733N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3238703WM6733N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

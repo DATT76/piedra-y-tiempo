@@ -1,0 +1,429 @@
+{
+ "municipio": "Munilla",
+ "comarca": "Arnedo",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytomunilla.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.munilla.org/; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytomunilla.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Munilla",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytomunilla.larioja.org/munilla/monumentos",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Crucero de Munilla",
+   "accion": "existe",
+   "id": "Q56190443",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/munilla-crucero.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santa María",
+   "accion": "existe",
+   "id": "osm-w-98668314",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/munilla-iglesia-de-santa-maria.html",
+    "https://aytomunilla.larioja.org/munilla/monumentos"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Vicente (San Vicente de Munilla)",
+   "accion": "alta",
+   "id": "iglesia-san-vicente-munilla",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/san-vicente-munilla-iglesia-de-san.html"
+   ],
+   "nota": "Obra de finales del s. XVII en mampostería y sillarejo, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 000405700WM57B, que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de la Virgen de Arriba (San Vicente de Munilla)",
+   "accion": "alta",
+   "id": "ermita-virgen-arriba-san-vicente-munilla",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/san-vicente-munilla-ermita-de-la-virgen.html"
+   ],
+   "nota": "Obra de mampostería y sillarejo del s. XVII, restaurada en 1991 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329198532 (building=church), a 9 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de San Miguel (Munilla)",
+   "accion": "alta",
+   "id": "iglesia-san-miguel-munilla",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/munilla-iglesia-de-san-miguel.html",
+    "https://aytomunilla.larioja.org/munilla/monumentos"
+   ],
+   "nota": "Iglesia de estilo Reyes Católicos de comienzos del s. XVI; torre y retablo mayor barrocos del XVII (blog Por La Rioja; la web municipal la da de principios del XVI). Coordenadas: centroide del edificio OSM way/98668352 (building=church), a 17 m del punto del blog, sobre la parcela catastral de uso r"
+  },
+  {
+   "nombre": "Puente de Munilla",
+   "accion": "alta",
+   "id": "puente-munilla",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/munilla-puente.html"
+   ],
+   "nota": "Puente de sillería del s. XV, de dos arcos (uno de medio punto y otro apuntado); un tercer arco se demolió hacia 1945-1950 (blog Por La Rioja). Coordenadas: centroide del puente OSM way/677053677 (bridge=yes), a 5 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de la Virgen de los Dolores (San Vicente de Munilla)",
+   "accion": "alta",
+   "id": "ermita-dolores-san-vicente-munilla",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/san-vicente-munilla.html"
+   ],
+   "nota": "El blog Por La Rioja cita obras de restauración en 1736 y una rehabilitación en 1996, sin dar la fecha de construcción. Coordenadas: centroide de la parcela catastral de uso religioso 000400100WM57B, que contiene el punto del blog. Confianza baja por la datación."
+  },
+  {
+   "nombre": "Iglesia de la Asunción (La Santa)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-la-santa",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/la-santa-munilla.html"
+   ],
+   "nota": "Edificada en mampostería y sillarejo en el s. XIV y ampliada en el XVI (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329226373 (building=church), a 9 m del punto del blog, sobre la parcela catastral de uso religioso 001400100WM57C. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de San Antonio (Ribamalguillo)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/ribamalguillo-munilla-ermita-de-san.html"
+   ],
+   "nota": "de finales del s. XVII o principios del XVIII según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Iglesia de Santiago (Ribamalguillo)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/ribamalguillo-munilla.html"
+   ],
+   "nota": "de origen del s. XIII, reedificada en el XVI según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de Santa Ana (La Santa)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/la-santa-munilla-ermita-de-santa-ana.html"
+   ],
+   "nota": "de los ss. XIV-XVI según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Iglesia de Santa María (Peroblasco)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/peroblasco-munilla-iglesia-de-santa.html"
+   ],
+   "nota": "barroca del s. XVIII de la que solo queda la espadaña y algún muro según el blog; el punto cae en una parcela residencial y no hay ruinas en OSM"
+  },
+  {
+   "nombre": "Puente de Peroblasco",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/peroblasco-munilla.html"
+   ],
+   "nota": "puente del s. XV según el blog; el único elemento OSM cercano es la carretera (way/89992422) y la parcela del punto pertenece al término de Arnedillo según el Catastro"
+  },
+  {
+   "nombre": "Ermita de la Soledad",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/munilla-ermita-de-la-soledad.html",
+    "https://aytomunilla.larioja.org/munilla/monumentos"
+   ],
+   "nota": "barroca según el blog, sin fecha concreta; el punto cae en una parcela de uso deportivo y la iglesia más cercana en OSM está a 50 m"
+  },
+  {
+   "nombre": "Iglesia de Santa Lucía (Antoñanzas)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/antonanzasmunilla.html"
+   ],
+   "nota": "«podría ser» del s. XVII según el blog; el Catastro no devuelve parcela en el punto y no hay edificio en OSM"
+  },
+  {
+   "nombre": "Iglesia de la Magdalena (La Monjía)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/la-monjia-munilla.html"
+   ],
+   "nota": "de los ss. XVI-XVIII según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Fuente",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/munilla-fuente.html"
+   ],
+   "nota": "fuente de 1894: fuera de alcance"
+  },
+  {
+   "nombre": "Nevero",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/munilla-nevero.html"
+   ],
+   "nota": "nevero: tipo fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de Santo Tomás",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/munilla-ermita-de-santo-tomas.html"
+   ],
+   "nota": "dejó de ser ermita hacia 1800 y hoy es una residencia transformada: no se conserva como edificio religioso"
+  },
+  {
+   "nombre": "Ermita de Peñalavieja",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/munilla-ermita-de-penalavieja.html"
+   ],
+   "nota": "hornacina excavada en la roca: no es un edificio"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-vicente-munilla",
+   "nombre": "Iglesia de San Vicente (San Vicente de Munilla)",
+   "tipo": "iglesia",
+   "lat": 42.1972,
+   "lon": -2.29815,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/san-vicente-munilla-iglesia-de-san.html"
+   ],
+   "nota": "Obra de finales del s. XVII en mampostería y sillarejo, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 000405700WM57B, que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/san-vicente-munilla-iglesia-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (DS MUNILLA 59)",
+     "id": "000405700WM57B",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=000405700WM57B",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": true,
+   "estado": "En ruinas"
+  },
+  {
+   "id": "ermita-virgen-arriba-san-vicente-munilla",
+   "nombre": "Ermita de la Virgen de Arriba (San Vicente de Munilla)",
+   "tipo": "ermita",
+   "lat": 42.197027,
+   "lon": -2.297956,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/san-vicente-munilla-ermita-de-la-virgen.html"
+   ],
+   "nota": "Obra de mampostería y sillarejo del s. XVII, restaurada en 1991 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329198532 (building=church), a 9 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/san-vicente-munilla-ermita-de-la-virgen.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1329198532",
+     "url": "https://www.openstreetmap.org/way/1329198532",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/1329198532"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-san-miguel-munilla",
+   "nombre": "Iglesia de San Miguel (Munilla)",
+   "tipo": "iglesia",
+   "lat": 42.188406,
+   "lon": -2.299294,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/munilla-iglesia-de-san-miguel.html",
+    "https://aytomunilla.larioja.org/munilla/monumentos"
+   ],
+   "nota": "Iglesia de estilo Reyes Católicos de comienzos del s. XVI; torre y retablo mayor barrocos del XVII (blog Por La Rioja; la web municipal la da de principios del XVI). Coordenadas: centroide del edificio OSM way/98668352 (building=church), a 17 m del punto del blog, sobre la parcela catastral de uso religioso 7910502WM5771S (calle San Miguel, 2).",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/munilla-iglesia-de-san-miguel.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytomunilla.larioja.org",
+     "id": null,
+     "url": "https://aytomunilla.larioja.org/munilla/monumentos",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/98668352",
+     "url": "https://www.openstreetmap.org/way/98668352",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (CL SAN MIGUEL 2)",
+     "id": "7910502WM5771S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7910502WM5771S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/98668352"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "puente-munilla",
+   "nombre": "Puente de Munilla",
+   "tipo": "puente",
+   "lat": 42.187939,
+   "lon": -2.295122,
+   "siglos": [
+    15
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/munilla-puente.html"
+   ],
+   "nota": "Puente de sillería del s. XV, de dos arcos (uno de medio punto y otro apuntado); un tercer arco se demolió hacia 1945-1950 (blog Por La Rioja). Coordenadas: centroide del puente OSM way/677053677 (bridge=yes), a 5 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/munilla-puente.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/677053677",
+     "url": "https://www.openstreetmap.org/way/677053677",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/677053677"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-dolores-san-vicente-munilla",
+   "nombre": "Ermita de la Virgen de los Dolores (San Vicente de Munilla)",
+   "tipo": "ermita",
+   "lat": 42.20004,
+   "lon": -2.29586,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/04/san-vicente-munilla.html"
+   ],
+   "nota": "El blog Por La Rioja cita obras de restauración en 1736 y una rehabilitación en 1996, sin dar la fecha de construcción. Coordenadas: centroide de la parcela catastral de uso religioso 000400100WM57B, que contiene el punto del blog. Confianza baja por la datación.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/04/san-vicente-munilla.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (DS MUNILLA 3)",
+     "id": "000400100WM57B",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=000400100WM57B",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-asuncion-la-santa",
+   "nombre": "Iglesia de la Asunción (La Santa)",
+   "tipo": "iglesia",
+   "lat": 42.212964,
+   "lon": -2.352557,
+   "siglos": [
+    14,
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/02/la-santa-munilla.html"
+   ],
+   "nota": "Edificada en mampostería y sillarejo en el s. XIV y ampliada en el XVI (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329226373 (building=church), a 9 m del punto del blog, sobre la parcela catastral de uso religioso 001400100WM57C. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/02/la-santa-munilla.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1329226373",
+     "url": "https://www.openstreetmap.org/way/1329226373",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (DS MUNILLA 213)",
+     "id": "001400100WM57C",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001400100WM57C",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/1329226373"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

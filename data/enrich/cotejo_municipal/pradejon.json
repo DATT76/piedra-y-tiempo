@@ -1,0 +1,103 @@
+{
+ "municipio": "Pradejón",
+ "comarca": "Calahorra",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.pradejon.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/ayuntamientopradejon",
+   "otras": "Sede electrónica: https://pradejon.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.pradejon.org"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://www.pradejon.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/ayuntamientopradejon",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Pradejón",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://pradejon.es/arte-0",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Torre de la antigua iglesia de Santa María (Pradejón)",
+   "accion": "alta",
+   "id": "torre-antigua-iglesia-santa-maria-pradejon",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/pradejon-iglesia-de-santa-maria.html",
+    "https://pradejon.es/arte-0"
+   ],
+   "nota": "De la antigua iglesia de Santa María, derribada en 1990 por su mal estado, solo se conserva la torre de ladrillo del s. XVIII, de 1764-1770; la iglesia actual es de 1994 y queda fuera de alcance (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6875"
+  },
+  {
+   "nombre": "Ermita de Fátima",
+   "accion": "descartado",
+   "fuentes": [
+    "https://pradejon.es/arte-0"
+   ],
+   "nota": "obra de 2024: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "torre-antigua-iglesia-santa-maria-pradejon",
+   "nombre": "Torre de la antigua iglesia de Santa María (Pradejón)",
+   "tipo": "iglesia",
+   "lat": 42.33453,
+   "lon": -2.06903,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/pradejon-iglesia-de-santa-maria.html",
+    "https://pradejon.es/arte-0"
+   ],
+   "nota": "De la antigua iglesia de Santa María, derribada en 1990 por su mal estado, solo se conserva la torre de ladrillo del s. XVIII, de 1764-1770; la iglesia actual es de 1994 y queda fuera de alcance (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6875802WM7867N (calle Cantón, 2), que contiene el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/pradejon-iglesia-de-santa-maria.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "pradejon.es",
+     "id": null,
+     "url": "https://pradejon.es/arte-0",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL CANTON 2)",
+     "id": "6875802WM7867N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6875802WM7867N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false,
+   "estado": "Solo se conserva la torre"
+  }
+ ],
+ "correcciones": []
+}

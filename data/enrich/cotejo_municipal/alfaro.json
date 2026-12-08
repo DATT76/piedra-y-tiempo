@@ -1,0 +1,246 @@
+{
+ "municipio": "Alfaro",
+ "comarca": "Alfaro",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://alfaro.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/AytoAlfaro (confirmado por prensa (larioja.com) y página «Ayuntamiento de Alfaro - La Rioja»)",
+   "instagram": "https://www.instagram.com/ayuntamiento_de_alfaro (confirmado por prensa (larioja.com, 2020))"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.alfaro.es; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 7,
+ "fuentes": [
+  {
+   "url": "https://alfaro.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/AytoAlfaro",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ayuntamiento_de_alfaro",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Alfaro",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://alfaro.es/turismo/patrimonio-cultural/",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://alfaro.es/ciudad/arte.php",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Colegiata de San Miguel Arcángel",
+   "accion": "existe",
+   "id": "Q28502658",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/alfaro.html",
+    "https://alfaro.es/turismo/patrimonio-cultural/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Roque",
+   "accion": "existe",
+   "id": "osm-w-95031439",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-ermita-de-san-roque.html",
+    "https://alfaro.es/turismo/patrimonio-cultural/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia Convento Inmaculada Concepción",
+   "accion": "existe",
+   "id": "osm-r-3348011",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-convento-de-la-inmaculada.html",
+    "https://alfaro.es/turismo/patrimonio-cultural/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia Convento San Francisco de Asís",
+   "accion": "existe",
+   "id": "osm-w-248675852",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-iglesia-de-san-francisco.html",
+    "https://alfaro.es/turismo/patrimonio-cultural/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Nuestra Señora del Burgo",
+   "accion": "existe",
+   "id": "Q18325149",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-iglesia-de-nuestra-senora-del.html",
+    "https://alfaro.es/ciudad/arte.php"
+   ],
+   "nota": "coincide con la ficha (las coordenadas del blog tienen un error de longitud, -2.75 por -1.75)"
+  },
+  {
+   "nombre": "Palacio Abacial",
+   "accion": "existe",
+   "id": "Q56189852",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-palacio-abacial.html",
+    "https://alfaro.es/turismo/patrimonio-cultural/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita del Pilar",
+   "accion": "correccion",
+   "id": "osm-w-538933558",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-ermita-del-pilar.html",
+    "https://alfaro.es/turismo/patrimonio-cultural/"
+   ],
+   "nota": "el blog la da construida por el Ayuntamiento a mediados del s. XVII; la ficha la tenía del XVI"
+  },
+  {
+   "nombre": "Palacio Orovio (Alfaro)",
+   "accion": "alta",
+   "id": "palacio-orovio-alfaro",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-palacio-orovio.html"
+   ],
+   "nota": "Inmueble de cuatro plantas construido en ladrillo en el s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3303705XM0730C (calle Tudela, 8), la dirección que da el blog, a 24 m de su punto. Una sola fuente."
+  },
+  {
+   "nombre": "Palacio Sáenz de Heredia",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-palacio-saenz-de-heredia.html"
+   ],
+   "nota": "comenzado en 1871 (blog Por La Rioja y La Rioja Turismo): fuera de alcance"
+  },
+  {
+   "nombre": "Palacio Remírez",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-palacio-remirez.html"
+   ],
+   "nota": "de 1865: fuera de alcance"
+  },
+  {
+   "nombre": "Antigua Cárcel",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-antigua-carcel.html"
+   ],
+   "nota": "de 1867: fuera de alcance"
+  },
+  {
+   "nombre": "Ninfeo romano",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-ninfeo-romano.html"
+   ],
+   "nota": "resto romano del s. I: fuera de alcance"
+  },
+  {
+   "nombre": "Puente romano",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-puente-romano.html"
+   ],
+   "nota": "restos de un puente romano: fuera de alcance"
+  },
+  {
+   "nombre": "Plaza de toros",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-plaza-de-toros.html"
+   ],
+   "nota": "de 1925: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "palacio-orovio-alfaro",
+   "nombre": "Palacio Orovio (Alfaro)",
+   "tipo": "palacio",
+   "lat": 42.176631,
+   "lon": -1.750353,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-palacio-orovio.html"
+   ],
+   "nota": "Inmueble de cuatro plantas construido en ladrillo en el s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3303705XM0730C (calle Tudela, 8), la dirección que da el blog, a 24 m de su punto. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/alfaro-palacio-orovio.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL TUDELA 8)",
+     "id": "3303705XM0730C",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3303705XM0730C",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-538933558",
+   "motivo": "el blog la da construida por el Ayuntamiento a mediados del s. XVII; la ficha la tenía del XVI",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-ermita-del-pilar.html",
+    "https://alfaro.es/turismo/patrimonio-cultural/"
+   ],
+   "set": {
+    "segun": {
+     "es": "Según algunas fuentes, se construyó en el s. XVI; según otras, a mediados del XVII.",
+     "en": "According to some sources, it was built in the 16th century; according to others, in the mid-17th century.",
+     "fr": "Selon certaines sources, elle fut construite au XVIe siècle ; selon d’autres, au milieu du XVIIe."
+    }
+   },
+   "datacion": {
+    "siglos": [
+     16,
+     17
+    ],
+    "estilos": [
+     "clasicista"
+    ],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/07/alfaro-ermita-del-pilar.html"
+    ],
+    "nota": "Ermita clasicista de ladrillo: del s. XVI según algunas fuentes y de mediados del XVII según el blog Por La Rioja; restaurada en 1971 y 2003"
+   }
+  }
+ ]
+}

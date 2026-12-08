@@ -1,0 +1,88 @@
+{
+ "municipio": "Herce",
+ "comarca": "Arnedo",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.herce.org/",
+  "redes": {
+   "otras": "Red de entidad local enlazada desde la web municipal (facebook): https://www.facebook.com/almovivena"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.herce.org/"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://www.herce.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Herce",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://www.herce.org/historia-y-actualidad.html",
+   "tipo": "web municipal",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Castillo de Herce",
+   "accion": "existe",
+   "id": "Q56190292",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/herce-castillo.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Salvador",
+   "accion": "existe",
+   "id": "osm-w-760424077",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/herce-ermita-de-el-salvador.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Esteban",
+   "accion": "existe",
+   "id": "osm-w-1126696400",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/herce.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ex convento de las monjas Bernardas",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/herce-ex-convento-de-las-monjas.html",
+    "https://www.herce.org/historia-y-actualidad.html"
+   ],
+   "nota": "fundado en 1246 (web municipal) y desaparecido en 1837; solo quedan restos sin edificio identificable"
+  },
+  {
+   "nombre": "Ermita de El Juncal",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/herce-ermita-de-el-juncal.html"
+   ],
+   "nota": "altomedieval sin fecha precisa según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Casa del Marqués",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/herce-casa-del-marques.html"
+   ],
+   "nota": "casa del s. XVII según el blog, que da la calle (Bo de los Buenos) pero no el número; el punto cae en la parcela BO DE LOS BUENOS 1 (8941412WM6784S), sin forma de confirmar que sea esa casa"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

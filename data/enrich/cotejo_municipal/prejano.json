@@ -1,0 +1,118 @@
+{
+ "municipio": "Préjano",
+ "comarca": "Arnedo",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.prejano.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/prejano.rioja",
+   "instagram": "https://www.instagram.com/prejano.larioja"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://www.prejano.org/"
+ },
+ "fichas_previas": 5,
+ "fuentes": [
+  {
+   "url": "https://www.prejano.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/prejano.rioja",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/prejano.larioja",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Préjano",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://www.prejano.org/visitar-prejano/",
+   "tipo": "web municipal",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Castillo de Préjano",
+   "accion": "existe",
+   "id": "Q44387580",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/castillo-calle-solana-n-14-42.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Crucero de Préjano",
+   "accion": "existe",
+   "id": "Q56190510",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/prejano-crucero.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Santa Marina",
+   "accion": "existe",
+   "id": "osm-w-759654522",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/prejano-ermita-de-santa-marina.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Esteban",
+   "accion": "existe",
+   "id": "osm-w-50211888",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/prejano-iglesia-de-san-esteban.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Miguel",
+   "accion": "existe",
+   "id": "osm-w-50211449",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/prejano-iglesia-de-san-miguel.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Palacio de los Samaniego",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/prejano-palacio-de-los-samaniego.html"
+   ],
+   "nota": "casa del s. XVIII según el blog, que da la calle (Preciados) pero no el número; el punto cae en la parcela de la calle Preciados, 10 (7809606WM6770N) sin forma de confirmar que sea esa casa"
+  },
+  {
+   "nombre": "Ermita de Santiago y hospital de Santo Tomás",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/prejano-ermita-de-santiago-y-hospital.html"
+   ],
+   "nota": "del s. XVI según el blog, que no da coordenadas"
+  },
+  {
+   "nombre": "Trujal",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/prejano.html"
+   ],
+   "nota": "trujal de 1752: instalación industrial, tipo fuera de alcance"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

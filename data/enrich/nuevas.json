@@ -964,6 +964,48 @@
     "wikipedia_es": null,
     "foto": null,
     "por_revisar": true,
+    "ruinas": true,
+    "osm": [
+      "way/1287455459"
+    ],
+    "comarca": "Cervera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Aguilar del Río Alhama)",
+    "municipio": "Aguilar del Río Alhama",
+    "estilos": [],
+    "siglos": [],
+    "id": "castillo-aguilar-rio-alhama",
+    "nombre": "Castillo de Aguilar del Río Alhama",
+    "tipo": "castillo",
+    "lat": 41.959405,
+    "lon": -1.995428,
+    "estado": "En ruinas",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/aguilar-del-rio-alhama-castillo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1287455459",
+        "url": "https://www.openstreetmap.org/way/1287455459",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
     "ruinas": false,
     "osm": [],
     "comarca": "Logroño",
@@ -1066,6 +1108,45 @@
         "fuente": "Catastro (PZ CONSTITUCION 6)",
         "id": "5059401WM1955N",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5059401WM1955N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Alfaro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Alfaro)",
+    "municipio": "Alfaro",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-orovio-alfaro",
+    "nombre": "Palacio Orovio (Alfaro)",
+    "tipo": "palacio",
+    "lat": 42.176631,
+    "lon": -1.750353,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/alfaro-palacio-orovio.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL TUDELA 8)",
+        "id": "3303705XM0730C",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3303705XM0730C",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
@@ -1458,6 +1539,420 @@
     "por_revisar": true,
     "ruinas": false,
     "osm": [
+      "way/675810057"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Arnedillo)",
+    "municipio": "Arnedillo",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-santiago-arnedillo",
+    "nombre": "Puente de Santiago (Arnedillo)",
+    "tipo": "puente",
+    "lat": 42.217465,
+    "lon": -2.228581,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/arnedillo-puente-de-santiago.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/675810057",
+        "url": "https://www.openstreetmap.org/way/675810057",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/169827480"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Arnedillo)",
+    "municipio": "Arnedillo",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-san-andres-arnedillo",
+    "nombre": "Puente de San Andrés (Arnedillo)",
+    "tipo": "puente",
+    "lat": 42.213421,
+    "lon": -2.234192,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/arnedillo-puente-de-san-andres.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/169827480",
+        "url": "https://www.openstreetmap.org/way/169827480",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1329206052"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Arnedillo)",
+    "municipio": "Arnedillo",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-santa-eulalia-somera",
+    "nombre": "Iglesia de Santa Eulalia Mártir (Santa Eulalia Somera)",
+    "tipo": "iglesia",
+    "lat": 42.210978,
+    "lon": -2.195952,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/04/santa-eulalia-somera-arnedillo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1329206052",
+        "url": "https://www.openstreetmap.org/way/1329206052",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (Santa Eulalia Somera)",
+        "id": "6437903WM6763N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6437903WM6763N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Arnedillo)",
+    "municipio": "Arnedillo",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-felix-merino-16-arnedillo",
+    "nombre": "Casa de la plaza Félix Merino, 16 (Arnedillo)",
+    "tipo": "casa_senorial",
+    "lat": 42.212024,
+    "lon": -2.235325,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/arnedillo-casa-plaza-felix-merino-n-16.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ FELIX MERINO 16)",
+        "id": "3238703WM6733N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3238703WM6733N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [
+      "way/84038094"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Arnedo)",
+    "municipio": "Arnedo",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-virgenes-turruncun",
+    "nombre": "Ermita de las Vírgenes (Turruncún)",
+    "tipo": "ermita",
+    "lat": 42.155504,
+    "lon": -2.113932,
+    "estado": "En ruinas",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/turruncun-arnedo-ermita-de-las-virgenes.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/84038094",
+        "url": "https://www.openstreetmap.org/way/84038094",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [
+      "way/657702308"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Arnedo)",
+    "municipio": "Arnedo",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-san-marcos-vieja-arnedo",
+    "nombre": "Ermita de San Marcos, la vieja (Arnedo)",
+    "tipo": "ermita",
+    "lat": 42.188833,
+    "lon": -2.137005,
+    "estado": "En ruinas",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/arnedo-ermita-de-san-marcos-vieja.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/657702308",
+        "url": "https://www.openstreetmap.org/way/657702308",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Arnedo)",
+    "municipio": "Arnedo",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-virrey-lizana-arnedo",
+    "nombre": "Casa del virrey de Lizana (Arnedo)",
+    "tipo": "casa_senorial",
+    "lat": 42.227713,
+    "lon": -2.101034,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/arnedo-casa-del-virrey-de-lizana.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL PALACIO 8)",
+        "id": "4256411WM7745N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4256411WM7745N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Arnedo)",
+    "municipio": "Arnedo",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-bobadilla-arnedo",
+    "nombre": "Casa Bobadilla (Arnedo)",
+    "tipo": "casa_senorial",
+    "lat": 42.227598,
+    "lon": -2.101195,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/arnedo-casa-bobadilla.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL PALACIO 10)",
+        "id": "4256412WM7745N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4256412WM7745N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Arnedo)",
+    "municipio": "Arnedo",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-antillones-arnedo",
+    "nombre": "Casa de los Antillones o del conde de Rodezno (Arnedo)",
+    "tipo": "casa_senorial",
+    "lat": 42.22881,
+    "lon": -2.099545,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/arnedo-casa-de-los-antillones-o-conde.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAYOR 12)",
+        "id": "4457120WM7745N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4457120WM7745N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Arnedo)",
+    "municipio": "Arnedo",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-argaiz-arnedo",
+    "nombre": "Palacio del arzobispo Argaiz (Arnedo)",
+    "tipo": "palacio",
+    "lat": 42.228333,
+    "lon": -2.10124,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/arnedo-palacio-del-arzobispo-argaiz.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "historia.arnedo.com",
+        "id": null,
+        "url": "https://historia.arnedo.com/vienes/conoceras/ruta-monumental/palacio_del_arzobispo_argaiz",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL SANTIAGO MILLA 15)",
+        "id": "4257503WM7745N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4257503WM7745N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
       "way/95524967"
     ],
     "comarca": "Logroño",
@@ -1489,6 +1984,53 @@
         "id": "8486301WM6888N",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8486301WM6888N",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/645700243"
+    ],
+    "comarca": "Calahorra",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Autol)",
+    "municipio": "Autol",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-romano-autol",
+    "nombre": "Puente Romano (Autol)",
+    "tipo": "puente",
+    "lat": 42.214378,
+    "lon": -2.010522,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/02/autol.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytoautol.larioja.org",
+        "id": null,
+        "url": "https://aytoautol.larioja.org/turismo/otros-monumentos",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/645700243",
+        "url": "https://www.openstreetmap.org/way/645700243",
+        "licencia": "ODbL"
       }
     ]
   },
@@ -1813,6 +2355,134 @@
         "id": null,
         "url": "https://porlarioja.blogspot.com/2025/07/banos-de-rioja-iglesia-de-la-magdalena.html",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/95831742"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Bergasa)",
+    "municipio": "Bergasa",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-asuncion-carbonera",
+    "nombre": "Iglesia de la Asunción (Carbonera)",
+    "tipo": "iglesia",
+    "lat": 42.283222,
+    "lon": -2.179436,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/04/carbonera-bergasa.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/95831742",
+        "url": "https://www.openstreetmap.org/way/95831742",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Bergasillas Bajera)",
+    "municipio": "Bergasillas Bajera",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-santiago-bergasillas-bajera",
+    "nombre": "Iglesia de Santiago (Bergasillas Bajera)",
+    "tipo": "iglesia",
+    "lat": 42.24462,
+    "lon": -2.15907,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/03/bergasillas-bajera.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "bergasillasbajera.com",
+        "id": null,
+        "url": "https://www.bergasillasbajera.com/arte-y-cultura/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CR BERGASA 2)",
+        "id": "9474301WM6797S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9474301WM6797S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [
+      "way/95831706"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Bergasillas Bajera)",
+    "municipio": "Bergasillas Bajera",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-cementerio-bergasillas-somera",
+    "nombre": "Ermita del Cementerio (Bergasillas Somera)",
+    "tipo": "ermita",
+    "lat": 42.237307,
+    "lon": -2.161481,
+    "estado": "Solo se conserva la cabecera",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/bergasillas-bajera-ermita-del-cementerio.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/95831706",
+        "url": "https://www.openstreetmap.org/way/95831706",
+        "licencia": "ODbL"
       }
     ]
   },
@@ -2276,6 +2946,162 @@
         "fuente": "Catastro (CL IGLESIA 1)",
         "id": "9718404WM3791N",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9718404WM3791N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Calahorra",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Calahorra)",
+    "municipio": "Calahorra",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-episcopal-calahorra",
+    "nombre": "Palacio Episcopal (Calahorra)",
+    "tipo": "palacio",
+    "lat": 42.29933,
+    "lon": -1.95831,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/calahorra-palacio-episcopal.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ CARDENAL CASCAJARES 1)",
+        "id": "5937909WM8853N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5937909WM8853N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Calahorra",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Calahorra)",
+    "municipio": "Calahorra",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-curas-calahorra",
+    "nombre": "Casa de los Curas (Calahorra)",
+    "tipo": "casa_senorial",
+    "lat": 42.300836,
+    "lon": -1.959709,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-los-curas.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAYOR 26)",
+        "id": "5839711WM8853N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5839711WM8853N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Calahorra",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Calahorra)",
+    "municipio": "Calahorra",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-baronesa-benasque-calahorra",
+    "nombre": "Casa de la baronesa de Benasque (Calahorra)",
+    "tipo": "casa_senorial",
+    "lat": 42.301717,
+    "lon": -1.961923,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-la-baronesa-de.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL GRANDE 3)",
+        "id": "5640606WM8854S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5640606WM8854S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Calahorra",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Calahorra)",
+    "municipio": "Calahorra",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-carraminana-calahorra",
+    "nombre": "Casa de Carramiñana (Calahorra)",
+    "tipo": "casa_senorial",
+    "lat": 42.30162,
+    "lon": -1.95778,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-carraminana.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL SAN ANDRES 37)",
+        "id": "5939317WM8853N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5939317WM8853N",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
@@ -3096,6 +3922,93 @@
     "proteccion": "ninguna",
     "proteccion_extra": [],
     "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Cervera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Cervera del Río Alhama)",
+    "municipio": "Cervera del Río Alhama",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-gil-cervera",
+    "nombre": "Iglesia de San Gil (Cervera del Río Alhama)",
+    "tipo": "iglesia",
+    "lat": 42.00883,
+    "lon": -1.9485,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-iglesia-de-san.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytocerveradelrioalhama.larioja.org",
+        "id": null,
+        "url": "https://aytocerveradelrioalhama.larioja.org/turismo/arte-y-cultura/patrimonio-y-lugares-de-interes-para-visitar",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CJ SAN GIL 4)",
+        "id": "7214302WM8571C",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7214302WM8571C",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [
+      "way/1282586955"
+    ],
+    "comarca": "Cervera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Cervera del Río Alhama)",
+    "municipio": "Cervera del Río Alhama",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-santo-domingo-valdegutur",
+    "nombre": "Ermita de Santo Domingo (Valdegutur)",
+    "tipo": "ermita",
+    "lat": 41.977888,
+    "lon": -1.904166,
+    "estado": "En ruinas",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/05/valdegutur-cervera-del-rio-alhama.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1282586955",
+        "url": "https://www.openstreetmap.org/way/1282586955",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
     "wikidata": "Q43115940",
     "wikipedia_es": null,
     "foto": null,
@@ -3185,6 +4098,47 @@
         "fuente": "OpenStreetMap",
         "id": "way/1290484364",
         "url": "https://www.openstreetmap.org/way/1290484364",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/283874040"
+    ],
+    "comarca": "Cervera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Cornago)",
+    "municipio": "Cornago",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-matadero-cornago",
+    "nombre": "Puente del Matadero (Cornago)",
+    "tipo": "puente",
+    "lat": 42.062925,
+    "lon": -2.095123,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/cornago-puente-del-matadero.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/283874040",
+        "url": "https://www.openstreetmap.org/way/283874040",
         "licencia": "ODbL"
       }
     ]
@@ -3592,6 +4546,228 @@
         "fuente": "Catastro (CL LA IGLESIA 1)",
         "id": "5979016WM6857N",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5979016WM6857N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1329151748"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Enciso)",
+    "municipio": "Enciso",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-dolores-navalsaz",
+    "nombre": "Ermita de la Virgen de los Dolores (Navalsaz)",
+    "tipo": "ermita",
+    "lat": 42.122019,
+    "lon": -2.208206,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/navalsaz-enciso-ermita-de-la-virgen-de.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1329151748",
+        "url": "https://www.openstreetmap.org/way/1329151748",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (DS ENCISO 661)",
+        "id": "001109300WM66D",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001109300WM66D",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/454862492"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Enciso)",
+    "municipio": "Enciso",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-concepcion-enciso",
+    "nombre": "Puente de la Concepción (Enciso)",
+    "tipo": "puente",
+    "lat": 42.15273,
+    "lon": -2.264435,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/enciso-puente-de-la-concepcion.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytoenciso.larioja.org",
+        "id": null,
+        "url": "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/454862492",
+        "url": "https://www.openstreetmap.org/way/454862492",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [
+      "way/1329168194"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Enciso)",
+    "municipio": "Enciso",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-santa-ana-escurquilla",
+    "nombre": "Iglesia de Santa Ana (La Escurquilla)",
+    "tipo": "iglesia",
+    "lat": 42.158275,
+    "lon": -2.286794,
+    "estado": "En ruinas",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/la-escurquilla-enciso-iglesia-de-santa.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1329168194",
+        "url": "https://www.openstreetmap.org/way/1329168194",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/452066938"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Enciso)",
+    "municipio": "Enciso",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-santa-barbara-enciso",
+    "nombre": "Puente de Santa Bárbara (Enciso)",
+    "tipo": "puente",
+    "lat": 42.14763,
+    "lon": -2.271412,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/05/enciso.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytoenciso.larioja.org",
+        "id": null,
+        "url": "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/452066938",
+        "url": "https://www.openstreetmap.org/way/452066938",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Enciso)",
+    "municipio": "Enciso",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-salvador-el-villar-enciso",
+    "nombre": "Iglesia de El Salvador (El Villar de Enciso)",
+    "tipo": "iglesia",
+    "lat": 42.13622,
+    "lon": -2.24183,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/05/el-villar-enciso.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (El Villar, Enciso)",
+        "id": "002308000WM66E",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=002308000WM66E",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
@@ -4784,6 +5960,112 @@
     "foto": null,
     "por_revisar": true,
     "ruinas": false,
+    "osm": [
+      "way/97239535"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Grávalos)",
+    "municipio": "Grávalos",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-antigua-gravalos",
+    "nombre": "Iglesia de Santa María de la Antigua (Grávalos)",
+    "tipo": "iglesia",
+    "lat": 42.10863,
+    "lon": -2.00129,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/gravalos-iglesia-de-santa-maria-de-la.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytogravalos.larioja.org",
+        "id": null,
+        "url": "https://aytogravalos.larioja.org/turismo2/iglesia-parroquial-de-santa-maria-de-la-antigua",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (Grávalos)",
+        "id": "2625501WM8622F",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2625501WM8622F",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/97239535",
+        "url": "https://www.openstreetmap.org/way/97239535",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/222910198"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Grávalos)",
+    "municipio": "Grávalos",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-humilladero-gravalos",
+    "nombre": "Ermita del Humilladero (Grávalos)",
+    "tipo": "ermita",
+    "lat": 42.10781,
+    "lon": -1.99709,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/gravalos-ermita-del-humilladero.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytogravalos.larioja.org",
+        "id": null,
+        "url": "https://aytogravalos.larioja.org/municipio/arte",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL ELORZA ARISTORENA 21)",
+        "id": "3024810WM8632C",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3024810WM8632C",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/222910198",
+        "url": "https://www.openstreetmap.org/way/222910198",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
     "osm": [],
     "comarca": "Haro",
     "comarca_metodo": "excel_directorio",
@@ -5046,6 +6328,90 @@
         "fuente": "Catastro (AV SAN PANTALEON 37(A), uso religioso)",
         "id": "5074207WM2957C",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5074207WM2957C",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Cervera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Igea)",
+    "municipio": "Igea",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-plaza-minguella-23-igea",
+    "nombre": "Casa de la plaza del Arzobispo Minguella, 23 (Igea)",
+    "tipo": "casa_senorial",
+    "lat": 42.070977,
+    "lon": -2.009664,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/igea-casa-de-la-plaza-del-arzobispo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ OBISPO MINGUELLA 23)",
+        "id": "2083214WM8528C",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2083214WM8528C",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Cervera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Igea)",
+    "municipio": "Igea",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-calle-iglesia-20-igea",
+    "nombre": "Casa de la calle de la Iglesia, 20 (Igea)",
+    "tipo": "casa_senorial",
+    "lat": 42.070802,
+    "lon": -2.009127,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/igea-casa-de-la-calle-de-la-iglesia-n3.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/02/igea.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL IGLESIA 20)",
+        "id": "2083401WM8528C",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2083401WM8528C",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
@@ -6332,6 +7698,308 @@
     "wikipedia_es": null,
     "foto": null,
     "por_revisar": true,
+    "ruinas": true,
+    "osm": [],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Munilla)",
+    "municipio": "Munilla",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-vicente-munilla",
+    "nombre": "Iglesia de San Vicente (San Vicente de Munilla)",
+    "tipo": "iglesia",
+    "lat": 42.1972,
+    "lon": -2.29815,
+    "estado": "En ruinas",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/san-vicente-munilla-iglesia-de-san.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (DS MUNILLA 59)",
+        "id": "000405700WM57B",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=000405700WM57B",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1329198532"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Munilla)",
+    "municipio": "Munilla",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-virgen-arriba-san-vicente-munilla",
+    "nombre": "Ermita de la Virgen de Arriba (San Vicente de Munilla)",
+    "tipo": "ermita",
+    "lat": 42.197027,
+    "lon": -2.297956,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/san-vicente-munilla-ermita-de-la-virgen.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1329198532",
+        "url": "https://www.openstreetmap.org/way/1329198532",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/98668352"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Munilla)",
+    "municipio": "Munilla",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-miguel-munilla",
+    "nombre": "Iglesia de San Miguel (Munilla)",
+    "tipo": "iglesia",
+    "lat": 42.188406,
+    "lon": -2.299294,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/munilla-iglesia-de-san-miguel.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytomunilla.larioja.org",
+        "id": null,
+        "url": "https://aytomunilla.larioja.org/munilla/monumentos",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/98668352",
+        "url": "https://www.openstreetmap.org/way/98668352",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (CL SAN MIGUEL 2)",
+        "id": "7910502WM5771S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7910502WM5771S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/677053677"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Munilla)",
+    "municipio": "Munilla",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-munilla",
+    "nombre": "Puente de Munilla",
+    "tipo": "puente",
+    "lat": 42.187939,
+    "lon": -2.295122,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/munilla-puente.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/677053677",
+        "url": "https://www.openstreetmap.org/way/677053677",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Munilla)",
+    "municipio": "Munilla",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-dolores-san-vicente-munilla",
+    "nombre": "Ermita de la Virgen de los Dolores (San Vicente de Munilla)",
+    "tipo": "ermita",
+    "lat": 42.20004,
+    "lon": -2.29586,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/04/san-vicente-munilla.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (DS MUNILLA 3)",
+        "id": "000400100WM57B",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=000400100WM57B",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1329226373"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Munilla)",
+    "municipio": "Munilla",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-asuncion-la-santa",
+    "nombre": "Iglesia de la Asunción (La Santa)",
+    "tipo": "iglesia",
+    "lat": 42.212964,
+    "lon": -2.352557,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/02/la-santa-munilla.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1329226373",
+        "url": "https://www.openstreetmap.org/way/1329226373",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (DS MUNILLA 213)",
+        "id": "001400100WM57C",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001400100WM57C",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/37379153"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Muro de Aguas)",
+    "municipio": "Muro de Aguas",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-ambas-aguas",
+    "nombre": "Puente de Ambas Aguas (Muro de Aguas)",
+    "tipo": "puente",
+    "lat": 42.120625,
+    "lon": -2.164972,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/ambas-aguas-muro-de-aguas-puente.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/37379153",
+        "url": "https://www.openstreetmap.org/way/37379153",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
     "ruinas": false,
     "osm": [
       "way/99083727"
@@ -7277,6 +8945,52 @@
     "por_revisar": true,
     "ruinas": false,
     "osm": [],
+    "comarca": "Calahorra",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Pradejón)",
+    "municipio": "Pradejón",
+    "estilos": [],
+    "siglos": [],
+    "id": "torre-antigua-iglesia-santa-maria-pradejon",
+    "nombre": "Torre de la antigua iglesia de Santa María (Pradejón)",
+    "tipo": "iglesia",
+    "lat": 42.33453,
+    "lon": -2.06903,
+    "estado": "Solo se conserva la torre",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/pradejon-iglesia-de-santa-maria.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "pradejon.es",
+        "id": null,
+        "url": "https://pradejon.es/arte-0",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL CANTON 2)",
+        "id": "6875802WM7867N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6875802WM7867N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
     "comarca": "Camero Nuevo",
     "comarca_metodo": "excel_directorio",
     "motivo": "ficha añadida en el cotejo municipal (Pradillo)",
@@ -7341,6 +9055,51 @@
         "id": "way/172796685",
         "url": "https://www.openstreetmap.org/way/172796685",
         "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Quel)",
+    "municipio": "Quel",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-cristo-quel",
+    "nombre": "Ermita del Santo Cristo de la Transfiguración (Quel)",
+    "tipo": "ermita",
+    "lat": 42.22194,
+    "lon": -2.05218,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/quel-ermita-del-cristo-de-la.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "quel.org",
+        "id": null,
+        "url": "https://quel.org/turismo-y-festejos/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (Polígono 10 ERMITA)",
+        "id": "002400900WM77F",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=002400900WM77F",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
   },
@@ -9692,6 +11451,51 @@
     "foto": null,
     "por_revisar": true,
     "ruinas": false,
+    "osm": [],
+    "comarca": "Calahorra",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Tudelilla)",
+    "municipio": "Tudelilla",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-santa-maria-tudelilla",
+    "nombre": "Iglesia de Santa María (Tudelilla)",
+    "tipo": "iglesia",
+    "lat": 42.29988,
+    "lon": -2.11741,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/tudelilla-iglesia-de-santa-maria.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "tudelilla.com",
+        "id": null,
+        "url": "https://www.tudelilla.com/historia/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL OBISPO MARRODAN 33)",
+        "id": "2836802WM7823N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2836802WM7823N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
     "osm": [
       "way/285569747"
     ],
@@ -10932,6 +12736,59 @@
         "fuente": "blog Por La Rioja (coordenadas 42.515587,-2.881873)",
         "id": null,
         "url": "https://porlarioja.blogspot.com/2025/08/zarraton-palacio-de-casafuerte.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/102218211"
+    ],
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Zarzosa)",
+    "municipio": "Zarzosa",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-santa-maria-villar-zarzosa",
+    "nombre": "Iglesia de Santa María del Villar (Zarzosa)",
+    "tipo": "iglesia",
+    "lat": 42.182203,
+    "lon": -2.342508,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/zarzosa-iglesia-de-santa-maria-del.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytozarzosa.larioja.org",
+        "id": null,
+        "url": "https://aytozarzosa.larioja.org/zarzosa/patrimonio",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/102218211",
+        "url": "https://www.openstreetmap.org/way/102218211",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (Zarzosa)",
+        "id": "4304701WM5740S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4304701WM5740S",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]

@@ -236,6 +236,67 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": true,
+  "osm": [
+   "way/1287455459"
+  ],
+  "comarca": "Cervera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Aguilar del Río Alhama",
+  "estilos": [],
+  "siglos": [
+   12,
+   14
+  ],
+  "id": "castillo-aguilar-rio-alhama",
+  "nombre": "Castillo de Aguilar del Río Alhama",
+  "tipo": "castillo",
+  "lat": 41.959405,
+  "lon": -1.995428,
+  "estado": "En ruinas",
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/aguilar-del-rio-alhama-castillo.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1287455459",
+    "url": "https://www.openstreetmap.org/way/1287455459",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    12,
+    14
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/aguilar-del-rio-alhama-castillo.html"
+   ],
+   "nota": "Castillo de planta trapezoidal levantado en mampostería en el s. XII; quedan parte de la muralla y la torre del homenaje, del XIV. Bien de Interés Cultural (blog Por La Rioja). Coordenadas: centroide del recinto OSM way/1287455459 («Castillo de Aguilar del Río Alhama»), a 5 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-1260701998",
   "nombre": "Ermita Nuestra Señora de la Antigua",
   "nombre_en": null,
@@ -2108,9 +2169,10 @@
    "clasicista"
   ],
   "siglos": [
-   16
+   16,
+   17
   ],
-  "fecha_fuente": "consulta individual (alta): alfaro.es, porlarioja.blogspot.com",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
   "municipio": "Alfaro",
   "comarca": "Alfaro",
   "comarca_metodo": "vecino_mas_cercano",
@@ -2132,20 +2194,12 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "alfaro.es",
-    "id": null,
-    "url": "https://alfaro.es/ciudad/arte.php",
-    "licencia": "fuente consultada (solo dato factual)",
-    "uso": "datación/estilo",
-    "confianza": "alta"
-   },
-   {
     "fuente": "porlarioja.blogspot.com",
     "id": null,
     "url": "https://porlarioja.blogspot.com/2025/07/alfaro-ermita-del-pilar.html",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "alta"
+    "confianza": "media"
    }
   ],
   "foto": null,
@@ -2154,23 +2208,23 @@
   "ruinas": false,
   "duda": null,
   "segun": {
-   "es": "Según algunas fuentes, s. XVI; según otras, mediados del s. XVII.",
-   "en": "According to some sources, 16th century; according to others, mid-17th century.",
-   "fr": "Selon certaines sources, XVIe siècle ; selon d’autres, milieu du XVIIe siècle."
+   "es": "Según algunas fuentes, se construyó en el s. XVI; según otras, a mediados del XVII.",
+   "en": "According to some sources, it was built in the 16th century; according to others, in the mid-17th century.",
+   "fr": "Selon certaines sources, elle fut construite au XVIe siècle ; selon d’autres, au milieu du XVIIe."
   },
   "datacion": {
    "siglos": [
-    16
+    16,
+    17
    ],
    "estilos": [
     "clasicista"
    ],
-   "confianza": "alta",
+   "confianza": "media",
    "fuentes": [
-    "https://alfaro.es/ciudad/arte.php",
     "https://porlarioja.blogspot.com/2025/07/alfaro-ermita-del-pilar.html"
    ],
-   "nota": "Construida en el s. XVI, de estilo clasicista; restaurada en 1971 y 2003"
+   "nota": "Ermita clasicista de ladrillo: del s. XVI según algunas fuentes y de mediados del XVII según el blog Por La Rioja; restaurada en 1971 y 2003"
   },
   "estilo_pendiente": false,
   "siglo_estado": "confirmado",
@@ -2477,6 +2531,62 @@
     "https://es.wikipedia.org/wiki/Alfaro"
    ],
    "nota": "Construido en la segunda mitad del s. XVIII"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Alfaro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Alfaro",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "palacio-orovio-alfaro",
+  "nombre": "Palacio Orovio (Alfaro)",
+  "tipo": "palacio",
+  "lat": 42.176631,
+  "lon": -1.750353,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/alfaro-palacio-orovio.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL TUDELA 8)",
+    "id": "3303705XM0730C",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3303705XM0730C",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alfaro-palacio-orovio.html"
+   ],
+   "nota": "Inmueble de cuatro plantas construido en ladrillo en el s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3303705XM0730C (calle Tudela, 8), la dirección que da el blog, a 24 m de su punto. Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -4038,6 +4148,62 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Arnedillo",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-felix-merino-16-arnedillo",
+  "nombre": "Casa de la plaza Félix Merino, 16 (Arnedillo)",
+  "tipo": "casa_senorial",
+  "lat": 42.212024,
+  "lon": -2.235325,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/arnedillo-casa-plaza-felix-merino-n-16.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ FELIX MERINO 16)",
+    "id": "3238703WM6733N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3238703WM6733N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-casa-plaza-felix-merino-n-16.html"
+   ],
+   "nota": "Casa de 1760 (blog Por La Rioja); el Catastro da el mismo año de construcción. Coordenadas: centroide de la parcela catastral 3238703WM6733N (plaza Félix Merino, 16), la dirección que da el blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q56189977",
   "nombre": "Castillo de Arnedillo",
   "nombre_en": null,
@@ -4455,6 +4621,188 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/1329206052"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Arnedillo",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "iglesia-santa-eulalia-somera",
+  "nombre": "Iglesia de Santa Eulalia Mártir (Santa Eulalia Somera)",
+  "tipo": "iglesia",
+  "lat": 42.210978,
+  "lon": -2.195952,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/04/santa-eulalia-somera-arnedillo.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1329206052",
+    "url": "https://www.openstreetmap.org/way/1329206052",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (Santa Eulalia Somera)",
+    "id": "6437903WM6763N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6437903WM6763N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/santa-eulalia-somera-arnedillo.html"
+   ],
+   "nota": "Obra del s. XVIII en mampostería y sillería (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329206052 (building=church), a 11 m del punto del blog, que cae en la parcela catastral de uso religioso 6437903WM6763N. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/169827480"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Arnedillo",
+  "estilos": [],
+  "siglos": [
+   17,
+   18
+  ],
+  "id": "puente-san-andres-arnedillo",
+  "nombre": "Puente de San Andrés (Arnedillo)",
+  "tipo": "puente",
+  "lat": 42.213421,
+  "lon": -2.234192,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/arnedillo-puente-de-san-andres.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/169827480",
+    "url": "https://www.openstreetmap.org/way/169827480",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-puente-de-san-andres.html"
+   ],
+   "nota": "Puente de los ss. XVII-XVIII (blog Por La Rioja). Coordenadas: centroide del puente OSM way/169827480 (bridge=yes), a 6 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/675810057"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Arnedillo",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "puente-santiago-arnedillo",
+  "nombre": "Puente de Santiago (Arnedillo)",
+  "tipo": "puente",
+  "lat": 42.217465,
+  "lon": -2.228581,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/arnedillo-puente-de-santiago.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/675810057",
+    "url": "https://www.openstreetmap.org/way/675810057",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedillo-puente-de-santiago.html"
+   ],
+   "nota": "Puente del s. XVI (blog Por La Rioja). Coordenadas: centroide del puente OSM way/675810057 (bridge=yes), a 8 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-n-6349363315",
   "nombre": "Capilla",
   "nombre_en": null,
@@ -4514,6 +4862,174 @@
   "estilo_pendiente": true,
   "duda": null,
   "siglo_estado": "en_estudio",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Arnedo",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-bobadilla-arnedo",
+  "nombre": "Casa Bobadilla (Arnedo)",
+  "tipo": "casa_senorial",
+  "lat": 42.227598,
+  "lon": -2.101195,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/arnedo-casa-bobadilla.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL PALACIO 10)",
+    "id": "4256412WM7745N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4256412WM7745N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-casa-bobadilla.html"
+   ],
+   "nota": "Casa de finales del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4256412WM7745N (calle Palacio, 10), la dirección que da el blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Arnedo",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-antillones-arnedo",
+  "nombre": "Casa de los Antillones o del conde de Rodezno (Arnedo)",
+  "tipo": "casa_senorial",
+  "lat": 42.22881,
+  "lon": -2.099545,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/arnedo-casa-de-los-antillones-o-conde.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 12)",
+    "id": "4457120WM7745N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4457120WM7745N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-casa-de-los-antillones-o-conde.html"
+   ],
+   "nota": "Casa del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4457120WM7745N (calle Mayor, 12), la dirección que da el blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Arnedo",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-virrey-lizana-arnedo",
+  "nombre": "Casa del virrey de Lizana (Arnedo)",
+  "tipo": "casa_senorial",
+  "lat": 42.227713,
+  "lon": -2.101034,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/arnedo-casa-del-virrey-de-lizana.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL PALACIO 8)",
+    "id": "4256411WM7745N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4256411WM7745N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-casa-del-virrey-de-lizana.html"
+   ],
+   "nota": "Casa del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4256411WM7745N (calle Palacio, 8), la dirección que da el blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
   "estilo_estado": "en_estudio"
  },
  {
@@ -4606,6 +5122,126 @@
     "https://porlarioja.blogspot.com/2025/07/arnedo-castillo.html"
    ],
    "nota": "Origen musulmán: el blog Por La Rioja lo fecha en el s. IX y el folleto municipal lo atribuye a los Banu Qasi (ss. IX-X); reforma del s. XV. Se quita el s. VIII (solo «tras 714»)"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": true,
+  "osm": [
+   "way/657702308"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Arnedo",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "ermita-san-marcos-vieja-arnedo",
+  "nombre": "Ermita de San Marcos, la vieja (Arnedo)",
+  "tipo": "ermita",
+  "lat": 42.188833,
+  "lon": -2.137005,
+  "estado": "En ruinas",
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/arnedo-ermita-de-san-marcos-vieja.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/657702308",
+    "url": "https://www.openstreetmap.org/way/657702308",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-ermita-de-san-marcos-vieja.html"
+   ],
+   "nota": "Ermita del s. XVII, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/657702308 («Antigua Ermita de San Marcos», building=ruins), a 15 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": true,
+  "osm": [
+   "way/84038094"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Arnedo",
+  "estilos": [],
+  "siglos": [
+   17,
+   18
+  ],
+  "id": "ermita-virgenes-turruncun",
+  "nombre": "Ermita de las Vírgenes (Turruncún)",
+  "tipo": "ermita",
+  "lat": 42.155504,
+  "lon": -2.113932,
+  "estado": "En ruinas",
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/turruncun-arnedo-ermita-de-las-virgenes.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/84038094",
+    "url": "https://www.openstreetmap.org/way/84038094",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/turruncun-arnedo-ermita-de-las-virgenes.html"
+   ],
+   "nota": "Ermita de los ss. XVII-XVIII, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/84038094 («Ermita de Turruncún», building=ruins), a 7 m del punto del blog. Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -4934,6 +5570,73 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, historia.arnedo.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Arnedo",
+  "estilos": [
+   "renacentista"
+  ],
+  "siglos": [
+   17
+  ],
+  "id": "palacio-argaiz-arnedo",
+  "nombre": "Palacio del arzobispo Argaiz (Arnedo)",
+  "tipo": "palacio",
+  "lat": 42.228333,
+  "lon": -2.10124,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/arnedo-palacio-del-arzobispo-argaiz.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "historia.arnedo.com",
+    "id": null,
+    "url": "https://historia.arnedo.com/vienes/conoceras/ruta-monumental/palacio_del_arzobispo_argaiz",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL SANTIAGO MILLA 15)",
+    "id": "4257503WM7745N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4257503WM7745N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [
+    "renacentista"
+   ],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arnedo-palacio-del-arzobispo-argaiz.html",
+    "https://historia.arnedo.com/vienes/conoceras/ruta-monumental/palacio_del_arzobispo_argaiz"
+   ],
+   "nota": "Casa palacio renacentista de ladrillo mandada construir por el arzobispo de Granada Argaiz, hacia 1658; desde 1989 es la Casa de Cultura (blog Por La Rioja y web municipal, leída con el buscador). Coordenadas: centroide de la parcela catastral 4257503WM7745N (calle Santiago Milla, 15), la dirección que da el blog."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
  },
  {
   "id": "Q3320318",
@@ -5614,6 +6317,76 @@
   "estilo_pendiente": true,
   "duda": null,
   "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (baja): porlarioja.blogspot.com, aytoautol.larioja.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/645700243"
+  ],
+  "comarca": "Calahorra",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "datación con confianza baja: verificar",
+  "municipio": "Autol",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "puente-romano-autol",
+  "nombre": "Puente Romano (Autol)",
+  "tipo": "puente",
+  "lat": 42.214378,
+  "lon": -2.010522,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/02/autol.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "aytoautol.larioja.org",
+    "id": null,
+    "url": "https://aytoautol.larioja.org/turismo/otros-monumentos",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/645700243",
+    "url": "https://www.openstreetmap.org/way/645700243",
+    "licencia": "ODbL"
+   }
+  ],
+  "segun": {
+   "es": "Según algunas fuentes, es de origen romano; según otras, del s. XVI. Fue restaurado en 1836.",
+   "en": "According to some sources, it is of Roman origin; according to others, it dates from the 16th century. It was restored in 1836.",
+   "fr": "Selon certaines sources, il est d’origine romaine ; selon d’autres, il date du XVIe siècle. Il fut restauré en 1836."
+  },
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "baja",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/autol.html",
+    "https://aytoautol.larioja.org/turismo/otros-monumentos"
+   ],
+   "nota": "Puente llamado «romano»; según unas fuentes es de origen romano y según otras del s. XVI; restaurado en 1836 (blog Por La Rioja; la web municipal lo cita como «Puente Romano»). Coordenadas: centroide del puente OSM way/645700243 («Puente Romano», bridge=yes), a 7 m del punto del blog. Confianza baja por la datación dudosa."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "en_estudio",
   "estilo_estado": "en_estudio"
  },
  {
@@ -6741,6 +7514,194 @@
     "https://porlarioja.blogspot.com/2025/03/banos-de-rio-tobia.html"
    ],
    "nota": "Palacio del s. XVII de la familia Salazar, de tres alturas con galería de arcos de medio punto en la última (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9771810WM1897S (calle Presidente Calvo Sotelo, 24, la dirección del blog); el blog copia por error unas coordenadas de Baños de Rioja. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (baja): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/95831742"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "datación con confianza baja: verificar",
+  "municipio": "Bergasa",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "iglesia-asuncion-carbonera",
+  "nombre": "Iglesia de la Asunción (Carbonera)",
+  "tipo": "iglesia",
+  "lat": 42.283222,
+  "lon": -2.179436,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/04/carbonera-bergasa.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/95831742",
+    "url": "https://www.openstreetmap.org/way/95831742",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "baja",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/carbonera-bergasa.html"
+   ],
+   "nota": "Iglesia del s. XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/95831742, que contiene el punto del blog; el edificio no tiene nombre ni uso en OSM: confianza baja. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "en_estudio",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": true,
+  "osm": [
+   "way/95831706"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Bergasillas Bajera",
+  "estilos": [
+   "románico"
+  ],
+  "siglos": [
+   12
+  ],
+  "id": "ermita-cementerio-bergasillas-somera",
+  "nombre": "Ermita del Cementerio (Bergasillas Somera)",
+  "tipo": "ermita",
+  "lat": 42.237307,
+  "lon": -2.161481,
+  "estado": "Solo se conserva la cabecera",
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/bergasillas-bajera-ermita-del-cementerio.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/95831706",
+    "url": "https://www.openstreetmap.org/way/95831706",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    12
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/bergasillas-bajera-ermita-del-cementerio.html"
+   ],
+   "nota": "Ermita románica del s. XII, posiblemente dedicada a Santiago; solo se conserva la cabecera, con ábside semicircular y presbiterio rectangular (blog Por La Rioja; la web municipal cita restos de una iglesia del s. XII junto a la Magdalena). Coordenadas: centroide del edificio OSM way/95831706 (building=chapel), a 20 m del punto del blog."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, bergasillasbajera.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Bergasillas Bajera",
+  "estilos": [],
+  "siglos": [
+   16,
+   17,
+   18
+  ],
+  "id": "iglesia-santiago-bergasillas-bajera",
+  "nombre": "Iglesia de Santiago (Bergasillas Bajera)",
+  "tipo": "iglesia",
+  "lat": 42.24462,
+  "lon": -2.15907,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/03/bergasillas-bajera.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "bergasillasbajera.com",
+    "id": null,
+    "url": "https://www.bergasillasbajera.com/arte-y-cultura/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CR BERGASA 2)",
+    "id": "9474301WM6797S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9474301WM6797S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/03/bergasillas-bajera.html",
+    "https://www.bergasillasbajera.com/arte-y-cultura/"
+   ],
+   "nota": "Construcción iniciada en el s. XVI, continuada en el XVII y terminada a comienzos del XVIII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9474301WM6797S (carretera de Bergasa, 2), que contiene el punto del blog."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -8642,6 +9603,176 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Calahorra",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Calahorra",
+  "estilos": [],
+  "siglos": [
+   15,
+   16
+  ],
+  "id": "casa-carraminana-calahorra",
+  "nombre": "Casa de Carramiñana (Calahorra)",
+  "tipo": "casa_senorial",
+  "lat": 42.30162,
+  "lon": -1.95778,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-carraminana.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL SAN ANDRES 37)",
+    "id": "5939317WM8853N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5939317WM8853N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    15,
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-carraminana.html"
+   ],
+   "nota": "Casa construida entre los ss. XV y XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5939317WM8853N (calle San Andrés, 37), la dirección que da el blog, que contiene su punto. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Calahorra",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Calahorra",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "casa-baronesa-benasque-calahorra",
+  "nombre": "Casa de la baronesa de Benasque (Calahorra)",
+  "tipo": "casa_senorial",
+  "lat": 42.301717,
+  "lon": -1.961923,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-la-baronesa-de.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL GRANDE 3)",
+    "id": "5640606WM8854S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5640606WM8854S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-la-baronesa-de.html"
+   ],
+   "nota": "Casa del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5640606WM8854S (calle Grande, 3), la dirección que da el blog, a 29 m de su punto. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Calahorra",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Calahorra",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-curas-calahorra",
+  "nombre": "Casa de los Curas (Calahorra)",
+  "tipo": "casa_senorial",
+  "lat": 42.300836,
+  "lon": -1.959709,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-los-curas.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 26)",
+    "id": "5839711WM8853N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5839711WM8853N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-los-curas.html"
+   ],
+   "nota": "Edificio de ladrillo del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5839711WM8853N (calle Mayor, 26), la dirección que da el blog, a 9 m de su punto. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q2942608",
   "nombre": "Catedral de Santa María de Calahorra",
   "nombre_en": null,
@@ -8651,9 +9782,11 @@
    "gótico"
   ],
   "siglos": [
-   15
+   15,
+   17,
+   18
   ],
-  "fecha_fuente": "consulta individual (alta): es.wikipedia.org",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
   "municipio": "Calahorra",
   "comarca": "Calahorra",
   "comarca_metodo": "vecino_mas_cercano",
@@ -8689,12 +9822,12 @@
     "licencia": "CC BY-SA (solo enlace)"
    },
    {
-    "fuente": "Wikipedia (es)",
+    "fuente": "porlarioja.blogspot.com",
     "id": null,
-    "url": "https://es.wikipedia.org/wiki/Catedral_de_Santa_Mar%C3%ADa_(Calahorra)",
-    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
+    "url": "https://porlarioja.blogspot.com/2025/07/calahorra-catedral-de-santa-maria.html",
+    "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "alta"
+    "confianza": "media"
    }
   ],
   "foto": {
@@ -8712,16 +9845,18 @@
   "ruinas": false,
   "datacion": {
    "siglos": [
-    15
+    15,
+    17,
+    18
    ],
    "estilos": [
     "gótico"
    ],
-   "confianza": "alta",
+   "confianza": "media",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Catedral_de_Santa_Mar%C3%ADa_(Calahorra)"
+    "https://porlarioja.blogspot.com/2025/07/calahorra-catedral-de-santa-maria.html"
    ],
-   "nota": "Obras desde 1484; gótico tardío con añadidos posteriores"
+   "nota": "Templo de sillería comenzado en 1484; fachada principal de 1680-1704, obra de los Raón; torre de origen medieval (blog Por La Rioja)"
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -8864,16 +9999,78 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Calahorra",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Calahorra",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "palacio-episcopal-calahorra",
+  "nombre": "Palacio Episcopal (Calahorra)",
+  "tipo": "palacio",
+  "lat": 42.29933,
+  "lon": -1.95831,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/calahorra-palacio-episcopal.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ CARDENAL CASCAJARES 1)",
+    "id": "5937909WM8853N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5937909WM8853N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/calahorra-palacio-episcopal.html"
+   ],
+   "nota": "Edificio del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 5937909WM8853N (plaza Cardenal Cascajares, 1), la dirección que da el blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-n-1641633283",
   "nombre": "Parroquia de San Andres",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "iglesia",
-  "estilos": [],
-  "siglos": [
-   16
+  "estilos": [
+   "gótico",
+   "rococó"
   ],
-  "fecha_fuente": "consulta individual (media): es.wikipedia.org",
+  "siglos": [
+   15,
+   16,
+   17,
+   18
+  ],
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, calahorra.es",
   "municipio": "Calahorra",
   "comarca": "Calahorra",
   "comarca_metodo": "vecino_mas_cercano",
@@ -8895,35 +10092,50 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "Wikipedia (es)",
+    "fuente": "porlarioja.blogspot.com",
     "id": null,
-    "url": "https://es.wikipedia.org/wiki/Calahorra",
-    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
+    "url": "https://porlarioja.blogspot.com/2025/07/calahorra-iglesia-de-san-andres.html",
+    "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
+   },
+   {
+    "fuente": "calahorra.es",
+    "id": null,
+    "url": "https://calahorra.es/wp-content/uploads/0_12404_1.pdf",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
    }
   ],
   "foto": null,
-  "por_revisar": true,
-  "motivo": "siglo documentado (media); estilo sin fuente",
+  "por_revisar": false,
+  "motivo": null,
   "ruinas": false,
   "proteccion_nota": "BIC incoado — Anexo VIII, Gobierno de La Rioja",
   "proteccion_fuente": "https://www.larioja.org/larioja-client/cm/territorio/images?idMmedia=1528313",
   "datacion": {
    "siglos": [
-    16
+    15,
+    16,
+    17,
+    18
    ],
-   "estilos": [],
-   "confianza": "media",
+   "estilos": [
+    "gótico",
+    "rococó"
+   ],
+   "confianza": "alta",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Calahorra"
+    "https://porlarioja.blogspot.com/2025/07/calahorra-iglesia-de-san-andres.html",
+    "https://calahorra.es/wp-content/uploads/0_12404_1.pdf"
    ],
-   "nota": "Siglo/estilo citados en la página del municipio en es.wikipedia (extracción automática revisada a mano)"
+   "nota": "Iglesia de los ss. XV-XVIII (catálogo del Plan General Municipal); planta gótica del s. XVI, torre comenzada en 1583 y retablo mayor rococó de Manuel Adán (blog Por La Rioja)"
   },
-  "estilo_pendiente": true,
+  "estilo_pendiente": false,
   "duda": null,
   "siglo_estado": "confirmado",
-  "estilo_estado": "en_estudio"
+  "estilo_estado": "confirmado"
  },
  {
   "id": "Q26941663",
@@ -11890,6 +13102,65 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (baja): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": true,
+  "osm": [
+   "way/1282586955"
+  ],
+  "comarca": "Cervera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "datación con confianza baja: verificar",
+  "municipio": "Cervera del Río Alhama",
+  "estilos": [],
+  "siglos": [
+   10
+  ],
+  "id": "ermita-santo-domingo-valdegutur",
+  "nombre": "Ermita de Santo Domingo (Valdegutur)",
+  "tipo": "ermita",
+  "lat": 41.977888,
+  "lon": -1.904166,
+  "estado": "En ruinas",
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/05/valdegutur-cervera-del-rio-alhama.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1282586955",
+    "url": "https://www.openstreetmap.org/way/1282586955",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    10
+   ],
+   "estilos": [],
+   "confianza": "baja",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/valdegutur-cervera-del-rio-alhama.html"
+   ],
+   "nota": "Ermita que «data del s. X» y ha sido rehecha en varias ocasiones, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/1282586955 («Ermita de Santo Domingo», building=ruins), que contienen el punto del blog. Confianza baja: una sola fuente y varias reconstrucciones sin fechar."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "en_estudio",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-1284387693",
   "nombre": "Iglesia Santa María de la Antigua",
   "nombre_en": null,
@@ -11959,6 +13230,75 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, aytocerveradelrioalhama.larioja.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Cervera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Cervera del Río Alhama",
+  "estilos": [
+   "gótico"
+  ],
+  "siglos": [
+   15,
+   17
+  ],
+  "id": "iglesia-san-gil-cervera",
+  "nombre": "Iglesia de San Gil (Cervera del Río Alhama)",
+  "tipo": "iglesia",
+  "lat": 42.00883,
+  "lon": -1.9485,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-iglesia-de-san.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "aytocerveradelrioalhama.larioja.org",
+    "id": null,
+    "url": "https://aytocerveradelrioalhama.larioja.org/turismo/arte-y-cultura/patrimonio-y-lugares-de-interes-para-visitar",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CJ SAN GIL 4)",
+    "id": "7214302WM8571C",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7214302WM8571C",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    15,
+    17
+   ],
+   "estilos": [
+    "gótico"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-iglesia-de-san.html",
+    "https://aytocerveradelrioalhama.larioja.org/turismo/arte-y-cultura/patrimonio-y-lugares-de-interes-para-visitar"
+   ],
+   "nota": "Iglesia gótica del s. XV en sillería y sillarejo; la sacristía y las capillas del lado derecho son del XVII (blog Por La Rioja). La web municipal recoge su fundación en 1123 y su transformación gótica posterior. Coordenadas: centroide de la parcela catastral de uso religioso 7214302WM8571C (cantón de San Gil, 4; año de construcción 1400 en el Catastro), que contiene el punto del blog."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
  },
  {
   "id": "osm-w-1096846364",
@@ -13343,6 +14683,64 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/283874040"
+  ],
+  "comarca": "Cervera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Cornago",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "puente-matadero-cornago",
+  "nombre": "Puente del Matadero (Cornago)",
+  "tipo": "puente",
+  "lat": 42.062925,
+  "lon": -2.095123,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/cornago-puente-del-matadero.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/283874040",
+    "url": "https://www.openstreetmap.org/way/283874040",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-puente-del-matadero.html"
+   ],
+   "nota": "Puente de finales del s. XVI (blog Por La Rioja). Coordenadas: centroide del puente OSM way/283874040 (bridge=yes), a 17 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q5757257",
   "nombre": "castillo de Cornago",
   "nombre_en": null,
@@ -13350,9 +14748,10 @@
   "tipo": "castillo",
   "estilos": [],
   "siglos": [
-   13
+   13,
+   14
   ],
-  "fecha_fuente": "consulta individual (alta): es.wikipedia.org, porlarioja.blogspot.com",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, aytocornago.larioja.org",
   "municipio": "Cornago",
   "comarca": "Cervera",
   "comarca_metodo": "wikipedia",
@@ -13391,7 +14790,15 @@
     "url": "https://porlarioja.blogspot.com/2025/07/cornago-castillo.html",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "alta"
+    "confianza": "media"
+   },
+   {
+    "fuente": "aytocornago.larioja.org",
+    "id": null,
+    "url": "https://aytocornago.larioja.org/cornago/historia",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "media"
    }
   ],
   "foto": {
@@ -13405,25 +14812,26 @@
    "atribucion_requerida": "true"
   },
   "por_revisar": true,
-  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "motivo": "siglo documentado (media); estilo sin fuente",
   "ruinas": false,
   "duda": null,
   "segun": {
-   "es": "Según algunas fuentes, s. XIII; según otras, s. XIV sobre otro castillo del s. XII.",
-   "en": "According to some sources, 13th century; according to others, 14th century, over an earlier 12th-century castle.",
-   "fr": "Selon certaines sources, XIIIe siècle ; selon d’autres, XIVe siècle, sur un château antérieur du XIIe siècle."
+   "es": "Según algunas fuentes, se construyó a principios del s. XIII; según otras, el castillo actual es del s. XIV, levantado sobre otro del XII.",
+   "en": "According to some sources, it was built in the early 13th century; according to others, the present castle dates from the 14th century, built on an earlier 12th-century one.",
+   "fr": "Selon certaines sources, il fut construit au début du XIIIe siècle ; selon d’autres, le château actuel date du XIVe siècle, bâti sur un autre du XIIe."
   },
   "datacion": {
    "siglos": [
-    13
+    13,
+    14
    ],
    "estilos": [],
-   "confianza": "alta",
+   "confianza": "media",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Castillo_de_Cornago",
-    "https://porlarioja.blogspot.com/2025/07/cornago-castillo.html"
+    "https://porlarioja.blogspot.com/2025/07/cornago-castillo.html",
+    "https://aytocornago.larioja.org/cornago/historia"
    ],
-   "nota": "Construido s. XIII; el origen IX no se conserva"
+   "nota": "Castillo de planta cuadrangular con cuatro torres, en sillería: de principios del s. XIII según la web municipal; del XIV sobre otro del XII según el blog Por La Rioja"
   },
   "estilo_pendiente": true,
   "siglo_estado": "confirmado",
@@ -14788,6 +16196,70 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/1329151748"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Enciso",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "ermita-dolores-navalsaz",
+  "nombre": "Ermita de la Virgen de los Dolores (Navalsaz)",
+  "tipo": "ermita",
+  "lat": 42.122019,
+  "lon": -2.208206,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/navalsaz-enciso-ermita-de-la-virgen-de.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1329151748",
+    "url": "https://www.openstreetmap.org/way/1329151748",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (DS ENCISO 661)",
+    "id": "001109300WM66D",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001109300WM66D",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/navalsaz-enciso-ermita-de-la-virgen-de.html"
+   ],
+   "nota": "Ermita de nave rectangular de mampostería, edificada en el s. XVI (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329151748 (building=church), a 12 m del punto del blog, sobre la parcela catastral de uso religioso 001109300WM66D. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-452066901",
   "nombre": "Ermita de la Virgen del Campo",
   "nombre_en": null,
@@ -14912,6 +16384,64 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Enciso",
+  "estilos": [],
+  "siglos": [
+   15,
+   17
+  ],
+  "id": "iglesia-salvador-el-villar-enciso",
+  "nombre": "Iglesia de El Salvador (El Villar de Enciso)",
+  "tipo": "iglesia",
+  "lat": 42.13622,
+  "lon": -2.24183,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/05/el-villar-enciso.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (El Villar, Enciso)",
+    "id": "002308000WM66E",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=002308000WM66E",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    15,
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/el-villar-enciso.html"
+   ],
+   "nota": "Iglesia de los ss. XV y XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 002308000WM66E, que contiene el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q43111738",
   "nombre": "Iglesia de San Pedro Apóstol",
   "nombre_en": null,
@@ -15015,6 +16545,67 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": true,
+  "osm": [
+   "way/1329168194"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Enciso",
+  "estilos": [],
+  "siglos": [
+   17,
+   18
+  ],
+  "id": "iglesia-santa-ana-escurquilla",
+  "nombre": "Iglesia de Santa Ana (La Escurquilla)",
+  "tipo": "iglesia",
+  "lat": 42.158275,
+  "lon": -2.286794,
+  "estado": "En ruinas",
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/la-escurquilla-enciso-iglesia-de-santa.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1329168194",
+    "url": "https://www.openstreetmap.org/way/1329168194",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/la-escurquilla-enciso-iglesia-de-santa.html"
+   ],
+   "nota": "Iglesia de los ss. XVII-XVIII, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/1329168194 («Iglesia Santa Ana de La Escurquilla», building=ruins), a 6 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q43111726",
   "nombre": "Iglesia de Santa María de la Estrella",
   "nombre_en": null,
@@ -15107,6 +16698,140 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (baja): porlarioja.blogspot.com, aytoenciso.larioja.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/452066938"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "datación con confianza baja: verificar",
+  "municipio": "Enciso",
+  "estilos": [],
+  "siglos": [
+   17,
+   18
+  ],
+  "id": "puente-santa-barbara-enciso",
+  "nombre": "Puente de Santa Bárbara (Enciso)",
+  "tipo": "puente",
+  "lat": 42.14763,
+  "lon": -2.271412,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/05/enciso.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "aytoenciso.larioja.org",
+    "id": null,
+    "url": "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/452066938",
+    "url": "https://www.openstreetmap.org/way/452066938",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "baja",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/enciso.html",
+    "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio"
+   ],
+   "nota": "Puente de mampostería de los ss. XVII-XVIII según el blog Por La Rioja; la web municipal lo cita sin fecha. Coordenadas: centroide del puente OSM way/452066938 (bridge=yes), a 4 m del punto del blog. Confianza baja: datación de una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "en_estudio",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, aytoenciso.larioja.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/454862492"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Enciso",
+  "estilos": [],
+  "siglos": [
+   16,
+   18
+  ],
+  "id": "puente-concepcion-enciso",
+  "nombre": "Puente de la Concepción (Enciso)",
+  "tipo": "puente",
+  "lat": 42.15273,
+  "lon": -2.264435,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/enciso-puente-de-la-concepcion.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "aytoenciso.larioja.org",
+    "id": null,
+    "url": "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/454862492",
+    "url": "https://www.openstreetmap.org/way/454862492",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/enciso-puente-de-la-concepcion.html",
+    "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio"
+   ],
+   "nota": "Puente del s. XVI con reformas del XVIII (web municipal y blog Por La Rioja). Coordenadas: centroide del puente OSM way/454862492 (bridge=yes), a 1 m del punto del blog."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "nombre_en": null,
@@ -18765,6 +20490,150 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, aytogravalos.larioja.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/222910198"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Grávalos",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "ermita-humilladero-gravalos",
+  "nombre": "Ermita del Humilladero (Grávalos)",
+  "tipo": "ermita",
+  "lat": 42.10781,
+  "lon": -1.99709,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/gravalos-ermita-del-humilladero.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "aytogravalos.larioja.org",
+    "id": null,
+    "url": "https://aytogravalos.larioja.org/municipio/arte",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL ELORZA ARISTORENA 21)",
+    "id": "3024810WM8632C",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3024810WM8632C",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/222910198",
+    "url": "https://www.openstreetmap.org/way/222910198",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/gravalos-ermita-del-humilladero.html",
+    "https://aytogravalos.larioja.org/municipio/arte"
+   ],
+   "nota": "Ermita del s. XVIII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3024810WM8632C (calle Elorza Aristorena, 21), que coincide con el edificio OSM way/222910198 (building=church), a 7 m del punto del blog."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, aytogravalos.larioja.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/97239535"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Grávalos",
+  "estilos": [],
+  "siglos": [
+   16,
+   18
+  ],
+  "id": "iglesia-antigua-gravalos",
+  "nombre": "Iglesia de Santa María de la Antigua (Grávalos)",
+  "tipo": "iglesia",
+  "lat": 42.10863,
+  "lon": -2.00129,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/gravalos-iglesia-de-santa-maria-de-la.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "aytogravalos.larioja.org",
+    "id": null,
+    "url": "https://aytogravalos.larioja.org/turismo2/iglesia-parroquial-de-santa-maria-de-la-antigua",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (Grávalos)",
+    "id": "2625501WM8622F",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2625501WM8622F",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/97239535",
+    "url": "https://www.openstreetmap.org/way/97239535",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/gravalos-iglesia-de-santa-maria-de-la.html",
+    "https://aytogravalos.larioja.org/turismo2/iglesia-parroquial-de-santa-maria-de-la-antigua"
+   ],
+   "nota": "Iglesia del s. XVI remodelada en el XVIII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 2625501WM8622F, que coincide con el edificio OSM way/97239535 (building=church), a 20 m del punto del blog."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-r-15449430",
   "nombre": "Antigua muralla",
   "nombre_en": null,
@@ -21170,6 +23039,127 @@
     "https://porlarioja.blogspot.com/2021/02/huercanos.html"
    ],
    "nota": "Origen en 1443 (blog Por La Rioja)"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Cervera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Igea",
+  "estilos": [],
+  "siglos": [
+   17,
+   18
+  ],
+  "id": "casa-calle-iglesia-20-igea",
+  "nombre": "Casa de la calle de la Iglesia, 20 (Igea)",
+  "tipo": "casa_senorial",
+  "lat": 42.070802,
+  "lon": -2.009127,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/igea-casa-de-la-calle-de-la-iglesia-n3.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/02/igea.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL IGLESIA 20)",
+    "id": "2083401WM8528C",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2083401WM8528C",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/igea-casa-de-la-calle-de-la-iglesia-n3.html",
+    "https://porlarioja.blogspot.com/2021/02/igea.html"
+   ],
+   "nota": "Casa del s. XVII de tres plantas, la primera de mampostería y sillarejo y el resto de ladrillo, con escudo de alabastro del XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2083401WM8528C (calle Iglesia, 20), la dirección que da el blog, a 17 m de su punto. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Cervera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Igea",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "casa-plaza-minguella-23-igea",
+  "nombre": "Casa de la plaza del Arzobispo Minguella, 23 (Igea)",
+  "tipo": "casa_senorial",
+  "lat": 42.070977,
+  "lon": -2.009664,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/igea-casa-de-la-plaza-del-arzobispo.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ OBISPO MINGUELLA 23)",
+    "id": "2083214WM8528C",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2083214WM8528C",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/igea-casa-de-la-plaza-del-arzobispo.html"
+   ],
+   "nota": "Casa de cuatro plantas, la primera de alabastro y mampostería y las demás de ladrillo, con escudo de Manuel Cruz González; todo del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2083214WM8528C (plaza Obispo Minguella, 23), la dirección que da el blog. Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -26156,6 +28146,250 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/1329198532"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Munilla",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "ermita-virgen-arriba-san-vicente-munilla",
+  "nombre": "Ermita de la Virgen de Arriba (San Vicente de Munilla)",
+  "tipo": "ermita",
+  "lat": 42.197027,
+  "lon": -2.297956,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/san-vicente-munilla-ermita-de-la-virgen.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1329198532",
+    "url": "https://www.openstreetmap.org/way/1329198532",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/san-vicente-munilla-ermita-de-la-virgen.html"
+   ],
+   "nota": "Obra de mampostería y sillarejo del s. XVII, restaurada en 1991 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329198532 (building=church), a 9 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (baja): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "datación con confianza baja: verificar",
+  "municipio": "Munilla",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "ermita-dolores-san-vicente-munilla",
+  "nombre": "Ermita de la Virgen de los Dolores (San Vicente de Munilla)",
+  "tipo": "ermita",
+  "lat": 42.20004,
+  "lon": -2.29586,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/04/san-vicente-munilla.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (DS MUNILLA 3)",
+    "id": "000400100WM57B",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=000400100WM57B",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "baja",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/san-vicente-munilla.html"
+   ],
+   "nota": "El blog Por La Rioja cita obras de restauración en 1736 y una rehabilitación en 1996, sin dar la fecha de construcción. Coordenadas: centroide de la parcela catastral de uso religioso 000400100WM57B, que contiene el punto del blog. Confianza baja por la datación."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "en_estudio",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, aytomunilla.larioja.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/98668352"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Munilla",
+  "estilos": [],
+  "siglos": [
+   16,
+   17
+  ],
+  "id": "iglesia-san-miguel-munilla",
+  "nombre": "Iglesia de San Miguel (Munilla)",
+  "tipo": "iglesia",
+  "lat": 42.188406,
+  "lon": -2.299294,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/munilla-iglesia-de-san-miguel.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "aytomunilla.larioja.org",
+    "id": null,
+    "url": "https://aytomunilla.larioja.org/munilla/monumentos",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/98668352",
+    "url": "https://www.openstreetmap.org/way/98668352",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (CL SAN MIGUEL 2)",
+    "id": "7910502WM5771S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7910502WM5771S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/munilla-iglesia-de-san-miguel.html",
+    "https://aytomunilla.larioja.org/munilla/monumentos"
+   ],
+   "nota": "Iglesia de estilo Reyes Católicos de comienzos del s. XVI; torre y retablo mayor barrocos del XVII (blog Por La Rioja; la web municipal la da de principios del XVI). Coordenadas: centroide del edificio OSM way/98668352 (building=church), a 17 m del punto del blog, sobre la parcela catastral de uso religioso 7910502WM5771S (calle San Miguel, 2)."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": true,
+  "osm": [],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Munilla",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "iglesia-san-vicente-munilla",
+  "nombre": "Iglesia de San Vicente (San Vicente de Munilla)",
+  "tipo": "iglesia",
+  "lat": 42.1972,
+  "lon": -2.29815,
+  "estado": "En ruinas",
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/san-vicente-munilla-iglesia-de-san.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (DS MUNILLA 59)",
+    "id": "000405700WM57B",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=000405700WM57B",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/san-vicente-munilla-iglesia-de-san.html"
+   ],
+   "nota": "Obra de finales del s. XVII en mampostería y sillarejo, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 000405700WM57B, que contiene el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-98668314",
   "nombre": "Iglesia de Santa María",
   "nombre_en": null,
@@ -26211,6 +28445,130 @@
     "https://es.wikipedia.org/wiki/Munilla"
    ],
    "nota": "Construida en sillería en el s. XVI y remodelada en el XVII"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/1329226373"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Munilla",
+  "estilos": [],
+  "siglos": [
+   14,
+   16
+  ],
+  "id": "iglesia-asuncion-la-santa",
+  "nombre": "Iglesia de la Asunción (La Santa)",
+  "tipo": "iglesia",
+  "lat": 42.212964,
+  "lon": -2.352557,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/02/la-santa-munilla.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1329226373",
+    "url": "https://www.openstreetmap.org/way/1329226373",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (DS MUNILLA 213)",
+    "id": "001400100WM57C",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001400100WM57C",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    14,
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/la-santa-munilla.html"
+   ],
+   "nota": "Edificada en mampostería y sillarejo en el s. XIV y ampliada en el XVI (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329226373 (building=church), a 9 m del punto del blog, sobre la parcela catastral de uso religioso 001400100WM57C. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/677053677"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Munilla",
+  "estilos": [],
+  "siglos": [
+   15
+  ],
+  "id": "puente-munilla",
+  "nombre": "Puente de Munilla",
+  "tipo": "puente",
+  "lat": 42.187939,
+  "lon": -2.295122,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/munilla-puente.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/677053677",
+    "url": "https://www.openstreetmap.org/way/677053677",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    15
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/munilla-puente.html"
+   ],
+   "nota": "Puente de sillería del s. XV, de dos arcos (uno de medio punto y otro apuntado); un tercer arco se demolió hacia 1945-1950 (blog Por La Rioja). Coordenadas: centroide del puente OSM way/677053677 (bridge=yes), a 5 m del punto del blog. Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -26394,9 +28752,10 @@
   "tipo": "cruz_rollo",
   "estilos": [],
   "siglos": [
-   16
+   16,
+   18
   ],
-  "fecha_fuente": "consulta individual (alta): es.wikipedia.org",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
   "municipio": "Muro de Aguas",
   "comarca": "Arnedo",
   "comarca_metodo": "wikipedia",
@@ -26416,12 +28775,12 @@
     "licencia": "CC0"
    },
    {
-    "fuente": "Wikipedia (es)",
+    "fuente": "porlarioja.blogspot.com",
     "id": null,
-    "url": "https://es.wikipedia.org/wiki/Muro_de_Aguas",
-    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
+    "url": "https://porlarioja.blogspot.com/2025/06/muro-de-aguas-crucero.html",
+    "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "alta"
+    "confianza": "media"
    }
   ],
   "foto": {
@@ -26435,18 +28794,19 @@
    "atribucion_requerida": "true"
   },
   "por_revisar": true,
-  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "motivo": "siglo documentado (media); estilo sin fuente",
   "ruinas": false,
   "datacion": {
    "siglos": [
-    16
+    16,
+    18
    ],
    "estilos": [],
-   "confianza": "alta",
+   "confianza": "media",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Muro_de_Aguas"
+    "https://porlarioja.blogspot.com/2025/06/muro-de-aguas-crucero.html"
    ],
-   "nota": "Inscripción «P. Sáenz de Muro me hizo. Año 1572»"
+   "nota": "Cruz con la inscripción «P. Sáenz de Muro me hizo. Año 1572»; el templete de planta rectangular que la cubre se construyó en 1751-1752 (blog Por La Rioja)"
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -26798,6 +29158,66 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/37379153"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Muro de Aguas",
+  "estilos": [],
+  "siglos": [
+   14,
+   15
+  ],
+  "id": "puente-ambas-aguas",
+  "nombre": "Puente de Ambas Aguas (Muro de Aguas)",
+  "tipo": "puente",
+  "lat": 42.120625,
+  "lon": -2.164972,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/ambas-aguas-muro-de-aguas-puente.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/37379153",
+    "url": "https://www.openstreetmap.org/way/37379153",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    14,
+    15
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/ambas-aguas-muro-de-aguas-puente.html"
+   ],
+   "nota": "Puente de un arco de medio punto de 14 m de luz, en sillería y mampostería, de los ss. XIV-XV; unía Ambas Aguas con Perillo (blog Por La Rioja). Coordenadas: centroide del puente OSM way/37379153 (bridge=yes), a 6 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "Q56190465",
@@ -31619,6 +34039,70 @@
  {
   "nombre_en": null,
   "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, pradejon.es",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Calahorra",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Pradejón",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "torre-antigua-iglesia-santa-maria-pradejon",
+  "nombre": "Torre de la antigua iglesia de Santa María (Pradejón)",
+  "tipo": "iglesia",
+  "lat": 42.33453,
+  "lon": -2.06903,
+  "estado": "Solo se conserva la torre",
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/pradejon-iglesia-de-santa-maria.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "pradejon.es",
+    "id": null,
+    "url": "https://pradejon.es/arte-0",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL CANTON 2)",
+    "id": "6875802WM7867N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6875802WM7867N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/pradejon-iglesia-de-santa-maria.html",
+    "https://pradejon.es/arte-0"
+   ],
+   "nota": "De la antigua iglesia de Santa María, derribada en 1990 por su mal estado, solo se conserva la torre de ladrillo del s. XVIII, de 1764-1770; la iglesia actual es de 1994 y queda fuera de alcance (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6875802WM7867N (calle Cantón, 2), que contiene el punto del blog."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
   "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
   "proteccion": "ninguna",
   "proteccion_extra": [],
@@ -32273,6 +34757,73 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, quel.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Quel",
+  "estilos": [
+   "barroco"
+  ],
+  "siglos": [
+   18
+  ],
+  "id": "ermita-cristo-quel",
+  "nombre": "Ermita del Santo Cristo de la Transfiguración (Quel)",
+  "tipo": "ermita",
+  "lat": 42.22194,
+  "lon": -2.05218,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/quel-ermita-del-cristo-de-la.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "quel.org",
+    "id": null,
+    "url": "https://quel.org/turismo-y-festejos/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (Polígono 10 ERMITA)",
+    "id": "002400900WM77F",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=002400900WM77F",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/quel-ermita-del-cristo-de-la.html",
+    "https://quel.org/turismo-y-festejos/"
+   ],
+   "nota": "Ermita barroca de ladrillo del s. XVIII, de una nave de cinco tramos y cabecera ochavada (blog Por La Rioja); la web municipal la cita como escenario de la fiesta del Pan y Queso. Coordenadas: centroide de la parcela catastral de uso religioso 002400900WM77F («Ermita»), que contiene el punto del blog."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
  },
  {
   "id": "osm-w-645707007",
@@ -42974,6 +45525,71 @@
  {
   "nombre_en": null,
   "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, tudelilla.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Calahorra",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Tudelilla",
+  "estilos": [],
+  "siglos": [
+   16,
+   18
+  ],
+  "id": "iglesia-santa-maria-tudelilla",
+  "nombre": "Iglesia de Santa María (Tudelilla)",
+  "tipo": "iglesia",
+  "lat": 42.29988,
+  "lon": -2.11741,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/tudelilla-iglesia-de-santa-maria.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "tudelilla.com",
+    "id": null,
+    "url": "https://www.tudelilla.com/historia/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL OBISPO MARRODAN 33)",
+    "id": "2836802WM7823N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2836802WM7823N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/tudelilla-iglesia-de-santa-maria.html",
+    "https://www.tudelilla.com/historia/"
+   ],
+   "nota": "Iglesia del s. XVI con varias remodelaciones; torre de finales del XVIII y portada modificada en 1950 (blog Por La Rioja; la web municipal la cita). Coordenadas: centroide de la parcela catastral 2836802WM7823N (calle Obispo Marrodán, 33), la dirección que da el blog, que contiene su punto."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
   "fecha_fuente": "consulta individual (alta): aytourunuela.larioja.org, porlarioja.blogspot.com",
   "proteccion": "ninguna",
   "proteccion_extra": [],
@@ -43192,9 +45808,10 @@
   ],
   "siglos": [
    13,
-   14
+   14,
+   15
   ],
-  "fecha_fuente": "consulta individual (media): investigacion.unirioja.es",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
   "municipio": "Valdemadera",
   "comarca": "Cervera",
   "comarca_metodo": "wikipedia",
@@ -43216,9 +45833,9 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "investigacion.unirioja.es",
+    "fuente": "porlarioja.blogspot.com",
     "id": null,
-    "url": "https://investigacion.unirioja.es/documentos/5c13b270c8914b6ed377dbe2",
+    "url": "https://porlarioja.blogspot.com/2021/05/valdemadera.html",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "media"
@@ -43231,16 +45848,17 @@
   "datacion": {
    "siglos": [
     13,
-    14
+    14,
+    15
    ],
    "estilos": [
     "románico"
    ],
    "confianza": "media",
    "fuentes": [
-    "https://investigacion.unirioja.es/documentos/5c13b270c8914b6ed377dbe2"
+    "https://porlarioja.blogspot.com/2021/05/valdemadera.html"
    ],
-   "nota": "Origen a finales del s. XIII o en el XIV, de un románico peculiar (estudio de la Univ. de La Rioja)"
+   "nota": "Comprende desde el s. XIII hasta el XV, cuando se acabó; mampostería y sillería, torre de tres cuerpos con el último de ladrillo (blog Por La Rioja); origen a finales del XIII o en el XIV según un estudio de la Universidad de La Rioja"
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -47260,9 +49878,10 @@
    "barroco"
   ],
   "siglos": [
+   17,
    18
   ],
-  "fecha_fuente": "consulta individual (media): historiasdezarzosa.blogspot.com",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
   "municipio": "Zarzosa",
   "comarca": "Arnedo",
   "comarca_metodo": "wikipedia",
@@ -47284,9 +49903,9 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "historiasdezarzosa.blogspot.com",
+    "fuente": "porlarioja.blogspot.com",
     "id": null,
-    "url": "http://historiasdezarzosa.blogspot.com/p/la-ermita-de.html",
+    "url": "https://porlarioja.blogspot.com/2025/08/zarzosa-ermita-de-canalejas-nueva.html",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "media"
@@ -47298,6 +49917,7 @@
   "ruinas": false,
   "datacion": {
    "siglos": [
+    17,
     18
    ],
    "estilos": [
@@ -47305,14 +49925,85 @@
    ],
    "confianza": "media",
    "fuentes": [
-    "http://historiasdezarzosa.blogspot.com/p/la-ermita-de.html"
+    "https://porlarioja.blogspot.com/2025/08/zarzosa-ermita-de-canalejas-nueva.html"
    ],
-   "nota": "Barroca del s. XVIII (dato leído en resumen de búsqueda; página no legible por curl)"
+   "nota": "Nave de cinco tramos de mampostería y sillarejo, realizada en el s. XVII y rehecha en el XVIII; retablo mayor de 1782 (blog Por La Rioja)"
   },
   "estilo_pendiente": false,
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, aytozarzosa.larioja.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/102218211"
+  ],
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Zarzosa",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-santa-maria-villar-zarzosa",
+  "nombre": "Iglesia de Santa María del Villar (Zarzosa)",
+  "tipo": "iglesia",
+  "lat": 42.182203,
+  "lon": -2.342508,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/zarzosa-iglesia-de-santa-maria-del.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "aytozarzosa.larioja.org",
+    "id": null,
+    "url": "https://aytozarzosa.larioja.org/zarzosa/patrimonio",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/102218211",
+    "url": "https://www.openstreetmap.org/way/102218211",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (Zarzosa)",
+    "id": "4304701WM5740S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4304701WM5740S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/zarzosa-iglesia-de-santa-maria-del.html",
+    "https://aytozarzosa.larioja.org/zarzosa/patrimonio"
+   ],
+   "nota": "Iglesia del s. XVI (web municipal y blog Por La Rioja). Coordenadas: centroide del edificio OSM way/102218211 («Iglesia Santa Maria del Villar»), a 9 m del punto del blog, sobre la parcela catastral 4304701WM5740S."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "Q142340910",

@@ -1,0 +1,47 @@
+{
+ "municipio": "Villarroya",
+ "comarca": "Arnedo",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.villarroya.es/",
+  "redes": {
+   "otras": "Red de entidad local enlazada desde la web municipal (facebook): https://www.facebook.com/Asociación-Amigos-de-Villarroya-103009149113118"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://www.villarroya.es/"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://www.villarroya.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Villarroya",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://www.villarroya.es/arte/",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "iglesia de San Juan Bautista",
+   "accion": "existe",
+   "id": "Q131430102",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/villarroya.html",
+    "https://www.villarroya.es/arte/"
+   ],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

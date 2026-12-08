@@ -1,0 +1,53 @@
+{
+ "municipio": "Rincón de Soto",
+ "comarca": "Alfaro",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytorincondesoto.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Ayto-de-Rincón-de-Soto/100083379249232"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.rincondesoto.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://aytorincondesoto.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/people/Ayto-de-Rincón-de-Soto/100083379249232",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Rincón+de+Soto",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "http://aytorincondesoto.larioja.org/rincon-de-soto/situacion-y-descripcion-de-la-localidad",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia San Miguel Arcangel",
+   "accion": "existe",
+   "id": "osm-w-99199647",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/rincon-de-soto.html",
+    "http://aytorincondesoto.larioja.org/rincon-de-soto/situacion-y-descripcion-de-la-localidad"
+   ],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

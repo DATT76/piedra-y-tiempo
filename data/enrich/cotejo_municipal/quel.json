@@ -1,0 +1,142 @@
+{
+ "municipio": "Quel",
+ "comarca": "Arnedo",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://quel.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/ayuntamientodequel",
+   "instagram": "https://www.instagram.com/ayuntamientodequel",
+   "youtube": "https://www.youtube.com/canalquel"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.quel.org"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://quel.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/ayuntamientodequel",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ayuntamientodequel",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/canalquel",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Quel",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://quel.org/turismo-y-festejos/",
+   "tipo": "web municipal",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Castillo de Quel",
+   "accion": "existe",
+   "id": "Q10861801",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/quel-castillo.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia el Salvador",
+   "accion": "existe",
+   "id": "osm-w-645707007",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/quel-iglesia-de-el-salvador.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita del Santo Cristo de la Transfiguración (Quel)",
+   "accion": "alta",
+   "id": "ermita-cristo-quel",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/quel-ermita-del-cristo-de-la.html",
+    "https://quel.org/turismo-y-festejos/"
+   ],
+   "nota": "Ermita barroca de ladrillo del s. XVIII, de una nave de cinco tramos y cabecera ochavada (blog Por La Rioja); la web municipal la cita como escenario de la fiesta del Pan y Queso. Coordenadas: centroide de la parcela catastral de uso religioso 002400900WM77F («Ermita»), que contiene el punto del blo"
+  },
+  {
+   "nombre": "Monumento a la fiesta del Pan y el Queso",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/quel-monumento-la-fiesta-del-pan-y-el.html"
+   ],
+   "nota": "monumento actual: fuera de alcance"
+  },
+  {
+   "nombre": "Monumento a Bretón de los Herreros",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/quel-monumento-breton-de-los-herreros.html"
+   ],
+   "nota": "monumento actual: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-cristo-quel",
+   "nombre": "Ermita del Santo Cristo de la Transfiguración (Quel)",
+   "tipo": "ermita",
+   "lat": 42.22194,
+   "lon": -2.05218,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/quel-ermita-del-cristo-de-la.html",
+    "https://quel.org/turismo-y-festejos/"
+   ],
+   "nota": "Ermita barroca de ladrillo del s. XVIII, de una nave de cinco tramos y cabecera ochavada (blog Por La Rioja); la web municipal la cita como escenario de la fiesta del Pan y Queso. Coordenadas: centroide de la parcela catastral de uso religioso 002400900WM77F («Ermita»), que contiene el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/quel-ermita-del-cristo-de-la.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "quel.org",
+     "id": null,
+     "url": "https://quel.org/turismo-y-festejos/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (Polígono 10 ERMITA)",
+     "id": "002400900WM77F",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=002400900WM77F",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

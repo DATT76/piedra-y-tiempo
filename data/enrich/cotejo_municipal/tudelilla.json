@@ -1,0 +1,113 @@
+{
+ "municipio": "Tudelilla",
+ "comarca": "Calahorra",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.tudelilla.com/",
+  "redes": {
+   "otras": "Red de entidad local enlazada desde la web municipal (facebook): https://www.facebook.com/internautas.entudelilla | Red de entidad local enlazada desde la web municipal (instagram): https://www.instagram.com/internautas_tudelilla | Red de entidad local enlazada desde la web municipal (x): https://x.com/InternautasTude | Sede electrónica: https://tudelilla.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.tudelilla.org/"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://www.tudelilla.com/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Tudelilla",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://www.tudelilla.com/historia/",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María (Tudelilla)",
+   "accion": "alta",
+   "id": "iglesia-santa-maria-tudelilla",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/tudelilla-iglesia-de-santa-maria.html",
+    "https://www.tudelilla.com/historia/"
+   ],
+   "nota": "Iglesia del s. XVI con varias remodelaciones; torre de finales del XVIII y portada modificada en 1950 (blog Por La Rioja; la web municipal la cita). Coordenadas: centroide de la parcela catastral 2836802WM7823N (calle Obispo Marrodán, 33), la dirección que da el blog, que contiene su punto."
+  },
+  {
+   "nombre": "Ermita de Santa Bárbara",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/tudelilla-ermita-de-santa-barbara.html",
+    "https://www.tudelilla.com/historia/"
+   ],
+   "nota": "barroca del s. XVIII según el blog y de los ss. XVII-XVIII según la web municipal; el punto cae en suelo sin edificar y no hay edificio en OSM"
+  },
+  {
+   "nombre": "Escultura Mujer descansando",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/tudelilla-escultura-mujer-descansando.html"
+   ],
+   "nota": "escultura de 2019: fuera de alcance"
+  },
+  {
+   "nombre": "Escultura Dama de Tudelilla",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/tudelilla-escultura-dama-de-tudelilla.html"
+   ],
+   "nota": "escultura de 2017: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-santa-maria-tudelilla",
+   "nombre": "Iglesia de Santa María (Tudelilla)",
+   "tipo": "iglesia",
+   "lat": 42.29988,
+   "lon": -2.11741,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/tudelilla-iglesia-de-santa-maria.html",
+    "https://www.tudelilla.com/historia/"
+   ],
+   "nota": "Iglesia del s. XVI con varias remodelaciones; torre de finales del XVIII y portada modificada en 1950 (blog Por La Rioja; la web municipal la cita). Coordenadas: centroide de la parcela catastral 2836802WM7823N (calle Obispo Marrodán, 33), la dirección que da el blog, que contiene su punto.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/tudelilla-iglesia-de-santa-maria.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "tudelilla.com",
+     "id": null,
+     "url": "https://www.tudelilla.com/historia/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL OBISPO MARRODAN 33)",
+     "id": "2836802WM7823N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2836802WM7823N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

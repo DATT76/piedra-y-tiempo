@@ -1,0 +1,93 @@
+{
+ "municipio": "Aldeanueva de Ebro",
+ "comarca": "Alfaro",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoaldeanuevadeebro.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Ayuntamiento-de-Aldeanueva-de-Ebro/100066426110266 | https://www.facebook.com/profile.php?id=100066426110266",
+   "instagram": "https://www.instagram.com/ayuntamiento_aldeanuevadeebro"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.aldeanuevadeebro.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://aytoaldeanuevadeebro.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/people/Ayuntamiento-de-Aldeanueva-de-Ebro/100066426110266",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.facebook.com/profile.php?id=100066426110266",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ayuntamiento_aldeanuevadeebro",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Aldeanueva+de+Ebro",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "http://www.aytoaldeanuevadeebro.larioja.org/aldeanueva-de-ebro/arte",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita Nuestra Señora del Portal",
+   "accion": "existe",
+   "id": "osm-w-95032731",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/aldeanueva-de-ebro-ermita-de-nuestra_28.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Nuestra Señora de los Remedios",
+   "accion": "existe",
+   "id": "osm-w-1570962395",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/aldeanueva-de-ebro-ermita-de-nuestra.html",
+    "http://www.aytoaldeanuevadeebro.larioja.org/aldeanueva-de-ebro/arte"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Parroquia de San Bartolomé",
+   "accion": "existe",
+   "id": "osm-w-95032900",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/aldeanueva-de-ebro-iglesia-de-san.html",
+    "http://www.aytoaldeanuevadeebro.larioja.org/aldeanueva-de-ebro/arte"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Plaza de Toros",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/aldeanueva-de-ebro.html"
+   ],
+   "nota": "iniciada en 1891: fuera de alcance"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

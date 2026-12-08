@@ -1,0 +1,49 @@
+{
+ "municipio": "Navajún",
+ "comarca": "Cervera",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://navajun.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://navajun.sedelectronica.es/info.0; Solo sede electrónica (Gestiona) localizada"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Navajún",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Navaj%C3%BAn",
+   "tipo": "Wikipedia",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de Santa María de Atisca",
+   "accion": "existe",
+   "id": "osm-w-1328912040",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/navajun-ermita-de-santa-maria-de-atisca.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Blas",
+   "accion": "existe",
+   "id": "osm-w-335145265",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/navajun.html"
+   ],
+   "nota": "coincide con la ficha, que ya recoge la discrepancia de fechas (s. XVI / s. XVII) en el campo «según»"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

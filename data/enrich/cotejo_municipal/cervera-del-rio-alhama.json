@@ -1,0 +1,334 @@
+{
+ "municipio": "Cervera del Río Alhama",
+ "comarca": "Cervera",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytocerveradelrioalhama.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=61568067163473",
+   "instagram": "https://www.instagram.com/cerveraturismo",
+   "otras": "https://www.whatsapp.com/channel/0029VbC2jLb59PwPVBQCGd0U"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.cerveradelrioalhama.org; el dominio antiguo no responde; web actual en subdominio larioja.org; Web en Guía de la Comunicación: www.cerveradelrioalhama.com (distinta; se mantiene la verificada)."
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "https://aytocerveradelrioalhama.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/profile.php?id=61568067163473",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/cerveraturismo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Cervera+del+Río+Alhama",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytocerveradelrioalhama.larioja.org/turismo/arte-y-cultura/patrimonio-y-lugares-de-interes-para-visitar",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Basílica de la Virgen del Monte",
+   "accion": "existe",
+   "id": "osm-w-1096846336",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-basilica-de.html",
+    "https://aytocerveradelrioalhama.larioja.org/turismo/arte-y-cultura/patrimonio-y-lugares-de-interes-para-visitar"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Castillo de Cervera",
+   "accion": "existe",
+   "id": "Q56190069",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-castillo.html",
+    "https://aytocerveradelrioalhama.larioja.org/turismo/arte-y-cultura/patrimonio-y-lugares-de-interes-para-visitar"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia Santa María de la Antigua (Rincón de Olivedo)",
+   "accion": "existe",
+   "id": "osm-w-1284387693",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/rincon-de-olivedo-cervera-del-rio-alhama.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santa Ana",
+   "accion": "existe",
+   "id": "osm-w-1096846364",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-iglesia-de-santa.html",
+    "https://aytocerveradelrioalhama.larioja.org/turismo/arte-y-cultura/patrimonio-y-lugares-de-interes-para-visitar"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Gil (Cervera del Río Alhama)",
+   "accion": "alta",
+   "id": "iglesia-san-gil-cervera",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-iglesia-de-san.html",
+    "https://aytocerveradelrioalhama.larioja.org/turismo/arte-y-cultura/patrimonio-y-lugares-de-interes-para-visitar"
+   ],
+   "nota": "Iglesia gótica del s. XV en sillería y sillarejo; la sacristía y las capillas del lado derecho son del XVII (blog Por La Rioja). La web municipal recoge su fundación en 1123 y su transformación gótica posterior. Coordenadas: centroide de la parcela catastral de uso religioso 7214302WM8571C (cantón d"
+  },
+  {
+   "nombre": "Ermita de Santo Domingo (Valdegutur)",
+   "accion": "alta",
+   "id": "ermita-santo-domingo-valdegutur",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/valdegutur-cervera-del-rio-alhama.html"
+   ],
+   "nota": "Ermita que «data del s. X» y ha sido rehecha en varias ocasiones, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/1282586955 («Ermita de Santo Domingo», building=ruins), que contienen el punto del blog. Confianza baja: una sola fuente y varias reconstrucciones sin fec"
+  },
+  {
+   "nombre": "Puente del Molino",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-puente-del-molino.html"
+   ],
+   "nota": "del s. XVIII según el blog, que no da coordenadas"
+  },
+  {
+   "nombre": "Puente de Zamora",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-puente-de-zamora.html"
+   ],
+   "nota": "«medieval» según el blog, sin siglo; hay un puente OSM (way/1097711560) a 15 m, pero sin datación más precisa no se puede fichar"
+  },
+  {
+   "nombre": "Puente de Valdelalasa",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-puente-de.html"
+   ],
+   "nota": "romano-medieval según el blog, que no da coordenadas"
+  },
+  {
+   "nombre": "Puente de La Puente",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-puente-de-la.html"
+   ],
+   "nota": "medieval rehecho en el s. XVIII según el blog, que no da coordenadas"
+  },
+  {
+   "nombre": "Ermita de San Esteban (vieja)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-ermita-de-san_30.html",
+    "https://aytocerveradelrioalhama.larioja.org/turismo/arte-y-cultura/patrimonio-y-lugares-de-interes-para-visitar"
+   ],
+   "nota": "altomedieval según la web municipal; el blog no da fecha y el punto cae en una parcela rústica sin edificio en OSM"
+  },
+  {
+   "nombre": "Arco de San Gil",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-arco-de-san-gil.html"
+   ],
+   "nota": "de origen medieval según el blog, sin siglo (la imagen de San Gil es del XVII); no hay elemento OSM que lo sitúe"
+  },
+  {
+   "nombre": "Ermita de San Joaquín (Valdegutur)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/valdegutur-cervera-del-rio-alhama.html"
+   ],
+   "nota": "de principios del s. XX: fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de San Pedro Mártir (Rincón de Olivedo)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/rincon-de-olivedo-ermita-de-san-pedro.html"
+   ],
+   "nota": "de 1907: fuera de alcance"
+  },
+  {
+   "nombre": "Plaza de Toros",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-plaza-de-toros.html"
+   ],
+   "nota": "de 1870: fuera de alcance"
+  },
+  {
+   "nombre": "Nevera",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-nevera.html"
+   ],
+   "nota": "nevera de finales del s. XVI: tipo fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de San Esteban (nueva)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-ermita-de-san_2.html"
+   ],
+   "nota": "del s. XX: fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de San Antonio",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-ermita-de-san.html",
+    "https://aytocerveradelrioalhama.larioja.org/turismo/arte-y-cultura/patrimonio-y-lugares-de-interes-para-visitar"
+   ],
+   "nota": "fachada de 1882 (la web municipal la fecha en 1882): fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de la Soledad",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-ermita-de-la.html",
+    "https://aytocerveradelrioalhama.larioja.org/turismo/arte-y-cultura/patrimonio-y-lugares-de-interes-para-visitar"
+   ],
+   "nota": "del s. XX según el blog y de 1885 según la web municipal: fuera de alcance"
+  },
+  {
+   "nombre": "Balneario de la Albotea",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-balneario-de-la.html"
+   ],
+   "nota": "de 1858: fuera de alcance"
+  },
+  {
+   "nombre": "Convento de las Madres Carmelitas (Cabretón)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cabreton-cervera-del-rio-alhama.html"
+   ],
+   "nota": "fundado en 1942: fuera de alcance"
+  },
+  {
+   "nombre": "Iglesia de Nuestra Señora del Carmen (Cabretón)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/03/cabreton-cervera-del-rio-alhama.html"
+   ],
+   "nota": "de 1929-1930: fuera de alcance"
+  },
+  {
+   "nombre": "Iglesia de San Pedro (Ventas del Baño)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/ventas-del-bano-cervera-del-rio-alhama.html"
+   ],
+   "nota": "ecléctica del s. XX: fuera de alcance"
+  },
+  {
+   "nombre": "Iglesia de Nuestra Señora del Rosario (Valverde)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/valverde-cervera-del-rio-alhama.html"
+   ],
+   "nota": "del s. XX: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-gil-cervera",
+   "nombre": "Iglesia de San Gil (Cervera del Río Alhama)",
+   "tipo": "iglesia",
+   "lat": 42.00883,
+   "lon": -1.9485,
+   "siglos": [
+    15,
+    17
+   ],
+   "estilos": [
+    "gótico"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-iglesia-de-san.html",
+    "https://aytocerveradelrioalhama.larioja.org/turismo/arte-y-cultura/patrimonio-y-lugares-de-interes-para-visitar"
+   ],
+   "nota": "Iglesia gótica del s. XV en sillería y sillarejo; la sacristía y las capillas del lado derecho son del XVII (blog Por La Rioja). La web municipal recoge su fundación en 1123 y su transformación gótica posterior. Coordenadas: centroide de la parcela catastral de uso religioso 7214302WM8571C (cantón de San Gil, 4; año de construcción 1400 en el Catastro), que contiene el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/cervera-del-rio-alhama-iglesia-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytocerveradelrioalhama.larioja.org",
+     "id": null,
+     "url": "https://aytocerveradelrioalhama.larioja.org/turismo/arte-y-cultura/patrimonio-y-lugares-de-interes-para-visitar",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CJ SAN GIL 4)",
+     "id": "7214302WM8571C",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7214302WM8571C",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-santo-domingo-valdegutur",
+   "nombre": "Ermita de Santo Domingo (Valdegutur)",
+   "tipo": "ermita",
+   "lat": 41.977888,
+   "lon": -1.904166,
+   "siglos": [
+    10
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/05/valdegutur-cervera-del-rio-alhama.html"
+   ],
+   "nota": "Ermita que «data del s. X» y ha sido rehecha en varias ocasiones, hoy en ruinas (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/1282586955 («Ermita de Santo Domingo», building=ruins), que contienen el punto del blog. Confianza baja: una sola fuente y varias reconstrucciones sin fechar.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/05/valdegutur-cervera-del-rio-alhama.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1282586955",
+     "url": "https://www.openstreetmap.org/way/1282586955",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/1282586955"
+   ],
+   "ruinas": true,
+   "estado": "En ruinas"
+  }
+ ],
+ "correcciones": []
+}

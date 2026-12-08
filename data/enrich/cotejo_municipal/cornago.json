@@ -1,0 +1,224 @@
+{
+ "municipio": "Cornago",
+ "comarca": "Cervera",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytocornago.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://aytocornago.larioja.org/; Web en Guía de la Comunicación: www.cornago.org (distinta; se mantiene la verificada)."
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "https://aytocornago.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Cornago",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytocornago.larioja.org/cornago/historia",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://aytocornago.larioja.org/cornago/el-convento-de-nuestra-senora-de-campolapuente",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita San Blas",
+   "accion": "existe",
+   "id": "osm-n-9680721833",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-ermita-de-san-blas.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita Santa Catalina",
+   "accion": "existe",
+   "id": "osm-n-9680721819",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-ermita-de-santa-catalina.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia San Pedro",
+   "accion": "existe",
+   "id": "osm-w-97235928",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/cornago.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "castillo de Cornago",
+   "accion": "correccion",
+   "id": "Q5757257",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-castillo.html",
+    "https://aytocornago.larioja.org/cornago/historia"
+   ],
+   "nota": "la web municipal lo da de principios del s. XIII y el blog del XIV sobre otro del XII; la ficha solo tenía el XIII"
+  },
+  {
+   "nombre": "Puente del Matadero (Cornago)",
+   "accion": "alta",
+   "id": "puente-matadero-cornago",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-puente-del-matadero.html"
+   ],
+   "nota": "Puente de finales del s. XVI (blog Por La Rioja). Coordenadas: centroide del puente OSM way/283874040 (bridge=yes), a 17 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Palacio de los Baroja",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-palacio-de-los-baroja.html"
+   ],
+   "nota": "palacio del s. XVI según el blog, en la calleja Laurel, 1; la parcela catastral con esa dirección (4876509WM7547F) está a unos 125 m del punto del blog, así que no se puede confirmar el edificio"
+  },
+  {
+   "nombre": "Ermita de Santa Ana",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-ermita-de-santa-ana.html"
+   ],
+   "nota": "de finales del s. XVI según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de San Sebastián",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-ermita-de-san-sebastian.html"
+   ],
+   "nota": "de finales del s. XVI según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de San Roque",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-ermita-de-san-roque.html"
+   ],
+   "nota": "de finales del s. XVI según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de la Piedad",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-ermita-de-la-piedad.html"
+   ],
+   "nota": "el blog no da fecha (se asienta sobre un arco que pudo ser una puerta medieval); está en una parcela de uso religioso, pero sin datación no se puede fichar"
+  },
+  {
+   "nombre": "Convento de Nuestra Señora de Campolapuente",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-convento-de-nuestra-senora-de.html",
+    "https://aytocornago.larioja.org/cornago/el-convento-de-nuestra-senora-de-campolapuente"
+   ],
+   "nota": "fundado a mediados del s. XV según el blog y la web municipal; el punto cae en una parcela rústica («Convento») sin edificio en OSM ni uso catastral que lo confirme"
+  },
+  {
+   "nombre": "Iglesia de San Antón (Valdeperillo)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/valdeperillo-cornago.html"
+   ],
+   "nota": "del s. XVI con altar del XVII según el blog; el punto cae en un edificio OSM sin nombre (way/97235351) cuya parcela es de uso industrial según el Catastro"
+  },
+  {
+   "nombre": "Yacimiento paleontológico Los Cayos",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-yacimiento-paleontologico-los.html"
+   ],
+   "nota": "yacimiento de icnitas: fuera de alcance"
+  },
+  {
+   "nombre": "Nevero",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-nevero.html"
+   ],
+   "nota": "nevero: tipo fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "puente-matadero-cornago",
+   "nombre": "Puente del Matadero (Cornago)",
+   "tipo": "puente",
+   "lat": 42.062925,
+   "lon": -2.095123,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-puente-del-matadero.html"
+   ],
+   "nota": "Puente de finales del s. XVI (blog Por La Rioja). Coordenadas: centroide del puente OSM way/283874040 (bridge=yes), a 17 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/cornago-puente-del-matadero.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/283874040",
+     "url": "https://www.openstreetmap.org/way/283874040",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/283874040"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q5757257",
+   "motivo": "la web municipal lo da de principios del s. XIII y el blog del XIV sobre otro del XII; la ficha solo tenía el XIII",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/cornago-castillo.html",
+    "https://aytocornago.larioja.org/cornago/historia"
+   ],
+   "set": {
+    "segun": {
+     "es": "Según algunas fuentes, se construyó a principios del s. XIII; según otras, el castillo actual es del s. XIV, levantado sobre otro del XII.",
+     "en": "According to some sources, it was built in the early 13th century; according to others, the present castle dates from the 14th century, built on an earlier 12th-century one.",
+     "fr": "Selon certaines sources, il fut construit au début du XIIIe siècle ; selon d’autres, le château actuel date du XIVe siècle, bâti sur un autre du XIIe."
+    }
+   },
+   "datacion": {
+    "siglos": [
+     13,
+     14
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/07/cornago-castillo.html",
+     "https://aytocornago.larioja.org/cornago/historia"
+    ],
+    "nota": "Castillo de planta cuadrangular con cuatro torres, en sillería: de principios del s. XIII según la web municipal; del XIV sobre otro del XII según el blog Por La Rioja"
+   }
+  }
+ ]
+}

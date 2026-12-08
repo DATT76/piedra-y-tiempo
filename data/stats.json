@@ -1,33 +1,33 @@
 {
- "total": 705,
+ "total": 748,
  "por_tipo": [
   [
    "iglesia",
-   229
+   242
   ],
   [
    "ermita",
-   197
+   206
   ],
   [
    "casa_senorial",
-   68
+   77
   ],
   [
    "palacio",
-   59
+   62
+  ],
+  [
+   "puente",
+   40
   ],
   [
    "cruz_rollo",
    33
   ],
   [
-   "puente",
-   32
-  ],
-  [
    "castillo",
-   27
+   28
   ],
   [
    "monasterio",
@@ -69,19 +69,19 @@
  "por_estilo": [
   [
    "barroco",
-   96
+   97
   ],
   [
    "gótico",
-   61
+   63
   ],
   [
    "románico",
-   56
+   57
   ],
   [
    "renacentista",
-   34
+   35
   ],
   [
    "clasicista",
@@ -100,6 +100,10 @@
    3
   ],
   [
+   "rococó",
+   2
+  ],
+  [
    "visigodo",
    2
   ],
@@ -114,13 +118,9 @@
   [
    "paleocristiano",
    1
-  ],
-  [
-   "rococó",
-   1
   ]
  ],
- "sin_estilo": 469,
+ "sin_estilo": 507,
  "por_siglo": [
   [
    5,
@@ -140,7 +140,7 @@
   ],
   [
    10,
-   15
+   16
   ],
   [
    11,
@@ -148,7 +148,7 @@
   ],
   [
    12,
-   50
+   52
   ],
   [
    13,
@@ -156,23 +156,23 @@
   ],
   [
    14,
-   41
+   45
   ],
   [
    15,
-   73
+   80
   ],
   [
    16,
-   303
+   315
   ],
   [
    17,
-   223
+   244
   ],
   [
    18,
-   280
+   303
   ]
  ],
  "sin_siglo": 29,
@@ -184,6 +184,10 @@
   [
    "Haro",
    130
+  ],
+  [
+   "Arnedo",
+   74
   ],
   [
    "Anguiano",
@@ -206,30 +210,26 @@
    48
   ],
   [
-   "Arnedo",
-   45
-  ],
-  [
    "Ezcaray",
    35
   ],
   [
    "Cervera",
-   23
+   29
   ],
   [
    "Calahorra",
-   16
+   23
   ],
   [
    "Alfaro",
-   11
+   12
   ]
  ],
  "proteccion": [
   [
    "ninguna",
-   565
+   608
   ],
   [
    "BIC",
@@ -237,8 +237,8 @@
   ]
  ],
  "con_foto": 173,
- "por_revisar": 472,
- "municipios_con_piezas": 166,
+ "por_revisar": 510,
+ "municipios_con_piezas": 170,
  "con_en": 0,
  "con_fr": 0,
  "fuente_principal": [
@@ -247,12 +247,12 @@
    263
   ],
   [
-   "Wikidata",
-   192
+   "blog Por La Rioja",
+   231
   ],
   [
-   "blog Por La Rioja",
-   188
+   "Wikidata",
+   192
   ],
   [
    "Mancomunidad Rioja Alta",
@@ -426,23 +426,23 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 677,
+  "con_consulta_individual": 720,
   "confianza": [
    [
     "media",
-    447
+    478
    ],
    [
     "alta",
-    196
+    203
    ],
    [
     "baja",
-    34
+    39
    ]
   ],
-  "siglo_y_estilo": 236,
-  "solo_siglo": 440,
+  "siglo_y_estilo": 241,
+  "solo_siglo": 478,
   "sin_siglo": 29
  }
 }

@@ -1,0 +1,44 @@
+{
+ "municipio": "Santa Eulalia Bajera",
+ "comarca": "Arnedo",
+ "tanda": "5",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytosantaeulaliabajera.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.santaeulaliabajera.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytosantaeulaliabajera.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Santa+Eulalia+Bajera",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytosantaeulaliabajera.larioja.org/santa-eulalia-bajera/arte-y-monumentos",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Virgen Blanca",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/santa-eulalia-bajera.html",
+    "https://aytosantaeulaliabajera.larioja.org/santa-eulalia-bajera/arte-y-monumentos"
+   ],
+   "nota": "de principios del s. XIX, sobre otra anterior (blog Por La Rioja y web municipal): fuera de alcance"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}
