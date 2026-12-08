@@ -1,0 +1,93 @@
+{
+ "municipio": "Ajamil de Cameros",
+ "comarca": "Camero Viejo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoajamildecameros.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://aytoajamildecameros.larioja.org/"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://aytoajamildecameros.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Ajamil+de+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytoajamildecameros.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "iglesia de la Asunción (Ajamil)",
+   "accion": "existe",
+   "id": "Q5912272",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/ajamil-de-cameros.html"
+   ],
+   "nota": "principios del s. XVI, torre desde 1623: coincide"
+  },
+  {
+   "nombre": "Iglesia del Dulce Nombre de María o de Santa María la Blanca (Torremuña)",
+   "accion": "existe",
+   "id": "Q52864018",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/torremuna-ajamil-de-cameros.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Miguel",
+   "accion": "existe",
+   "id": "osm-w-673731532",
+   "fuentes": [],
+   "nota": "se mantiene la ficha; ver la duda sobre su nombre"
+  },
+  {
+   "nombre": "Ermita de San Martín / Ermita de San Miguel",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/ajamil-de-cameros-ermita-de-san-martin.html",
+    "https://porlarioja.blogspot.com/2025/06/ajamil-de-cameros-ermita-de-san-miguel.html"
+   ],
+   "nota": "la ficha OSM «Ermita de San Miguel» está a 7 m del punto que el blog da para la ermita de San Martín (s. XVII); el blog sitúa San Miguel (s. XVII, hoy vivienda) en el pueblo, en la parcela del barrio de La Torre, 6. No se puede saber cuál de las dos es la de la ficha"
+  },
+  {
+   "nombre": "Ermita de San Miguel (Torremuña)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/torremuna-ajamil-de-cameros-ermita-de.html"
+   ],
+   "nota": "románica de los ss. XIII-XIV según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Fuente medieval",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/ajamil-de-cameros-fuente-medieval.html"
+   ],
+   "nota": "fuente muy restaurada en el s. XX: fuera de alcance (las fuentes no entran)"
+  },
+  {
+   "nombre": "Acueducto",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/ajamil-de-cameros-acueducto.html"
+   ],
+   "nota": "obra hidráulica de la segunda mitad del s. XVI: fuera de alcance"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

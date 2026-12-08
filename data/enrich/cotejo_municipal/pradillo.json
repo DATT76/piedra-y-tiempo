@@ -1,0 +1,182 @@
+{
+ "municipio": "Pradillo",
+ "comarca": "Camero Nuevo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytopradillo.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.aytopradillo.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytopradillo.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Pradillo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytopradillo.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Parroquia de San Martín",
+   "accion": "correccion",
+   "id": "osm-w-513892601",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/pradillo-iglesia-de-san-martin.html"
+   ],
+   "nota": "el blog la da como obra del s. XVI con reformas del XVIII (la ficha solo tenía el XVIII)"
+  },
+  {
+   "nombre": "Ermita Nuestra Señora del Villar",
+   "accion": "existe",
+   "id": "osm-w-513899967",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/pradillo-ermita-de-la-virgen-del-villar.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Casa de diezmos y primicias (Pradillo)",
+   "accion": "alta",
+   "id": "casa-diezmos-pradillo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/pradillo-casa-de-diezmos-y-primicias.html"
+   ],
+   "nota": "Casa de diezmos y primicias del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9795505WM2699N (calle Salvador Pereda, 9, la dirección del blog), que comparte con la iglesia y contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Puente (Pradillo)",
+   "accion": "alta",
+   "id": "puente-pradillo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/pradillo.html"
+   ],
+   "nota": "Puente de 1771 (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/172796685 (bridge=yes), a 15 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de San Jorge",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/pradillo-ermita-de-san-jorge.html"
+   ],
+   "nota": "s. XVII según el blog; sin edificio en OSM ni parcela catastral que confirme el punto del blog"
+  },
+  {
+   "nombre": "Ermita de San Juan",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/pradillo-ermita-de-san-juan.html"
+   ],
+   "nota": "ruinas sin coordenadas en el blog"
+  },
+  {
+   "nombre": "Ermita de San Miguel",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/pradillo-ermita-de-san-miguel.html"
+   ],
+   "nota": "del s. XVIII pero reconstruida en 2009 según el blog: la obra actual queda fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-diezmos-pradillo",
+   "nombre": "Casa de diezmos y primicias (Pradillo)",
+   "tipo": "casa_senorial",
+   "lat": 42.17635,
+   "lon": -2.64043,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/pradillo-casa-de-diezmos-y-primicias.html"
+   ],
+   "nota": "Casa de diezmos y primicias del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9795505WM2699N (calle Salvador Pereda, 9, la dirección del blog), que comparte con la iglesia y contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/pradillo-casa-de-diezmos-y-primicias.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL SALVADOR PEREDA 9)",
+     "id": "9795505WM2699N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9795505WM2699N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "puente-pradillo",
+   "nombre": "Puente (Pradillo)",
+   "tipo": "puente",
+   "lat": 42.178116,
+   "lon": -2.639221,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/03/pradillo.html"
+   ],
+   "nota": "Puente de 1771 (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/172796685 (bridge=yes), a 15 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/03/pradillo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/172796685",
+     "url": "https://www.openstreetmap.org/way/172796685",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/172796685"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-513892601",
+   "motivo": "el blog la da como obra del s. XVI con reformas del XVIII (la ficha solo tenía el XVIII)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/pradillo-iglesia-de-san-martin.html"
+   ],
+   "datacion": {
+    "siglos": [
+     16,
+     18
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/09/pradillo-iglesia-de-san-martin.html"
+    ],
+    "nota": "Obra del s. XVI reformada en el XVIII (blog Por La Rioja)"
+   }
+  }
+ ]
+}

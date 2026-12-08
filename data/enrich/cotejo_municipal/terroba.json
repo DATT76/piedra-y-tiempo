@@ -1,0 +1,102 @@
+{
+ "municipio": "Terroba",
+ "comarca": "Camero Viejo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://terroba.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org); Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Terroba",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita Virgen del Collado",
+   "accion": "existe",
+   "id": "osm-w-672972098",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/terroba-ermita-de-la-virgen-del-collado.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita Virgen del Villar",
+   "accion": "existe",
+   "id": "osm-w-672972100",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/terroba-ermita-de-la-virgen-del-villar.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santa Eulalia (Terroba)",
+   "accion": "alta",
+   "id": "iglesia-santa-eulalia-terroba",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/terroba-iglesia-de-santa-eulalia.html"
+   ],
+   "nota": "Templo comenzado hacia 1530; el coro se empezó en 1548 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/379222572 (building=church), a 14 m del punto del blog, que cae en la parcela catastral de uso religioso 6087012WM4768N (calle Iglesia, 8). Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de San Cristóbal",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/terroba.html"
+   ],
+   "nota": "solo quedan ruinas, sin fecha en el blog, en una parcela rústica"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-santa-eulalia-terroba",
+   "nombre": "Iglesia de Santa Eulalia (Terroba)",
+   "tipo": "iglesia",
+   "lat": 42.257189,
+   "lon": -2.443176,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/terroba-iglesia-de-santa-eulalia.html"
+   ],
+   "nota": "Templo comenzado hacia 1530; el coro se empezó en 1548 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/379222572 (building=church), a 14 m del punto del blog, que cae en la parcela catastral de uso religioso 6087012WM4768N (calle Iglesia, 8). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/terroba-iglesia-de-santa-eulalia.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/379222572",
+     "url": "https://www.openstreetmap.org/way/379222572",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (CL IGLESIA 8)",
+     "id": "6087012WM4768N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6087012WM4768N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/379222572"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

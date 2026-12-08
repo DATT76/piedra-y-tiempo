@@ -1,0 +1,105 @@
+{
+ "municipio": "Torre en Cameros",
+ "comarca": "Camero Viejo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://torreencameros.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org); Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Torre+en+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita del Buen Suceso",
+   "accion": "existe",
+   "id": "osm-w-673731539",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/torre-en-cameros-ermita-del-buen-suceso.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "casa consistorial de Torre en Cameros",
+   "accion": "correccion",
+   "id": "Q126831078",
+   "fuentes": [
+    "https://www.wikidata.org/wiki/Q126831078"
+   ],
+   "nota": "casa consistorial clasificada como torre por el nombre del municipio; pasa a edificio civil (palacio), como en Robres del Castillo"
+  },
+  {
+   "nombre": "Iglesia de San Martín (Torre en Cameros)",
+   "accion": "alta",
+   "id": "iglesia-san-martin-torre",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/torre-en-cameros.html"
+   ],
+   "nota": "Iglesia de mampostería y sillarejo del s. XVI, rehabilitada en 2008 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/406265911 (building=church), a 18 m del punto del blog, que cae en la parcela catastral de uso religioso 9870703WM3797S. Una sola fuente."
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-martin-torre",
+   "nombre": "Iglesia de San Martín (Torre en Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.241482,
+   "lon": -2.518511,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/05/torre-en-cameros.html"
+   ],
+   "nota": "Iglesia de mampostería y sillarejo del s. XVI, rehabilitada en 2008 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/406265911 (building=church), a 18 m del punto del blog, que cae en la parcela catastral de uso religioso 9870703WM3797S. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/05/torre-en-cameros.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/406265911",
+     "url": "https://www.openstreetmap.org/way/406265911",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (CL CANTON 5)",
+     "id": "9870703WM3797S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9870703WM3797S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/406265911"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q126831078",
+   "motivo": "casa consistorial clasificada como torre por el nombre del municipio; pasa a edificio civil (palacio), como en Robres del Castillo",
+   "src": [
+    "https://www.wikidata.org/wiki/Q126831078"
+   ],
+   "set": {
+    "tipo": "palacio"
+   }
+  }
+ ]
+}

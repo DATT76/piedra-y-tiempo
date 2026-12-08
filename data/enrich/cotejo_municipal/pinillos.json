@@ -1,0 +1,102 @@
+{
+ "municipio": "Pinillos",
+ "comarca": "Camero Nuevo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytopinillos.larioja.org/",
+  "redes": {},
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org)"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://aytopinillos.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Pinillos",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytopinillos.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Ascensión (Pinillos)",
+   "accion": "alta",
+   "id": "iglesia-ascension-pinillos",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/pinillos-iglesia-de-nuestra-senora-de.html"
+   ],
+   "nota": "Iglesia del s. XVI (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99083224 (amenity=place_of_worship), a 23 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de San Roque",
+   "accion": "existe",
+   "id": "osm-w-1443331867",
+   "fuentes": [],
+   "nota": "la ficha (OSM) está a 447 m del punto del blog; se mantiene la ficha"
+  },
+  {
+   "nombre": "Ermita de San Roque (entrada del blog)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/pinillos-ermita-de-san-roque.html"
+   ],
+   "nota": "el blog la sitúa en el casco, a 15 m de su propio punto para el Santo Cristo y a 447 m de la ficha OSM; no se puede saber qué punto es el bueno"
+  },
+  {
+   "nombre": "Ermita del Santo Cristo",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/pinillos-ermita-del-santo-cristo.html"
+   ],
+   "nota": "el punto del blog cae en el casco, junto al de San Roque, sin edificio religioso en OSM ni parcela catastral que lo confirme"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-ascension-pinillos",
+   "nombre": "Iglesia de Nuestra Señora de la Ascensión (Pinillos)",
+   "tipo": "iglesia",
+   "lat": 42.199053,
+   "lon": -2.598842,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/pinillos-iglesia-de-nuestra-senora-de.html"
+   ],
+   "nota": "Iglesia del s. XVI (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99083224 (amenity=place_of_worship), a 23 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/pinillos-iglesia-de-nuestra-senora-de.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/99083224",
+     "url": "https://www.openstreetmap.org/way/99083224",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/99083224"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

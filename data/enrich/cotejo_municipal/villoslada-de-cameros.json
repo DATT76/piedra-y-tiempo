@@ -1,0 +1,456 @@
+{
+ "municipio": "Villoslada de Cameros",
+ "comarca": "Camero Nuevo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://villosladadecameros.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=100083386055825",
+   "instagram": "https://www.instagram.com/aytovillosladadecameros"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.villosladadecameros.org"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://villosladadecameros.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/profile.php?id=100083386055825",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/aytovillosladadecameros",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Villoslada+de+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://villosladadecameros.org/historia-arte-villoslada",
+   "tipo": "web municipal",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Nuestra Señora del Sagrario (Villoslada de Cameros)",
+   "accion": "alta",
+   "id": "iglesia-sagrario-villoslada",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-iglesia-del.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "Iglesia de una nave con yeserías; el blog la da como obra renacentista de hacia 1560 y la web municipal como construida en el s. XVII aprovechando los muros de una iglesia románica de los ss. XI-XII. Coordenadas: centroide de la parcela catastral 7226901WM2672N (plaza de la Iglesia, 1, la dirección "
+  },
+  {
+   "nombre": "Casa consistorial, antigua casa de los López Montenegro (Villoslada de Cameros)",
+   "accion": "alta",
+   "id": "Q111940358",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ayuntamiento.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "Casa de la familia López Montenegro, con ventana renacentista en esquina con parteluz; hoy ayuntamiento (Wikidata Q111940358, que estaba fuera por no tener fecha). El blog la da del s. XVII y la web municipal del XVIII. Coordenadas: centroide de la parcela catastral 7326301WM2672N (calle Francisco Z"
+  },
+  {
+   "nombre": "Puente (Villoslada de Cameros)",
+   "accion": "alta",
+   "id": "puente-villoslada",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-puente.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "Puente de seis arcos de medio punto y 97 m de longitud, del s. XVI restaurado en el XVIII según el blog; la web municipal lo llama puente medieval. Coordenadas: centroide del tramo de puente OSM way/692939996 (bridge=yes), a 5 m del punto del blog."
+  },
+  {
+   "nombre": "Casa solariega de la calle San Miguel, 11 (Villoslada de Cameros)",
+   "accion": "alta",
+   "id": "casa-san-miguel-11-villoslada",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-casa-solariega_29.html"
+   ],
+   "nota": "Casa solariega de los ss. XVI-XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 7227503WM2672N (calle San Miguel, 11, la dirección del blog). Una sola fuente y datación aproximada."
+  },
+  {
+   "nombre": "Casa solariega de la calle San Miguel, 12 (Villoslada de Cameros)",
+   "accion": "alta",
+   "id": "casa-san-miguel-12-villoslada",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-casa-solariega.html"
+   ],
+   "nota": "Casa solariega del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 7227902WM2672N (calle San Miguel, 12, la dirección del blog). Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de San Roque (Villoslada de Cameros)",
+   "accion": "alta",
+   "id": "ermita-san-roque-villoslada",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-san_71.html"
+   ],
+   "nota": "Ermita del s. XVII (blog Por La Rioja; el párrafo de la web municipal sobre San Roque repite el de la ermita de Lomos de Orios). Coordenadas: centroide de la parcela catastral de uso religioso 7324901WM2672S, que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de San Pedro",
+   "accion": "existe",
+   "id": "osm-w-551680010",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-san_29.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "hoy panteón familiar según la web municipal"
+  },
+  {
+   "nombre": "Ermita de Santa María",
+   "accion": "correccion",
+   "id": "osm-w-551675443",
+   "fuentes": [
+    "https://villosladadecameros.org/historia-arte-villoslada",
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-santa.html"
+   ],
+   "nota": "la web municipal dice que está en ruinas (la ficha no lo indicaba)"
+  },
+  {
+   "nombre": "Ermita de la Virgen de Lomos de Orios",
+   "accion": "correccion",
+   "id": "osm-w-152038474",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-lomos.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "el blog la da del s. XVII (con retablo rococó de 1770) y la web municipal del XVIII"
+  },
+  {
+   "nombre": "Hostal Hoyos de Iregua",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-hostal-hoyos-de.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "casa de comienzos del s. XVIII con escudo de los Ochoa de Tejada (blog y web municipal); el blog no da dirección y el punto cae en la parcela de la calle Francisco Zabala, 10, sin uso catastral que lo confirme"
+  },
+  {
+   "nombre": "Casa de Fray Sebastián",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-casa-de-fray.html"
+   ],
+   "nota": "casa del s. XVI según el blog, que no da dirección; el punto cae en la parcela industrial de la calle San Miguel, 1"
+  },
+  {
+   "nombre": "Real Fábrica de Telas",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-real-fabrica-de.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "fábrica del s. XVII, en ruinas (blog y web municipal); la parcela de la calle San Roque, 4 es de uso industrial. No se da de alta: es el mismo caso que la Real Fábrica de Paños de Ezcaray, que sigue fuera por decisión del usuario"
+  },
+  {
+   "nombre": "Ermita de San Miguel",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-san.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "reconstruida en el s. XX según el blog (hoy panteón según la web): la obra actual queda fuera de alcance"
+  },
+  {
+   "nombre": "Fuente Chilena",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/12/villoslada-de-cameros-fuente-chilena.html"
+   ],
+   "nota": "fuente de 1912: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-sagrario-villoslada",
+   "nombre": "Iglesia de Nuestra Señora del Sagrario (Villoslada de Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.11378,
+   "lon": -2.67283,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-iglesia-del.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "Iglesia de una nave con yeserías; el blog la da como obra renacentista de hacia 1560 y la web municipal como construida en el s. XVII aprovechando los muros de una iglesia románica de los ss. XI-XII. Coordenadas: centroide de la parcela catastral 7226901WM2672N (plaza de la Iglesia, 1, la dirección del blog), a 1 m del punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-iglesia-del.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "villosladadecameros.org",
+     "id": null,
+     "url": "https://villosladadecameros.org/historia-arte-villoslada",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ LA IGLESIA 1)",
+     "id": "7226901WM2672N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7226901WM2672N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false,
+   "segun": {
+    "es": "Según algunas fuentes, es obra renacentista de hacia 1560; según otras, se construyó en el s. XVII sobre los muros de una iglesia románica de los ss. XI-XII.",
+    "en": "According to some sources, it is a Renaissance building from around 1560; according to others, it was built in the 17th century on the walls of an 11th-12th-century Romanesque church.",
+    "fr": "Selon certaines sources, c’est un édifice Renaissance des environs de 1560 ; selon d’autres, il fut construit au XVIIe siècle sur les murs d’une église romane des XIe-XIIe siècles."
+   }
+  },
+  {
+   "id": "Q111940358",
+   "nombre": "Casa consistorial, antigua casa de los López Montenegro (Villoslada de Cameros)",
+   "tipo": "casa_senorial",
+   "lat": 42.11304,
+   "lon": -2.67317,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ayuntamiento.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "Casa de la familia López Montenegro, con ventana renacentista en esquina con parteluz; hoy ayuntamiento (Wikidata Q111940358, que estaba fuera por no tener fecha). El blog la da del s. XVII y la web municipal del XVIII. Coordenadas: centroide de la parcela catastral 7326301WM2672N (calle Francisco Zabala, 2, la dirección del blog), a 2 m del punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ayuntamiento.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "villosladadecameros.org",
+     "id": null,
+     "url": "https://villosladadecameros.org/historia-arte-villoslada",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL FRANCISCO ZABALA 2)",
+     "id": "7326301WM2672N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7326301WM2672N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false,
+   "segun": {
+    "es": "Según algunas fuentes, se construyó en el s. XVII; según otras, en el XVIII.",
+    "en": "According to some sources, it was built in the 17th century; according to others, in the 18th.",
+    "fr": "Selon certaines sources, elle fut construite au XVIIe siècle ; selon d’autres, au XVIIIe."
+   },
+   "wikidata": "Q111940358"
+  },
+  {
+   "id": "puente-villoslada",
+   "nombre": "Puente (Villoslada de Cameros)",
+   "tipo": "puente",
+   "lat": 42.11254,
+   "lon": -2.672996,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-puente.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "Puente de seis arcos de medio punto y 97 m de longitud, del s. XVI restaurado en el XVIII según el blog; la web municipal lo llama puente medieval. Coordenadas: centroide del tramo de puente OSM way/692939996 (bridge=yes), a 5 m del punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-puente.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "villosladadecameros.org",
+     "id": null,
+     "url": "https://villosladadecameros.org/historia-arte-villoslada",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/692939996",
+     "url": "https://www.openstreetmap.org/way/692939996",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/692939996"
+   ],
+   "ruinas": false,
+   "segun": {
+    "es": "Según algunas fuentes, es un puente medieval; según otras, del s. XVI restaurado en el XVIII.",
+    "en": "According to some sources, it is a medieval bridge; according to others, it dates from the 16th century and was restored in the 18th.",
+    "fr": "Selon certaines sources, c’est un pont médiéval ; selon d’autres, il date du XVIe siècle et fut restauré au XVIIIe."
+   }
+  },
+  {
+   "id": "casa-san-miguel-11-villoslada",
+   "nombre": "Casa solariega de la calle San Miguel, 11 (Villoslada de Cameros)",
+   "tipo": "casa_senorial",
+   "lat": 42.11454,
+   "lon": -2.67254,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-casa-solariega_29.html"
+   ],
+   "nota": "Casa solariega de los ss. XVI-XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 7227503WM2672N (calle San Miguel, 11, la dirección del blog). Una sola fuente y datación aproximada.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-casa-solariega_29.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL SAN MIGUEL 11)",
+     "id": "7227503WM2672N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7227503WM2672N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-san-miguel-12-villoslada",
+   "nombre": "Casa solariega de la calle San Miguel, 12 (Villoslada de Cameros)",
+   "tipo": "casa_senorial",
+   "lat": 42.11461,
+   "lon": -2.6719,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-casa-solariega.html"
+   ],
+   "nota": "Casa solariega del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 7227902WM2672N (calle San Miguel, 12, la dirección del blog). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-casa-solariega.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL SAN MIGUEL 12)",
+     "id": "7227902WM2672N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7227902WM2672N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-san-roque-villoslada",
+   "nombre": "Ermita de San Roque (Villoslada de Cameros)",
+   "tipo": "ermita",
+   "lat": 42.11195,
+   "lon": -2.67166,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-san_71.html"
+   ],
+   "nota": "Ermita del s. XVII (blog Por La Rioja; el párrafo de la web municipal sobre San Roque repite el de la ermita de Lomos de Orios). Coordenadas: centroide de la parcela catastral de uso religioso 7324901WM2672S, que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-san_71.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (Villoslada de Cameros)",
+     "id": "7324901WM2672S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7324901WM2672S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-551675443",
+   "motivo": "la web municipal dice que está en ruinas (la ficha no lo indicaba)",
+   "src": [
+    "https://villosladadecameros.org/historia-arte-villoslada",
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-santa.html"
+   ],
+   "set": {
+    "ruinas": true,
+    "estado": "En ruinas"
+   }
+  },
+  {
+   "id": "osm-w-152038474",
+   "motivo": "el blog la da del s. XVII (con retablo rococó de 1770) y la web municipal del XVIII",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-lomos.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "set": {
+    "segun": {
+     "es": "Según algunas fuentes, se construyó en el s. XVII; según otras, en el XVIII.",
+     "en": "According to some sources, it was built in the 17th century; according to others, in the 18th.",
+     "fr": "Selon certaines sources, elle fut construite au XVIIe siècle ; selon d’autres, au XVIIIe."
+    }
+   },
+   "datacion": {
+    "siglos": [
+     17,
+     18
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-lomos.html",
+     "https://villosladadecameros.org/historia-arte-villoslada"
+    ],
+    "nota": "s. XVII según el blog Por La Rioja (retablo de 1770); s. XVIII según la web municipal"
+   }
+  }
+ ]
+}

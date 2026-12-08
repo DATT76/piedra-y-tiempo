@@ -2493,6 +2493,130 @@
   "wikidata": null,
   "wikipedia_es": null,
   "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "node/12695333762"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Almarza de Cameros",
+  "estilos": [],
+  "siglos": [
+   16,
+   17
+  ],
+  "id": "ermita-santiago-almarza",
+  "nombre": "Ermita de Santiago (Almarza de Cameros)",
+  "tipo": "ermita",
+  "lat": 42.222081,
+  "lon": -2.589371,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/almarza-de-cameros-ermita-de-santiago.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/12695333762",
+    "url": "https://www.openstreetmap.org/node/12695333762",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/almarza-de-cameros-ermita-de-santiago.html"
+   ],
+   "nota": "Ermita de los ss. XVI y XVII (blog Por La Rioja). Coordenadas: elemento OSM node/12695333762 («Ermita de Santiago», historic=wayside_shrine), a 2 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/523812156"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Almarza de Cameros",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-campillo-almarza",
+  "nombre": "Iglesia de Nuestra Señora del Campillo (Almarza de Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.21588,
+  "lon": -2.59789,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/02/almarza-de-cameros.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL BARRUS 1)",
+    "id": "3340002WM3734S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3340002WM3734S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/523812156",
+    "url": "https://www.openstreetmap.org/way/523812156",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/almarza-de-cameros.html"
+   ],
+   "nota": "Templo del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3340002WM3734S (calle Barrus, 1), que contiene el punto del blog, dentro del edificio OSM way/523812156. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
   "por_revisar": false,
   "ruinas": false,
   "osm": [
@@ -8462,6 +8586,62 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Cabezón de Cameros",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-asuncion-cabezon",
+  "nombre": "Iglesia de la Asunción (Cabezón de Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.19644,
+  "lon": -2.51971,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/cabezon-de-cameros-iglesia-de-la.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL IGLESIA 1)",
+    "id": "9718404WM3791N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9718404WM3791N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/cabezon-de-cameros-iglesia-de-la.html"
+   ],
+   "nota": "Obra de mampostería con esquinas de sillería de principios del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9718404WM3791N (calle Iglesia, 1), a 3 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q2942608",
   "nombre": "Catedral de Santa María de Calahorra",
   "nombre_en": null,
@@ -14007,6 +14187,81 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (baja): porlarioja.blogspot.com, es.wikipedia.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "node/11919628548"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "datación con confianza baja: verificar",
+  "municipio": "El Rasillo de Cameros",
+  "estilos": [
+   "románico"
+  ],
+  "siglos": [
+   12
+  ],
+  "id": "ermita-san-mames-el-rasillo",
+  "nombre": "Ermita de San Mamés (El Rasillo de Cameros)",
+  "tipo": "ermita",
+  "lat": 42.192233,
+  "lon": -2.704282,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/el-rasillo-de-cameros-ermita-de-san.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/El_Rasillo_de_Cameros",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/11919628548",
+    "url": "https://www.openstreetmap.org/node/11919628548",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (Polígono 2 Parcela 34)",
+    "id": "26122A00200034",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26122A00200034",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    12
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "confianza": "baja",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/el-rasillo-de-cameros-ermita-de-san.html",
+    "https://es.wikipedia.org/wiki/El_Rasillo_de_Cameros"
+   ],
+   "nota": "Ermita románica cuyo templo inicial es del s. XII; se reconstruyó en el s. XIX (1815) conservando la planta y algunos elementos del alzado (blog Por La Rioja y Wikipedia). Coordenadas: elemento OSM node/11919628548 («Ermita de San Mamés»), a 10 m del punto del blog, que cae en la parcela catastral de uso religioso 26122A00200034. Confianza baja por la reconstrucción."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "en_estudio",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-100218750",
   "nombre": "Iglesia de Nuestra Señora de las Eras",
   "nombre_en": null,
@@ -18066,6 +18321,62 @@
  {
   "nombre_en": null,
   "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Gallinero de Cameros",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-asuncion-gallinero",
+  "nombre": "Iglesia de la Asunción (Gallinero de Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.17207,
+  "lon": -2.61791,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/gallinero-de-cameros-iglesia-de-la.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL REAL 2)",
+    "id": "1691402WM3619S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1691402WM3619S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/gallinero-de-cameros-iglesia-de-la.html"
+   ],
+   "nota": "Iglesia del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 1691402WM3619S (calle Real, 2), que contiene el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
   "fecha_fuente": "consulta individual (alta): aytogimileo.larioja.org, porlarioja.blogspot.com",
   "proteccion": "ninguna",
   "proteccion_extra": [],
@@ -20474,6 +20785,62 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Hornillos de Cameros",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "ermita-remedios-hornillos",
+  "nombre": "Ermita de los Remedios (Hornillos de Cameros)",
+  "tipo": "ermita",
+  "lat": 42.21079,
+  "lon": -2.41726,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/hornillos-de-cameros-ermita-de-los.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (Hornillos de Cameros)",
+    "id": "001401300WM47D",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001401300WM47D",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/hornillos-de-cameros-ermita-de-los.html"
+   ],
+   "nota": "Ermita del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 001401300WM47D, que contiene el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-98048271",
   "nombre": "Iglesia de la Asunción",
   "nombre_en": null,
@@ -21217,6 +21584,191 @@
     "https://porlarioja.blogspot.com/2021/02/igea.html"
    ],
    "nota": "Santuario del s. XVIII"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/98050319"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Jalón de Cameros",
+  "estilos": [],
+  "siglos": [
+   16,
+   17
+  ],
+  "id": "iglesia-san-miguel-jalon",
+  "nombre": "Iglesia de San Miguel (Jalón de Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.218139,
+  "lon": -2.489512,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/02/jalon-de-cameros.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/98050319",
+    "url": "https://www.openstreetmap.org/way/98050319",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (CL IGLESIA 15)",
+    "id": "2243701WM4724S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2243701WM4724S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/jalon-de-cameros.html"
+   ],
+   "nota": "Iglesia de los ss. XVI-XVII; torre, sacristía y coro del XVII (coro alto de 1649) (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/98050319 (building=church), a 9 m del punto del blog, que cae en la parcela catastral de uso religioso 2243701WM4724S (calle Iglesia, 15). Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "node/12516357872",
+   "way/1353055110"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Laguna de Cameros",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "ermita-santa-apolonia-laguna",
+  "nombre": "Ermita de Santa Apolonia (Laguna de Cameros)",
+  "tipo": "ermita",
+  "lat": 42.163882,
+  "lon": -2.549677,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/laguna-de-cameros-ermita-de-santa.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/12516357872",
+    "url": "https://www.openstreetmap.org/node/12516357872",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/laguna-de-cameros-ermita-de-santa.html"
+   ],
+   "nota": "Ermita de mampostería del s. XVII (blog Por La Rioja). Coordenadas: elemento OSM node/12516357872 («Santa Apolonia»), a 2 m del punto del blog; también está el elemento way/1353055110 con el mismo nombre. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Laguna de Cameros",
+  "estilos": [],
+  "siglos": [
+   16,
+   17,
+   18
+  ],
+  "id": "iglesia-asuncion-laguna",
+  "nombre": "Iglesia de la Asunción (Laguna de Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.17597,
+  "lon": -2.54209,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/02/laguna-de-cameros.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ JOSE CAMERA MOR 5)",
+    "id": "7996105WM3679N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7996105WM3679N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/laguna-de-cameros.html"
+   ],
+   "nota": "Iglesia de la primera mitad del s. XVI, remodelada en el XVIII; la torre es de finales del XVI o comienzos del XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 7996105WM3679N (plaza José Camarero Moreno, 5), a 3 m del punto del blog. Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -22714,6 +23266,134 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [
+   "way/98655184"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Leza de Río Leza",
+  "estilos": [
+   "gótico"
+  ],
+  "siglos": [
+   15,
+   16
+  ],
+  "id": "iglesia-santa-maria-blanca-leza",
+  "nombre": "Iglesia de Santa María la Blanca (Leza de Río Leza)",
+  "tipo": "iglesia",
+  "lat": 42.32943,
+  "lon": -2.4058,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/leza-de-rio-leza-iglesia-de-santa-maria.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (TR CUESTA 3)",
+    "id": "9067903WM4896N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9067903WM4896N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/98655184",
+    "url": "https://www.openstreetmap.org/way/98655184",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    15,
+    16
+   ],
+   "estilos": [
+    "gótico"
+   ],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/leza-de-rio-leza-iglesia-de-santa-maria.html"
+   ],
+   "nota": "Iglesia de sillería de una nave con crucería de terceletes; los tramos de la nave parecen de la segunda mitad del s. XV, el coro alto y las capillas del segundo tramo de comienzos del XVI y las del primer tramo de hacia 1570, obra de Juan de Alzaga (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9067903WM4896N (travesía de la Cuesta, 3, la dirección del blog), dentro del edificio OSM way/98655184 (building=church). Una sola fuente."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/672990556"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Leza de Río Leza",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "puente-molino-leza",
+  "nombre": "Puente del Molino (Leza de Río Leza)",
+  "tipo": "puente",
+  "lat": 42.330249,
+  "lon": -2.407867,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/leza-de-rio-leza-puente-del-molino.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/672990556",
+    "url": "https://www.openstreetmap.org/way/672990556",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/leza-de-rio-leza-puente-del-molino.html"
+   ],
+   "nota": "Puente de piedra caliza del s. XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/672990556 (bridge=yes), a 13 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "ide-337142",
@@ -24438,20 +25118,83 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/98656285"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Lumbreras de Cameros",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-meliton-herrero-31-lumbreras",
+  "nombre": "Casa de la calle Melitón Herrero, 31 (Lumbreras de Cameros)",
+  "tipo": "casa_senorial",
+  "lat": 42.1047,
+  "lon": -2.62122,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/calle-meliton-herrero-n-31-calle.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MELITON HERRERO 31)",
+    "id": "1416304WM3611N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1416304WM3611N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/98656285",
+    "url": "https://www.openstreetmap.org/way/98656285",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/calle-meliton-herrero-n-31-calle.html"
+   ],
+   "nota": "Casa del s. XVIII, hoy museo etnográfico (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 1416304WM3611N (calle Melitón Herrero, 31, la dirección del blog), que contiene el punto del blog, dentro del edificio OSM way/98656285. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-r-3215047",
   "nombre": "Ermita de La Virgen de la Torre",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "ermita",
-  "estilos": [
-   "barroco"
-  ],
+  "estilos": [],
   "siglos": [
-   17
+   17,
+   18
   ],
-  "fecha_fuente": "consulta individual (media): sierracameros.es, porlarioja.blogspot.com",
-  "municipio": "Lumbreras",
-  "comarca": "Camero Viejo",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "municipio": "Lumbreras de Cameros",
+  "comarca": "Camero Nuevo",
   "comarca_metodo": "manual",
   "lat": 42.104678,
   "lon": -2.626613,
@@ -24471,14 +25214,6 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "sierracameros.es",
-    "id": null,
-    "url": "https://sierracameros.es/wp-content/uploads/descargas/catalogos/lumbreras.pdf",
-    "licencia": "fuente consultada (solo dato factual)",
-    "uso": "datación/estilo",
-    "confianza": "media"
-   },
-   {
     "fuente": "porlarioja.blogspot.com",
     "id": null,
     "url": "https://porlarioja.blogspot.com/2025/08/lumbreras-ermita-de-la-torre.html",
@@ -24488,32 +25223,30 @@
    }
   ],
   "foto": null,
-  "por_revisar": false,
-  "motivo": null,
+  "por_revisar": true,
+  "motivo": "siglo documentado (media); estilo sin fuente",
   "ruinas": false,
   "duda": null,
   "segun": {
-   "es": "Según algunas fuentes, s. XVII; según otras, s. XVIII.",
-   "en": "According to some sources, 17th century; according to others, 18th century.",
-   "fr": "Selon certaines sources, XVIIe siècle ; selon d’autres, XVIIIe siècle."
+   "es": "Según algunas fuentes, es obra barroca del s. XVII; según otras, del s. XVIII.",
+   "en": "According to some sources, it is a 17th-century Baroque building; according to others, it dates from the 18th century.",
+   "fr": "Selon certaines sources, c’est un édifice baroque du XVIIe siècle ; selon d’autres, il date du XVIIIe siècle."
   },
   "datacion": {
    "siglos": [
-    17
+    17,
+    18
    ],
-   "estilos": [
-    "barroco"
-   ],
+   "estilos": [],
    "confianza": "media",
    "fuentes": [
-    "https://sierracameros.es/wp-content/uploads/descargas/catalogos/lumbreras.pdf",
     "https://porlarioja.blogspot.com/2025/08/lumbreras-ermita-de-la-torre.html"
    ],
-   "nota": "Ermita barroca del s. XVII"
+   "nota": "Barroca del s. XVII según la ficha; del XVIII según el blog Por La Rioja"
   },
-  "estilo_pendiente": false,
+  "estilo_pendiente": true,
   "siglo_estado": "confirmado",
-  "estilo_estado": "confirmado"
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "osm-w-238488371",
@@ -24523,11 +25256,12 @@
   "tipo": "ermita",
   "estilos": [],
   "siglos": [
+   16,
    17
   ],
-  "fecha_fuente": "consulta individual (media): sierracameros.es",
-  "municipio": "Lumbreras",
-  "comarca": "Camero Viejo",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "municipio": "Lumbreras de Cameros",
+  "comarca": "Camero Nuevo",
   "comarca_metodo": "manual",
   "lat": 42.101768,
   "lon": -2.619422,
@@ -24547,9 +25281,9 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "sierracameros.es",
+    "fuente": "porlarioja.blogspot.com",
     "id": null,
-    "url": "https://sierracameros.es/wp-content/uploads/descargas/catalogos/lumbreras.pdf",
+    "url": "https://porlarioja.blogspot.com/2025/08/lumbreras-ermita-de-san-martin.html",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "media"
@@ -24561,14 +25295,15 @@
   "ruinas": false,
   "datacion": {
    "siglos": [
+    16,
     17
    ],
    "estilos": [],
    "confianza": "media",
    "fuentes": [
-    "https://sierracameros.es/wp-content/uploads/descargas/catalogos/lumbreras.pdf"
+    "https://porlarioja.blogspot.com/2025/08/lumbreras-ermita-de-san-martin.html"
    ],
-   "nota": "Construida en mampostería en el s. XVII (guía turística Sierra Cameros)"
+   "nota": "Obra de finales del s. XVI o principios del XVII (blog Por La Rioja)"
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -24586,8 +25321,8 @@
    17
   ],
   "fecha_fuente": "consulta individual (media): sierracameros.es",
-  "municipio": "Lumbreras",
-  "comarca": "Camero Viejo",
+  "municipio": "Lumbreras de Cameros",
+  "comarca": "Camero Nuevo",
   "comarca_metodo": "manual",
   "lat": 42.078815,
   "lon": -2.545933,
@@ -24647,8 +25382,8 @@
    17
   ],
   "fecha_fuente": "consulta individual (media): sierracameros.es",
-  "municipio": "Lumbreras",
-  "comarca": "Camero Viejo",
+  "municipio": "Lumbreras de Cameros",
+  "comarca": "Camero Nuevo",
   "comarca_metodo": "manual",
   "lat": 42.105345,
   "lon": -2.624458,
@@ -24698,6 +25433,70 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/533251786"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Lumbreras de Cameros",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "iglesia-san-juan-el-horcajo",
+  "nombre": "Iglesia de San Juan Bautista (El Horcajo, Lumbreras de Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.123616,
+  "lon": -2.596957,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/05/el-horcajo-lumbreras.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/533251786",
+    "url": "https://www.openstreetmap.org/way/533251786",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (El Horcajo)",
+    "id": "001401200WM36C",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001401200WM36C",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/el-horcajo-lumbreras.html"
+   ],
+   "nota": "Iglesia del s. XVII en la aldea de El Horcajo (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/533251786 (building=church), a 9 m del punto del blog, que cae en la parcela catastral de uso religioso 001401200WM36C. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q56190391",
   "nombre": "Rollo o crucero",
   "nombre_en": null,
@@ -24708,8 +25507,8 @@
    16
   ],
   "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
-  "municipio": "Lumbreras",
-  "comarca": "Camero Viejo",
+  "municipio": "Lumbreras de Cameros",
+  "comarca": "Camero Nuevo",
   "comarca_metodo": "manual",
   "lat": 42.078611,
   "lon": -2.545278,
@@ -24775,8 +25574,8 @@
    14
   ],
   "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
-  "municipio": "Lumbreras",
-  "comarca": "Camero Viejo",
+  "municipio": "Lumbreras de Cameros",
+  "comarca": "Camero Nuevo",
   "comarca_metodo": "manual",
   "lat": 42.105278,
   "lon": -2.624722,
@@ -26068,6 +26867,62 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Muro en Cameros",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "caseron-manuel-gil-perez-8-muro",
+  "nombre": "Caserón de la calle Manuel Gil Pérez, 8 (Muro en Cameros)",
+  "tipo": "casa_senorial",
+  "lat": 42.22489,
+  "lon": -2.52911,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/muro-en-cameros-caseron.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MANUEL GIL PERE 8)",
+    "id": "8950405WM3785S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8950405WM3785S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/muro-en-cameros-caseron.html"
+   ],
+   "nota": "Casa de tres plantas que mandó construir Marcos Martínez Sáez de Tejada en 1727 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 8950405WM3785S (calle Manuel Gil Pérez, 8, la dirección del blog), a unos 7 m del punto del blog, que cae en el n.º 7. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-1082463811",
   "nombre": "Ermita de San Esteban",
   "nombre_en": null,
@@ -26247,6 +27102,66 @@
     "https://aytomuroencameros.larioja.org/muro-en-cameros/arte/edificios-religiosos"
    ],
    "nota": "Ermita de la Virgen del Cerro: obra popular del s. XVI; tejado en peligro"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/99083727"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Muro en Cameros",
+  "estilos": [],
+  "siglos": [
+   16,
+   18
+  ],
+  "id": "iglesia-santa-margarita-muro",
+  "nombre": "Iglesia de Santa Margarita (Muro en Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.225091,
+  "lon": -2.529624,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/muro-en-cameros-iglesia-de-santa.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/99083727",
+    "url": "https://www.openstreetmap.org/way/99083727",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/muro-en-cameros-iglesia-de-santa.html"
+   ],
+   "nota": "Iglesia de la segunda mitad del s. XVI que aprovecha muros de otra anterior en la sacristía y la parte baja de la torre; el cuerpo superior de la torre es de 1700 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99083727 (building=church), a 17 m del punto del blog. Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -27228,6 +28143,128 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [
+   "node/6309359987"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Nestares",
+  "estilos": [
+   "románico"
+  ],
+  "siglos": [
+   13,
+   14
+  ],
+  "id": "ermita-san-bartolome-nestares",
+  "nombre": "Ermita de San Bartolomé (Nestares)",
+  "tipo": "ermita",
+  "lat": 42.292687,
+  "lon": -2.632279,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/nestares-ermita-de-san-bartolome.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/6309359987",
+    "url": "https://www.openstreetmap.org/node/6309359987",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    13,
+    14
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/nestares-ermita-de-san-bartolome.html"
+   ],
+   "nota": "Ermita de los ss. XIII-XIV, restaurada en 1984 (blog Por La Rioja). Coordenadas: elemento OSM node/6309359987 («Ermita de San Bartolomé»), a 2 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (baja): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/921817193"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "datación con confianza baja: verificar",
+  "municipio": "Nestares",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "ermita-monajar-nestares",
+  "nombre": "Ermita de la Virgen de Monajar (Nestares)",
+  "tipo": "ermita",
+  "lat": 42.271797,
+  "lon": -2.621275,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/nestares-ermita-de-la-virgen-de-monajar.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/921817193",
+    "url": "https://www.openstreetmap.org/way/921817193",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "baja",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/nestares-ermita-de-la-virgen-de-monajar.html"
+   ],
+   "nota": "Ermita del s. XVIII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/921817193, que contiene el punto del blog (parcela catastral 26107A00100057). El edificio OSM no tiene nombre: confianza baja."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "en_estudio",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-99084731",
   "nombre": "Iglesia de San Martín",
   "nombre_en": null,
@@ -27235,9 +28272,10 @@
   "tipo": "iglesia",
   "estilos": [],
   "siglos": [
-   16
+   16,
+   18
   ],
-  "fecha_fuente": "consulta individual (media): sierracameros.es",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
   "municipio": "Nestares",
   "comarca": "Camero Nuevo",
   "comarca_metodo": "wikipedia",
@@ -27259,9 +28297,9 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "sierracameros.es",
+    "fuente": "porlarioja.blogspot.com",
     "id": null,
-    "url": "https://sierracameros.es/wp-content/uploads/descargas/catalogos/nestares.pdf",
+    "url": "https://porlarioja.blogspot.com/2021/03/nestares.html",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "media"
@@ -27273,14 +28311,15 @@
   "ruinas": false,
   "datacion": {
    "siglos": [
-    16
+    16,
+    18
    ],
    "estilos": [],
    "confianza": "media",
    "fuentes": [
-    "https://sierracameros.es/wp-content/uploads/descargas/catalogos/nestares.pdf"
+    "https://porlarioja.blogspot.com/2021/03/nestares.html"
    ],
-   "nota": "Edificio levantado en el s. XVI"
+   "nota": "Templo del s. XVI; torre de 1742 y sacristía del XVIII (blog Por La Rioja)"
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -27618,7 +28657,7 @@
  },
  {
   "id": "osm-n-11919609995",
-  "nombre": "Iglesia de Nuestra Señora de la Asunción (Montemediano)",
+  "nombre": "Iglesia de Nuestra Señora de la Visitación (Montemediano)",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "iglesia",
@@ -27663,9 +28702,9 @@
   "ruinas": false,
   "duda": null,
   "segun": {
-   "es": "También llamada «Iglesia de Nuestra Señora de la Visitación» según algunas fuentes.",
-   "en": "Also called “Iglesia de Nuestra Señora de la Visitación” according to some sources.",
-   "fr": "Aussi appelée « Iglesia de Nuestra Señora de la Visitación » selon certaines sources."
+   "es": "Según algunas fuentes, está dedicada a la Visitación de Nuestra Señora; según otras, a la Asunción.",
+   "en": "According to some sources, it is dedicated to the Visitation of Our Lady; according to others, to the Assumption.",
+   "fr": "Selon certaines sources, elle est dédiée à la Visitation de Notre-Dame ; selon d’autres, à l’Assomption."
   },
   "datacion": {
    "siglos": [
@@ -29958,6 +30997,11 @@
   "motivo": "duda abierta: El blog Por La Rioja dice que fue reconstruida en el s. XX en el cerro de San Martín; la web municipal, ss. XVI-XVIII. Comprobar si el edificio actual es moderno",
   "ruinas": false,
   "duda": "El blog Por La Rioja dice que fue reconstruida en el s. XX en el cerro de San Martín; la web municipal, ss. XVI-XVIII. Comprobar si el edificio actual es moderno",
+  "segun": {
+   "es": "Según algunas fuentes, es obra de los ss. XVI-XVIII; según otras, fue reconstruida en el s. XX.",
+   "en": "According to some sources, it dates from the 16th-18th centuries; according to others, it was rebuilt in the 20th century.",
+   "fr": "Selon certaines sources, elle date des XVIe-XVIIIe siècles ; selon d’autres, elle a été reconstruite au XXe siècle."
+  },
   "datacion": {
    "siglos": [
     16,
@@ -29984,9 +31028,10 @@
   "estilos": [],
   "siglos": [
    16,
-   17
+   17,
+   18
   ],
-  "fecha_fuente": "consulta individual (media): es.wikipedia.org",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
   "municipio": "Ortigosa de Cameros",
   "comarca": "Camero Nuevo",
   "comarca_metodo": "wikipedia",
@@ -30008,10 +31053,10 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "Wikipedia (es)",
+    "fuente": "porlarioja.blogspot.com",
     "id": null,
-    "url": "https://es.wikipedia.org/wiki/Ortigosa_de_Cameros",
-    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
+    "url": "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-ermita-de-santa.html",
+    "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "media"
    }
@@ -30023,14 +31068,81 @@
   "datacion": {
    "siglos": [
     16,
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-ermita-de-santa.html"
+   ],
+   "nota": "Fábrica de los ss. XVI-XVII; nave de 1769 (blog Por La Rioja)"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/99080655"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ortigosa de Cameros",
+  "estilos": [],
+  "siglos": [
+   16,
+   17
+  ],
+  "id": "iglesia-san-martin-ortigosa",
+  "nombre": "Iglesia de San Martín (Ortigosa de Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.177434,
+  "lon": -2.705435,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/99080655",
+    "url": "https://www.openstreetmap.org/way/99080655",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (PZ SAN MARTIN 1)",
+    "id": "5397801WM2659N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5397801WM2659N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
     17
    ],
    "estilos": [],
    "confianza": "media",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Ortigosa_de_Cameros"
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san.html"
    ],
-   "nota": "Siglo/estilo citados en la página del municipio en es.wikipedia (extracción automática revisada a mano)"
+   "nota": "Iglesia de los ss. XVI y XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99080655, que contiene el punto del blog, en la parcela catastral de uso religioso 5397801WM2659N (plaza de San Martín, 1). Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -30109,6 +31221,62 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ortigosa de Cameros",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "casa-grande-ortigosa",
+  "nombre": "La Casa Grande (Ortigosa de Cameros)",
+  "tipo": "casa_senorial",
+  "lat": 42.17676,
+  "lon": -2.7045,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-la-casa-grande.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MARIANO CAÑADA 7)",
+    "id": "5296202WM2659N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5296202WM2659N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-la-casa-grande.html"
+   ],
+   "nota": "Casa de 1550 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5296202WM2659N (calle Mariano Cañada, 7, la dirección del blog), a unos 15 m del punto del blog, que cae en el n.º 5. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "osm-n-4195511421",
@@ -30391,6 +31559,120 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/99083224"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Pinillos",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-ascension-pinillos",
+  "nombre": "Iglesia de Nuestra Señora de la Ascensión (Pinillos)",
+  "tipo": "iglesia",
+  "lat": 42.199053,
+  "lon": -2.598842,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/pinillos-iglesia-de-nuestra-senora-de.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/99083224",
+    "url": "https://www.openstreetmap.org/way/99083224",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/pinillos-iglesia-de-nuestra-senora-de.html"
+   ],
+   "nota": "Iglesia del s. XVI (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99083224 (amenity=place_of_worship), a 23 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Pradillo",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "casa-diezmos-pradillo",
+  "nombre": "Casa de diezmos y primicias (Pradillo)",
+  "tipo": "casa_senorial",
+  "lat": 42.17635,
+  "lon": -2.64043,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/pradillo-casa-de-diezmos-y-primicias.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL SALVADOR PEREDA 9)",
+    "id": "9795505WM2699N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9795505WM2699N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/pradillo-casa-de-diezmos-y-primicias.html"
+   ],
+   "nota": "Casa de diezmos y primicias del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9795505WM2699N (calle Salvador Pereda, 9, la dirección del blog), que comparte con la iglesia y contiene el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-513899967",
   "nombre": "Ermita Nuestra Señora del Villar",
   "nombre_en": null,
@@ -30462,9 +31744,10 @@
   "tipo": "iglesia",
   "estilos": [],
   "siglos": [
+   16,
    18
   ],
-  "fecha_fuente": "osm:1795",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
   "municipio": "Pradillo",
   "comarca": "Camero Nuevo",
   "comarca_metodo": "wikipedia",
@@ -30484,12 +31767,90 @@
     "id": "way/513892601",
     "url": "https://www.openstreetmap.org/way/513892601",
     "licencia": "ODbL"
+   },
+   {
+    "fuente": "porlarioja.blogspot.com",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/pradillo-iglesia-de-san-martin.html",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "media"
    }
   ],
   "foto": null,
-  "por_revisar": false,
-  "motivo": null,
+  "por_revisar": true,
+  "motivo": "siglo documentado (media); estilo sin fuente",
   "ruinas": false,
+  "datacion": {
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/pradillo-iglesia-de-san-martin.html"
+   ],
+   "nota": "Obra del s. XVI reformada en el XVIII (blog Por La Rioja)"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/172796685"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Pradillo",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "puente-pradillo",
+  "nombre": "Puente (Pradillo)",
+  "tipo": "puente",
+  "lat": 42.178116,
+  "lon": -2.639221,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/03/pradillo.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/172796685",
+    "url": "https://www.openstreetmap.org/way/172796685",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/pradillo.html"
+   ],
+   "nota": "Puente de 1771 (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/172796685 (bridge=yes), a 15 m del punto del blog. Una sola fuente."
+  },
   "estilo_pendiente": true,
   "duda": null,
   "siglo_estado": "confirmado",
@@ -30999,6 +32360,122 @@
   "por_revisar": true,
   "ruinas": false,
   "osm": [],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Rabanera",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-solariega-mayor-50-rabanera",
+  "nombre": "Casa solariega de la calle Mayor, 50-52 (Rabanera)",
+  "tipo": "casa_senorial",
+  "lat": 42.1887,
+  "lon": -2.48613,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/rabanera-casa-solariega.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 50)",
+    "id": "2510904WM4721S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2510904WM4721S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/rabanera-casa-solariega.html"
+   ],
+   "nota": "Casa solariega de la segunda mitad del s. XVIII con escudo de alabastro del solar de Valdeosera (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2510904WM4721S (calle Mayor, 50; el n.º 52 es la parcela contigua 2510903WM4721S), a unos 9 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Rabanera",
+  "estilos": [],
+  "siglos": [
+   16,
+   17,
+   18
+  ],
+  "id": "iglesia-asuncion-rabanera",
+  "nombre": "Iglesia de la Asunción (Rabanera)",
+  "tipo": "iglesia",
+  "lat": 42.18907,
+  "lon": -2.48601,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/03/rabanera.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 41)",
+    "id": "2510525WM4721S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2510525WM4721S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/rabanera.html"
+   ],
+   "nota": "Iglesia del s. XVI; torre, pórtico y ampliación de la sacristía de 1641, portada de 1740 y retablo de 1726 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 2510525WM4721S (calle Mayor, 41), a 1 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
   "comarca": "Logroño",
   "comarca_metodo": "excel_directorio",
   "motivo": "siglo documentado (media); estilo sin fuente",
@@ -31056,7 +32533,7 @@
   ],
   "fecha_fuente": "consulta individual (alta): aytoribafrecha.larioja.org, boe.es",
   "municipio": "Ribafrecha",
-  "comarca": "Camero Viejo",
+  "comarca": "Logroño",
   "comarca_metodo": "vecino_mas_cercano",
   "lat": 42.353563,
   "lon": -2.38826,
@@ -31138,7 +32615,7 @@
   ],
   "fecha_fuente": "consulta individual (media): aytoribafrecha.larioja.org, boe.es",
   "municipio": "Ribafrecha",
-  "comarca": "Camero Viejo",
+  "comarca": "Logroño",
   "comarca_metodo": "vecino_mas_cercano",
   "lat": 42.355026,
   "lon": -2.387385,
@@ -33392,6 +34869,121 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (baja): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": true,
+  "osm": [
+   "way/1445977832"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "datación con confianza baja: verificar",
+  "municipio": "San Román de Cameros",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "ermita-remedios-santa-maria-en-cameros",
+  "nombre": "Ermita de la Virgen de los Remedios (Santa María en Cameros, San Román de Cameros)",
+  "tipo": "ermita",
+  "lat": 42.250191,
+  "lon": -2.502418,
+  "estado": "En ruinas",
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/11/santa-maria-en-cameros-san-roman-de.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1445977832",
+    "url": "https://www.openstreetmap.org/way/1445977832",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "baja",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santa-maria-en-cameros-san-roman-de.html"
+   ],
+   "nota": "Ruinas de una ermita del s. XVIII de planta rectangular (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/1445977832 (historic=ruins), a 5 m del punto del blog. Las ruinas no tienen nombre en OSM: confianza baja."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "en_estudio",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "San Román de Cameros",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "iglesia-san-juan-vadillos",
+  "nombre": "Iglesia de San Juan Bautista (Vadillos, San Román de Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.19493,
+  "lon": -2.44904,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/05/vadillos-san-roman-de-cameros.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL REAL-VADILLOS 2)",
+    "id": "5517508WM4751N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5517508WM4751N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/vadillos-san-roman-de-cameros.html"
+   ],
+   "nota": "Templo del s. XVIII de una nave de tres tramos (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 5517508WM4751N (calle Real, 2, en la calle que da el blog), a 2 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-1329242607",
   "nombre": "Iglesia de la Asunción",
   "nombre_en": null,
@@ -33456,6 +35048,132 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/99955324"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "San Román de Cameros",
+  "estilos": [],
+  "siglos": [
+   16,
+   17
+  ],
+  "id": "iglesia-asuncion-san-roman",
+  "nombre": "Iglesia de la Asunción (San Román de Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.231996,
+  "lon": -2.474876,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/san-roman-de-cameros-iglesia-de-la.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/99955324",
+    "url": "https://www.openstreetmap.org/way/99955324",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (CL SIMON AGREDA 3)",
+    "id": "4559701WM4745N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4559701WM4745N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/san-roman-de-cameros-iglesia-de-la.html"
+   ],
+   "nota": "Templo de principios del s. XVI; sacristía de Francisco de Pamanes (1591) y torre terminada en 1657 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99955324 (building=church), a 14 m del punto del blog, que cae en la parcela catastral de uso religioso 4559701WM4745N. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "San Román de Cameros",
+  "estilos": [
+   "renacentista"
+  ],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-purisima-velilla",
+  "nombre": "Iglesia de la Purísima Concepción (Velilla, San Román de Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.23442,
+  "lon": -2.46818,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/velilla-san-roman-de-cameros-iglesia-de.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL PUENTE-VELILLA 8)",
+    "id": "3961601WM4736S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3961601WM4736S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [
+    "renacentista"
+   ],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/velilla-san-roman-de-cameros-iglesia-de.html"
+   ],
+   "nota": "Iglesia renacentista del segundo tercio del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3961601WM4736S (calle Puente, 8), a 3 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
  },
  {
   "id": "Q52861809",
@@ -38016,6 +39734,68 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Soto en Cameros",
+  "estilos": [
+   "barroco"
+  ],
+  "siglos": [
+   17,
+   18
+  ],
+  "id": "ermita-san-anton-soto",
+  "nombre": "Ermita de San Antón (Soto en Cameros)",
+  "tipo": "ermita",
+  "lat": 42.28489,
+  "lon": -2.42527,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-san-anton.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (Polígono 3 Parcela 262 C. CERRO)",
+    "id": "26146A00300262",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26146A00300262",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-san-anton.html"
+   ],
+   "nota": "Ermita barroca de hacia 1700, hoy con otro uso (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 26146A00300262, que contiene el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
   "id": "osm-w-672972102",
   "nombre": "Ermita de San Blas",
   "nombre_en": null,
@@ -38069,6 +39849,64 @@
     "https://aytosotoencameros.larioja.org/images/2022/pdf/arte.pdf"
    ],
    "nota": "Ermita de San Blas (Treguajantes), edificio del s. XVII restaurado por los vecinos"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "node/11172383670"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Soto en Cameros",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "ermita-san-martin-soto",
+  "nombre": "Ermita de San Martín (Soto en Cameros)",
+  "tipo": "ermita",
+  "lat": 42.29035,
+  "lon": -2.42683,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-san-martin.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/11172383670",
+    "url": "https://www.openstreetmap.org/node/11172383670",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-san-martin.html"
+   ],
+   "nota": "Ermita de mampostería del s. XVIII, remozada en el XIX (blog Por La Rioja). Coordenadas: elemento OSM node/11172383670 («Ermita de San Martín»), a 4 m del punto del blog. Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -38206,6 +40044,66 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/406268479"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Soto en Cameros",
+  "estilos": [],
+  "siglos": [
+   17,
+   18
+  ],
+  "id": "ermita-virgen-cortijo-soto",
+  "nombre": "Ermita de la Virgen del Cortijo (Soto en Cameros)",
+  "tipo": "ermita",
+  "lat": 42.287361,
+  "lon": -2.424865,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-la-virgen-del_23.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/406268479",
+    "url": "https://www.openstreetmap.org/way/406268479",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-la-virgen-del_23.html"
+   ],
+   "nota": "Ermita levantada en los ss. XVII y sobre todo XVIII, quizá sobre un pequeño templo del XII asociado a un recinto defensivo (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/406268479 (amenity=place_of_worship), que contiene el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "osm-w-503323815",
@@ -38355,6 +40253,70 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/101818640"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Soto en Cameros",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-san-cristobal-trevijano",
+  "nombre": "Iglesia de San Cristóbal (Trevijano, Soto en Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.300985,
+  "lon": -2.427874,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/trevijano-soto-en-cameros-iglesia-de.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/101818640",
+    "url": "https://www.openstreetmap.org/way/101818640",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 16)",
+    "id": "7335618WM4873N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7335618WM4873N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/trevijano-soto-en-cameros-iglesia-de.html"
+   ],
+   "nota": "Iglesia de una nave de tres tramos del s. XVI, quizá ampliación de otra anterior (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/101818640 (building=church), que contiene el punto del blog, en la parcela catastral de uso religioso 7335618WM4873N. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-101817662",
   "nombre": "Iglesia de Treguajantes",
   "nombre_en": null,
@@ -38494,6 +40456,182 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/406271087"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Soto en Cameros",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "puente-fuente-canos-soto",
+  "nombre": "Puente de la Fuente de los Caños (Soto en Cameros)",
+  "tipo": "puente",
+  "lat": 42.28477,
+  "lon": -2.422978,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-de-la-fuente-los.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/406271087",
+    "url": "https://www.openstreetmap.org/way/406271087",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-de-la-fuente-los.html"
+   ],
+   "nota": "Puente de un solo ojo de medio punto del s. XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/406271087 (bridge=yes), a 9 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (baja): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/406271093"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "datación con confianza baja: verificar",
+  "municipio": "Soto en Cameros",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "puente-iglesia-soto",
+  "nombre": "Puente de la Iglesia (Soto en Cameros)",
+  "tipo": "puente",
+  "lat": 42.285854,
+  "lon": -2.424587,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-de-la-iglesia.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/406271093",
+    "url": "https://www.openstreetmap.org/way/406271093",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "baja",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-de-la-iglesia.html"
+   ],
+   "nota": "Puente medieval con obras del s. XVI y del XX (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/406271093 (bridge=yes), a 4 m del punto del blog. El blog no precisa el siglo de origen: se data por las obras del XVI."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "en_estudio",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/406268474"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Soto en Cameros",
+  "estilos": [],
+  "siglos": [
+   15,
+   17
+  ],
+  "id": "puente-molino-soto",
+  "nombre": "Puente del Molino (Soto en Cameros)",
+  "tipo": "puente",
+  "lat": 42.286009,
+  "lon": -2.426359,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-del-molino.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/406268474",
+    "url": "https://www.openstreetmap.org/way/406268474",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    15,
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-del-molino.html"
+   ],
+   "nota": "Puente de sillería y mampostería del s. XV, reformado en los ss. XVII y XX (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/406268474 (bridge=yes), a 4 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "Q52859733",
@@ -38914,6 +41052,70 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/379222572"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Terroba",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-santa-eulalia-terroba",
+  "nombre": "Iglesia de Santa Eulalia (Terroba)",
+  "tipo": "iglesia",
+  "lat": 42.257189,
+  "lon": -2.443176,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/terroba-iglesia-de-santa-eulalia.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/379222572",
+    "url": "https://www.openstreetmap.org/way/379222572",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (CL IGLESIA 8)",
+    "id": "6087012WM4768N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6087012WM4768N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/terroba-iglesia-de-santa-eulalia.html"
+   ],
+   "nota": "Templo comenzado hacia 1530; el coro se empezó en 1548 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/379222572 (building=church), a 14 m del punto del blog, que cae en la parcela catastral de uso religioso 6087012WM4768N (calle Iglesia, 8). Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "Q43110929",
@@ -39338,11 +41540,75 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/406265911"
+  ],
+  "comarca": "Camero Viejo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Torre en Cameros",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-san-martin-torre",
+  "nombre": "Iglesia de San Martín (Torre en Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.241482,
+  "lon": -2.518511,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/05/torre-en-cameros.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/406265911",
+    "url": "https://www.openstreetmap.org/way/406265911",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (CL CANTON 5)",
+    "id": "9870703WM3797S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9870703WM3797S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/torre-en-cameros.html"
+   ],
+   "nota": "Iglesia de mampostería y sillarejo del s. XVI, rehabilitada en 2008 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/406265911 (building=church), a 18 m del punto del blog, que cae en la parcela catastral de uso religioso 9870703WM3797S. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q126831078",
   "nombre": "casa consistorial de Torre en Cameros",
   "nombre_en": null,
   "nombre_fr": null,
-  "tipo": "torre",
+  "tipo": "palacio",
   "estilos": [],
   "siglos": [],
   "fecha_fuente": null,
@@ -40019,6 +42285,64 @@
     "https://sierracameros.es/wp-content/uploads/descargas/catalogos/torrecilla.pdf"
    ],
    "nota": "Casa de los Manso de Velasco, construcción del s. XVIII"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/514828755"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Torrecilla en Cameros",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "puente-torrecilla",
+  "nombre": "Puente de Barruelo (Torrecilla en Cameros)",
+  "tipo": "puente",
+  "lat": 42.255185,
+  "lon": -2.629636,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/torrecilla-en-cameros-puente.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/514828755",
+    "url": "https://www.openstreetmap.org/way/514828755",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/torrecilla-en-cameros-puente.html"
+   ],
+   "nota": "Puente del s. XVI, dañado por las riadas de 1739 y 1762 (blog Por La Rioja). Coordenadas: centroide del elemento OSM way/514828755 («Puente de Barruelo», historic=yes), a 22 m del punto del blog. Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -41731,8 +44055,8 @@
   "municipio": "Viguera",
   "comarca": "Camero Nuevo",
   "comarca_metodo": "wikipedia",
-  "lat": 42.296702,
-  "lon": -2.549511,
+  "lat": 42.312111,
+  "lon": -2.556641,
   "proteccion": "ninguna",
   "proteccion_extra": [
    "protección genérica por ley (Disp. Adic. 2ª Ley 16/1985: castillos, cruces de término); verificar"
@@ -41904,6 +44228,65 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (baja): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": true,
+  "osm": [
+   "node/11642951684"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "datación con confianza baja: verificar",
+  "municipio": "Viguera",
+  "estilos": [],
+  "siglos": [
+   14
+  ],
+  "id": "ermita-hermedana-viguera",
+  "nombre": "Ermita de la Hermedaña (Viguera)",
+  "tipo": "ermita",
+  "lat": 42.325137,
+  "lon": -2.597079,
+  "estado": "En ruinas",
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/sorzano-hermita-de-la-hermedana.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/11642951684",
+    "url": "https://www.openstreetmap.org/node/11642951684",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    14
+   ],
+   "estilos": [],
+   "confianza": "baja",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/sorzano-hermita-de-la-hermedana.html"
+   ],
+   "nota": "Ermita de fecha desconocida, anterior a 1398, cuando se celebró en ella un acuerdo de pastos; hacia 1836 se hundió la cubierta (blog Por La Rioja, que la trae en Sorzano). Coordenadas: elemento OSM node/11642951684 («Ermita de La Hermedaña»), a 10 m del punto del blog, dentro del término de Viguera según Catastro. Una sola fuente y datación por una sola mención documental."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "en_estudio",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q43078786",
   "nombre": "Iglesia Parroquial de Nuestra Señora de la Asunción",
   "nombre_en": null,
@@ -41990,6 +44373,120 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Viguera",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-asuncion-castanares",
+  "nombre": "Iglesia de la Asunción (Castañares de las Cuevas, Viguera)",
+  "tipo": "iglesia",
+  "lat": 42.30956,
+  "lon": -2.55513,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/castanares-de-las-cuevas-viguera.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (Castañares de las Cuevas)",
+    "id": "6644801WM3864S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6644801WM3864S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/castanares-de-las-cuevas-viguera.html"
+   ],
+   "nota": "Iglesia del s. XVI en la aldea de Castañares de las Cuevas (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6644801WM3864S, que contiene el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/276197904"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Viguera",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "puente-medieval-viguera",
+  "nombre": "Puente medieval (Viguera)",
+  "tipo": "puente",
+  "lat": 42.31141,
+  "lon": -2.54606,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/viguera-puente-medieval.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/276197904",
+    "url": "https://www.openstreetmap.org/way/276197904",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/viguera-puente-medieval.html"
+   ],
+   "nota": "Puente de tres arcos del s. XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/276197904 («Puente medieval», bridge=yes), a 8 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "Q85877488",
@@ -42505,6 +45002,64 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "node/11258270733"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Villanueva de Cameros",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "ermita-lollano-villanueva",
+  "nombre": "Ermita de Lollano (Villanueva de Cameros)",
+  "tipo": "ermita",
+  "lat": 42.148017,
+  "lon": -2.66316,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-ermita-de-lollano.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/11258270733",
+    "url": "https://www.openstreetmap.org/node/11258270733",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-ermita-de-lollano.html"
+   ],
+   "nota": "Ermita del s. XVIII (blog Por La Rioja). Coordenadas: elemento OSM node/11258270733 («De Lollano», historic=wayside_shrine), a 12 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-101815347",
   "nombre": "Ermita de Nuestra señora de los Nogales",
   "nombre_en": null,
@@ -42569,6 +45124,240 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Villanueva de Cameros",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "ermita-san-anton-villanueva",
+  "nombre": "Ermita de San Antón (Villanueva de Cameros)",
+  "tipo": "ermita",
+  "lat": 42.16626,
+  "lon": -2.65053,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/villanueva-de-cameros-ermita-de-san.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (Villanueva de Cameros)",
+    "id": "9085303WM2698N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9085303WM2698N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/villanueva-de-cameros-ermita-de-san.html"
+   ],
+   "nota": "Ermita del s. XVI con crucero de 1535 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9085303WM2698N, que contiene el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/101815205"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Villanueva de Cameros",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "ermita-san-miguel-villanueva",
+  "nombre": "Ermita de San Miguel (Villanueva de Cameros)",
+  "tipo": "ermita",
+  "lat": 42.167798,
+  "lon": -2.651166,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-ermita-de-san.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/101815205",
+    "url": "https://www.openstreetmap.org/way/101815205",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (Villanueva de Cameros)",
+    "id": "8960301WM2686S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8960301WM2686S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-ermita-de-san.html"
+   ],
+   "nota": "Ermita del s. XVIII (blog Por La Rioja). Coordenadas: centroide del elemento OSM way/101815205 (historic=wayside_shrine), a 7 m del punto del blog, que cae en la parcela catastral de uso religioso 8960301WM2686S. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Villanueva de Cameros",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-san-martin-villanueva",
+  "nombre": "Iglesia de San Martín (Villanueva de Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.16927,
+  "lon": -2.6496,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-iglesia-de-san.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (Villanueva de Cameros)",
+    "id": "9080901WM2698S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9080901WM2698S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-iglesia-de-san.html"
+   ],
+   "nota": "Iglesia de mediados del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9080901WM2698S, que contiene el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "node/11903889071"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Villanueva de Cameros",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "puente-chico-villanueva",
+  "nombre": "Puente Chico (Villanueva de Cameros)",
+  "tipo": "puente",
+  "lat": 42.166988,
+  "lon": -2.651181,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-puente-chico.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/11903889071",
+    "url": "https://www.openstreetmap.org/node/11903889071",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-puente-chico.html"
+   ],
+   "nota": "Puente del s. XVIII sobre el arroyo de los Albercos (blog Por La Rioja). Coordenadas: elemento OSM node/11903889071 (historic=puente, «Puente Chico sobre el arroyo de los Albercos»), a 5 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "Q126708772",
@@ -43208,6 +45997,190 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, villosladadecameros.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": "Q111940358",
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Villoslada de Cameros",
+  "estilos": [],
+  "siglos": [
+   17,
+   18
+  ],
+  "id": "Q111940358",
+  "nombre": "Casa consistorial, antigua casa de los López Montenegro (Villoslada de Cameros)",
+  "tipo": "casa_senorial",
+  "lat": 42.11304,
+  "lon": -2.67317,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ayuntamiento.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "villosladadecameros.org",
+    "id": null,
+    "url": "https://villosladadecameros.org/historia-arte-villoslada",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL FRANCISCO ZABALA 2)",
+    "id": "7326301WM2672N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7326301WM2672N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "segun": {
+   "es": "Según algunas fuentes, se construyó en el s. XVII; según otras, en el XVIII.",
+   "en": "According to some sources, it was built in the 17th century; according to others, in the 18th.",
+   "fr": "Selon certaines sources, elle fut construite au XVIIe siècle ; selon d’autres, au XVIIIe."
+  },
+  "datacion": {
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ayuntamiento.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "Casa de la familia López Montenegro, con ventana renacentista en esquina con parteluz; hoy ayuntamiento (Wikidata Q111940358, que estaba fuera por no tener fecha). El blog la da del s. XVII y la web municipal del XVIII. Coordenadas: centroide de la parcela catastral 7326301WM2672N (calle Francisco Zabala, 2, la dirección del blog), a 2 m del punto del blog."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (baja): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "datación con confianza baja: verificar",
+  "municipio": "Villoslada de Cameros",
+  "estilos": [],
+  "siglos": [
+   16,
+   17
+  ],
+  "id": "casa-san-miguel-11-villoslada",
+  "nombre": "Casa solariega de la calle San Miguel, 11 (Villoslada de Cameros)",
+  "tipo": "casa_senorial",
+  "lat": 42.11454,
+  "lon": -2.67254,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-casa-solariega_29.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL SAN MIGUEL 11)",
+    "id": "7227503WM2672N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7227503WM2672N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "confianza": "baja",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-casa-solariega_29.html"
+   ],
+   "nota": "Casa solariega de los ss. XVI-XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 7227503WM2672N (calle San Miguel, 11, la dirección del blog). Una sola fuente y datación aproximada."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "en_estudio",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Villoslada de Cameros",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-san-miguel-12-villoslada",
+  "nombre": "Casa solariega de la calle San Miguel, 12 (Villoslada de Cameros)",
+  "tipo": "casa_senorial",
+  "lat": 42.11461,
+  "lon": -2.6719,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-casa-solariega.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL SAN MIGUEL 12)",
+    "id": "7227902WM2672N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7227902WM2672N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-casa-solariega.html"
+   ],
+   "nota": "Casa solariega del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 7227902WM2672N (calle San Miguel, 12, la dirección del blog). Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-551680010",
   "nombre": "Ermita de San Pedro",
   "nombre_en": null,
@@ -43268,6 +46241,62 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Villoslada de Cameros",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "ermita-san-roque-villoslada",
+  "nombre": "Ermita de San Roque (Villoslada de Cameros)",
+  "tipo": "ermita",
+  "lat": 42.11195,
+  "lon": -2.67166,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-san_71.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (Villoslada de Cameros)",
+    "id": "7324901WM2672S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7324901WM2672S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-san_71.html"
+   ],
+   "nota": "Ermita del s. XVII (blog Por La Rioja; el párrafo de la web municipal sobre San Roque repite el de la ermita de Lomos de Orios). Coordenadas: centroide de la parcela catastral de uso religioso 7324901WM2672S, que contiene el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-551675443",
   "nombre": "Ermita de Santa María",
   "nombre_en": null,
@@ -43310,7 +46339,8 @@
   "foto": null,
   "por_revisar": true,
   "motivo": "siglo documentado (media); estilo sin fuente",
-  "ruinas": false,
+  "ruinas": true,
+  "estado": "En ruinas",
   "datacion": {
    "siglos": [
     18
@@ -43335,9 +46365,10 @@
   "tipo": "ermita",
   "estilos": [],
   "siglos": [
-   17
+   17,
+   18
   ],
-  "fecha_fuente": "consulta individual (media): sierracameros.es",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, villosladadecameros.org",
   "municipio": "Villoslada de Cameros",
   "comarca": "Camero Nuevo",
   "comarca_metodo": "wikipedia",
@@ -43359,9 +46390,17 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "sierracameros.es",
+    "fuente": "porlarioja.blogspot.com",
     "id": null,
-    "url": "https://sierracameros.es/wp-content/uploads/descargas/catalogos/villoslada.pdf",
+    "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-lomos.html",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "media"
+   },
+   {
+    "fuente": "villosladadecameros.org",
+    "id": null,
+    "url": "https://villosladadecameros.org/historia-arte-villoslada",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "media"
@@ -43373,16 +46412,165 @@
   "ruinas": false,
   "proteccion_nota": "BIC incoado — Anexo VIII, Gobierno de La Rioja",
   "proteccion_fuente": "https://www.larioja.org/larioja-client/cm/territorio/images?idMmedia=1528313",
+  "segun": {
+   "es": "Según algunas fuentes, se construyó en el s. XVII; según otras, en el XVIII.",
+   "en": "According to some sources, it was built in the 17th century; according to others, in the 18th.",
+   "fr": "Selon certaines sources, elle fut construite au XVIIe siècle ; selon d’autres, au XVIIIe."
+  },
   "datacion": {
    "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-lomos.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "s. XVII según el blog Por La Rioja (retablo de 1770); s. XVIII según la web municipal"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, villosladadecameros.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Villoslada de Cameros",
+  "estilos": [],
+  "siglos": [
+   16,
+   17
+  ],
+  "id": "iglesia-sagrario-villoslada",
+  "nombre": "Iglesia de Nuestra Señora del Sagrario (Villoslada de Cameros)",
+  "tipo": "iglesia",
+  "lat": 42.11378,
+  "lon": -2.67283,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-iglesia-del.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "villosladadecameros.org",
+    "id": null,
+    "url": "https://villosladadecameros.org/historia-arte-villoslada",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ LA IGLESIA 1)",
+    "id": "7226901WM2672N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7226901WM2672N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "segun": {
+   "es": "Según algunas fuentes, es obra renacentista de hacia 1560; según otras, se construyó en el s. XVII sobre los muros de una iglesia románica de los ss. XI-XII.",
+   "en": "According to some sources, it is a Renaissance building from around 1560; according to others, it was built in the 17th century on the walls of an 11th-12th-century Romanesque church.",
+   "fr": "Selon certaines sources, c’est un édifice Renaissance des environs de 1560 ; selon d’autres, il fut construit au XVIIe siècle sur les murs d’une église romane des XIe-XIIe siècles."
+  },
+  "datacion": {
+   "siglos": [
+    16,
     17
    ],
    "estilos": [],
    "confianza": "media",
    "fuentes": [
-    "https://sierracameros.es/wp-content/uploads/descargas/catalogos/villoslada.pdf"
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-iglesia-del.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
    ],
-   "nota": "Edificio de finales del s. XVII con ermita y casa del santero; sufrió transformaciones e incendio"
+   "nota": "Iglesia de una nave con yeserías; el blog la da como obra renacentista de hacia 1560 y la web municipal como construida en el s. XVII aprovechando los muros de una iglesia románica de los ss. XI-XII. Coordenadas: centroide de la parcela catastral 7226901WM2672N (plaza de la Iglesia, 1, la dirección del blog), a 1 m del punto del blog."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, villosladadecameros.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/692939996"
+  ],
+  "comarca": "Camero Nuevo",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Villoslada de Cameros",
+  "estilos": [],
+  "siglos": [
+   16,
+   18
+  ],
+  "id": "puente-villoslada",
+  "nombre": "Puente (Villoslada de Cameros)",
+  "tipo": "puente",
+  "lat": 42.11254,
+  "lon": -2.672996,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-puente.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "villosladadecameros.org",
+    "id": null,
+    "url": "https://villosladadecameros.org/historia-arte-villoslada",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/692939996",
+    "url": "https://www.openstreetmap.org/way/692939996",
+    "licencia": "ODbL"
+   }
+  ],
+  "segun": {
+   "es": "Según algunas fuentes, es un puente medieval; según otras, del s. XVI restaurado en el XVIII.",
+   "en": "According to some sources, it is a medieval bridge; according to others, it dates from the 16th century and was restored in the 18th.",
+   "fr": "Selon certaines sources, c’est un pont médiéval ; selon d’autres, il date du XVIe siècle et fut restauré au XVIIIe."
+  },
+  "datacion": {
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-puente.html",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "Puente de seis arcos de medio punto y 97 m de longitud, del s. XVI restaurado en el XVIII según el blog; la web municipal lo llama puente medieval. Coordenadas: centroide del tramo de puente OSM way/692939996 (bridge=yes), a 5 m del punto del blog."
   },
   "estilo_pendiente": true,
   "duda": null,

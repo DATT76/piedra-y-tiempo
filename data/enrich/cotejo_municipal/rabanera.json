@@ -1,0 +1,111 @@
+{
+ "municipio": "Rabanera",
+ "comarca": "Camero Viejo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://rabanera.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org); Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Rabanera",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Asunción (Rabanera)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-rabanera",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/rabanera.html"
+   ],
+   "nota": "Iglesia del s. XVI; torre, pórtico y ampliación de la sacristía de 1641, portada de 1740 y retablo de 1726 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 2510525WM4721S (calle Mayor, 41), a 1 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa solariega de la calle Mayor, 50-52 (Rabanera)",
+   "accion": "alta",
+   "id": "casa-solariega-mayor-50-rabanera",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/rabanera-casa-solariega.html"
+   ],
+   "nota": "Casa solariega de la segunda mitad del s. XVIII con escudo de alabastro del solar de Valdeosera (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2510904WM4721S (calle Mayor, 50; el n.º 52 es la parcela contigua 2510903WM4721S), a unos 9 m del punto del blog. Una sola fuente."
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-asuncion-rabanera",
+   "nombre": "Iglesia de la Asunción (Rabanera)",
+   "tipo": "iglesia",
+   "lat": 42.18907,
+   "lon": -2.48601,
+   "siglos": [
+    16,
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/03/rabanera.html"
+   ],
+   "nota": "Iglesia del s. XVI; torre, pórtico y ampliación de la sacristía de 1641, portada de 1740 y retablo de 1726 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 2510525WM4721S (calle Mayor, 41), a 1 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/03/rabanera.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 41)",
+     "id": "2510525WM4721S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2510525WM4721S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-solariega-mayor-50-rabanera",
+   "nombre": "Casa solariega de la calle Mayor, 50-52 (Rabanera)",
+   "tipo": "casa_senorial",
+   "lat": 42.1887,
+   "lon": -2.48613,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/rabanera-casa-solariega.html"
+   ],
+   "nota": "Casa solariega de la segunda mitad del s. XVIII con escudo de alabastro del solar de Valdeosera (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2510904WM4721S (calle Mayor, 50; el n.º 52 es la parcela contigua 2510903WM4721S), a unos 9 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/rabanera-casa-solariega.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 50)",
+     "id": "2510904WM4721S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2510904WM4721S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

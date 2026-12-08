@@ -1,0 +1,321 @@
+{
+ "municipio": "San Román de Cameros",
+ "comarca": "Camero Viejo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytosanromandecameros.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.sanromandecameros.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "https://aytosanromandecameros.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=San+Román+de+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytosanromandecameros.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Asunción (Valdeosera)",
+   "accion": "existe",
+   "id": "osm-w-1329242607",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/valdeosera-san-roman-de-cameros-iglesia.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "iglesia de San Miguel (Montalbo en Cameros)",
+   "accion": "existe",
+   "id": "Q52861809",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/montalbo-en-cameros-san-roman-de_31.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "iglesia de la Asunción o de Santa María (Santa María en Cameros)",
+   "accion": "existe",
+   "id": "Q52859864",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/santa-maria-en-cameros-san-roman-de.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Crucero de San Román de Cameros (ficha Q56190531)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/san-roman-de-cameros-crucero.html"
+   ],
+   "nota": "la ficha no tiene fecha y el blog dice que el crucero data de finales del s. XX; si es el mismo, quedaría fuera de alcance. Se deja para que lo decida el usuario"
+  },
+  {
+   "nombre": "Iglesia de la Asunción (San Román de Cameros)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-san-roman",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/san-roman-de-cameros-iglesia-de-la.html"
+   ],
+   "nota": "Templo de principios del s. XVI; sacristía de Francisco de Pamanes (1591) y torre terminada en 1657 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99955324 (building=church), a 14 m del punto del blog, que cae en la parcela catastral de uso religioso 4559701WM4745N. Una sola fuente"
+  },
+  {
+   "nombre": "Iglesia de San Juan Bautista (Vadillos, San Román de Cameros)",
+   "accion": "alta",
+   "id": "iglesia-san-juan-vadillos",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/vadillos-san-roman-de-cameros.html"
+   ],
+   "nota": "Templo del s. XVIII de una nave de tres tramos (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 5517508WM4751N (calle Real, 2, en la calle que da el blog), a 2 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de la Purísima Concepción (Velilla, San Román de Cameros)",
+   "accion": "alta",
+   "id": "iglesia-purisima-velilla",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/velilla-san-roman-de-cameros-iglesia-de.html"
+   ],
+   "nota": "Iglesia renacentista del segundo tercio del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3961601WM4736S (calle Puente, 8), a 3 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de la Virgen de los Remedios (Santa María en Cameros, San Román de Cameros)",
+   "accion": "alta",
+   "id": "ermita-remedios-santa-maria-en-cameros",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santa-maria-en-cameros-san-roman-de.html"
+   ],
+   "nota": "Ruinas de una ermita del s. XVIII de planta rectangular (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/1445977832 (historic=ruins), a 5 m del punto del blog. Las ruinas no tienen nombre en OSM: confianza baja."
+  },
+  {
+   "nombre": "Iglesia de Santiago (Avellaneda)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/avellaneda-san-roman-de-cameros.html"
+   ],
+   "nota": "quizá del s. XVII según el blog; no hay parcela catastral ni edificio en OSM en el punto"
+  },
+  {
+   "nombre": "Ermita de Nuestra Señora de los Remedios (Montalbo en Cameros)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/montalbo-en-cameros-san-roman-de.html"
+   ],
+   "nota": "románica de los ss. XIII-XIV según el blog, pero sin coordenadas"
+  },
+  {
+   "nombre": "Casa Solar (Valdeosera)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/valdeosera-san-roman-de-cameros-casa.html"
+   ],
+   "nota": "antigua torre fuerte de la segunda mitad del s. XV, rebajada en el XVI, con escudo de comienzos del XVIII (blog Por La Rioja); el punto cae en una parcela rústica sin edificio en OSM, a 29 m de la iglesia"
+  },
+  {
+   "nombre": "Puente (Velilla)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/velilla-san-roman-de-cameros-puente.html"
+   ],
+   "nota": "«pudiera ser medieval» según el blog; sin fecha segura y sin tramo de puente en OSM"
+  },
+  {
+   "nombre": "Ermita del Carmen",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/san-roman-de-cameros-ermita-del-carmen.html"
+   ],
+   "nota": "edificada en 1922: fuera de alcance"
+  },
+  {
+   "nombre": "Busto de Simón de Ágreda",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/12/san-roman-de-cameros-busto-de-simon-de.html"
+   ],
+   "nota": "escultura de 1913: fuera de alcance"
+  },
+  {
+   "nombre": "Fuente de los Tres Caños",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/san-roman-de-cameros-fuente-de-los-tres.html"
+   ],
+   "nota": "fuente neoclásica: fuera de alcance"
+  },
+  {
+   "nombre": "Lavadero (Velilla)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/velilla-san-roman-de-cameros-lavadero.html"
+   ],
+   "nota": "lavadero restaurado, sin fecha: fuera de alcance"
+  },
+  {
+   "nombre": "Tejera (Velilla)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/velilla-san-roman-de-cameros-tejera.html"
+   ],
+   "nota": "horno de tejas (ss. XII-XVIII): obra industrial, fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-asuncion-san-roman",
+   "nombre": "Iglesia de la Asunción (San Román de Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.231996,
+   "lon": -2.474876,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/san-roman-de-cameros-iglesia-de-la.html"
+   ],
+   "nota": "Templo de principios del s. XVI; sacristía de Francisco de Pamanes (1591) y torre terminada en 1657 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99955324 (building=church), a 14 m del punto del blog, que cae en la parcela catastral de uso religioso 4559701WM4745N. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/san-roman-de-cameros-iglesia-de-la.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/99955324",
+     "url": "https://www.openstreetmap.org/way/99955324",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (CL SIMON AGREDA 3)",
+     "id": "4559701WM4745N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4559701WM4745N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/99955324"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-san-juan-vadillos",
+   "nombre": "Iglesia de San Juan Bautista (Vadillos, San Román de Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.19493,
+   "lon": -2.44904,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/05/vadillos-san-roman-de-cameros.html"
+   ],
+   "nota": "Templo del s. XVIII de una nave de tres tramos (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 5517508WM4751N (calle Real, 2, en la calle que da el blog), a 2 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/05/vadillos-san-roman-de-cameros.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL REAL-VADILLOS 2)",
+     "id": "5517508WM4751N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5517508WM4751N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-purisima-velilla",
+   "nombre": "Iglesia de la Purísima Concepción (Velilla, San Román de Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.23442,
+   "lon": -2.46818,
+   "siglos": [
+    16
+   ],
+   "estilos": [
+    "renacentista"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/velilla-san-roman-de-cameros-iglesia-de.html"
+   ],
+   "nota": "Iglesia renacentista del segundo tercio del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3961601WM4736S (calle Puente, 8), a 3 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/velilla-san-roman-de-cameros-iglesia-de.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL PUENTE-VELILLA 8)",
+     "id": "3961601WM4736S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3961601WM4736S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-remedios-santa-maria-en-cameros",
+   "nombre": "Ermita de la Virgen de los Remedios (Santa María en Cameros, San Román de Cameros)",
+   "tipo": "ermita",
+   "lat": 42.250191,
+   "lon": -2.502418,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/11/santa-maria-en-cameros-san-roman-de.html"
+   ],
+   "nota": "Ruinas de una ermita del s. XVIII de planta rectangular (blog Por La Rioja). Coordenadas: centroide de las ruinas OSM way/1445977832 (historic=ruins), a 5 m del punto del blog. Las ruinas no tienen nombre en OSM: confianza baja.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/11/santa-maria-en-cameros-san-roman-de.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1445977832",
+     "url": "https://www.openstreetmap.org/way/1445977832",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/1445977832"
+   ],
+   "ruinas": true,
+   "estado": "En ruinas"
+  }
+ ],
+ "correcciones": []
+}

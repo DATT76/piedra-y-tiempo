@@ -1,0 +1,101 @@
+{
+ "municipio": "Hornillos de Cameros",
+ "comarca": "Camero Viejo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytohornillosdecameros.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://aytohornillosdecameros.larioja.org/"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytohornillosdecameros.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Hornillos+de+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytohornillosdecameros.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de los Remedios (Hornillos de Cameros)",
+   "accion": "alta",
+   "id": "ermita-remedios-hornillos",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/hornillos-de-cameros-ermita-de-los.html"
+   ],
+   "nota": "Ermita del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 001401300WM47D, que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de la Asunción",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/hornillos-de-cameros-iglesia-de-la.html"
+   ],
+   "nota": "s. XVI según el blog; el punto cae en la parcela de la plaza, 1, de uso industrial, sin edificio religioso en OSM"
+  },
+  {
+   "nombre": "Ermita de San Adrián",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/hornillos-de-cameros-ermita-de-san.html"
+   ],
+   "nota": "s. XVII según el blog; sin edificio en OSM ni parcela catastral que confirme el punto del blog"
+  },
+  {
+   "nombre": "Nevera del Tinte",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/hornillos-de-cameros.html"
+   ],
+   "nota": "nevera: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-remedios-hornillos",
+   "nombre": "Ermita de los Remedios (Hornillos de Cameros)",
+   "tipo": "ermita",
+   "lat": 42.21079,
+   "lon": -2.41726,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/hornillos-de-cameros-ermita-de-los.html"
+   ],
+   "nota": "Ermita del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 001401300WM47D, que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/hornillos-de-cameros-ermita-de-los.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (Hornillos de Cameros)",
+     "id": "001401300WM47D",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001401300WM47D",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

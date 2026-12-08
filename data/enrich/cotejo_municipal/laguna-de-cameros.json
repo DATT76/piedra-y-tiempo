@@ -1,0 +1,146 @@
+{
+ "municipio": "Laguna de Cameros",
+ "comarca": "Camero Viejo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://lagunadecameros.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org); Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Laguna+de+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Asunción (Laguna de Cameros)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-laguna",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/laguna-de-cameros.html"
+   ],
+   "nota": "Iglesia de la primera mitad del s. XVI, remodelada en el XVIII; la torre es de finales del XVI o comienzos del XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 7996105WM3679N (plaza José Camarero Moreno, 5), a 3 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de Santa Apolonia (Laguna de Cameros)",
+   "accion": "alta",
+   "id": "ermita-santa-apolonia-laguna",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/laguna-de-cameros-ermita-de-santa.html"
+   ],
+   "nota": "Ermita de mampostería del s. XVII (blog Por La Rioja). Coordenadas: elemento OSM node/12516357872 («Santa Apolonia»), a 2 m del punto del blog; también está el elemento way/1353055110 con el mismo nombre. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de Santo Domingo de Silos",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/laguna-de-cameros-ermita-de-santo_21.html"
+   ],
+   "nota": "s. XVIII según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Ermita de Santo Domingo de Silos de la Cueva",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/laguna-de-cameros-ermita-de-santo.html"
+   ],
+   "nota": "del s. XVIII pero reedificada en 1881 según el blog; la ubicación sí está confirmada (OSM way/620409140, «Santo Domingo de Silos», a 5 m), pero no se sabe cuánto queda de la obra del XVIII"
+  },
+  {
+   "nombre": "Ermita de San Antón",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/laguna-de-cameros-ermita-de-san-anton.html"
+   ],
+   "nota": "ruinas del s. XVIII sin coordenadas en el blog"
+  },
+  {
+   "nombre": "Ermita de San Juan",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/laguna-de-cameros-ermita-de-san-juan.html"
+   ],
+   "nota": "ermita desacralizada, hoy vivienda, sin fecha ni coordenadas en el blog"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-asuncion-laguna",
+   "nombre": "Iglesia de la Asunción (Laguna de Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.17597,
+   "lon": -2.54209,
+   "siglos": [
+    16,
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/02/laguna-de-cameros.html"
+   ],
+   "nota": "Iglesia de la primera mitad del s. XVI, remodelada en el XVIII; la torre es de finales del XVI o comienzos del XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 7996105WM3679N (plaza José Camarero Moreno, 5), a 3 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/02/laguna-de-cameros.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ JOSE CAMERA MOR 5)",
+     "id": "7996105WM3679N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7996105WM3679N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-santa-apolonia-laguna",
+   "nombre": "Ermita de Santa Apolonia (Laguna de Cameros)",
+   "tipo": "ermita",
+   "lat": 42.163882,
+   "lon": -2.549677,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/laguna-de-cameros-ermita-de-santa.html"
+   ],
+   "nota": "Ermita de mampostería del s. XVII (blog Por La Rioja). Coordenadas: elemento OSM node/12516357872 («Santa Apolonia»), a 2 m del punto del blog; también está el elemento way/1353055110 con el mismo nombre. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/laguna-de-cameros-ermita-de-santa.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "node/12516357872",
+     "url": "https://www.openstreetmap.org/node/12516357872",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "node/12516357872",
+    "way/1353055110"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

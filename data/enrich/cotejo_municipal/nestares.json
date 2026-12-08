@@ -1,0 +1,154 @@
+{
+ "municipio": "Nestares",
+ "comarca": "Camero Nuevo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytonestares.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.nestaresdecameros.org/; el dominio antiguo no responde; web actual en subdominio larioja.org; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://aytonestares.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Nestares",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytonestares.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Martín",
+   "accion": "correccion",
+   "id": "osm-w-99084731",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/nestares.html"
+   ],
+   "nota": "el blog añade la torre de 1742 y la sacristía del s. XVIII (la ficha solo tenía el XVI)"
+  },
+  {
+   "nombre": "Ermita de la Virgen de Monajar (Nestares)",
+   "accion": "alta",
+   "id": "ermita-monajar-nestares",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/nestares-ermita-de-la-virgen-de-monajar.html"
+   ],
+   "nota": "Ermita del s. XVIII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/921817193, que contiene el punto del blog (parcela catastral 26107A00100057). El edificio OSM no tiene nombre: confianza baja."
+  },
+  {
+   "nombre": "Ermita de San Bartolomé (Nestares)",
+   "accion": "alta",
+   "id": "ermita-san-bartolome-nestares",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/nestares-ermita-de-san-bartolome.html"
+   ],
+   "nota": "Ermita de los ss. XIII-XIV, restaurada en 1984 (blog Por La Rioja). Coordenadas: elemento OSM node/6309359987 («Ermita de San Bartolomé»), a 2 m del punto del blog. Una sola fuente."
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-monajar-nestares",
+   "nombre": "Ermita de la Virgen de Monajar (Nestares)",
+   "tipo": "ermita",
+   "lat": 42.271797,
+   "lon": -2.621275,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/nestares-ermita-de-la-virgen-de-monajar.html"
+   ],
+   "nota": "Ermita del s. XVIII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/921817193, que contiene el punto del blog (parcela catastral 26107A00100057). El edificio OSM no tiene nombre: confianza baja.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/nestares-ermita-de-la-virgen-de-monajar.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/921817193",
+     "url": "https://www.openstreetmap.org/way/921817193",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/921817193"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-san-bartolome-nestares",
+   "nombre": "Ermita de San Bartolomé (Nestares)",
+   "tipo": "ermita",
+   "lat": 42.292687,
+   "lon": -2.632279,
+   "siglos": [
+    13,
+    14
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/nestares-ermita-de-san-bartolome.html"
+   ],
+   "nota": "Ermita de los ss. XIII-XIV, restaurada en 1984 (blog Por La Rioja). Coordenadas: elemento OSM node/6309359987 («Ermita de San Bartolomé»), a 2 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/nestares-ermita-de-san-bartolome.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "node/6309359987",
+     "url": "https://www.openstreetmap.org/node/6309359987",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "node/6309359987"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-99084731",
+   "motivo": "el blog añade la torre de 1742 y la sacristía del s. XVIII (la ficha solo tenía el XVI)",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/03/nestares.html"
+   ],
+   "datacion": {
+    "siglos": [
+     16,
+     18
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2021/03/nestares.html"
+    ],
+    "nota": "Templo del s. XVI; torre de 1742 y sacristía del XVIII (blog Por La Rioja)"
+   }
+  }
+ ]
+}

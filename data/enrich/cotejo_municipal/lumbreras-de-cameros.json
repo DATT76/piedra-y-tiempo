@@ -1,0 +1,309 @@
+{
+ "municipio": "Lumbreras de Cameros",
+ "comarca": "Camero Nuevo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytolumbrerasdecameros.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/107533249104644 (sin confirmar: agregador)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.aytolumbreras.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytolumbrerasdecameros.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/107533249104644",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Lumbreras",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytolumbrerasdecameros.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia Parroquial de San Bartolomé",
+   "accion": "correccion",
+   "id": "osm-w-98656247",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/lumbreras-iglesia-de-san-bartolome.html"
+   ],
+   "nota": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo)"
+  },
+  {
+   "nombre": "Ermita de la Luz",
+   "accion": "correccion",
+   "id": "osm-n-14245151601",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/lumbreras-ermita-de-la-virgen-de-la-luz.html"
+   ],
+   "nota": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo)"
+  },
+  {
+   "nombre": "Rollo o crucero",
+   "accion": "correccion",
+   "id": "Q56190391",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/lumbreras-crucero.html"
+   ],
+   "nota": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo)"
+  },
+  {
+   "nombre": "Torre fuerte de Lumbreras",
+   "accion": "correccion",
+   "id": "Q56190402",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/lumbreras.html"
+   ],
+   "nota": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo)"
+  },
+  {
+   "nombre": "Ermita de San Martín",
+   "accion": "correccion",
+   "id": "osm-w-238488371",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/lumbreras-ermita-de-san-martin.html"
+   ],
+   "nota": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo); el blog la da de finales del s. XVI o principios del XVII (la ficha solo tenía el XVII)"
+  },
+  {
+   "nombre": "Ermita de La Virgen de la Torre",
+   "accion": "correccion",
+   "id": "osm-r-3215047",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/lumbreras-ermita-de-la-torre.html"
+   ],
+   "nota": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo); la ficha la daba como barroca del s. XVII y el blog del XVIII"
+  },
+  {
+   "nombre": "Casa de la calle Melitón Herrero, 31 (Lumbreras de Cameros)",
+   "accion": "alta",
+   "id": "casa-meliton-herrero-31-lumbreras",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/calle-meliton-herrero-n-31-calle.html"
+   ],
+   "nota": "Casa del s. XVIII, hoy museo etnográfico (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 1416304WM3611N (calle Melitón Herrero, 31, la dirección del blog), que contiene el punto del blog, dentro del edificio OSM way/98656285. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de San Juan Bautista (El Horcajo, Lumbreras de Cameros)",
+   "accion": "alta",
+   "id": "iglesia-san-juan-el-horcajo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/el-horcajo-lumbreras.html"
+   ],
+   "nota": "Iglesia del s. XVII en la aldea de El Horcajo (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/533251786 (building=church), a 9 m del punto del blog, que cae en la parcela catastral de uso religioso 001401200WM36C. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita del Santo Cristo",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/lumbreras-ermita-del-santo-cristo.html"
+   ],
+   "nota": "s. XVII según el blog; el punto cae en la parcela de la calle Vallejuelo, 18, de uso almacén, sin edificio religioso en OSM"
+  },
+  {
+   "nombre": "Iglesia de San Andrés (aldea de San Andrés)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/san-andres-lumbreras.html"
+   ],
+   "nota": "gótica de los ss. XIV-XV según el blog; el punto cae en una parcela de suelo sin edificar y no hay edificio en OSM que lo confirme"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-meliton-herrero-31-lumbreras",
+   "nombre": "Casa de la calle Melitón Herrero, 31 (Lumbreras de Cameros)",
+   "tipo": "casa_senorial",
+   "lat": 42.1047,
+   "lon": -2.62122,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/calle-meliton-herrero-n-31-calle.html"
+   ],
+   "nota": "Casa del s. XVIII, hoy museo etnográfico (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 1416304WM3611N (calle Melitón Herrero, 31, la dirección del blog), que contiene el punto del blog, dentro del edificio OSM way/98656285. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/calle-meliton-herrero-n-31-calle.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MELITON HERRERO 31)",
+     "id": "1416304WM3611N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1416304WM3611N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/98656285",
+     "url": "https://www.openstreetmap.org/way/98656285",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/98656285"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-san-juan-el-horcajo",
+   "nombre": "Iglesia de San Juan Bautista (El Horcajo, Lumbreras de Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.123616,
+   "lon": -2.596957,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/05/el-horcajo-lumbreras.html"
+   ],
+   "nota": "Iglesia del s. XVII en la aldea de El Horcajo (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/533251786 (building=church), a 9 m del punto del blog, que cae en la parcela catastral de uso religioso 001401200WM36C. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/05/el-horcajo-lumbreras.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/533251786",
+     "url": "https://www.openstreetmap.org/way/533251786",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (El Horcajo)",
+     "id": "001401200WM36C",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001401200WM36C",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/533251786"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-98656247",
+   "motivo": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/lumbreras-iglesia-de-san-bartolome.html"
+   ],
+   "set": {
+    "municipio": "Lumbreras de Cameros",
+    "comarca": "Camero Nuevo"
+   }
+  },
+  {
+   "id": "osm-n-14245151601",
+   "motivo": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/lumbreras-ermita-de-la-virgen-de-la-luz.html"
+   ],
+   "set": {
+    "municipio": "Lumbreras de Cameros",
+    "comarca": "Camero Nuevo"
+   }
+  },
+  {
+   "id": "Q56190391",
+   "motivo": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/lumbreras-crucero.html"
+   ],
+   "set": {
+    "municipio": "Lumbreras de Cameros",
+    "comarca": "Camero Nuevo"
+   }
+  },
+  {
+   "id": "Q56190402",
+   "motivo": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo)",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/02/lumbreras.html"
+   ],
+   "set": {
+    "municipio": "Lumbreras de Cameros",
+    "comarca": "Camero Nuevo"
+   }
+  },
+  {
+   "id": "osm-w-238488371",
+   "motivo": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo); el blog la da de finales del s. XVI o principios del XVII (la ficha solo tenía el XVII)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/lumbreras-ermita-de-san-martin.html"
+   ],
+   "set": {
+    "municipio": "Lumbreras de Cameros",
+    "comarca": "Camero Nuevo"
+   },
+   "datacion": {
+    "siglos": [
+     16,
+     17
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/08/lumbreras-ermita-de-san-martin.html"
+    ],
+    "nota": "Obra de finales del s. XVI o principios del XVII (blog Por La Rioja)"
+   }
+  },
+  {
+   "id": "osm-r-3215047",
+   "motivo": "municipio y comarca según el Excel: «Lumbreras de Cameros», Camero Nuevo (la ficha decía «Lumbreras», Camero Viejo); la ficha la daba como barroca del s. XVII y el blog del XVIII",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/lumbreras-ermita-de-la-torre.html"
+   ],
+   "set": {
+    "municipio": "Lumbreras de Cameros",
+    "comarca": "Camero Nuevo",
+    "segun": {
+     "es": "Según algunas fuentes, es obra barroca del s. XVII; según otras, del s. XVIII.",
+     "en": "According to some sources, it is a 17th-century Baroque building; according to others, it dates from the 18th century.",
+     "fr": "Selon certaines sources, c’est un édifice baroque du XVIIe siècle ; selon d’autres, il date du XVIIIe siècle."
+    }
+   },
+   "datacion": {
+    "siglos": [
+     17,
+     18
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/08/lumbreras-ermita-de-la-torre.html"
+    ],
+    "nota": "Barroca del s. XVII según la ficha; del XVIII según el blog Por La Rioja"
+   }
+  }
+ ],
+ "nota": "encaje con el Excel: el municipio figuraba como «Lumbreras» (Camero Viejo, asignación manual en build.py); se corrige a «Lumbreras de Cameros» (Camero Nuevo) en las 6 fichas"
+}

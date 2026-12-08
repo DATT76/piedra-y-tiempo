@@ -1,0 +1,101 @@
+{
+ "municipio": "Gallinero de Cameros",
+ "comarca": "Camero Nuevo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.gallinerodecameros.es/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://www.gallinerodecameros.es/; Web en Guía de la Comunicación: www.gallinerodecameros.org (distinta; se mantiene la verificada)."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://www.gallinerodecameros.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Gallinero+de+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://www.gallinerodecameros.es/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Asunción (Gallinero de Cameros)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-gallinero",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/gallinero-de-cameros-iglesia-de-la.html"
+   ],
+   "nota": "Iglesia del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 1691402WM3619S (calle Real, 2), que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Palacio de los González de Tejada",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/gallinero-de-cameros.html"
+   ],
+   "nota": "casa de 1699 según el blog, que no da dirección; el punto cae junto a la parcela de la calle Real, 15 (1791007WM3619S) y no hay forma de confirmar que sea ese edificio"
+  },
+  {
+   "nombre": "Ermita de la Virgen de la Cuesta",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/gallinero-de-cameros-ermita-de-la.html"
+   ],
+   "nota": "reconstruida en 1848: la obra actual queda fuera de alcance"
+  },
+  {
+   "nombre": "Fuente",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/gallinero-de-cameros-fuente.html"
+   ],
+   "nota": "fuente de 1885: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-asuncion-gallinero",
+   "nombre": "Iglesia de la Asunción (Gallinero de Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.17207,
+   "lon": -2.61791,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/gallinero-de-cameros-iglesia-de-la.html"
+   ],
+   "nota": "Iglesia del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 1691402WM3619S (calle Real, 2), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/gallinero-de-cameros-iglesia-de-la.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL REAL 2)",
+     "id": "1691402WM3619S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1691402WM3619S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

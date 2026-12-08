@@ -1,0 +1,184 @@
+{
+ "municipio": "Nieva de Cameros",
+ "comarca": "Camero Nuevo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://nievadecameros.com/",
+  "redes": {
+   "facebook": "https://www.facebook.com/groups/111344566731",
+   "instagram": "https://www.instagram.com/explore/locations/330816469/nieva-de-cameros-la-rioja-spain",
+   "x/twitter": "https://x.com/btt_de"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://nievadecameros.com/"
+ },
+ "fichas_previas": 6,
+ "fuentes": [
+  {
+   "url": "https://nievadecameros.com/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/groups/111344566731",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/explore/locations/330816469/nieva-de-cameros-la-rioja-spain",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/btt_de",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Nieva+de+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://nievadecameros.com/lugares-de-interes",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://nievadecameros.com/iglesia-de-la-visitacion",
+   "tipo": "web municipal: Iglesia de la Visitación",
+   "leida": true
+  },
+  {
+   "url": "https://www.iglesiaenlarioja.org/montemediano/",
+   "tipo": "Diócesis de Calahorra y La Calzada-Logroño",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Visitación (Montemediano)",
+   "accion": "correccion",
+   "id": "osm-n-11919609995",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/iglesia-de-nuestra-senora-de-la.html",
+    "https://nievadecameros.com/iglesia-de-la-visitacion",
+    "https://www.iglesiaenlarioja.org/montemediano/"
+   ],
+   "nota": "la parroquia de Montemediano está dedicada a la Visitación según el blog, la web municipal y la diócesis; la ficha (OSM) la llamaba «de la Asunción», nombre que también usa otra página de la web municipal"
+  },
+  {
+   "nombre": "Ermita de San Antón",
+   "accion": "existe",
+   "id": "osm-w-533556367",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/nieva-de-cameros-ermita-de-san-anton.html",
+    "https://nievadecameros.com/lugares-de-interes"
+   ],
+   "nota": "s. XVII: coincide"
+  },
+  {
+   "nombre": "Iglesia Parroquial de San Martín",
+   "accion": "existe",
+   "id": "Q43118785",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/nieva-de-cameros-iglesia-de-san-martin.html",
+    "https://nievadecameros.com/lugares-de-interes"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Pelayo",
+   "accion": "existe",
+   "id": "osm-w-533556393",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/nieva-de-cameros-ermita-de-san-pelayo.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Julián (Montemediano)",
+   "accion": "existe",
+   "id": "osm-n-5186906910",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/montemediano-nieva-de-cameros-ermita-de.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Castillo de Nieva de Cameros",
+   "accion": "existe",
+   "id": "Q56190479",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/nieva-de-cameros-castillo.html",
+    "https://nievadecameros.com/lugares-de-interes"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Virgen del Collado",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/nieva-de-cameros-ermita-de-la-virgen.html",
+    "https://nievadecameros.com/lugares-de-interes"
+   ],
+   "nota": "barroca de la primera mitad del s. XVIII según el blog (planta de cruz griega, también en la web); el punto cae en una parcela residencial y no hay edificio religioso en OSM"
+  },
+  {
+   "nombre": "Ermita de Santa María (Montemediano)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/montemediano-nieva-de-cameros-ermita-de.html"
+   ],
+   "nota": "rehecha en los ss. XIX-XX según el blog: la obra actual queda fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de la Soledad",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/nieva-de-cameros-ermita-de-la-soledad.html"
+   ],
+   "nota": "reconstruida en estilo neogótico en el s. XX: fuera de alcance"
+  },
+  {
+   "nombre": "Fuente",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/nieva-de-cameros-fuente.html"
+   ],
+   "nota": "fuente de 1865: fuera de alcance"
+  },
+  {
+   "nombre": "Cueva de Peña Miel",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/nieva-de-cameros-cueva-de-pena-miel.html"
+   ],
+   "nota": "sitio natural y arqueológico: fuera de alcance"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "osm-n-11919609995",
+   "motivo": "la parroquia de Montemediano está dedicada a la Visitación según el blog, la web municipal y la diócesis; la ficha (OSM) la llamaba «de la Asunción», nombre que también usa otra página de la web municipal",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/iglesia-de-nuestra-senora-de-la.html",
+    "https://nievadecameros.com/iglesia-de-la-visitacion",
+    "https://www.iglesiaenlarioja.org/montemediano/"
+   ],
+   "set": {
+    "nombre": "Iglesia de Nuestra Señora de la Visitación (Montemediano)",
+    "segun": {
+     "es": "Según algunas fuentes, está dedicada a la Visitación de Nuestra Señora; según otras, a la Asunción.",
+     "en": "According to some sources, it is dedicated to the Visitation of Our Lady; according to others, to the Assumption.",
+     "fr": "Selon certaines sources, elle est dédiée à la Visitation de Notre-Dame ; selon d’autres, à l’Assomption."
+    }
+   }
+  }
+ ]
+}

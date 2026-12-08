@@ -1,0 +1,102 @@
+{
+ "municipio": "Jalón de Cameros",
+ "comarca": "Camero Viejo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://jalondecameros.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/jalondecameros"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.jalondecameros.org; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://jalondecameros.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/jalondecameros",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Jalón+de+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://jalondecameros.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Miguel (Jalón de Cameros)",
+   "accion": "alta",
+   "id": "iglesia-san-miguel-jalon",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/jalon-de-cameros.html"
+   ],
+   "nota": "Iglesia de los ss. XVI-XVII; torre, sacristía y coro del XVII (coro alto de 1649) (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/98050319 (building=church), a 9 m del punto del blog, que cae en la parcela catastral de uso religioso 2243701WM4724S (calle Iglesia, 15). Una sola fuent"
+  },
+  {
+   "nombre": "Ermita del Santo Cristo del Humilladero",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/jalon-de-cameros-ermita-del-santo.html"
+   ],
+   "nota": "terminada en 1655 según el blog; el punto cae en una parcela rústica y la iglesia OSM más cercana está a 53 m"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-miguel-jalon",
+   "nombre": "Iglesia de San Miguel (Jalón de Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.218139,
+   "lon": -2.489512,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/02/jalon-de-cameros.html"
+   ],
+   "nota": "Iglesia de los ss. XVI-XVII; torre, sacristía y coro del XVII (coro alto de 1649) (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/98050319 (building=church), a 9 m del punto del blog, que cae en la parcela catastral de uso religioso 2243701WM4724S (calle Iglesia, 15). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/02/jalon-de-cameros.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/98050319",
+     "url": "https://www.openstreetmap.org/way/98050319",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (CL IGLESIA 15)",
+     "id": "2243701WM4724S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2243701WM4724S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/98050319"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

@@ -1,0 +1,253 @@
+{
+ "municipio": "Ortigosa de Cameros",
+ "comarca": "Camero Nuevo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoortigosadecameros.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/Ayuntamiento.Ortigosa"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ortigosadecameros.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://aytoortigosadecameros.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/Ayuntamiento.Ortigosa",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Ortigosa+de+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytoortigosadecameros.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "La Casa Grande (Ortigosa de Cameros)",
+   "accion": "alta",
+   "id": "casa-grande-ortigosa",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-la-casa-grande.html"
+   ],
+   "nota": "Casa de 1550 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5296202WM2659N (calle Mariano Cañada, 7, la dirección del blog), a unos 15 m del punto del blog, que cae en el n.º 5. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de San Martín (Ortigosa de Cameros)",
+   "accion": "alta",
+   "id": "iglesia-san-martin-ortigosa",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san.html"
+   ],
+   "nota": "Iglesia de los ss. XVI y XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99080655, que contiene el punto del blog, en la parcela catastral de uso religioso 5397801WM2659N (plaza de San Martín, 1). Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de Santa Lucía",
+   "accion": "correccion",
+   "id": "osm-w-653995690",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-ermita-de-santa.html"
+   ],
+   "nota": "el blog fecha la nave en 1769 (la ficha llegaba al s. XVII)"
+  },
+  {
+   "nombre": "Ermita de San Felices",
+   "accion": "correccion",
+   "id": "osm-w-653995695",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-ermita-de-san.html"
+   ],
+   "nota": "la ficha la daba de los ss. XVI-XVIII y el blog dice que se reconstruyó en el s. XX"
+  },
+  {
+   "nombre": "Iglesia del Buen Suceso (Peñaloscintos)",
+   "accion": "existe",
+   "id": "osm-w-99080664",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/penaloscintos-ortigosa-de-cameros.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Miguel",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san_29.html"
+   ],
+   "nota": "primera mitad del s. XVI con torre de 1784 según el blog; no hay edificio en OSM y el punto cae en una parcela de uso deportivo"
+  },
+  {
+   "nombre": "Puente de Hormigón",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ortigosa-de-cameros-puente-de-hormigon.html"
+   ],
+   "nota": "obra del s. XX: fuera de alcance"
+  },
+  {
+   "nombre": "Puente de Hierro",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ortigosa-de-cameros-puente-de-hierro.html"
+   ],
+   "nota": "puente de 1910: fuera de alcance"
+  },
+  {
+   "nombre": "Calvario",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ortigosa-de-cameros-calvario.html"
+   ],
+   "nota": "conjunto del s. XX: fuera de alcance"
+  },
+  {
+   "nombre": "Sagrado Corazón de Jesús",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/ortigosa-de-cameros-sagrado-corazon-de.html"
+   ],
+   "nota": "escultura de 1929: fuera de alcance"
+  },
+  {
+   "nombre": "Fuente de la plaza",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ortigosa-de-cameros-fuente-de-la-plaza.html"
+   ],
+   "nota": "fuente de 1867: fuera de alcance"
+  },
+  {
+   "nombre": "Embalse González Lacasa",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/ortigosa-de-cameros-embalse-gonzalez.html"
+   ],
+   "nota": "embalse del s. XX: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-grande-ortigosa",
+   "nombre": "La Casa Grande (Ortigosa de Cameros)",
+   "tipo": "casa_senorial",
+   "lat": 42.17676,
+   "lon": -2.7045,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-la-casa-grande.html"
+   ],
+   "nota": "Casa de 1550 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5296202WM2659N (calle Mariano Cañada, 7, la dirección del blog), a unos 15 m del punto del blog, que cae en el n.º 5. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-la-casa-grande.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MARIANO CAÑADA 7)",
+     "id": "5296202WM2659N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5296202WM2659N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-san-martin-ortigosa",
+   "nombre": "Iglesia de San Martín (Ortigosa de Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.177434,
+   "lon": -2.705435,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san.html"
+   ],
+   "nota": "Iglesia de los ss. XVI y XVII (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99080655, que contiene el punto del blog, en la parcela catastral de uso religioso 5397801WM2659N (plaza de San Martín, 1). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-iglesia-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/99080655",
+     "url": "https://www.openstreetmap.org/way/99080655",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (PZ SAN MARTIN 1)",
+     "id": "5397801WM2659N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5397801WM2659N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/99080655"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-653995690",
+   "motivo": "el blog fecha la nave en 1769 (la ficha llegaba al s. XVII)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-ermita-de-santa.html"
+   ],
+   "datacion": {
+    "siglos": [
+     16,
+     17,
+     18
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-ermita-de-santa.html"
+    ],
+    "nota": "Fábrica de los ss. XVI-XVII; nave de 1769 (blog Por La Rioja)"
+   }
+  },
+  {
+   "id": "osm-w-653995695",
+   "motivo": "la ficha la daba de los ss. XVI-XVIII y el blog dice que se reconstruyó en el s. XX",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/ortigosa-de-cameros-ermita-de-san.html"
+   ],
+   "set": {
+    "segun": {
+     "es": "Según algunas fuentes, es obra de los ss. XVI-XVIII; según otras, fue reconstruida en el s. XX.",
+     "en": "According to some sources, it dates from the 16th-18th centuries; according to others, it was rebuilt in the 20th century.",
+     "fr": "Selon certaines sources, elle date des XVIe-XVIIIe siècles ; selon d’autres, elle a été reconstruite au XXe siècle."
+    }
+   }
+  }
+ ]
+}

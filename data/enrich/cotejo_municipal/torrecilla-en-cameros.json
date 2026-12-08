@@ -1,0 +1,184 @@
+{
+ "municipio": "Torrecilla en Cameros",
+ "comarca": "Camero Nuevo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytotorrecillaencameros.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/AYUNTAMIENTO-DE-TORRECILLA-EN-CAMEROS-139705126111787",
+   "instagram": "https://www.instagram.com/aytotorrecilla"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://torrecillaencameros.org/; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 9,
+ "fuentes": [
+  {
+   "url": "https://aytotorrecillaencameros.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/AYUNTAMIENTO-DE-TORRECILLA-EN-CAMEROS-139705126111787",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/aytotorrecilla",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Torrecilla+en+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytotorrecillaencameros.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita San Lázaro",
+   "accion": "existe",
+   "id": "osm-n-3741076928",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/torrecilla-en-cameros-ermita-de-san_26.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Nuestra Señora de Tómalos",
+   "accion": "existe",
+   "id": "osm-w-328257079",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/torrecilla-en-cameros-ermita-de-la.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Andrés",
+   "accion": "existe",
+   "id": "Q43115597",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/torrecilla-en-cameros-ermita-de-san.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Antón",
+   "accion": "existe",
+   "id": "osm-w-514740730",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/torrecilla-en-cameros-iglesia-de-san.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Pedro",
+   "accion": "existe",
+   "id": "Q43116127",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/torrecilla-en-cameros-ermita-de-san.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Santa Águeda",
+   "accion": "existe",
+   "id": "osm-w-101816935",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/torrecilla-en-cameros-ermita-de-santa.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia Parroquial de San Martín",
+   "accion": "existe",
+   "id": "osm-n-3741076789",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/torrecilla-en-cameros-iglesia-de-san_26.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Nuestra Señora de las Vegas",
+   "accion": "existe",
+   "id": "osm-w-370403997",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/torrecilla-en-cameros-iglesia-de-las.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Palacio de los Condes de Superunda (Casona de los Manso de Velasco)",
+   "accion": "existe",
+   "id": "osm-n-5014966796",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/torrecilla-en-cameros-palacio-del-conde.html",
+    "https://porlarioja.blogspot.com/2021/05/torrecilla-en-cameros.html"
+   ],
+   "nota": "el blog trae el palacio y la casona de los Manso de Velasco como dos entradas del mismo edificio"
+  },
+  {
+   "nombre": "Puente de Barruelo (Torrecilla en Cameros)",
+   "accion": "alta",
+   "id": "puente-torrecilla",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/torrecilla-en-cameros-puente.html"
+   ],
+   "nota": "Puente del s. XVI, dañado por las riadas de 1739 y 1762 (blog Por La Rioja). Coordenadas: centroide del elemento OSM way/514828755 («Puente de Barruelo», historic=yes), a 22 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Estatua del Sagrado Corazón",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/torrecilla-en-cameros-estatua-del.html"
+   ],
+   "nota": "escultura de 1952: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "puente-torrecilla",
+   "nombre": "Puente de Barruelo (Torrecilla en Cameros)",
+   "tipo": "puente",
+   "lat": 42.255185,
+   "lon": -2.629636,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/torrecilla-en-cameros-puente.html"
+   ],
+   "nota": "Puente del s. XVI, dañado por las riadas de 1739 y 1762 (blog Por La Rioja). Coordenadas: centroide del elemento OSM way/514828755 («Puente de Barruelo», historic=yes), a 22 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/torrecilla-en-cameros-puente.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/514828755",
+     "url": "https://www.openstreetmap.org/way/514828755",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/514828755"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

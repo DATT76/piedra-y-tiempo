@@ -1,0 +1,554 @@
+{
+ "municipio": "Soto en Cameros",
+ "comarca": "Camero Viejo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytosotoencameros.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.sotoencameros.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 8,
+ "fuentes": [
+  {
+   "url": "https://aytosotoencameros.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Soto+en+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytosotoencameros.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de San Blas (Treguajantes)",
+   "accion": "existe",
+   "id": "osm-w-672972102",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/treguajantes-soto-en-cameros-ermita-de.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Serrias",
+   "accion": "existe",
+   "id": "osm-w-672972107",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/treguajantes-soto-en-cameros-ermita-de.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Virgen de Royuela",
+   "accion": "existe",
+   "id": "osm-w-673731541",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/luezas-soto-en-cameros-ermita-de-la.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Virgen del Monte o del Santo Cristo (Trevijano)",
+   "accion": "existe",
+   "id": "osm-w-503323815",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/trevijano-soto-en-cameros-ermita-del.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita del Pópulo o del Cúpulo (Trevijano)",
+   "accion": "existe",
+   "id": "osm-w-503323816",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/trevijano-soto-en-cameros-ermita-del.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Martín (Treguajantes)",
+   "accion": "existe",
+   "id": "osm-w-101817662",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/treguajantes-soto-en-cameros-iglesia-de.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Esteban",
+   "accion": "existe",
+   "id": "osm-w-101819122",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-iglesia-de-san-esteban.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de la Asunción (Luezas)",
+   "accion": "existe",
+   "id": "Q52859733",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/luezas-soto-en-cameros-iglesia-de-la.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Cristóbal (Trevijano, Soto en Cameros)",
+   "accion": "alta",
+   "id": "iglesia-san-cristobal-trevijano",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/trevijano-soto-en-cameros-iglesia-de.html"
+   ],
+   "nota": "Iglesia de una nave de tres tramos del s. XVI, quizá ampliación de otra anterior (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/101818640 (building=church), que contiene el punto del blog, en la parcela catastral de uso religioso 7335618WM4873N. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de la Virgen del Cortijo (Soto en Cameros)",
+   "accion": "alta",
+   "id": "ermita-virgen-cortijo-soto",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-la-virgen-del_23.html"
+   ],
+   "nota": "Ermita levantada en los ss. XVII y sobre todo XVIII, quizá sobre un pequeño templo del XII asociado a un recinto defensivo (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/406268479 (amenity=place_of_worship), que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de San Antón (Soto en Cameros)",
+   "accion": "alta",
+   "id": "ermita-san-anton-soto",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-san-anton.html"
+   ],
+   "nota": "Ermita barroca de hacia 1700, hoy con otro uso (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 26146A00300262, que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de San Martín (Soto en Cameros)",
+   "accion": "alta",
+   "id": "ermita-san-martin-soto",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-san-martin.html"
+   ],
+   "nota": "Ermita de mampostería del s. XVIII, remozada en el XIX (blog Por La Rioja). Coordenadas: elemento OSM node/11172383670 («Ermita de San Martín»), a 4 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Puente del Molino (Soto en Cameros)",
+   "accion": "alta",
+   "id": "puente-molino-soto",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-del-molino.html"
+   ],
+   "nota": "Puente de sillería y mampostería del s. XV, reformado en los ss. XVII y XX (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/406268474 (bridge=yes), a 4 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Puente de la Iglesia (Soto en Cameros)",
+   "accion": "alta",
+   "id": "puente-iglesia-soto",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-de-la-iglesia.html"
+   ],
+   "nota": "Puente medieval con obras del s. XVI y del XX (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/406271093 (bridge=yes), a 4 m del punto del blog. El blog no precisa el siglo de origen: se data por las obras del XVI."
+  },
+  {
+   "nombre": "Puente de la Fuente de los Caños (Soto en Cameros)",
+   "accion": "alta",
+   "id": "puente-fuente-canos-soto",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-de-la-fuente-los.html"
+   ],
+   "nota": "Puente de un solo ojo de medio punto del s. XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/406271087 (bridge=yes), a 9 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Hospital San José",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-hospital-san-jose.html"
+   ],
+   "nota": "construido en 1773-1775 por orden del obispo de Puerto Rico (blog Por La Rioja); el blog da la calle San Juan, 15, que no existe en Catastro, y el punto cae junto a la calle San José, 15 (7319902WM4871N). Probable errata, pero sin confirmar"
+  },
+  {
+   "nombre": "Palacio del marqués de Vallejo",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-palacio-del-marques-de.html"
+   ],
+   "nota": "s. XVIII según el blog, que no da dirección; el punto cae en la parcela residencial de la calle León, 10 y no hay forma de confirmar que sea ese edificio"
+  },
+  {
+   "nombre": "Casa del Indiano",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-casa-del-indiano.html"
+   ],
+   "nota": "finales del s. XVIII según el blog, que no da dirección; el punto cae en la parcela de la calle Leopoldo Elías, 5 sin uso que lo confirme"
+  },
+  {
+   "nombre": "Ermita de la Virgen del Campo",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-la-virgen-del.html"
+   ],
+   "nota": "ruinas de los ss. XVIII-XIX según el blog; el punto cae en suelo sin edificar, sin edificio en OSM"
+  },
+  {
+   "nombre": "Ermita de San Andrés (Trevijano)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/trevijano-soto-en-cameros.html"
+   ],
+   "nota": "ruinas de antigüedad no identificada («pudiera ser del XVIII») según el blog"
+  },
+  {
+   "nombre": "Ermita del Cementerio (Treguajantes)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/treguajantes-soto-en-cameros-ermita-del.html"
+   ],
+   "nota": "ruinas de una construcción barroca del s. XVII de origen románico según el blog; el punto cae en una parcela rústica sin edificio en OSM"
+  },
+  {
+   "nombre": "Ermita de San Babiles",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-san-babiles.html"
+   ],
+   "nota": "rehecha en los años 50 del s. XX y en ruina: fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de San Andrés (Luezas)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/luezas-soto-en-cameros-ermita-de-san.html"
+   ],
+   "nota": "reconstruida de nueva fábrica desde 2014: fuera de alcance"
+  },
+  {
+   "nombre": "Ayuntamiento",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ayuntamiento.html"
+   ],
+   "nota": "escuela del s. XIX: fuera de alcance"
+  },
+  {
+   "nombre": "Estatua de Juan Esteban de Elías",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/12/soto-en-cameros-estatua-de-juan-esteban.html"
+   ],
+   "nota": "escultura del s. XIX colocada en 1920: fuera de alcance"
+  },
+  {
+   "nombre": "Fuente de la Plaza",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-fuente-de-la-plaza.html"
+   ],
+   "nota": "fuente de 1857: fuera de alcance"
+  },
+  {
+   "nombre": "Fuente de los Caños",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-fuente-de-los-canos.html"
+   ],
+   "nota": "fuente (las fuentes no entran): fuera de alcance"
+  },
+  {
+   "nombre": "Molino del Arriuco",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-molino-del-arriuco.html"
+   ],
+   "nota": "molino (obra industrial): fuera de alcance"
+  },
+  {
+   "nombre": "Nevera",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/soto-en-cameros-nevera.html"
+   ],
+   "nota": "nevera: fuera de alcance"
+  },
+  {
+   "nombre": "Nevera (Trevijano)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/trevijano-soto-en-cameros-nevera.html"
+   ],
+   "nota": "nevera: fuera de alcance"
+  },
+  {
+   "nombre": "Fuente (Trevijano)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/trevijano-soto-en-cameros-fuente.html"
+   ],
+   "nota": "fuente de 1918: fuera de alcance"
+  },
+  {
+   "nombre": "Dolmen del Collado del Mallo",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/trevijano-soto-en-cameros-dolmen-del.html"
+   ],
+   "nota": "dolmen prehistórico: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-cristobal-trevijano",
+   "nombre": "Iglesia de San Cristóbal (Trevijano, Soto en Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.300985,
+   "lon": -2.427874,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/trevijano-soto-en-cameros-iglesia-de.html"
+   ],
+   "nota": "Iglesia de una nave de tres tramos del s. XVI, quizá ampliación de otra anterior (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/101818640 (building=church), que contiene el punto del blog, en la parcela catastral de uso religioso 7335618WM4873N. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/trevijano-soto-en-cameros-iglesia-de.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/101818640",
+     "url": "https://www.openstreetmap.org/way/101818640",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 16)",
+     "id": "7335618WM4873N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7335618WM4873N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/101818640"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-virgen-cortijo-soto",
+   "nombre": "Ermita de la Virgen del Cortijo (Soto en Cameros)",
+   "tipo": "ermita",
+   "lat": 42.287361,
+   "lon": -2.424865,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-la-virgen-del_23.html"
+   ],
+   "nota": "Ermita levantada en los ss. XVII y sobre todo XVIII, quizá sobre un pequeño templo del XII asociado a un recinto defensivo (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/406268479 (amenity=place_of_worship), que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-la-virgen-del_23.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/406268479",
+     "url": "https://www.openstreetmap.org/way/406268479",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/406268479"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-san-anton-soto",
+   "nombre": "Ermita de San Antón (Soto en Cameros)",
+   "tipo": "ermita",
+   "lat": 42.28489,
+   "lon": -2.42527,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-san-anton.html"
+   ],
+   "nota": "Ermita barroca de hacia 1700, hoy con otro uso (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 26146A00300262, que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-san-anton.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (Polígono 3 Parcela 262 C. CERRO)",
+     "id": "26146A00300262",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26146A00300262",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-san-martin-soto",
+   "nombre": "Ermita de San Martín (Soto en Cameros)",
+   "tipo": "ermita",
+   "lat": 42.29035,
+   "lon": -2.42683,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-san-martin.html"
+   ],
+   "nota": "Ermita de mampostería del s. XVIII, remozada en el XIX (blog Por La Rioja). Coordenadas: elemento OSM node/11172383670 («Ermita de San Martín»), a 4 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-ermita-de-san-martin.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "node/11172383670",
+     "url": "https://www.openstreetmap.org/node/11172383670",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "node/11172383670"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "puente-molino-soto",
+   "nombre": "Puente del Molino (Soto en Cameros)",
+   "tipo": "puente",
+   "lat": 42.286009,
+   "lon": -2.426359,
+   "siglos": [
+    15,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-del-molino.html"
+   ],
+   "nota": "Puente de sillería y mampostería del s. XV, reformado en los ss. XVII y XX (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/406268474 (bridge=yes), a 4 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-del-molino.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/406268474",
+     "url": "https://www.openstreetmap.org/way/406268474",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/406268474"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "puente-iglesia-soto",
+   "nombre": "Puente de la Iglesia (Soto en Cameros)",
+   "tipo": "puente",
+   "lat": 42.285854,
+   "lon": -2.424587,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-de-la-iglesia.html"
+   ],
+   "nota": "Puente medieval con obras del s. XVI y del XX (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/406271093 (bridge=yes), a 4 m del punto del blog. El blog no precisa el siglo de origen: se data por las obras del XVI.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-de-la-iglesia.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/406271093",
+     "url": "https://www.openstreetmap.org/way/406271093",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/406271093"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "puente-fuente-canos-soto",
+   "nombre": "Puente de la Fuente de los Caños (Soto en Cameros)",
+   "tipo": "puente",
+   "lat": 42.28477,
+   "lon": -2.422978,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-de-la-fuente-los.html"
+   ],
+   "nota": "Puente de un solo ojo de medio punto del s. XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/406271087 (bridge=yes), a 9 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/soto-en-cameros-puente-de-la-fuente-los.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/406271087",
+     "url": "https://www.openstreetmap.org/way/406271087",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/406271087"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

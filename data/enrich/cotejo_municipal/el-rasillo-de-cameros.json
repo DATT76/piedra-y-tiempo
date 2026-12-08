@@ -1,0 +1,116 @@
+{
+ "municipio": "El Rasillo de Cameros",
+ "comarca": "Camero Nuevo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "elrasillodecameros.com (listada en larioja.org; aparece en buscador pero no responde desde aquí)",
+  "redes": {
+   "otras": "Sede electrónica: https://elrasillodecameros.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.elrasillodecameros.com/; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=El+Rasillo+de+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/El_Rasillo_de_Cameros",
+   "tipo": "Wikipedia",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Nuestra Señora de las Eras",
+   "accion": "existe",
+   "id": "osm-w-100218750",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/el-rasillo-de-cameros.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Mamés (El Rasillo de Cameros)",
+   "accion": "alta",
+   "id": "ermita-san-mames-el-rasillo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/el-rasillo-de-cameros-ermita-de-san.html",
+    "https://es.wikipedia.org/wiki/El_Rasillo_de_Cameros"
+   ],
+   "nota": "Ermita románica cuyo templo inicial es del s. XII; se reconstruyó en el s. XIX (1815) conservando la planta y algunos elementos del alzado (blog Por La Rioja y Wikipedia). Coordenadas: elemento OSM node/11919628548 («Ermita de San Mamés»), a 10 m del punto del blog, que cae en la parcela catastral d"
+  },
+  {
+   "nombre": "Horno doméstico",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/el-rasillo-de-cameros-horno-domestico.html"
+   ],
+   "nota": "horno de arquitectura popular sin fecha: fuera de alcance"
+  },
+  {
+   "nombre": "Fuente de la Plaza",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/el-rasillo-de-cameros-fuente-de-la-plaza.html"
+   ],
+   "nota": "fuente fechada en 1882: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-san-mames-el-rasillo",
+   "nombre": "Ermita de San Mamés (El Rasillo de Cameros)",
+   "tipo": "ermita",
+   "lat": 42.192233,
+   "lon": -2.704282,
+   "siglos": [
+    12
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/el-rasillo-de-cameros-ermita-de-san.html",
+    "https://es.wikipedia.org/wiki/El_Rasillo_de_Cameros"
+   ],
+   "nota": "Ermita románica cuyo templo inicial es del s. XII; se reconstruyó en el s. XIX (1815) conservando la planta y algunos elementos del alzado (blog Por La Rioja y Wikipedia). Coordenadas: elemento OSM node/11919628548 («Ermita de San Mamés»), a 10 m del punto del blog, que cae en la parcela catastral de uso religioso 26122A00200034. Confianza baja por la reconstrucción.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/el-rasillo-de-cameros-ermita-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Wikipedia (es)",
+     "id": null,
+     "url": "https://es.wikipedia.org/wiki/El_Rasillo_de_Cameros",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "node/11919628548",
+     "url": "https://www.openstreetmap.org/node/11919628548",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (Polígono 2 Parcela 34)",
+     "id": "26122A00200034",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26122A00200034",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "node/11919628548"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

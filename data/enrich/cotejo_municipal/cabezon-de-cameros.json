@@ -1,0 +1,92 @@
+{
+ "municipio": "Cabezón de Cameros",
+ "comarca": "Camero Viejo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://cabezondecameros.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org); Solo sede electrónica (Gestiona) localizada"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Cabezón+de+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Asunción (Cabezón de Cameros)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-cabezon",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/cabezon-de-cameros-iglesia-de-la.html"
+   ],
+   "nota": "Obra de mampostería con esquinas de sillería de principios del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9718404WM3791N (calle Iglesia, 1), a 3 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de Indiano",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/cabezon-de-cameros-casa-de-indiano.html"
+   ],
+   "nota": "casa de finales del s. XIX: fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de Jesús, María y José",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/cabezon-de-cameros-ermita-de-jesus.html"
+   ],
+   "nota": "ermita del s. XIX, hoy de uso particular: fuera de alcance"
+  },
+  {
+   "nombre": "Yacimiento de Valdemayor",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/03/cabezon-de-cameros.html"
+   ],
+   "nota": "yacimiento de icnitas: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-asuncion-cabezon",
+   "nombre": "Iglesia de la Asunción (Cabezón de Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.19644,
+   "lon": -2.51971,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/cabezon-de-cameros-iglesia-de-la.html"
+   ],
+   "nota": "Obra de mampostería con esquinas de sillería de principios del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9718404WM3791N (calle Iglesia, 1), a 3 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/cabezon-de-cameros-iglesia-de-la.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL IGLESIA 1)",
+     "id": "9718404WM3791N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9718404WM3791N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

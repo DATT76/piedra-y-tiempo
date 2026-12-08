@@ -1,0 +1,145 @@
+{
+ "municipio": "Almarza de Cameros",
+ "comarca": "Camero Nuevo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoalmarzadecameros.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.almarzadecameros.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytoalmarzadecameros.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Almarza+de+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytoalmarzadecameros.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de Santiago (Almarza de Cameros)",
+   "accion": "alta",
+   "id": "ermita-santiago-almarza",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/almarza-de-cameros-ermita-de-santiago.html"
+   ],
+   "nota": "Ermita de los ss. XVI y XVII (blog Por La Rioja). Coordenadas: elemento OSM node/12695333762 («Ermita de Santiago», historic=wayside_shrine), a 2 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de Nuestra Señora del Campillo (Almarza de Cameros)",
+   "accion": "alta",
+   "id": "iglesia-campillo-almarza",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/almarza-de-cameros.html"
+   ],
+   "nota": "Templo del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3340002WM3734S (calle Barrus, 1), que contiene el punto del blog, dentro del edificio OSM way/523812156. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de Nuestra Señora del Valle",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/almarza-de-cameros-ermita-de-nuestra.html"
+   ],
+   "nota": "barroca del s. XVIII según el blog, con imagen del XV; el punto cae en una parcela rústica (26012A00300575) sin edificio en OSM ni uso catastral que confirme la ermita"
+  },
+  {
+   "nombre": "Fuente",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/almarza-de-cameros-fuente.html"
+   ],
+   "nota": "fuente fechada en el s. XIX (1860): fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-santiago-almarza",
+   "nombre": "Ermita de Santiago (Almarza de Cameros)",
+   "tipo": "ermita",
+   "lat": 42.222081,
+   "lon": -2.589371,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/almarza-de-cameros-ermita-de-santiago.html"
+   ],
+   "nota": "Ermita de los ss. XVI y XVII (blog Por La Rioja). Coordenadas: elemento OSM node/12695333762 («Ermita de Santiago», historic=wayside_shrine), a 2 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/almarza-de-cameros-ermita-de-santiago.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "node/12695333762",
+     "url": "https://www.openstreetmap.org/node/12695333762",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "node/12695333762"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-campillo-almarza",
+   "nombre": "Iglesia de Nuestra Señora del Campillo (Almarza de Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.21588,
+   "lon": -2.59789,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/02/almarza-de-cameros.html"
+   ],
+   "nota": "Templo del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3340002WM3734S (calle Barrus, 1), que contiene el punto del blog, dentro del edificio OSM way/523812156. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/02/almarza-de-cameros.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL BARRUS 1)",
+     "id": "3340002WM3734S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3340002WM3734S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/523812156",
+     "url": "https://www.openstreetmap.org/way/523812156",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/523812156"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

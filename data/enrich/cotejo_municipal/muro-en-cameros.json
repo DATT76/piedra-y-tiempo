@@ -1,0 +1,148 @@
+{
+ "municipio": "Muro en Cameros",
+ "comarca": "Camero Viejo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytomuroencameros.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.muroencameros.org/; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://aytomuroencameros.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Muro+en+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytomuroencameros.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de San Esteban",
+   "accion": "existe",
+   "id": "osm-w-1082463811",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/muro-en-cameros.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Cruz del Monte",
+   "accion": "existe",
+   "id": "osm-n-9896238739",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/muro-en-cameros-ermita-de-la-cruz-del.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita del Cerro",
+   "accion": "existe",
+   "id": "osm-w-593116255",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/muro-en-cameros-ermita-de-la-virgen-del.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santa Margarita (Muro en Cameros)",
+   "accion": "alta",
+   "id": "iglesia-santa-margarita-muro",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/muro-en-cameros-iglesia-de-santa.html"
+   ],
+   "nota": "Iglesia de la segunda mitad del s. XVI que aprovecha muros de otra anterior en la sacristía y la parte baja de la torre; el cuerpo superior de la torre es de 1700 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99083727 (building=church), a 17 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Caserón de la calle Manuel Gil Pérez, 8 (Muro en Cameros)",
+   "accion": "alta",
+   "id": "caseron-manuel-gil-perez-8-muro",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/muro-en-cameros-caseron.html"
+   ],
+   "nota": "Casa de tres plantas que mandó construir Marcos Martínez Sáez de Tejada en 1727 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 8950405WM3785S (calle Manuel Gil Pérez, 8, la dirección del blog), a unos 7 m del punto del blog, que cae en el n.º 7. Una sola fuente."
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-santa-margarita-muro",
+   "nombre": "Iglesia de Santa Margarita (Muro en Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.225091,
+   "lon": -2.529624,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/muro-en-cameros-iglesia-de-santa.html"
+   ],
+   "nota": "Iglesia de la segunda mitad del s. XVI que aprovecha muros de otra anterior en la sacristía y la parte baja de la torre; el cuerpo superior de la torre es de 1700 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/99083727 (building=church), a 17 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/muro-en-cameros-iglesia-de-santa.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/99083727",
+     "url": "https://www.openstreetmap.org/way/99083727",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/99083727"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "caseron-manuel-gil-perez-8-muro",
+   "nombre": "Caserón de la calle Manuel Gil Pérez, 8 (Muro en Cameros)",
+   "tipo": "casa_senorial",
+   "lat": 42.22489,
+   "lon": -2.52911,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/muro-en-cameros-caseron.html"
+   ],
+   "nota": "Casa de tres plantas que mandó construir Marcos Martínez Sáez de Tejada en 1727 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 8950405WM3785S (calle Manuel Gil Pérez, 8, la dirección del blog), a unos 7 m del punto del blog, que cae en el n.º 7. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/muro-en-cameros-caseron.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MANUEL GIL PERE 8)",
+     "id": "8950405WM3785S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8950405WM3785S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

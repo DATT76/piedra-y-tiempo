@@ -66,22 +66,22 @@
   },
   {
    "nombre": "Iglesia de San Pedro",
-   "accion": "existe",
+   "accion": "correccion",
    "id": "Q43118796",
    "fuentes": [
     "https://porlarioja.blogspot.com/2025/06/ribafrecha-iglesia-de-san-pedro.html",
     "https://aytoribafrecha.larioja.org/ribafrecha/arte-y-patrimonio/iglesia-de-san-pedro-apostol"
    ],
-   "nota": "coincide con la ficha"
+   "nota": "comarca según el Excel: Logroño (la ficha decía Camero Viejo); corregido en la tanda 4"
   },
   {
    "nombre": "Ermita de la Virgen de la Cuesta",
-   "accion": "existe",
+   "accion": "correccion",
    "id": "Q43119029",
    "fuentes": [
     "https://porlarioja.blogspot.com/2025/07/ribafrecha-ermita-de-la-virgen-de-la.html"
    ],
-   "nota": "coincide con la ficha"
+   "nota": "comarca según el Excel: Logroño (la ficha decía Camero Viejo); corregido en la tanda 4"
   },
   {
    "nombre": "Ermita de San Nicolás",
@@ -183,5 +183,27 @@
    "ruinas": false
   }
  ],
- "correcciones": []
+ "correcciones": [
+  {
+   "id": "Q43118796",
+   "motivo": "comarca según el Excel: Logroño (la ficha decía Camero Viejo); corregido en la tanda 4",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/ribafrecha-iglesia-de-san-pedro.html",
+    "https://aytoribafrecha.larioja.org/ribafrecha/arte-y-patrimonio/iglesia-de-san-pedro-apostol"
+   ],
+   "set": {
+    "comarca": "Logroño"
+   }
+  },
+  {
+   "id": "Q43119029",
+   "motivo": "comarca según el Excel: Logroño (la ficha decía Camero Viejo); corregido en la tanda 4",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/ribafrecha-ermita-de-la-virgen-de-la.html"
+   ],
+   "set": {
+    "comarca": "Logroño"
+   }
+  }
+ ]
 }

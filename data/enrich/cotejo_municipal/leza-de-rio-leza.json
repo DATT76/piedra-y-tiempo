@@ -1,0 +1,190 @@
+{
+ "municipio": "Leza de Río Leza",
+ "comarca": "Camero Viejo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytolezaderioleza.larioja.org/",
+  "redes": {},
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org)"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytolezaderioleza.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Leza+de+Río+Leza",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytolezaderioleza.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de San Martín de Leza",
+   "accion": "existe",
+   "id": "Q52857587",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/leza-de-rio-leza-ermita-de-san-martin.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Virgen del Plano",
+   "accion": "existe",
+   "id": "osm-w-697192534",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/leza-de-rio-leza-ermita-de-la-virgen.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Puente Laidiez",
+   "accion": "existe",
+   "id": "puente-laidiez-ribafrecha",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/leza-de-rio-leza.html"
+   ],
+   "nota": "puente entre los términos de Leza y Ribafrecha, ya dado de alta en Ribafrecha (tanda 3)"
+  },
+  {
+   "nombre": "Iglesia de Santa María la Blanca (Leza de Río Leza)",
+   "accion": "alta",
+   "id": "iglesia-santa-maria-blanca-leza",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/leza-de-rio-leza-iglesia-de-santa-maria.html"
+   ],
+   "nota": "Iglesia de sillería de una nave con crucería de terceletes; los tramos de la nave parecen de la segunda mitad del s. XV, el coro alto y las capillas del segundo tramo de comienzos del XVI y las del primer tramo de hacia 1570, obra de Juan de Alzaga (blog Por La Rioja). Coordenadas: centroide de la p"
+  },
+  {
+   "nombre": "Puente del Molino (Leza de Río Leza)",
+   "accion": "alta",
+   "id": "puente-molino-leza",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/leza-de-rio-leza-puente-del-molino.html"
+   ],
+   "nota": "Puente de piedra caliza del s. XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/672990556 (bridge=yes), a 13 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ayuntamiento",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/leza-de-rio-leza-ayuntamiento.html"
+   ],
+   "nota": "podría ser una torre fuerte medieval reformada en el s. XVIII según el blog; el punto cae en suelo sin edificar y no hay edificio en OSM que lo confirme"
+  },
+  {
+   "nombre": "Ermita del Cristo",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/leza-de-rio-leza-ermita-del-cristo.html"
+   ],
+   "nota": "obra popular del s. XVIII según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Palacio del conde de Torrejón",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/leza-de-rio-leza-palacio-del-conde-de.html"
+   ],
+   "nota": "derruido totalmente según el blog"
+  },
+  {
+   "nombre": "Nevera",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/leza-de-rio-leza-nevera.html"
+   ],
+   "nota": "nevera: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-santa-maria-blanca-leza",
+   "nombre": "Iglesia de Santa María la Blanca (Leza de Río Leza)",
+   "tipo": "iglesia",
+   "lat": 42.32943,
+   "lon": -2.4058,
+   "siglos": [
+    15,
+    16
+   ],
+   "estilos": [
+    "gótico"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/leza-de-rio-leza-iglesia-de-santa-maria.html"
+   ],
+   "nota": "Iglesia de sillería de una nave con crucería de terceletes; los tramos de la nave parecen de la segunda mitad del s. XV, el coro alto y las capillas del segundo tramo de comienzos del XVI y las del primer tramo de hacia 1570, obra de Juan de Alzaga (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9067903WM4896N (travesía de la Cuesta, 3, la dirección del blog), dentro del edificio OSM way/98655184 (building=church). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/leza-de-rio-leza-iglesia-de-santa-maria.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (TR CUESTA 3)",
+     "id": "9067903WM4896N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9067903WM4896N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/98655184",
+     "url": "https://www.openstreetmap.org/way/98655184",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/98655184"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "puente-molino-leza",
+   "nombre": "Puente del Molino (Leza de Río Leza)",
+   "tipo": "puente",
+   "lat": 42.330249,
+   "lon": -2.407867,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/leza-de-rio-leza-puente-del-molino.html"
+   ],
+   "nota": "Puente de piedra caliza del s. XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/672990556 (bridge=yes), a 13 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/leza-de-rio-leza-puente-del-molino.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/672990556",
+     "url": "https://www.openstreetmap.org/way/672990556",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/672990556"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

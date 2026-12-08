@@ -1,0 +1,262 @@
+{
+ "municipio": "Viguera",
+ "comarca": "Camero Nuevo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoviguera.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/106724204081927 (sin confirmar: agregador)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.aytoviguera.org/; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 5,
+ "fuentes": [
+  {
+   "url": "https://aytoviguera.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/106724204081927",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Viguera",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytoviguera.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Puente medieval (Viguera)",
+   "accion": "alta",
+   "id": "puente-medieval-viguera",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/viguera-puente-medieval.html"
+   ],
+   "nota": "Puente de tres arcos del s. XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/276197904 («Puente medieval», bridge=yes), a 8 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Puente de la Central",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/viguera-puente-de-la-central.html"
+   ],
+   "nota": "el blog lo da como otro puente del s. XVI, de cuatro arcos, a 18 m de su punto del Puente medieval; los dos puntos caen junto al mismo tramo OSM (way/276197904) y no se puede separar uno de otro"
+  },
+  {
+   "nombre": "Iglesia de la Asunción (Castañares de las Cuevas, Viguera)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-castanares",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/castanares-de-las-cuevas-viguera.html"
+   ],
+   "nota": "Iglesia del s. XVI en la aldea de Castañares de las Cuevas (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6644801WM3864S, que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Castillo de Castañares de las Cuevas",
+   "accion": "correccion",
+   "id": "Q52850976",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/castanares-de-las-cuevas-viguera.html",
+    "https://www.openstreetmap.org/node/3090770948"
+   ],
+   "nota": "las coordenadas de la ficha caían a 1,8 km del castillo; se toman las del elemento OSM node/3090770948 («Cueva-Castillo de Castañares», ruinas), a 9 m del punto del blog (castillo cueva de los Moros, ss. XII-XIV: coincide)"
+  },
+  {
+   "nombre": "Ermita de la Hermedaña (Viguera)",
+   "accion": "alta",
+   "id": "ermita-hermedana-viguera",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/sorzano-hermita-de-la-hermedana.html"
+   ],
+   "nota": "Ermita de fecha desconocida, anterior a 1398, cuando se celebró en ella un acuerdo de pastos; hacia 1836 se hundió la cubierta (blog Por La Rioja, que la trae en Sorzano). Coordenadas: elemento OSM node/11642951684 («Ermita de La Hermedaña»), a 10 m del punto del blog, dentro del término de Viguera "
+  },
+  {
+   "nombre": "Ermita de la Virgen del Rosario",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/viguera-ermita-de-la-virgen-del-rosario.html"
+   ],
+   "nota": "reedificada sobre una ermita de 1700 y reconstruida en 1890 según el blog: la obra actual queda fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de Santa Lucía (Panzares)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/panzares-viguera.html"
+   ],
+   "nota": "obra del s. XVI reconstruida en 1968 según el blog: la obra actual queda fuera de alcance"
+  },
+  {
+   "nombre": "Chorrón de Viguera",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/viguera-chorron-de-viguera.html"
+   ],
+   "nota": "paraje natural: fuera de alcance"
+  },
+  {
+   "nombre": "Iglesia Parroquial de Nuestra Señora de la Asunción",
+   "accion": "existe",
+   "id": "Q43078786",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/viguera-iglesia-de-la-asuncion.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "San Esteban de Viguera",
+   "accion": "existe",
+   "id": "Q85877488",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/viguera-ermita-de-san-esteban.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Marcos",
+   "accion": "existe",
+   "id": "osm-n-5007358780",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/viguera-ermita-de-san-marcos.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Martín",
+   "accion": "existe",
+   "id": "osm-n-11541686994",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "puente-medieval-viguera",
+   "nombre": "Puente medieval (Viguera)",
+   "tipo": "puente",
+   "lat": 42.31141,
+   "lon": -2.54606,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/viguera-puente-medieval.html"
+   ],
+   "nota": "Puente de tres arcos del s. XVI (blog Por La Rioja). Coordenadas: centroide del tramo de puente OSM way/276197904 («Puente medieval», bridge=yes), a 8 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/viguera-puente-medieval.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/276197904",
+     "url": "https://www.openstreetmap.org/way/276197904",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/276197904"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-asuncion-castanares",
+   "nombre": "Iglesia de la Asunción (Castañares de las Cuevas, Viguera)",
+   "tipo": "iglesia",
+   "lat": 42.30956,
+   "lon": -2.55513,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/castanares-de-las-cuevas-viguera.html"
+   ],
+   "nota": "Iglesia del s. XVI en la aldea de Castañares de las Cuevas (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6644801WM3864S, que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/castanares-de-las-cuevas-viguera.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (Castañares de las Cuevas)",
+     "id": "6644801WM3864S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6644801WM3864S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-hermedana-viguera",
+   "nombre": "Ermita de la Hermedaña (Viguera)",
+   "tipo": "ermita",
+   "lat": 42.325137,
+   "lon": -2.597079,
+   "siglos": [
+    14
+   ],
+   "estilos": [],
+   "conf": "baja",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/sorzano-hermita-de-la-hermedana.html"
+   ],
+   "nota": "Ermita de fecha desconocida, anterior a 1398, cuando se celebró en ella un acuerdo de pastos; hacia 1836 se hundió la cubierta (blog Por La Rioja, que la trae en Sorzano). Coordenadas: elemento OSM node/11642951684 («Ermita de La Hermedaña»), a 10 m del punto del blog, dentro del término de Viguera según Catastro. Una sola fuente y datación por una sola mención documental.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/sorzano-hermita-de-la-hermedana.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "node/11642951684",
+     "url": "https://www.openstreetmap.org/node/11642951684",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "node/11642951684"
+   ],
+   "ruinas": true,
+   "estado": "En ruinas"
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q52850976",
+   "motivo": "las coordenadas de la ficha caían a 1,8 km del castillo; se toman las del elemento OSM node/3090770948 («Cueva-Castillo de Castañares», ruinas), a 9 m del punto del blog (castillo cueva de los Moros, ss. XII-XIV: coincide)",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/04/castanares-de-las-cuevas-viguera.html",
+    "https://www.openstreetmap.org/node/3090770948"
+   ],
+   "set": {
+    "lat": 42.312111,
+    "lon": -2.556641
+   }
+  }
+ ],
+ "nota": "la Ermita de la Hermedaña, que el blog trae en Sorzano (duda de la tanda 3), cae en el término de Viguera y se da de alta aquí"
+}

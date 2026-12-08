@@ -1,0 +1,311 @@
+{
+ "municipio": "Villanueva de Cameros",
+ "comarca": "Camero Nuevo",
+ "tanda": "4",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytovillanuevadecameros.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.villanuevadecameros.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytovillanuevadecameros.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Villanueva+de+Cameros",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://aytovillanuevadecameros.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "la web no responde desde esta máquina (error TLS); no se ha podido leer"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de San Miguel (Villanueva de Cameros)",
+   "accion": "alta",
+   "id": "ermita-san-miguel-villanueva",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-ermita-de-san.html"
+   ],
+   "nota": "Ermita del s. XVIII (blog Por La Rioja). Coordenadas: centroide del elemento OSM way/101815205 (historic=wayside_shrine), a 7 m del punto del blog, que cae en la parcela catastral de uso religioso 8960301WM2686S. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de San Antón (Villanueva de Cameros)",
+   "accion": "alta",
+   "id": "ermita-san-anton-villanueva",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/villanueva-de-cameros-ermita-de-san.html"
+   ],
+   "nota": "Ermita del s. XVI con crucero de 1535 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9085303WM2698N, que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de San Martín (Villanueva de Cameros)",
+   "accion": "alta",
+   "id": "iglesia-san-martin-villanueva",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-iglesia-de-san.html"
+   ],
+   "nota": "Iglesia de mediados del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9080901WM2698S, que contiene el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Puente Chico (Villanueva de Cameros)",
+   "accion": "alta",
+   "id": "puente-chico-villanueva",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-puente-chico.html"
+   ],
+   "nota": "Puente del s. XVIII sobre el arroyo de los Albercos (blog Por La Rioja). Coordenadas: elemento OSM node/11903889071 (historic=puente, «Puente Chico sobre el arroyo de los Albercos»), a 5 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de Lollano (Villanueva de Cameros)",
+   "accion": "alta",
+   "id": "ermita-lollano-villanueva",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-ermita-de-lollano.html"
+   ],
+   "nota": "Ermita del s. XVIII (blog Por La Rioja). Coordenadas: elemento OSM node/11258270733 («De Lollano», historic=wayside_shrine), a 12 m del punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de Nuestra señora de los Nogales",
+   "accion": "existe",
+   "id": "osm-w-101815347",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-ermita-de-la.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "iglesia de Santa María del Valle (Aldeanueva de Cameros)",
+   "accion": "existe",
+   "id": "Q126708772",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/aldeanueva-de-cameros-villanueva-de_60.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de El Hoyo",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-ermita-de-el-hoyo.html"
+   ],
+   "nota": "el elemento OSM más cercano está a 45 m del punto del blog; no se puede confirmar la ubicación"
+  },
+  {
+   "nombre": "Ermita de Santa Ana (Aldeanueva de Cameros)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/aldeanueva-de-cameros-villanueva-de.html"
+   ],
+   "nota": "rehecha en 1775-1778 según el blog; el punto cae en una parcela rústica de uso agrario sin edificio en OSM"
+  },
+  {
+   "nombre": "Puente (Aldeanueva de Cameros)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/aldeanueva-de-cameros-villanueva-de.html"
+   ],
+   "nota": "s. XVI según el blog; el punto del blog cae en una parcela rústica sin edificio en OSM; no se puede verificar la ubicación"
+  },
+  {
+   "nombre": "Escuelas (Aldeanueva de Cameros)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/aldeanueva-de-cameros-villanueva-de_21.html"
+   ],
+   "nota": "de finales del s. XVIII según el blog, que no da dirección; el punto cae en la parcela residencial de la calle Iglesias, 6 (1661401WM3616S) y no hay forma de confirmar que sea ese edificio"
+  },
+  {
+   "nombre": "Antiguas escuelas",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-antiguas-escuelas.html"
+   ],
+   "nota": "edificio de 1859: fuera de alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-san-miguel-villanueva",
+   "nombre": "Ermita de San Miguel (Villanueva de Cameros)",
+   "tipo": "ermita",
+   "lat": 42.167798,
+   "lon": -2.651166,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-ermita-de-san.html"
+   ],
+   "nota": "Ermita del s. XVIII (blog Por La Rioja). Coordenadas: centroide del elemento OSM way/101815205 (historic=wayside_shrine), a 7 m del punto del blog, que cae en la parcela catastral de uso religioso 8960301WM2686S. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-ermita-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/101815205",
+     "url": "https://www.openstreetmap.org/way/101815205",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (Villanueva de Cameros)",
+     "id": "8960301WM2686S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8960301WM2686S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/101815205"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-san-anton-villanueva",
+   "nombre": "Ermita de San Antón (Villanueva de Cameros)",
+   "tipo": "ermita",
+   "lat": 42.16626,
+   "lon": -2.65053,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/villanueva-de-cameros-ermita-de-san.html"
+   ],
+   "nota": "Ermita del s. XVI con crucero de 1535 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9085303WM2698N, que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/villanueva-de-cameros-ermita-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (Villanueva de Cameros)",
+     "id": "9085303WM2698N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9085303WM2698N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-san-martin-villanueva",
+   "nombre": "Iglesia de San Martín (Villanueva de Cameros)",
+   "tipo": "iglesia",
+   "lat": 42.16927,
+   "lon": -2.6496,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-iglesia-de-san.html"
+   ],
+   "nota": "Iglesia de mediados del s. XVI (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9080901WM2698S, que contiene el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-iglesia-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (Villanueva de Cameros)",
+     "id": "9080901WM2698S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9080901WM2698S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "puente-chico-villanueva",
+   "nombre": "Puente Chico (Villanueva de Cameros)",
+   "tipo": "puente",
+   "lat": 42.166988,
+   "lon": -2.651181,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-puente-chico.html"
+   ],
+   "nota": "Puente del s. XVIII sobre el arroyo de los Albercos (blog Por La Rioja). Coordenadas: elemento OSM node/11903889071 (historic=puente, «Puente Chico sobre el arroyo de los Albercos»), a 5 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-puente-chico.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "node/11903889071",
+     "url": "https://www.openstreetmap.org/node/11903889071",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "node/11903889071"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-lollano-villanueva",
+   "nombre": "Ermita de Lollano (Villanueva de Cameros)",
+   "tipo": "ermita",
+   "lat": 42.148017,
+   "lon": -2.66316,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-ermita-de-lollano.html"
+   ],
+   "nota": "Ermita del s. XVIII (blog Por La Rioja). Coordenadas: elemento OSM node/11258270733 («De Lollano», historic=wayside_shrine), a 12 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/villanueva-de-cameros-ermita-de-lollano.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "node/11258270733",
+     "url": "https://www.openstreetmap.org/node/11258270733",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "node/11258270733"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}
