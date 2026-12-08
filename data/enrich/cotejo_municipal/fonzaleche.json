@@ -1,0 +1,179 @@
+{
+ "municipio": "Fonzaleche",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://fonzaleche.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Fonzaleche/100064650343569",
+   "instagram": "https://www.instagram.com/fonzaleche",
+   "youtube": "https://www.youtube.com/@AytoFonzalecheVillaseca"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.fonzaleche.es"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://fonzaleche.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/people/Fonzaleche/100064650343569",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/fonzaleche",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/@AytoFonzalecheVillaseca",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://fonzaleche.es/lugrares-de-interes-fonzaleche/",
+   "tipo": "web municipal: lugares de interés de Fonzaleche",
+   "leida": true
+  },
+  {
+   "url": "https://fonzaleche.es/lugares-de-interes-villaseca/",
+   "tipo": "web municipal: lugares de interés de Villaseca",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Fonzaleche",
+   "tipo": "blog Por La Rioja (incluye Villaseca)",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Martín",
+   "accion": "existe",
+   "id": "osm-w-97123747",
+   "fuentes": [
+    "https://fonzaleche.es/lugrares-de-interes-fonzaleche/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Rollo de Villaseca (1743)",
+   "accion": "existe",
+   "id": "Q56190274",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/villaseca-fonzaleche.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Román (Villaseca)",
+   "accion": "alta",
+   "id": "iglesia-san-roman-villaseca",
+   "fuentes": [
+    "https://fonzaleche.es/lugares-de-interes-villaseca/",
+    "https://porlarioja.blogspot.com/2025/09/villaseca-fonzaleche-iglesia-de-san.html"
+   ],
+   "nota": "Iglesia rural del románico tardío de la aldea de Villaseca. El blog Por La Rioja la da de finales del s. XII, con obras que siguieron hasta el s. XV, capillas laterales del XVI y remate de la torre del XVIII; la web municipal, de comienzos del s. XIII. Coordenadas: centroide de la parcela catastral "
+  },
+  {
+   "nombre": "Ermita de la Virgen de la Cuesta (ss. XVI-XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/villaseca-fonzaleche-ermita-de-la.html"
+   ],
+   "nota": "el punto del blog cae en una parcela agraria pequeña, sin edificio en OSM"
+  },
+  {
+   "nombre": "Arco de la muralla de Villaseca (s. XV)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/villaseca-fonzaleche-arco-de-la-muralla.html"
+   ],
+   "nota": "solo el punto del blog, sin elemento en OSM"
+  },
+  {
+   "nombre": "Palacio de la condesa de Berberana / Casa del Mayorazgo",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/fonzaleche.html",
+    "https://fonzaleche.es/lugrares-de-interes-fonzaleche/"
+   ],
+   "nota": "s. XVII (blog) o finales del XV y comienzos del XVI (web): sin coordenadas"
+  },
+  {
+   "nombre": "Ermita de San Andrés",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/fonzaleche-ermita-de-san-andres.html"
+   ],
+   "nota": "ruinas de una ermita del s. XIX"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-roman-villaseca",
+   "nombre": "Iglesia de San Román (Villaseca)",
+   "tipo": "iglesia",
+   "lat": 42.598554,
+   "lon": -2.977829,
+   "siglos": [
+    12,
+    13,
+    15,
+    16,
+    18
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://fonzaleche.es/lugares-de-interes-villaseca/",
+    "https://porlarioja.blogspot.com/2025/09/villaseca-fonzaleche-iglesia-de-san.html"
+   ],
+   "nota": "Iglesia rural del románico tardío de la aldea de Villaseca. El blog Por La Rioja la da de finales del s. XII, con obras que siguieron hasta el s. XV, capillas laterales del XVI y remate de la torre del XVIII; la web municipal, de comienzos del s. XIII. Coordenadas: centroide de la parcela catastral de uso religioso 1964210WN0116S (calle Iglesia, 4, Villaseca), 42.598554,-2.977829, donde cae el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "fonzaleche.es",
+     "id": null,
+     "url": "https://fonzaleche.es/lugares-de-interes-villaseca/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/villaseca-fonzaleche-iglesia-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL IGLESIA-VILLASECA 4, uso religioso)",
+     "id": "1964210WN0116S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1964210WN0116S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.598682,-2.977851)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/villaseca-fonzaleche-iglesia-de-san.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false,
+   "segun": {
+    "es": "Según algunas fuentes, de finales del s. XII; según otras, de comienzos del s. XIII.",
+    "en": "According to some sources, late 12th century; according to others, early 13th century.",
+    "fr": "Selon certaines sources, fin du XIIe siècle ; selon d’autres, début du XIIIe siècle."
+   }
+  }
+ ],
+ "correcciones": []
+}

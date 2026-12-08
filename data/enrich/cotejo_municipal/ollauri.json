@@ -1,0 +1,242 @@
+{
+ "municipio": "Ollauri",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://ollauri.com/",
+  "redes": {
+   "instagram": "https://www.instagram.com/_ollauri"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ollauri.com; otra web: https://www.ollauri.es/"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://ollauri.com/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.instagram.com/_ollauri",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://ollauri.com/historia/index.html",
+   "tipo": "web municipal (solo historia)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Ollauri",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Salvador",
+   "accion": "existe",
+   "id": "osm-w-823853684",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/search?q=Ollauri"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Santa Eulalia",
+   "accion": "existe",
+   "id": "osm-w-823861995",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/search?q=Ollauri"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Palacio de los Condes de Rodezno",
+   "accion": "alta",
+   "id": "palacio-condes-rodezno-ollauri",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ollauri-palacio-de-los-condes-de-rodezno.html"
+   ],
+   "nota": "Palacio de sillería del s. XVIII en la calle Carnicería (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3792006WN1130S (calle Carnicería, 8), 42.542326,-2.834038, donde cae el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Palacio del Marqués de Terán",
+   "accion": "alta",
+   "id": "palacio-marques-teran-ollauri",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/ollauri.html"
+   ],
+   "nota": "Palacio de sillería del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3892901WN1130S (plaza de la Paz, 5; 1.792 m²), 42.542766,-2.832722, donde cae el punto del blog y que contiene el edificio OSM way/823860016 (historic=manor). Una sola fuente."
+  },
+  {
+   "nombre": "Antigua posada de Ollauri",
+   "accion": "alta",
+   "id": "antigua-posada-ollauri",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ollauri-antigua-posada.html"
+   ],
+   "nota": "Casa de sillería del s. XVIII que fue la antigua posada, en la calle Groizard, 14 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3791408WN1130S (calle Groizard, 14), 42.542109,-2.833544. Una sola fuente."
+  },
+  {
+   "nombre": "Palacio de Pobes (s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ollauri-palacio-de-pobes.html"
+   ],
+   "nota": "el punto del blog cae dentro de la iglesia: no hay ubicación fiable"
+  },
+  {
+   "nombre": "Palacio del Conde de Portalegre",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ollauri-palacio-del-conde-de-portalegre.html"
+   ],
+   "nota": "el texto del blog describe una iglesia (torre, capillas, altar mayor de 1690): datos no fiables"
+  },
+  {
+   "nombre": "Ayuntamiento",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ollauri-ayuntamiento.html"
+   ],
+   "nota": "s. XIX"
+  },
+  {
+   "nombre": "Casa de Federico Paternina",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ollauri-casa-de-federico-paternina.html"
+   ],
+   "nota": "1896"
+  }
+ ],
+ "altas": [
+  {
+   "id": "palacio-condes-rodezno-ollauri",
+   "nombre": "Palacio de los Condes de Rodezno",
+   "tipo": "palacio",
+   "lat": 42.542326,
+   "lon": -2.834038,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/ollauri-palacio-de-los-condes-de-rodezno.html"
+   ],
+   "nota": "Palacio de sillería del s. XVIII en la calle Carnicería (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3792006WN1130S (calle Carnicería, 8), 42.542326,-2.834038, donde cae el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/ollauri-palacio-de-los-condes-de-rodezno.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL CARNICERIA 8)",
+     "id": "3792006WN1130S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3792006WN1130S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.542314,-2.833881)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/ollauri-palacio-de-los-condes-de-rodezno.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "palacio-marques-teran-ollauri",
+   "nombre": "Palacio del Marqués de Terán",
+   "tipo": "palacio",
+   "lat": 42.542766,
+   "lon": -2.832722,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/03/ollauri.html"
+   ],
+   "nota": "Palacio de sillería del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3892901WN1130S (plaza de la Paz, 5; 1.792 m²), 42.542766,-2.832722, donde cae el punto del blog y que contiene el edificio OSM way/823860016 (historic=manor). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/03/ollauri.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ DE LA PAZ 5)",
+     "id": "3892901WN1130S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3892901WN1130S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/823860016",
+     "url": "https://www.openstreetmap.org/way/823860016",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.542426,-2.832541)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/03/ollauri.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/823860016"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "antigua-posada-ollauri",
+   "nombre": "Antigua posada de Ollauri",
+   "tipo": "casa_senorial",
+   "lat": 42.542109,
+   "lon": -2.833544,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/ollauri-antigua-posada.html"
+   ],
+   "nota": "Casa de sillería del s. XVIII que fue la antigua posada, en la calle Groizard, 14 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3791408WN1130S (calle Groizard, 14), 42.542109,-2.833544. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/ollauri-antigua-posada.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL GROIZARD 14)",
+     "id": "3791408WN1130S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3791408WN1130S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.542085,-2.833418)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/ollauri-antigua-posada.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

@@ -1,0 +1,141 @@
+{
+ "municipio": "Rodezno",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytorodezno.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=100089994108380",
+   "x/twitter": "https://x.com/rodeznoAyto",
+   "youtube": "https://www.youtube.com/channel/UCr8Ezzcf7PgIPsbRfbzz9GQ"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ayuntamientorodezno.org/; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://aytorodezno.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/profile.php?id=100089994108380",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/rodeznoAyto",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCr8Ezzcf7PgIPsbRfbzz9GQ",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://aytorodezno.larioja.org/turismo/historia-y-arte",
+   "tipo": "web municipal: historia y arte",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Rodezno",
+   "tipo": "blog Por La Rioja (incluye Cuzcurritilla)",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Asunción",
+   "accion": "existe",
+   "id": "osm-w-276178315",
+   "fuentes": [
+    "https://aytorodezno.larioja.org/turismo/historia-y-arte"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Martín (Cuzcurritilla)",
+   "accion": "alta",
+   "id": "osm-w-823853686",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/cuzcurritilla-rodezno.html"
+   ],
+   "nota": "Iglesia de sillería del barrio de Cuzcurritilla, de la primera mitad del s. XVI, con nave de dos tramos, cabecera rectangular y torre de un cuerpo; la sacristía es del s. XVIII. Está medio abandonada (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/823853686 («Iglesia de San Martín»)"
+  },
+  {
+   "nombre": "Monasterio de Santa María (Cuzcurritilla)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytorodezno.larioja.org/turismo/historia-y-arte",
+    "https://porlarioja.blogspot.com/2026/03/cuzcurritilla-rodezno-monasterio-santa.html"
+   ],
+   "nota": "edificio de sillería del s. XVI, abandonado (web municipal y blog); el punto del blog no cae en edificio de OSM ni Catastro"
+  },
+  {
+   "nombre": "Casa palacio (s. XVIII o antes)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytorodezno.larioja.org/turismo/historia-y-arte"
+   ],
+   "nota": "la web municipal no da su ubicación"
+  },
+  {
+   "nombre": "Ermita de la Virgen de Olartia",
+   "accion": "descartado",
+   "fuentes": [
+    "https://aytorodezno.larioja.org/turismo/historia-y-arte"
+   ],
+   "nota": "reconstruida a comienzos del s. XIX (ya excluida)"
+  }
+ ],
+ "altas": [
+  {
+   "id": "osm-w-823853686",
+   "nombre": "Iglesia de San Martín (Cuzcurritilla)",
+   "tipo": "iglesia",
+   "lat": 42.544938,
+   "lon": -2.848085,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/04/cuzcurritilla-rodezno.html"
+   ],
+   "nota": "Iglesia de sillería del barrio de Cuzcurritilla, de la primera mitad del s. XVI, con nave de dos tramos, cabecera rectangular y torre de un cuerpo; la sacristía es del s. XVIII. Está medio abandonada (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/823853686 («Iglesia de San Martín»), 42.544938,-2.848085; el blog da 42.544815,-2.848066 (a 13 m).",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/04/cuzcurritilla-rodezno.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/823853686",
+     "url": "https://www.openstreetmap.org/way/823853686",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.544815,-2.848066)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/04/cuzcurritilla-rodezno.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/823853686"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

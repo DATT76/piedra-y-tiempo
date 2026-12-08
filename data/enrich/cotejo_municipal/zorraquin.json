@@ -1,0 +1,86 @@
+{
+ "municipio": "Zorraquín",
+ "comarca": "Ezcaray",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.zorraquin.es/",
+  "redes": {
+   "otras": "Sede electrónica: https://zorraquin.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.zorraquin.org"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://www.zorraquin.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.zorraquin.es/arte/",
+   "tipo": "web municipal: arte",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Zorraquín",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Esteban",
+   "accion": "correccion",
+   "id": "Q142340910",
+   "fuentes": [
+    "https://www.zorraquin.es/arte/"
+   ],
+   "nota": "la web municipal describe fases posteriores: presbiterio gótico de los ss. XV-XVI y espadaña ampliada en el s. XVII sobre la fábrica románica"
+  },
+  {
+   "nombre": "Ermita de San Sebastián, en ruinas",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/zorraquin-ermita-de-san-sebastian.html"
+   ],
+   "nota": "s. XVI (blog); el punto cae en parcela agraria, sin edificio en OSM"
+  },
+  {
+   "nombre": "Ermita de San Vítores (restos)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/zorraquin-ermita-de-san-vitores.html"
+   ],
+   "nota": "origen desconocido y sin coordenadas (blog)"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "Q142340910",
+   "motivo": "la web municipal describe fases posteriores: presbiterio gótico de los ss. XV-XVI y espadaña ampliada en el s. XVII sobre la fábrica románica",
+   "src": [
+    "https://www.zorraquin.es/arte/"
+   ],
+   "datacion": {
+    "siglos": [
+     12,
+     15,
+     16,
+     17
+    ],
+    "estilos": [
+     "románico",
+     "gótico"
+    ],
+    "conf": "alta",
+    "src": [
+     "https://www.zorraquin.es/arte/"
+    ],
+    "nota": "Iglesia románica (puerta de medio punto con capitel que se identifica con San Vítores) con presbiterio gótico de los ss. XV-XVI y espadaña convertida en falsa torre en el s. XVII. Conserva una celosía mozárabe de piedra calada del s. X sobre el altar mayor (web municipal)."
+   }
+  }
+ ]
+}

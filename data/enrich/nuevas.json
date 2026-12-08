@@ -826,5 +826,2421 @@
         "licencia": "ODbL"
       }
     ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [
+      "way/1165427749"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ábalos)",
+    "municipio": "Ábalos",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-san-roque-abalos",
+    "nombre": "Ermita de San Roque (Ábalos)",
+    "tipo": "ermita",
+    "lat": 42.56487,
+    "lon": -2.715534,
+    "estado": "Parcialmente en ruinas",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/abalos-ermita-de-san-roque.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1165427749",
+        "url": "https://www.openstreetmap.org/way/1165427749",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.564860,-2.715503)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/abalos-ermita-de-san-roque.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ábalos)",
+    "municipio": "Ábalos",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-familia-hornillos-abalos",
+    "nombre": "Casa de la Familia Hornillos",
+    "tipo": "casa_senorial",
+    "lat": 42.572907,
+    "lon": -2.70975,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-la-familia-hornillos.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ FERMIN GURBINDO 2)",
+        "id": "3936001WN2133N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3936001WN2133N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ábalos)",
+    "municipio": "Ábalos",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-de-guardia-abalos",
+    "nombre": "Casa de Guardia o de las Verjas",
+    "tipo": "casa_senorial",
+    "lat": 42.573532,
+    "lon": -2.710003,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-guardia-o-de-las-verjas.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ MARTIN FDEZ DE NAVARRETE 3)",
+        "id": "3937013WN2133N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3937013WN2133N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1573228001"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Anguciana)",
+    "municipio": "Anguciana",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-1573228001",
+    "nombre": "Ermita de la Concepción",
+    "tipo": "ermita",
+    "lat": 42.572282,
+    "lon": -2.897845,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/anguciana-ermita-de-la-concepcion.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1573228001",
+        "url": "https://www.openstreetmap.org/way/1573228001",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.572282,-2.898058)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/anguciana-ermita-de-la-concepcion.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Briñas)",
+    "municipio": "Briñas",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-plaza-constitucion-1-brinas",
+    "nombre": "Casa de la Plaza de la Constitución, 1",
+    "tipo": "casa_senorial",
+    "lat": 42.601172,
+    "lon": -2.831352,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/brinas-casa-plaza-de-la-constitucion-n-1.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "brinas.es",
+        "id": null,
+        "url": "https://www.brinas.es/arquitectura-y-patrimonio/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ CONSTITUCION 1)",
+        "id": "3867901WN1136N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3867901WN1136N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Briñas)",
+    "municipio": "Briñas",
+    "estilos": [],
+    "siglos": [],
+    "id": "casona-calle-real-12-brinas",
+    "nombre": "Casona de la Calle Real, 12",
+    "tipo": "casa_senorial",
+    "lat": 42.601189,
+    "lon": -2.831897,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/brinas-casona-calle-real-n-12.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "brinas.es",
+        "id": null,
+        "url": "https://www.brinas.es/arquitectura-y-patrimonio/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL REAL 12)",
+        "id": "3867605WN1136N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3867605WN1136N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": "Q126708667",
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Briñas)",
+    "municipio": "Briñas",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-san-marcelo-brinas",
+    "nombre": "Ermita de San Marcelo",
+    "tipo": "ermita",
+    "lat": 42.60071,
+    "lon": -2.832786,
+    "estado": "Ruinas sin datos",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/brinas-ermita-de-san-marcelo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "brinas.es",
+        "id": null,
+        "url": "https://www.brinas.es/arquitectura-y-patrimonio/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL SAN MARCELO 10, solar)",
+        "id": "3867022WN1136N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3867022WN1136N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.600727,-2.832806)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/brinas-ermita-de-san-marcelo.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [
+      "way/1575595658"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Briones)",
+    "municipio": "Briones",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-san-andres-briones",
+    "nombre": "Ermita de San Andrés (Briones)",
+    "tipo": "ermita",
+    "lat": 42.550023,
+    "lon": -2.787673,
+    "estado": "Ruinas sin datos",
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/briones-ermita-de-san-andres.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1575595658",
+        "url": "https://www.openstreetmap.org/way/1575595658",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.549867,-2.787974)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/briones-ermita-de-san-andres.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "osm": [
+      "way/1424852427"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Casalarreina)",
+    "municipio": "Casalarreina",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-condestables-casalarreina",
+    "nombre": "Palacio de los Condestables de Castilla",
+    "tipo": "palacio",
+    "lat": 42.549068,
+    "lon": -2.912913,
+    "estado": "Parcialmente en ruinas",
+    "fuentes": [
+      {
+        "fuente": "Turismo Casalarreina (Ayuntamiento)",
+        "id": null,
+        "url": "https://turismocasalarreina.es/recursos/palacio-de-los-condestables-de-castilla/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "casalarreina.es",
+        "id": null,
+        "url": "https://www.casalarreina.es/lugar-de-interes/palacio-de-los-condestables-de-castilla/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-condestables.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1424852427",
+        "url": "https://www.openstreetmap.org/way/1424852427",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (AV DE LA PAZ 21)",
+        "id": "7210007WN0171S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7210007WN0171S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.549014,-2.912743)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-condestables.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/674331920"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Casalarreina)",
+    "municipio": "Casalarreina",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-pobes-casalarreina",
+    "nombre": "Palacio del Marqués de Pobes-Vargas",
+    "tipo": "palacio",
+    "lat": 42.547548,
+    "lon": -2.912736,
+    "fuentes": [
+      {
+        "fuente": "Turismo Casalarreina (Ayuntamiento)",
+        "id": null,
+        "url": "https://turismocasalarreina.es/recursos/palacio-del-marques-de-pobes-vargas/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "casalarreina.es",
+        "id": null,
+        "url": "https://www.casalarreina.es/lugar-de-interes/palacio-de-pobes-siglo-xviii/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-pobes.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/674331920",
+        "url": "https://www.openstreetmap.org/way/674331920",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (PZ DE LA FLORIDA 11)",
+        "id": "7207401WN0170N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7207401WN0170N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.547615,-2.912624)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-pobes.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1507499257"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Casalarreina)",
+    "municipio": "Casalarreina",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-marques-del-puerto-casalarreina",
+    "nombre": "Casa Palacio Marqués del Puerto",
+    "tipo": "casa_senorial",
+    "lat": 42.548667,
+    "lon": -2.911888,
+    "fuentes": [
+      {
+        "fuente": "Turismo Casalarreina (Ayuntamiento)",
+        "id": null,
+        "url": "https://turismocasalarreina.es/recursos/casa-palacio-marques-del-puerto/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1507499257",
+        "url": "https://www.openstreetmap.org/way/1507499257",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (CL SAN VITORES 1)",
+        "id": "7309101WN0170N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7309101WN0170N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": "Q43115940",
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/406149452"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Cihuri)",
+    "municipio": "Cihuri",
+    "estilos": [],
+    "siglos": [],
+    "id": "Q43115940",
+    "nombre": "Puente del Priorato (puente romano de Cihuri)",
+    "tipo": "puente",
+    "lat": 42.568485,
+    "lon": -2.919573,
+    "fuentes": [
+      {
+        "fuente": "aytocihuri.larioja.org",
+        "id": null,
+        "url": "https://aytocihuri.larioja.org/cihuri/arte/arte-en-cihuri",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/cihuri-puente-del-priorato.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/406149452",
+        "url": "https://www.openstreetmap.org/way/406149452",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.568507,-2.919664)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/cihuri-puente-del-priorato.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/78510411"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Cuzcurrita de Río Tirón)",
+    "municipio": "Cuzcurrita de Río Tirón",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-cuzcurrita",
+    "nombre": "Puente de Cuzcurrita",
+    "tipo": "puente",
+    "lat": 42.540723,
+    "lon": -2.964469,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-puente.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/78510411",
+        "url": "https://www.openstreetmap.org/way/78510411",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.540787,-2.964540)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-puente.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Cuzcurrita de Río Tirón)",
+    "municipio": "Cuzcurrita de Río Tirón",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-tironcillo-cuzcurrita",
+    "nombre": "Ermita de Nuestra Señora de Tironcillo",
+    "tipo": "ermita",
+    "lat": 42.559026,
+    "lon": -2.936537,
+    "fuentes": [
+      {
+        "fuente": "cuzcurrita.es",
+        "id": null,
+        "url": "https://cuzcurrita.es/monumentos/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-ermita-de_3.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (DS CUZCURRITA 58, Tironcillo)",
+        "id": "26056A50205035",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26056A50205035",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.559039,-2.936351)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-ermita-de_3.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Cuzcurrita de Río Tirón)",
+    "municipio": "Cuzcurrita de Río Tirón",
+    "estilos": [],
+    "siglos": [],
+    "id": "casona-calle-nueva-7-cuzcurrita",
+    "nombre": "Casona de la Calle Nueva, 7",
+    "tipo": "casa_senorial",
+    "lat": 42.542379,
+    "lon": -2.963618,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-casona-calle_15.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "cuzcurrita.es",
+        "id": null,
+        "url": "https://cuzcurrita.es/monumentos/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL NUEVA 7)",
+        "id": "3002704WN0130S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3002704WN0130S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Cuzcurrita de Río Tirón)",
+    "municipio": "Cuzcurrita de Río Tirón",
+    "estilos": [],
+    "siglos": [],
+    "id": "casona-calle-mayor-2-cuzcurrita",
+    "nombre": "Casona de la Calle Mayor, 2",
+    "tipo": "casa_senorial",
+    "lat": 42.541305,
+    "lon": -2.964723,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-casona-calle_3.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAYOR 2)",
+        "id": "3001010WN0130S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3001010WN0130S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/89693104"
+    ],
+    "comarca": "Ezcaray",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ezcaray)",
+    "municipio": "Ezcaray",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-canto-ezcaray",
+    "nombre": "Puente Canto",
+    "tipo": "puente",
+    "lat": 42.32053,
+    "lon": -3.013303,
+    "fuentes": [
+      {
+        "fuente": "ezcaray.org",
+        "id": null,
+        "url": "https://www.ezcaray.org/plano-turistico/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-del-canto.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/89693104",
+        "url": "https://www.openstreetmap.org/way/89693104",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.320532,-3.013335)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-del-canto.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/248368419"
+    ],
+    "comarca": "Ezcaray",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ezcaray)",
+    "municipio": "Ezcaray",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-arandia-ezcaray",
+    "nombre": "Puente Arandia",
+    "tipo": "puente",
+    "lat": 42.324568,
+    "lon": -3.011476,
+    "fuentes": [
+      {
+        "fuente": "ezcaray.org",
+        "id": null,
+        "url": "https://www.ezcaray.org/plano-turistico/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-de-alandia.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/248368419",
+        "url": "https://www.openstreetmap.org/way/248368419",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.324581,-3.011475)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-de-alandia.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1562234551"
+    ],
+    "comarca": "Ezcaray",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ezcaray)",
+    "municipio": "Ezcaray",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-1562234551",
+    "nombre": "Casa de los Orduña o de los Cuezva",
+    "tipo": "casa_senorial",
+    "lat": 42.323938,
+    "lon": -3.015891,
+    "fuentes": [
+      {
+        "fuente": "ezcaray.org",
+        "id": null,
+        "url": "https://www.ezcaray.org/plano-turistico/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-cuezva.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1562234551",
+        "url": "https://www.openstreetmap.org/way/1562234551",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.323935,-3.015661)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-cuezva.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Ezcaray",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ezcaray)",
+    "municipio": "Ezcaray",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-masip-ezcaray",
+    "nombre": "Casa de los Masip",
+    "tipo": "casa_senorial",
+    "lat": 42.324988,
+    "lon": -3.015381,
+    "fuentes": [
+      {
+        "fuente": "ezcaray.org",
+        "id": null,
+        "url": "https://www.ezcaray.org/plano-turistico/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-masip.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL ARMANDO BUSCARINI 1)",
+        "id": "8861001VM9886S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8861001VM9886S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.324919,-3.015200)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-masip.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/447285606"
+    ],
+    "comarca": "Ezcaray",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ezcaray)",
+    "municipio": "Ezcaray",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-447285606",
+    "nombre": "Casa de los Gil de la Cuesta",
+    "tipo": "casa_senorial",
+    "lat": 42.326243,
+    "lon": -3.014087,
+    "fuentes": [
+      {
+        "fuente": "ezcaray.org",
+        "id": null,
+        "url": "https://www.ezcaray.org/plano-turistico/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-gil-de-la-cuesta.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/447285606",
+        "url": "https://www.openstreetmap.org/way/447285606",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.326214,-3.014259)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-gil-de-la-cuesta.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/447285607"
+    ],
+    "comarca": "Ezcaray",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ezcaray)",
+    "municipio": "Ezcaray",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-447285607",
+    "nombre": "Casa parroquial de Ezcaray",
+    "tipo": "casa_senorial",
+    "lat": 42.326464,
+    "lon": -3.014373,
+    "fuentes": [
+      {
+        "fuente": "ezcaray.org",
+        "id": null,
+        "url": "https://www.ezcaray.org/plano-turistico/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-parroquial.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/447285607",
+        "url": "https://www.openstreetmap.org/way/447285607",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.326405,-3.014212)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-parroquial.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "node/3241054151"
+    ],
+    "comarca": "Ezcaray",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ezcaray)",
+    "municipio": "Ezcaray",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-azcarate-ezcaray",
+    "nombre": "Palacio Azcárate",
+    "tipo": "palacio",
+    "lat": 42.325869,
+    "lon": -3.014149,
+    "fuentes": [
+      {
+        "fuente": "ezcaray.org",
+        "id": null,
+        "url": "https://www.ezcaray.org/plano-turistico/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-palacio-de-blanca-de-azcarate.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL PADRE JOSE GARCIA 17)",
+        "id": "8961901VM9886S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8961901VM9886S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "node/3241054151",
+        "url": "https://www.openstreetmap.org/node/3241054151",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Ezcaray",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ezcaray)",
+    "municipio": "Ezcaray",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-telegrafos-ezcaray",
+    "nombre": "Antigua casa de Telégrafos",
+    "tipo": "casa_senorial",
+    "lat": 42.324777,
+    "lon": -3.014996,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-antigua-casa-de-telegrafos.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL SAGASTIA 1)",
+        "id": "8960017VM9886S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8960017VM9886S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.324808,-3.015113)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-antigua-casa-de-telegrafos.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Ezcaray",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ezcaray)",
+    "municipio": "Ezcaray",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-juan-posadas-ezcaray",
+    "nombre": "Iglesia de San Juan (Posadas)",
+    "tipo": "iglesia",
+    "lat": 42.244016,
+    "lon": -3.038293,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/posadas-ezcaray.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (AL POSADAS 19, uso religioso)",
+        "id": "6970403VM9767B",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6970403VM9767B",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.244107,-3.038238)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/posadas-ezcaray.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Ezcaray",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ezcaray)",
+    "municipio": "Ezcaray",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-ascension-urdanta-ezcaray",
+    "nombre": "Iglesia de la Ascensión (Urdanta)",
+    "tipo": "iglesia",
+    "lat": 42.278402,
+    "lon": -2.98725,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/05/urdanta-ezcaray.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (AL URDANTA 34, uso religioso)",
+        "id": "1108403WM0810G",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1108403WM0810G",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.278436,-2.987347)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/05/urdanta-ezcaray.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1174960083"
+    ],
+    "comarca": "Ezcaray",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ezcaray)",
+    "municipio": "Ezcaray",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-zambullon-zaldierna",
+    "nombre": "Puente del río Zambullón (Zaldierna)",
+    "tipo": "puente",
+    "lat": 42.281862,
+    "lon": -3.026499,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/zaldierna-ezcaray-puente-del-rio.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1174960083",
+        "url": "https://www.openstreetmap.org/way/1174960083",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.281829,-3.026502)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/zaldierna-ezcaray-puente-del-rio.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Fonzaleche)",
+    "municipio": "Fonzaleche",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-roman-villaseca",
+    "nombre": "Iglesia de San Román (Villaseca)",
+    "tipo": "iglesia",
+    "lat": 42.598554,
+    "lon": -2.977829,
+    "fuentes": [
+      {
+        "fuente": "fonzaleche.es",
+        "id": null,
+        "url": "https://fonzaleche.es/lugares-de-interes-villaseca/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/villaseca-fonzaleche-iglesia-de-san.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL IGLESIA-VILLASECA 4, uso religioso)",
+        "id": "1964210WN0116S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1964210WN0116S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.598682,-2.977851)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/villaseca-fonzaleche-iglesia-de-san.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/464760429"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Gimileo)",
+    "municipio": "Gimileo",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-464760429",
+    "nombre": "Iglesia de San Martín",
+    "tipo": "iglesia",
+    "lat": 42.55033,
+    "lon": -2.821462,
+    "fuentes": [
+      {
+        "fuente": "aytogimileo.larioja.org",
+        "id": null,
+        "url": "https://aytogimileo.larioja.org/gimileo/arte",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/05/gimileo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/464760429",
+        "url": "https://www.openstreetmap.org/way/464760429",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.550323,-2.821703)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/05/gimileo.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Haro)",
+    "municipio": "Haro",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-condes-de-haro",
+    "nombre": "Palacio de los Condes de Haro",
+    "tipo": "palacio",
+    "lat": 42.578243,
+    "lon": -2.846154,
+    "fuentes": [
+      {
+        "fuente": "haroturismo.org",
+        "id": null,
+        "url": "https://www.haroturismo.org/es/patrimonio/palacios/palacio-de-los-condes-de-haro",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-los-condes-de-haro.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ DE LA IGLESIA 3)",
+        "id": "2741102WN1124S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2741102WN1124S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.578178,-2.845951)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-los-condes-de-haro.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": "Q5754634",
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Haro)",
+    "municipio": "Haro",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-consistorial-haro",
+    "nombre": "Casa consistorial de Haro",
+    "tipo": "palacio",
+    "lat": 42.577105,
+    "lon": -2.846322,
+    "fuentes": [
+      {
+        "fuente": "Wikipedia (es)",
+        "id": null,
+        "url": "https://es.wikipedia.org/wiki/Casa_consistorial_de_Haro",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "La Rioja Turismo",
+        "id": null,
+        "url": "https://lariojaturismo.com/lugar-de-interes/ayuntamiento-de-haro/2d8ef008-eedc-8d84-5ff5-36c391bc1f45",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/haro-ayuntamiento.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ DE LA PAZ 1)",
+        "id": "2740824WN1124S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2740824WN1124S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ochánduri)",
+    "municipio": "Ochánduri",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-legarda-ochanduri",
+    "nombre": "Ermita de la Virgen de Legarda",
+    "tipo": "ermita",
+    "lat": 42.530071,
+    "lon": -2.994176,
+    "fuentes": [
+      {
+        "fuente": "ochanduri.es",
+        "id": null,
+        "url": "https://ochanduri.es/ermita-de-la-virgen-de-legarda/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/ochanduri-ermita-de-la-virgen-de-legarda.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (DS OCHANDURI, uso religioso)",
+        "id": "001100100WN00G",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001100100WN00G",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.529985,-2.994169)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/ochanduri-ermita-de-la-virgen-de-legarda.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Ezcaray",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ojacastro)",
+    "municipio": "Ojacastro",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-la-antigua-ojacastro",
+    "nombre": "Antigua iglesia de La Antigua",
+    "tipo": "iglesia",
+    "lat": 42.347948,
+    "lon": -3.007519,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/ojacastro-ex-iglesia-de-la-antigua.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL NUZA 20)",
+        "id": "9485414VM9898N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9485414VM9898N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.347894,-3.007432)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/ojacastro-ex-iglesia-de-la-antigua.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ollauri)",
+    "municipio": "Ollauri",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-condes-rodezno-ollauri",
+    "nombre": "Palacio de los Condes de Rodezno",
+    "tipo": "palacio",
+    "lat": 42.542326,
+    "lon": -2.834038,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/ollauri-palacio-de-los-condes-de-rodezno.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL CARNICERIA 8)",
+        "id": "3792006WN1130S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3792006WN1130S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.542314,-2.833881)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/ollauri-palacio-de-los-condes-de-rodezno.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/823860016"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ollauri)",
+    "municipio": "Ollauri",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-marques-teran-ollauri",
+    "nombre": "Palacio del Marqués de Terán",
+    "tipo": "palacio",
+    "lat": 42.542766,
+    "lon": -2.832722,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/03/ollauri.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ DE LA PAZ 5)",
+        "id": "3892901WN1130S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3892901WN1130S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/823860016",
+        "url": "https://www.openstreetmap.org/way/823860016",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.542426,-2.832541)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/03/ollauri.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Ollauri)",
+    "municipio": "Ollauri",
+    "estilos": [],
+    "siglos": [],
+    "id": "antigua-posada-ollauri",
+    "nombre": "Antigua posada de Ollauri",
+    "tipo": "casa_senorial",
+    "lat": 42.542109,
+    "lon": -2.833544,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/ollauri-antigua-posada.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL GROIZARD 14)",
+        "id": "3791408WN1130S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3791408WN1130S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.542085,-2.833418)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/ollauri-antigua-posada.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/823853686"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Rodezno)",
+    "municipio": "Rodezno",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-823853686",
+    "nombre": "Iglesia de San Martín (Cuzcurritilla)",
+    "tipo": "iglesia",
+    "lat": 42.544938,
+    "lon": -2.848085,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/04/cuzcurritilla-rodezno.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/823853686",
+        "url": "https://www.openstreetmap.org/way/823853686",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.544815,-2.848066)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/04/cuzcurritilla-rodezno.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1532908978"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Sajazarra)",
+    "municipio": "Sajazarra",
+    "estilos": [],
+    "siglos": [],
+    "id": "puerta-arco-sajazarra",
+    "nombre": "Puerta del Arco",
+    "tipo": "muralla_puerta",
+    "lat": 42.589492,
+    "lon": -2.959547,
+    "fuentes": [
+      {
+        "fuente": "aytosajazarra.larioja.org",
+        "id": null,
+        "url": "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/03/sajazarra.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1532908978",
+        "url": "https://www.openstreetmap.org/way/1532908978",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.589486,-2.959514)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/03/sajazarra.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/99952447"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Sajazarra)",
+    "municipio": "Sajazarra",
+    "estilos": [],
+    "siglos": [],
+    "id": "osm-w-99952447",
+    "nombre": "Casa de los Ruiz de Loizaga",
+    "tipo": "casa_senorial",
+    "lat": 42.5888,
+    "lon": -2.960215,
+    "fuentes": [
+      {
+        "fuente": "aytosajazarra.larioja.org",
+        "id": null,
+        "url": "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/sajazarra-casa-de-ruiz-de-loizaga.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/99952447",
+        "url": "https://www.openstreetmap.org/way/99952447",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (PZ DEL AYUNTAMIENTO 2)",
+        "id": "3353401WN0135S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3353401WN0135S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Sajazarra)",
+    "municipio": "Sajazarra",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-loma-osorio-sajazarra",
+    "nombre": "Casa de Loma Osorio",
+    "tipo": "casa_senorial",
+    "lat": 42.5889,
+    "lon": -2.959812,
+    "fuentes": [
+      {
+        "fuente": "aytosajazarra.larioja.org",
+        "id": null,
+        "url": "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/sajazarra-casa-de-loma-osorio.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL OLMO 4)",
+        "id": "3453305WN0135S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3453305WN0135S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1053768781"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (San Torcuato)",
+    "municipio": "San Torcuato",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-pablo-san-torcuato",
+    "nombre": "Iglesia de San Pablo",
+    "tipo": "iglesia",
+    "lat": 42.48302,
+    "lon": -2.891837,
+    "fuentes": [
+      {
+        "fuente": "Wikipedia (es)",
+        "id": null,
+        "url": "https://es.wikipedia.org/wiki/San_Torcuato",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/04/sann-torcuato.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1053768781",
+        "url": "https://www.openstreetmap.org/way/1053768781",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.482838,-2.891930)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/04/sann-torcuato.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (San Vicente de la Sonsierra)",
+    "municipio": "San Vicente de la Sonsierra",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-juan-xxiii-1-san-vicente",
+    "nombre": "Casa blasonada de la Calle Juan XXIII, 1",
+    "tipo": "casa_senorial",
+    "lat": 42.562263,
+    "lon": -2.757816,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-casa.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL JUAN XXIII 1)",
+        "id": "9924604WN1192S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9924604WN1192S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (San Vicente de la Sonsierra)",
+    "municipio": "San Vicente de la Sonsierra",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-juan-xxiii-2-san-vicente",
+    "nombre": "Casa blasonada de la Calle Juan XXIII, 2",
+    "tipo": "casa_senorial",
+    "lat": 42.562186,
+    "lon": -2.757675,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-casa_2.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL JUAN XXIII 2)",
+        "id": "0025916WN2102S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0025916WN2102S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (San Vicente de la Sonsierra)",
+    "municipio": "San Vicente de la Sonsierra",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-consistorial-san-vicente",
+    "nombre": "Casa consistorial de San Vicente de la Sonsierra",
+    "tipo": "palacio",
+    "lat": 42.562554,
+    "lon": -2.759017,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-ayuntamiento.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ MAYOR 1)",
+        "id": "9825019WN1192N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9825019WN1192N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "node/7875367183"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (San Vicente de la Sonsierra)",
+    "municipio": "San Vicente de la Sonsierra",
+    "estilos": [],
+    "siglos": [],
+    "id": "eremitorios-gobate",
+    "nombre": "Eremitorios de Gobate (Rivas de Tereso)",
+    "tipo": "ermita",
+    "lat": 42.600655,
+    "lon": -2.740642,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/rivas-de-tereso-san-vicente-de-la.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "node/7875367183",
+        "url": "https://www.openstreetmap.org/node/7875367183",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.600688,-2.740686)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/rivas-de-tereso-san-vicente-de-la.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/78510406"
+    ],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Tirgo)",
+    "municipio": "Tirgo",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-tirgo",
+    "nombre": "Puente de Tirgo",
+    "tipo": "puente",
+    "lat": 42.546899,
+    "lon": -2.950623,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/04/tirgo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/78510406",
+        "url": "https://www.openstreetmap.org/way/78510406",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.546868,-2.950538)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/04/tirgo.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Tirgo)",
+    "municipio": "Tirgo",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-calle-la-paz-tirgo",
+    "nombre": "Palacio de la Calle la Paz",
+    "tipo": "palacio",
+    "lat": 42.54538,
+    "lon": -2.951032,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/tirgo-palacio-calle-la-paz.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL LA PAZ 12)",
+        "id": "4005614WN0140N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4005614WN0140N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.545343,-2.951035)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/tirgo-palacio-calle-la-paz.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Treviana)",
+    "municipio": "Treviana",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-calle-navarra-1-3-treviana",
+    "nombre": "Casa de la Calle Navarra, 1-3",
+    "tipo": "casa_senorial",
+    "lat": 42.557722,
+    "lon": -3.051966,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/treviana-casa-calle-navarra-n-1-3.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL NAVARRA 3)",
+        "id": "5819801VN9151N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5819801VN9151N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/1324546908"
+    ],
+    "comarca": "Ezcaray",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Valgañón)",
+    "municipio": "Valgañón",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-grande-valganon",
+    "nombre": "La Casa Grande",
+    "tipo": "casa_senorial",
+    "lat": 42.317376,
+    "lon": -3.067525,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/05/valganon.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1324546908",
+        "url": "https://www.openstreetmap.org/way/1324546908",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (PZ DON PEDRO GONZALO DEL RIO 3)",
+        "id": "4552802VM9845S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4552802VM9845S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Zarratón)",
+    "municipio": "Zarratón",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-casafuerte-zarraton",
+    "nombre": "Palacio de Casafuerte",
+    "tipo": "palacio",
+    "lat": 42.51551,
+    "lon": -2.88207,
+    "fuentes": [
+      {
+        "fuente": "zarraton.es",
+        "id": null,
+        "url": "https://zarraton.es/historia/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/zarraton-palacio-de-casafuerte.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MIGUEL VILLANUEVA 50)",
+        "id": "9772701WN0097S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9772701WN0097S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.515587,-2.881873)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/zarraton-palacio-de-casafuerte.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
   }
 ]

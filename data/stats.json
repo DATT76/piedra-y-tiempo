@@ -1,25 +1,29 @@
 {
- "total": 475,
+ "total": 525,
  "por_tipo": [
   [
    "ermita",
-   160
+   167
   ],
   [
    "iglesia",
-   159
+   166
+  ],
+  [
+   "palacio",
+   33
   ],
   [
    "cruz_rollo",
    33
   ],
   [
-   "castillo",
-   27
+   "casa_senorial",
+   28
   ],
   [
-   "palacio",
-   23
+   "castillo",
+   27
   ],
   [
    "monasterio",
@@ -30,16 +34,12 @@
    13
   ],
   [
-   "casa_senorial",
-   9
+   "puente",
+   12
   ],
   [
    "muralla_puerta",
-   8
-  ],
-  [
-   "puente",
-   6
+   9
   ],
   [
    "santuario",
@@ -69,19 +69,19 @@
  "por_estilo": [
   [
    "barroco",
-   73
+   82
   ],
   [
    "gótico",
-   48
+   51
   ],
   [
    "románico",
-   45
+   48
   ],
   [
    "renacentista",
-   28
+   31
   ],
   [
    "clasicista",
@@ -97,7 +97,7 @@
   ],
   [
    "neoclásico",
-   2
+   3
   ],
   [
    "visigodo",
@@ -116,7 +116,7 @@
    1
   ]
  ],
- "sin_estilo": 290,
+ "sin_estilo": 324,
  "por_siglo": [
   [
    5,
@@ -132,11 +132,11 @@
   ],
   [
    9,
-   2
+   3
   ],
   [
    10,
-   14
+   15
   ],
   [
    11,
@@ -144,38 +144,38 @@
   ],
   [
    12,
-   45
+   46
   ],
   [
    13,
-   51
+   54
   ],
   [
    14,
-   35
+   36
   ],
   [
    15,
-   52
+   59
   ],
   [
    16,
-   199
+   212
   ],
   [
    17,
-   128
+   147
   ],
   [
    18,
-   151
+   185
   ]
  ],
- "sin_siglo": 33,
+ "sin_siglo": 32,
  "por_comarca": [
   [
    "Haro",
-   93
+   130
   ],
   [
    "Logroño",
@@ -198,6 +198,10 @@
    35
   ],
   [
+   "Ezcaray",
+   35
+  ],
+  [
    "Camero Nuevo",
    33
   ],
@@ -208,10 +212,6 @@
   [
    "Cervera",
    23
-  ],
-  [
-   "Ezcaray",
-   22
   ],
   [
    "Calahorra",
@@ -225,7 +225,7 @@
  "proteccion": [
   [
    "ninguna",
-   335
+   385
   ],
   [
    "BIC",
@@ -233,8 +233,8 @@
   ]
  ],
  "con_foto": 173,
- "por_revisar": 289,
- "municipios_con_piezas": 139,
+ "por_revisar": 324,
+ "municipios_con_piezas": 141,
  "con_en": 0,
  "con_fr": 0,
  "fuente_principal": [
@@ -247,7 +247,15 @@
    192
   ],
   [
+   "blog Por La Rioja",
+   28
+  ],
+  [
    "Mancomunidad Rioja Alta",
+   7
+  ],
+  [
+   "ezcaray.org",
    7
   ],
   [
@@ -255,7 +263,19 @@
    3
   ],
   [
+   "Turismo Casalarreina (Ayuntamiento)",
+   3
+  ],
+  [
+   "aytosajazarra.larioja.org",
+   3
+  ],
+  [
    "Hispania Nostra – Lista Roja",
+   2
+  ],
+  [
+   "Wikipedia (es)",
    2
   ],
   [
@@ -275,7 +295,35 @@
    1
   ],
   [
+   "aytocihuri.larioja.org",
+   1
+  ],
+  [
+   "cuzcurrita.es",
+   1
+  ],
+  [
+   "fonzaleche.es",
+   1
+  ],
+  [
+   "aytogimileo.larioja.org",
+   1
+  ],
+  [
+   "haroturismo.org",
+   1
+  ],
+  [
    "Hispania Nostra – Lista Verde",
+   1
+  ],
+  [
+   "ochanduri.es",
+   1
+  ],
+  [
+   "zarraton.es",
    1
   ]
  ],
@@ -322,23 +370,23 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 442,
+  "con_consulta_individual": 494,
   "confianza": [
    [
     "media",
-    279
+    311
    ],
    [
     "alta",
-    148
+    168
    ],
    [
     "baja",
     15
    ]
   ],
-  "siglo_y_estilo": 185,
-  "solo_siglo": 257,
-  "sin_siglo": 33
+  "siglo_y_estilo": 201,
+  "solo_siglo": 292,
+  "sin_siglo": 32
  }
 }

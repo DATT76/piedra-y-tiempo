@@ -1,0 +1,65 @@
+{
+ "municipio": "San Millán de Yécora",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.ayuntamiento.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/ayuntamiento.es",
+   "instagram": "https://www.instagram.com/ayuntamiento.es",
+   "x/twitter": "https://x.com/ayuntamientoES"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ayuntamiento.es/san-millan-de-yecora; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://www.ayuntamiento.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/ayuntamiento.es",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ayuntamiento.es",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/ayuntamientoES",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "(sin web municipal en el Excel)",
+   "tipo": "web municipal",
+   "leida": false
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/2021/03/san-millan-de-yecora.html",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Millán",
+   "accion": "existe",
+   "id": "osm-w-557620903",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/san-millan-de-yecora.html"
+   ],
+   "nota": "s. XVI, ampliada y con torre del XVII: coincide"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

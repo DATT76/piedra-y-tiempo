@@ -1,0 +1,108 @@
+{
+ "municipio": "Ochánduri",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://ochanduri.es/",
+  "redes": {
+   "otras": "Red de entidad local enlazada desde la web municipal (facebook): https://www.facebook.com/losamigosdeochanduri"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ochanduri.es/"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://ochanduri.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://ochanduri.es/ermita-de-la-virgen-de-legarda/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Ochánduri",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María de la Concepción",
+   "accion": "existe",
+   "id": "osm-w-1082526205",
+   "fuentes": [
+    "https://ochanduri.es/iglesia-de-santa-maria-de-la-concepcion/"
+   ],
+   "nota": "románico tardío de finales del s. XII o comienzos del XIII: coincide"
+  },
+  {
+   "nombre": "Ermita de la Virgen de Legarda",
+   "accion": "alta",
+   "id": "ermita-legarda-ochanduri",
+   "fuentes": [
+    "https://ochanduri.es/ermita-de-la-virgen-de-legarda/",
+    "https://porlarioja.blogspot.com/2025/07/ochanduri-ermita-de-la-virgen-de-legarda.html"
+   ],
+   "nota": "Antigua iglesia de un poblado desaparecido, de origen románico, con una esbelta espadaña (web municipal). El blog Por La Rioja la describe como edificio de una nave del s. XIII de estilo gótico, con la nave del XVI, la cabecera y la sacristía del XVII y el retablo de 1690. Coordenadas: centroide de "
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-legarda-ochanduri",
+   "nombre": "Ermita de la Virgen de Legarda",
+   "tipo": "ermita",
+   "lat": 42.530071,
+   "lon": -2.994176,
+   "siglos": [
+    13,
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://ochanduri.es/ermita-de-la-virgen-de-legarda/",
+    "https://porlarioja.blogspot.com/2025/07/ochanduri-ermita-de-la-virgen-de-legarda.html"
+   ],
+   "nota": "Antigua iglesia de un poblado desaparecido, de origen románico, con una esbelta espadaña (web municipal). El blog Por La Rioja la describe como edificio de una nave del s. XIII de estilo gótico, con la nave del XVI, la cabecera y la sacristía del XVII y el retablo de 1690. Coordenadas: centroide de la parcela catastral de uso religioso 001100100WN00G (diseminado de Ochánduri), 42.530071,-2.994176; el blog da 42.529985,-2.994169.",
+   "fuentes": [
+    {
+     "fuente": "ochanduri.es",
+     "id": null,
+     "url": "https://ochanduri.es/ermita-de-la-virgen-de-legarda/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/ochanduri-ermita-de-la-virgen-de-legarda.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (DS OCHANDURI, uso religioso)",
+     "id": "001100100WN00G",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001100100WN00G",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.529985,-2.994169)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/ochanduri-ermita-de-la-virgen-de-legarda.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false,
+   "segun": {
+    "es": "Según algunas fuentes, de origen románico; según otras, gótica del s. XIII, con nave del s. XVI y cabecera del XVII.",
+    "en": "According to some sources, Romanesque in origin; according to others, 13th-century Gothic, with a 16th-century nave and 17th-century chevet.",
+    "fr": "Selon certaines sources, d’origine romane ; selon d’autres, gothique du XIIIe siècle, avec une nef du XVIe et un chevet du XVIIe."
+   }
+  }
+ ],
+ "correcciones": []
+}

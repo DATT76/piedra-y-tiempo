@@ -1,0 +1,125 @@
+{
+ "municipio": "Anguciana",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.anguciana.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/460555410759005 (sin confirmar: agregador)",
+   "otras": "Sede electrónica: https://anguciana.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.anguciana.es/; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://www.anguciana.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true,
+   "nota": "la web municipal no tiene apartado de patrimonio legible"
+  },
+  {
+   "url": "https://www.facebook.com/460555410759005",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Anguciana",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Torre fuerte de Anguciana (de los Salcedo)",
+   "accion": "existe",
+   "id": "Q56189859",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/search?q=Anguciana"
+   ],
+   "nota": "a 34 m del punto del blog"
+  },
+  {
+   "nombre": "Iglesia de San Martín",
+   "accion": "existe",
+   "id": "Q131438801",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/search?q=Anguciana"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de la Concepción",
+   "accion": "alta",
+   "id": "osm-w-1573228001",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/anguciana-ermita-de-la-concepcion.html"
+   ],
+   "nota": "Ermita barroca del s. XVIII, de sillería y nave de dos tramos (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1573228001 (building=church), 42.572282,-2.897845; el blog da 42.572282,-2.898058 (a 17 m). Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de Oreca (s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/anguciana-ermita-de-oreca.html"
+   ],
+   "nota": "el punto del blog cae en una vivienda de 1987; no hay ermita en OSM ni parcela religiosa"
+  },
+  {
+   "nombre": "Puente",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/anguciana-puente.html"
+   ],
+   "nota": "s. XIX"
+  }
+ ],
+ "altas": [
+  {
+   "id": "osm-w-1573228001",
+   "nombre": "Ermita de la Concepción",
+   "tipo": "ermita",
+   "lat": 42.572282,
+   "lon": -2.897845,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/anguciana-ermita-de-la-concepcion.html"
+   ],
+   "nota": "Ermita barroca del s. XVIII, de sillería y nave de dos tramos (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1573228001 (building=church), 42.572282,-2.897845; el blog da 42.572282,-2.898058 (a 17 m). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/anguciana-ermita-de-la-concepcion.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1573228001",
+     "url": "https://www.openstreetmap.org/way/1573228001",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.572282,-2.898058)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/anguciana-ermita-de-la-concepcion.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/1573228001"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

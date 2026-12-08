@@ -1,0 +1,274 @@
+{
+ "municipio": "San Vicente de la Sonsierra",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "repasado",
+ "excel": {
+  "web": "https://aytosanvicentedelasonsierra.larioja.org/es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/SanVicenteDeLaSonsierra | https://www.facebook.com/profile.php?id=100082315732305",
+   "instagram": "https://www.instagram.com/ayuntamiento_de_s_v_sonsierra",
+   "x/twitter": "https://x.com/SVSonsierra"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://aytosanvicentedelasonsierra.larioja.org/es/; Web en Guía de la Comunicación: www.sanvicentedelasonsierra.org (distinta; se mantiene la verificada). Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 13,
+ "fuentes": [
+  {
+   "url": "https://aytosanvicentedelasonsierra.larioja.org/es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/SanVicenteDeLaSonsierra",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.facebook.com/profile.php?id=100082315732305",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ayuntamiento_de_s_v_sonsierra",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/SVSonsierra",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=San+Vicente+de+la+Sonsierra",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Casa blasonada de la Calle Juan XXIII, 1",
+   "accion": "alta",
+   "id": "casa-juan-xxiii-1-san-vicente",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-casa.html"
+   ],
+   "nota": "Casa blasonada de tres plantas en sillería, del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9924604WN1192S (calle Juan XXIII, 1), 42.562263,-2.757816. Una sola fuente."
+  },
+  {
+   "nombre": "Casa blasonada de la Calle Juan XXIII, 2",
+   "accion": "alta",
+   "id": "casa-juan-xxiii-2-san-vicente",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-casa_2.html"
+   ],
+   "nota": "Casa blasonada de tres plantas en sillería, del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 0025916WN2102S (calle Juan XXIII, 2), 42.562186,-2.757675. Una sola fuente."
+  },
+  {
+   "nombre": "Casa consistorial de San Vicente de la Sonsierra",
+   "accion": "alta",
+   "id": "casa-consistorial-san-vicente",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-ayuntamiento.html"
+   ],
+   "nota": "Edificio de dos plantas en sillería del s. XVII que alberga el Ayuntamiento (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9825019WN1192N (plaza Mayor, 1), 42.562554,-2.759017. Una sola fuente."
+  },
+  {
+   "nombre": "Eremitorios de Gobate (Rivas de Tereso)",
+   "accion": "alta",
+   "id": "eremitorios-gobate",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/rivas-de-tereso-san-vicente-de-la.html"
+   ],
+   "nota": "Dos pequeñas cuevas excavadas en la roca, con tumbas antropomorfas también excavadas en su interior, datadas en los ss. IX-X (blog Por La Rioja). Coordenadas: nodo OSM 7875367183 «Eremitorio de Gobate I», 42.600655,-2.740642; el blog da 42.600688,-2.740686 (a 5 m). Una sola fuente de datación."
+  },
+  {
+   "nombre": "Palacio de los Davalillo (plaza Mayor, 4; s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/san-vicente-de-la-sonsierra-palacio-de.html"
+   ],
+   "nota": "el punto cae en la parcela de plaza Mayor, 3"
+  },
+  {
+   "nombre": "Muralla (ss. XII-XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-muralla.html"
+   ],
+   "nota": "recinto lineal: sin trazado preciso en OSM"
+  },
+  {
+   "nombre": "Iglesia de San Miguel (Rivas de Tereso)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/rivas-de-tereso-san-vicente-de-la.html"
+   ],
+   "nota": "demolida en 1940, quedan restos de una ermita del s. XIII; sin coordenadas"
+  },
+  {
+   "nombre": "Ermita de San Juan",
+   "accion": "existe",
+   "id": "osm-w-503176281",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-ermita-de.html"
+   ],
+   "nota": "1385, gótica: coincide"
+  },
+  {
+   "nombre": "Ermita de Orzales",
+   "accion": "existe",
+   "id": "Q52856584",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/rivas-de-tereso-san-vicente-de-la.html"
+   ],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-juan-xxiii-1-san-vicente",
+   "nombre": "Casa blasonada de la Calle Juan XXIII, 1",
+   "tipo": "casa_senorial",
+   "lat": 42.562263,
+   "lon": -2.757816,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-casa.html"
+   ],
+   "nota": "Casa blasonada de tres plantas en sillería, del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9924604WN1192S (calle Juan XXIII, 1), 42.562263,-2.757816. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-casa.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL JUAN XXIII 1)",
+     "id": "9924604WN1192S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9924604WN1192S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-juan-xxiii-2-san-vicente",
+   "nombre": "Casa blasonada de la Calle Juan XXIII, 2",
+   "tipo": "casa_senorial",
+   "lat": 42.562186,
+   "lon": -2.757675,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-casa_2.html"
+   ],
+   "nota": "Casa blasonada de tres plantas en sillería, del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 0025916WN2102S (calle Juan XXIII, 2), 42.562186,-2.757675. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-casa_2.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL JUAN XXIII 2)",
+     "id": "0025916WN2102S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0025916WN2102S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-consistorial-san-vicente",
+   "nombre": "Casa consistorial de San Vicente de la Sonsierra",
+   "tipo": "palacio",
+   "lat": 42.562554,
+   "lon": -2.759017,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-ayuntamiento.html"
+   ],
+   "nota": "Edificio de dos plantas en sillería del s. XVII que alberga el Ayuntamiento (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9825019WN1192N (plaza Mayor, 1), 42.562554,-2.759017. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-ayuntamiento.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ MAYOR 1)",
+     "id": "9825019WN1192N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9825019WN1192N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "eremitorios-gobate",
+   "nombre": "Eremitorios de Gobate (Rivas de Tereso)",
+   "tipo": "ermita",
+   "lat": 42.600655,
+   "lon": -2.740642,
+   "siglos": [
+    9,
+    10
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/rivas-de-tereso-san-vicente-de-la.html"
+   ],
+   "nota": "Dos pequeñas cuevas excavadas en la roca, con tumbas antropomorfas también excavadas en su interior, datadas en los ss. IX-X (blog Por La Rioja). Coordenadas: nodo OSM 7875367183 «Eremitorio de Gobate I», 42.600655,-2.740642; el blog da 42.600688,-2.740686 (a 5 m). Una sola fuente de datación.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/rivas-de-tereso-san-vicente-de-la.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "node/7875367183",
+     "url": "https://www.openstreetmap.org/node/7875367183",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.600688,-2.740686)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/rivas-de-tereso-san-vicente-de-la.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "node/7875367183"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [],
+ "nota": "Municipio revisado en una tarea anterior; repaso ligero contra el blog Por La Rioja, OSM y Catastro."
+}

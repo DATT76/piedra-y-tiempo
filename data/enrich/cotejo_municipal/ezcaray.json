@@ -1,0 +1,882 @@
+{
+ "municipio": "Ezcaray",
+ "comarca": "Ezcaray",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.ezcaray.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/ayuntamientoezcaray",
+   "instagram": "https://www.instagram.com/noticiasezcaray",
+   "x/twitter": "https://x.com/ezcarayorg",
+   "youtube": "https://www.youtube.com/channel/UCGeUWgoYBXcDTEZo1EJnEDw"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ezcaray.org"
+ },
+ "fichas_previas": 11,
+ "fuentes": [
+  {
+   "url": "https://www.ezcaray.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/ayuntamientoezcaray",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/noticiasezcaray",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/ezcarayorg",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCGeUWgoYBXcDTEZo1EJnEDw",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.ezcaray.org/plano-turistico/",
+   "tipo": "web municipal: plano turístico y puntos de interés con fecha",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Ezcaray",
+   "tipo": "Wikipedia (segunda fuente)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Ezcaray",
+   "tipo": "blog Por La Rioja (coordenadas; incluye aldeas)",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia Parroquial de Santa María la Mayor",
+   "accion": "correccion",
+   "id": "Q43110703",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://es.wikipedia.org/wiki/Ezcaray"
+   ],
+   "nota": "la web municipal la data en el s. XV (sobre fábrica románica de los ss. XII-XIV) y Wikipedia en el s. XVI: se anota la discrepancia"
+  },
+  {
+   "nombre": "Ermita de Nuestra Señora de Allende",
+   "accion": "correccion",
+   "id": "osm-w-317801421",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Ezcaray",
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "nota": "la datación procedía de un resumen de búsqueda; se documenta con Wikipedia y la web municipal y se añade el estilo barroco"
+  },
+  {
+   "nombre": "Palacio del Arzobispo Barroeta (1766)",
+   "accion": "existe",
+   "id": "osm-w-1562234487",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Palacio de Salvio Ángel (1753)",
+   "accion": "existe",
+   "id": "osm-w-1082764973",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Crucero de San Lázaro (s. XVI)",
+   "accion": "existe",
+   "id": "Q56190238",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Santa Bárbara (ya con «según»)",
+   "accion": "existe",
+   "id": "Q123165374",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Antón (aldea de San Antón)",
+   "accion": "existe",
+   "id": "osm-w-1054251066",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santa Elena (Turza)",
+   "accion": "existe",
+   "id": "lr-iglesia-de-santa-elena-de-turza",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Juan (Cilbarrena)",
+   "accion": "existe",
+   "id": "osm-w-97129310",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Casa de Don Ramón Martínez",
+   "accion": "correccion",
+   "id": "osm-w-1562234415",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "nota": "la ficha la daba del s. XVII sin fuente; el plano municipal la data en el s. XVIII"
+  },
+  {
+   "nombre": "Puente Canto",
+   "accion": "alta",
+   "id": "puente-canto-ezcaray",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-del-canto.html"
+   ],
+   "nota": "Puente de cuatro ojos de medio punto sobre el Oja. El plano municipal lo data en el s. XVI; el blog Por La Rioja añade que se modificó en el s. XVIII. Coordenadas: centroide del puente OSM way/89693104 («Puente Canto»), 42.32053,-3.013303; el blog da 42.320532,-3.013335 (a 3 m)."
+  },
+  {
+   "nombre": "Puente Arandia",
+   "accion": "alta",
+   "id": "puente-arandia-ezcaray",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-de-alandia.html"
+   ],
+   "nota": "Puente sobre el Oja también llamado de Alandia, Roto o de la India. Una riada de 1920 se llevó dos de sus cinco ojos. El plano municipal lo data en el s. XVI; el blog Por La Rioja dice que el actual es del s. XVIII, reedificado sobre otro del XVI. Coordenadas: centroide del puente OSM way/248368419 "
+  },
+  {
+   "nombre": "Casa de los Orduña o de los Cuezva",
+   "accion": "alta",
+   "id": "osm-w-1562234551",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-cuezva.html"
+   ],
+   "nota": "El plano municipal la llama «Casa de los Orduña / Cuezva» y la data en el s. XVII; el blog Por La Rioja (Casa de los Cuezva) la da del s. XVIII. Coordenadas: centroide del edificio OSM way/1562234551 («Casa de los Orduña»), 42.323938,-3.015891; el punto del blog queda a 18 m."
+  },
+  {
+   "nombre": "Casa de los Masip",
+   "accion": "alta",
+   "id": "casa-masip-ezcaray",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-masip.html"
+   ],
+   "nota": "Casa del s. XVIII según el plano municipal y el blog Por La Rioja. Coordenadas: centroide de la parcela catastral 8861001VM9886S (calle Armando Buscarini, 1), 42.324988,-3.015381; el blog da 42.324919,-3.015200 (a 5 m del borde de la parcela)."
+  },
+  {
+   "nombre": "Casa de los Gil de la Cuesta",
+   "accion": "alta",
+   "id": "osm-w-447285606",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-gil-de-la-cuesta.html"
+   ],
+   "nota": "Casa del s. XVIII según el plano municipal y el blog Por La Rioja, junto a la iglesia de Santa María la Mayor. Coordenadas: centroide del edificio OSM way/447285606 («Casa de los Gil de la Cuesta»), 42.326243,-3.014087; el blog da 42.326214,-3.014259 (a 14 m)."
+  },
+  {
+   "nombre": "Casa parroquial de Ezcaray",
+   "accion": "alta",
+   "id": "osm-w-447285607",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-parroquial.html"
+   ],
+   "nota": "Casa parroquial de 1772 según el plano municipal y el blog Por La Rioja. Coordenadas: centroide del edificio OSM way/447285607 («Casa Parroquial»), 42.326464,-3.014373; el blog da 42.326405,-3.014212 (a 14 m)."
+  },
+  {
+   "nombre": "Palacio Azcárate",
+   "accion": "alta",
+   "id": "palacio-azcarate-ezcaray",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-palacio-de-blanca-de-azcarate.html"
+   ],
+   "nota": "Palacio de Blanca de Azcárate. El plano municipal lo señala sin fecha; el blog Por La Rioja dice que se edificó en 1750 y se remozó en 1800. Hoy es hotel. Coordenadas: centroide de la parcela catastral 8961901VM9886S (calle Padre José García, 17), 42.325869,-3.014149, que contiene el nodo OSM node/3"
+  },
+  {
+   "nombre": "Antigua casa de Telégrafos",
+   "accion": "alta",
+   "id": "casa-telegrafos-ezcaray",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-antigua-casa-de-telegrafos.html"
+   ],
+   "nota": "Casa del s. XVII, hoy biblioteca, según el blog Por La Rioja. Catastro da a la parcela 8960017VM9886S (calle Sagastia, 1) uso cultural y año de construcción 1700. Coordenadas: centroide de esa parcela, 42.324777,-3.014996; el blog da 42.324808,-3.015113 (a 10 m). Una sola fuente de datación."
+  },
+  {
+   "nombre": "Iglesia de San Juan (Posadas)",
+   "accion": "alta",
+   "id": "iglesia-san-juan-posadas-ezcaray",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/posadas-ezcaray.html"
+   ],
+   "nota": "Iglesia de la aldea de Posadas: nave de tres tramos en piedra toba con espadaña de dos huecos. Los muros serían de 1532 y la bóveda barroca del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6970403VM9767B (Posadas, 19), 42.244016,-3.038293; el blog da "
+  },
+  {
+   "nombre": "Iglesia de la Ascensión (Urdanta)",
+   "accion": "alta",
+   "id": "iglesia-ascension-urdanta-ezcaray",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/urdanta-ezcaray.html"
+   ],
+   "nota": "Iglesia de la aldea de Urdanta, de sillarejo, mampostería y sillería, construida en el s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 1108403WM0810G (Urdanta, 34), 42.278402,-2.98725; el blog da 42.278436,-2.987347 (a 3 m del borde)."
+  },
+  {
+   "nombre": "Puente del río Zambullón (Zaldierna)",
+   "accion": "alta",
+   "id": "puente-zambullon-zaldierna",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/zaldierna-ezcaray-puente-del-rio.html"
+   ],
+   "nota": "Puente de un arco de medio punto rebajado, de unos 10 m, en sillarejo, mampostería y sillería, en la aldea de Zaldierna; construido en el s. XVIII (blog Por La Rioja). Coordenadas: centroide del puente OSM way/1174960083, 42.281862,-3.026499; el blog da 42.281829,-3.026502 (a 3 m)."
+  },
+  {
+   "nombre": "Iglesia de Santiago (Azárrulla)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/azarrulla-ezcaray.html"
+   ],
+   "nota": "ss. XVI-XVII (blog); el punto del blog cae en una parcela residencial de 1994 y no hay templo en OSM ni parcela religiosa: sin ubicación precisa"
+  },
+  {
+   "nombre": "Ermita de Santa María de Ubaga",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-ermita-de-santa-maria-de-ubaga.html"
+   ],
+   "nota": "ss. XII-XIII, abandonada en el s. XIX (blog); solo hay el punto del blog en una parcela rústica, sin edificio en OSM ni Catastro"
+  },
+  {
+   "nombre": "Antiguo Ayuntamiento de Ezcaray (1737)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "nota": "el plano municipal lo cita, pero no se ha podido situar el edificio"
+  },
+  {
+   "nombre": "Real Fábrica de Paños (1752, BIC), «El Fuerte», Edificio del Tinte y Puerta de los Antiguos Tintes (s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-real-fabrica-de-panos-el-fuerte.html"
+   ],
+   "nota": "edificios fabriles; se excluyeron antes por tipo (fábrica). ¿Entran como edificio civil? Pendiente de criterio"
+  },
+  {
+   "nombre": "Crucero de Ezcaray (Q56190208)",
+   "accion": "duda",
+   "fuentes": [],
+   "nota": "la nota de la ficha repite la del Crucero de San Lázaro; no hay fuente municipal propia para este crucero"
+  },
+  {
+   "nombre": "Iglesia de San Sebastián (Zaldierna)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/zaldierna-ezcaray-iglesia-de-san.html"
+   ],
+   "nota": "hacia 1830: s. XIX"
+  },
+  {
+   "nombre": "Puente de la Estación, Estación de Ferrocarril, Fuente de la Paz, Residencia Jesús Nazareno",
+   "accion": "descartado",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "nota": "ss. XIX-XX"
+  },
+  {
+   "nombre": "Hornos de cal, Argolla del Fuero, El Maduro",
+   "accion": "descartado",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "nota": "no son edificios del alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "puente-canto-ezcaray",
+   "nombre": "Puente Canto",
+   "tipo": "puente",
+   "lat": 42.32053,
+   "lon": -3.013303,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-del-canto.html"
+   ],
+   "nota": "Puente de cuatro ojos de medio punto sobre el Oja. El plano municipal lo data en el s. XVI; el blog Por La Rioja añade que se modificó en el s. XVIII. Coordenadas: centroide del puente OSM way/89693104 («Puente Canto»), 42.32053,-3.013303; el blog da 42.320532,-3.013335 (a 3 m).",
+   "fuentes": [
+    {
+     "fuente": "ezcaray.org",
+     "id": null,
+     "url": "https://www.ezcaray.org/plano-turistico/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-del-canto.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/89693104",
+     "url": "https://www.openstreetmap.org/way/89693104",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.320532,-3.013335)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-del-canto.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/89693104"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "puente-arandia-ezcaray",
+   "nombre": "Puente Arandia",
+   "tipo": "puente",
+   "lat": 42.324568,
+   "lon": -3.011476,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-de-alandia.html"
+   ],
+   "nota": "Puente sobre el Oja también llamado de Alandia, Roto o de la India. Una riada de 1920 se llevó dos de sus cinco ojos. El plano municipal lo data en el s. XVI; el blog Por La Rioja dice que el actual es del s. XVIII, reedificado sobre otro del XVI. Coordenadas: centroide del puente OSM way/248368419 («Puente de la India»), 42.324568,-3.011476; el blog da 42.324581,-3.011475 (a 1 m).",
+   "fuentes": [
+    {
+     "fuente": "ezcaray.org",
+     "id": null,
+     "url": "https://www.ezcaray.org/plano-turistico/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-de-alandia.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/248368419",
+     "url": "https://www.openstreetmap.org/way/248368419",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.324581,-3.011475)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-de-alandia.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/248368419"
+   ],
+   "ruinas": false,
+   "segun": {
+    "es": "Según algunas fuentes, del s. XVI; según otras, el puente actual es del s. XVIII, reedificado sobre otro del XVI.",
+    "en": "According to some sources, 16th century; according to others, the present bridge is 18th century, rebuilt over a 16th-century one.",
+    "fr": "Selon certaines sources, XVIe siècle ; selon d’autres, le pont actuel date du XVIIIe siècle et fut reconstruit sur un pont du XVIe."
+   }
+  },
+  {
+   "id": "osm-w-1562234551",
+   "nombre": "Casa de los Orduña o de los Cuezva",
+   "tipo": "casa_senorial",
+   "lat": 42.323938,
+   "lon": -3.015891,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-cuezva.html"
+   ],
+   "nota": "El plano municipal la llama «Casa de los Orduña / Cuezva» y la data en el s. XVII; el blog Por La Rioja (Casa de los Cuezva) la da del s. XVIII. Coordenadas: centroide del edificio OSM way/1562234551 («Casa de los Orduña»), 42.323938,-3.015891; el punto del blog queda a 18 m.",
+   "fuentes": [
+    {
+     "fuente": "ezcaray.org",
+     "id": null,
+     "url": "https://www.ezcaray.org/plano-turistico/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-cuezva.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1562234551",
+     "url": "https://www.openstreetmap.org/way/1562234551",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.323935,-3.015661)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-cuezva.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/1562234551"
+   ],
+   "ruinas": false,
+   "segun": {
+    "es": "Según algunas fuentes, s. XVII; según otras, s. XVIII.",
+    "en": "According to some sources, 17th century; according to others, 18th century.",
+    "fr": "Selon certaines sources, XVIIe siècle ; selon d’autres, XVIIIe siècle."
+   }
+  },
+  {
+   "id": "casa-masip-ezcaray",
+   "nombre": "Casa de los Masip",
+   "tipo": "casa_senorial",
+   "lat": 42.324988,
+   "lon": -3.015381,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-masip.html"
+   ],
+   "nota": "Casa del s. XVIII según el plano municipal y el blog Por La Rioja. Coordenadas: centroide de la parcela catastral 8861001VM9886S (calle Armando Buscarini, 1), 42.324988,-3.015381; el blog da 42.324919,-3.015200 (a 5 m del borde de la parcela).",
+   "fuentes": [
+    {
+     "fuente": "ezcaray.org",
+     "id": null,
+     "url": "https://www.ezcaray.org/plano-turistico/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-masip.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL ARMANDO BUSCARINI 1)",
+     "id": "8861001VM9886S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8861001VM9886S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.324919,-3.015200)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-masip.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "osm-w-447285606",
+   "nombre": "Casa de los Gil de la Cuesta",
+   "tipo": "casa_senorial",
+   "lat": 42.326243,
+   "lon": -3.014087,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-gil-de-la-cuesta.html"
+   ],
+   "nota": "Casa del s. XVIII según el plano municipal y el blog Por La Rioja, junto a la iglesia de Santa María la Mayor. Coordenadas: centroide del edificio OSM way/447285606 («Casa de los Gil de la Cuesta»), 42.326243,-3.014087; el blog da 42.326214,-3.014259 (a 14 m).",
+   "fuentes": [
+    {
+     "fuente": "ezcaray.org",
+     "id": null,
+     "url": "https://www.ezcaray.org/plano-turistico/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-gil-de-la-cuesta.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/447285606",
+     "url": "https://www.openstreetmap.org/way/447285606",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.326214,-3.014259)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-gil-de-la-cuesta.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/447285606"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "osm-w-447285607",
+   "nombre": "Casa parroquial de Ezcaray",
+   "tipo": "casa_senorial",
+   "lat": 42.326464,
+   "lon": -3.014373,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-parroquial.html"
+   ],
+   "nota": "Casa parroquial de 1772 según el plano municipal y el blog Por La Rioja. Coordenadas: centroide del edificio OSM way/447285607 («Casa Parroquial»), 42.326464,-3.014373; el blog da 42.326405,-3.014212 (a 14 m).",
+   "fuentes": [
+    {
+     "fuente": "ezcaray.org",
+     "id": null,
+     "url": "https://www.ezcaray.org/plano-turistico/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-parroquial.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/447285607",
+     "url": "https://www.openstreetmap.org/way/447285607",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.326405,-3.014212)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-parroquial.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/447285607"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "palacio-azcarate-ezcaray",
+   "nombre": "Palacio Azcárate",
+   "tipo": "palacio",
+   "lat": 42.325869,
+   "lon": -3.014149,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-palacio-de-blanca-de-azcarate.html"
+   ],
+   "nota": "Palacio de Blanca de Azcárate. El plano municipal lo señala sin fecha; el blog Por La Rioja dice que se edificó en 1750 y se remozó en 1800. Hoy es hotel. Coordenadas: centroide de la parcela catastral 8961901VM9886S (calle Padre José García, 17), 42.325869,-3.014149, que contiene el nodo OSM node/3241054151 («Palacio Azcárate»).",
+   "fuentes": [
+    {
+     "fuente": "ezcaray.org",
+     "id": null,
+     "url": "https://www.ezcaray.org/plano-turistico/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-palacio-de-blanca-de-azcarate.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL PADRE JOSE GARCIA 17)",
+     "id": "8961901VM9886S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8961901VM9886S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "node/3241054151",
+     "url": "https://www.openstreetmap.org/node/3241054151",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "node/3241054151"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "casa-telegrafos-ezcaray",
+   "nombre": "Antigua casa de Telégrafos",
+   "tipo": "casa_senorial",
+   "lat": 42.324777,
+   "lon": -3.014996,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-antigua-casa-de-telegrafos.html"
+   ],
+   "nota": "Casa del s. XVII, hoy biblioteca, según el blog Por La Rioja. Catastro da a la parcela 8960017VM9886S (calle Sagastia, 1) uso cultural y año de construcción 1700. Coordenadas: centroide de esa parcela, 42.324777,-3.014996; el blog da 42.324808,-3.015113 (a 10 m). Una sola fuente de datación.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-antigua-casa-de-telegrafos.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL SAGASTIA 1)",
+     "id": "8960017VM9886S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8960017VM9886S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.324808,-3.015113)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-antigua-casa-de-telegrafos.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-san-juan-posadas-ezcaray",
+   "nombre": "Iglesia de San Juan (Posadas)",
+   "tipo": "iglesia",
+   "lat": 42.244016,
+   "lon": -3.038293,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/posadas-ezcaray.html"
+   ],
+   "nota": "Iglesia de la aldea de Posadas: nave de tres tramos en piedra toba con espadaña de dos huecos. Los muros serían de 1532 y la bóveda barroca del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6970403VM9767B (Posadas, 19), 42.244016,-3.038293; el blog da 42.244107,-3.038238 (a 2 m del borde).",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/posadas-ezcaray.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (AL POSADAS 19, uso religioso)",
+     "id": "6970403VM9767B",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6970403VM9767B",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.244107,-3.038238)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/posadas-ezcaray.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-ascension-urdanta-ezcaray",
+   "nombre": "Iglesia de la Ascensión (Urdanta)",
+   "tipo": "iglesia",
+   "lat": 42.278402,
+   "lon": -2.98725,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/05/urdanta-ezcaray.html"
+   ],
+   "nota": "Iglesia de la aldea de Urdanta, de sillarejo, mampostería y sillería, construida en el s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 1108403WM0810G (Urdanta, 34), 42.278402,-2.98725; el blog da 42.278436,-2.987347 (a 3 m del borde).",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/05/urdanta-ezcaray.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (AL URDANTA 34, uso religioso)",
+     "id": "1108403WM0810G",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1108403WM0810G",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.278436,-2.987347)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/05/urdanta-ezcaray.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "puente-zambullon-zaldierna",
+   "nombre": "Puente del río Zambullón (Zaldierna)",
+   "tipo": "puente",
+   "lat": 42.281862,
+   "lon": -3.026499,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/zaldierna-ezcaray-puente-del-rio.html"
+   ],
+   "nota": "Puente de un arco de medio punto rebajado, de unos 10 m, en sillarejo, mampostería y sillería, en la aldea de Zaldierna; construido en el s. XVIII (blog Por La Rioja). Coordenadas: centroide del puente OSM way/1174960083, 42.281862,-3.026499; el blog da 42.281829,-3.026502 (a 3 m).",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/zaldierna-ezcaray-puente-del-rio.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1174960083",
+     "url": "https://www.openstreetmap.org/way/1174960083",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.281829,-3.026502)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/zaldierna-ezcaray-puente-del-rio.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/1174960083"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q43110703",
+   "motivo": "la web municipal la data en el s. XV (sobre fábrica románica de los ss. XII-XIV) y Wikipedia en el s. XVI: se anota la discrepancia",
+   "src": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://es.wikipedia.org/wiki/Ezcaray"
+   ],
+   "set": {
+    "segun": {
+     "es": "Según algunas fuentes, s. XVI (gótico aragonés); según otras, s. XV, sobre una fábrica románica de los ss. XII-XIV.",
+     "en": "According to some sources, 16th century (Aragonese Gothic); according to others, 15th century, over a Romanesque building of the 12th–14th centuries.",
+     "fr": "Selon certaines sources, XVIe siècle (gothique aragonais) ; selon d’autres, XVe siècle, sur un édifice roman des XIIe-XIVe siècles."
+    }
+   }
+  },
+  {
+   "id": "osm-w-317801421",
+   "motivo": "la datación procedía de un resumen de búsqueda; se documenta con Wikipedia y la web municipal y se añade el estilo barroco",
+   "src": [
+    "https://es.wikipedia.org/wiki/Ezcaray",
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "datacion": {
+    "siglos": [
+     17,
+     18
+    ],
+    "estilos": [
+     "barroco"
+    ],
+    "conf": "alta",
+    "src": [
+     "https://es.wikipedia.org/wiki/Ezcaray",
+     "https://www.ezcaray.org/plano-turistico/"
+    ],
+    "nota": "Ermita de trazas barrocas reedificada sobre otra anterior y acabada en 1670; en 1710 se adosó la casa de los ermitaños y el camarín tiene pinturas murales de 1706 (Wikipedia). La web municipal la sitúa en el s. XVII."
+   }
+  },
+  {
+   "id": "osm-w-1562234415",
+   "motivo": "la ficha la daba del s. XVII sin fuente; el plano municipal la data en el s. XVIII",
+   "src": [
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "datacion": {
+    "siglos": [
+     18
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://www.ezcaray.org/plano-turistico/"
+    ],
+    "nota": "El plano turístico del Ayuntamiento la sitúa en el s. XVIII."
+   }
+  }
+ ]
+}

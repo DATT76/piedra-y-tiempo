@@ -1,0 +1,229 @@
+{
+ "municipio": "Ábalos",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "repasado",
+ "excel": {
+  "web": "https://aytoabalos.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/abalosturismo"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.abalos.org/; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 7,
+ "fuentes": [
+  {
+   "url": "https://aytoabalos.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/abalosturismo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Ábalos",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de San Roque (Ábalos)",
+   "accion": "alta",
+   "id": "ermita-san-roque-abalos",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-ermita-de-san-roque.html"
+   ],
+   "nota": "Ermita de mampostería, de tres tramos con puerta adintelada y pórtico; «parece del s. XVIII», con bóvedas de lunetos y arcos de medio punto ya caídos (blog Por La Rioja). Coordenadas: centroide de la ruina OSM way/1165427749, 42.56487,-2.715534, en el paraje catastral San Roque (polígono 12, parcela"
+  },
+  {
+   "nombre": "Casa de la Familia Hornillos",
+   "accion": "alta",
+   "id": "casa-familia-hornillos-abalos",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-la-familia-hornillos.html"
+   ],
+   "nota": "Casa de dos plantas de sillería del s. XVII, recrecida al rehabilitarla como hotel (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3936001WN2133N (plaza Fermín Gurbindo, 2; uso hostelería), 42.572907,-2.70975. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de Guardia o de las Verjas",
+   "accion": "alta",
+   "id": "casa-de-guardia-abalos",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-guardia-o-de-las-verjas.html"
+   ],
+   "nota": "Casa de sillería del s. XVIII de los Guardia Angulo, con escudo en esquina y un calado bajo la plaza (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3937013WN2133N (plaza Martín Fernández de Navarrete, 3), 42.573532,-2.710003. Una sola fuente."
+  },
+  {
+   "nombre": "Puente del Ramal (s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-puente-del-ramal.html"
+   ],
+   "nota": "punto en vial, sin puente en OSM"
+  },
+  {
+   "nombre": "Puente de Zarabel (ss. XV-XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-puente-de-zarabel.html"
+   ],
+   "nota": "punto en vial, sin puente en OSM"
+  },
+  {
+   "nombre": "Puente Longrande (s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/abalos.html"
+   ],
+   "nota": "punto en vial, sin puente en OSM"
+  },
+  {
+   "nombre": "Casa plaza de la Constitución, 2 (s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-casa-plaza-de-la-constitucion-n-2.html"
+   ],
+   "nota": "el punto no cae en la parcela de la dirección"
+  },
+  {
+   "nombre": "Bodega de la Real Divisa (s. XIV)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-bodega-de-la-real-divisa.html"
+   ],
+   "nota": "bodega: falta decidir si entra como edificio civil"
+  },
+  {
+   "nombre": "Ermita de San Felices",
+   "accion": "existe",
+   "id": "osm-w-624383958",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-ermita-de-san-felices-o-san-felix.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita San Bartolomé",
+   "accion": "existe",
+   "id": "osm-w-399247130",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-ermita-de-san-bartolome.html"
+   ],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-san-roque-abalos",
+   "nombre": "Ermita de San Roque (Ábalos)",
+   "tipo": "ermita",
+   "lat": 42.56487,
+   "lon": -2.715534,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-ermita-de-san-roque.html"
+   ],
+   "nota": "Ermita de mampostería, de tres tramos con puerta adintelada y pórtico; «parece del s. XVIII», con bóvedas de lunetos y arcos de medio punto ya caídos (blog Por La Rioja). Coordenadas: centroide de la ruina OSM way/1165427749, 42.56487,-2.715534, en el paraje catastral San Roque (polígono 12, parcela 93); el blog da 42.564860,-2.715503 (a 2 m). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/abalos-ermita-de-san-roque.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1165427749",
+     "url": "https://www.openstreetmap.org/way/1165427749",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.564860,-2.715503)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/abalos-ermita-de-san-roque.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/1165427749"
+   ],
+   "ruinas": true,
+   "estado": "Parcialmente en ruinas"
+  },
+  {
+   "id": "casa-familia-hornillos-abalos",
+   "nombre": "Casa de la Familia Hornillos",
+   "tipo": "casa_senorial",
+   "lat": 42.572907,
+   "lon": -2.70975,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-la-familia-hornillos.html"
+   ],
+   "nota": "Casa de dos plantas de sillería del s. XVII, recrecida al rehabilitarla como hotel (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3936001WN2133N (plaza Fermín Gurbindo, 2; uso hostelería), 42.572907,-2.70975. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-la-familia-hornillos.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ FERMIN GURBINDO 2)",
+     "id": "3936001WN2133N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3936001WN2133N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-de-guardia-abalos",
+   "nombre": "Casa de Guardia o de las Verjas",
+   "tipo": "casa_senorial",
+   "lat": 42.573532,
+   "lon": -2.710003,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-guardia-o-de-las-verjas.html"
+   ],
+   "nota": "Casa de sillería del s. XVIII de los Guardia Angulo, con escudo en esquina y un calado bajo la plaza (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3937013WN2133N (plaza Martín Fernández de Navarrete, 3), 42.573532,-2.710003. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-guardia-o-de-las-verjas.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ MARTIN FDEZ DE NAVARRETE 3)",
+     "id": "3937013WN2133N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3937013WN2133N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [],
+ "nota": "Municipio revisado en una tarea anterior; repaso ligero contra el blog Por La Rioja, OSM y Catastro."
+}

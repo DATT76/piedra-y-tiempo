@@ -1,0 +1,122 @@
+{
+ "municipio": "Valgañón",
+ "comarca": "Ezcaray",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.valganon.es/",
+  "redes": {
+   "otras": "Red de entidad local enlazada desde la web municipal (facebook): https://www.facebook.com/asociaciontresfuentes | Red de entidad local enlazada desde la web municipal (instagram): https://www.instagram.com/tres_fuentes | Sede electrónica: https://valganon.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.valganion.org"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://www.valganon.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Valgañón",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Andrés Apóstol",
+   "accion": "existe",
+   "id": "osm-w-1324401308",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/search?q=Valgañón"
+   ],
+   "nota": "coordenadas a menos de 25 m de las del blog"
+  },
+  {
+   "nombre": "Iglesia de Nuestra Señora de Tres Fuentes",
+   "accion": "existe",
+   "id": "Q109422875",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/search?q=Valgañón"
+   ],
+   "nota": "coordenadas a menos de 25 m de las del blog"
+  },
+  {
+   "nombre": "Ermita de San Roque",
+   "accion": "existe",
+   "id": "osm-w-1408558816",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/search?q=Valgañón"
+   ],
+   "nota": "coordenadas a menos de 25 m de las del blog"
+  },
+  {
+   "nombre": "La Casa Grande",
+   "accion": "alta",
+   "id": "casa-grande-valganon",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/valganon.html"
+   ],
+   "nota": "Casona del s. XVIII de mampostería y sillería en la plaza de Don Pedro Gonzalo del Río, 3 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1324546908 («La Casa Grande», historic=manor), 42.317376,-3.067525, en la parcela catastral 4552802VM9845S de esa misma dirección. Una sola fuent"
+  },
+  {
+   "nombre": "Iglesia de la Asunción (Anguta), en ruinas",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/anguta-valganon.html"
+   ],
+   "nota": "«pudiera ser del s. XVII» (blog); el punto cae en parcela agraria, sin edificio en OSM"
+  },
+  {
+   "nombre": "Fuente Tres Fuentes",
+   "accion": "descartado",
+   "fuentes": [],
+   "nota": "fuente, no es edificio del alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-grande-valganon",
+   "nombre": "La Casa Grande",
+   "tipo": "casa_senorial",
+   "lat": 42.317376,
+   "lon": -3.067525,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/05/valganon.html"
+   ],
+   "nota": "Casona del s. XVIII de mampostería y sillería en la plaza de Don Pedro Gonzalo del Río, 3 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1324546908 («La Casa Grande», historic=manor), 42.317376,-3.067525, en la parcela catastral 4552802VM9845S de esa misma dirección. Una sola fuente de datación.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/05/valganon.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1324546908",
+     "url": "https://www.openstreetmap.org/way/1324546908",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (PZ DON PEDRO GONZALO DEL RIO 3)",
+     "id": "4552802VM9845S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4552802VM9845S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/1324546908"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

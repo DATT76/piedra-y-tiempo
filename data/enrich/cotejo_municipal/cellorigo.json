@@ -1,0 +1,56 @@
+{
+ "municipio": "Cellorigo",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.cellorigo.com/",
+  "redes": {
+   "otras": "Sede electrónica: https://cellorigo.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org)"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://www.cellorigo.com/",
+   "tipo": "web municipal (Excel)",
+   "leida": true,
+   "nota": "web sin apartado de patrimonio legible"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Cellorigo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Cellorigo",
+   "tipo": "Wikipedia",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de Santa María del Barrio",
+   "accion": "existe",
+   "id": "osm-w-221370289",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/search?q=Cellorigo"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Millán",
+   "accion": "existe",
+   "id": "osm-w-338455460",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/search?q=Cellorigo"
+   ],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [],
+ "correcciones": [],
+ "nota": "El blog no tiene entradas de Cellorigo."
+}

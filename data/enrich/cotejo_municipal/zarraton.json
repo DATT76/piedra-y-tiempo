@@ -1,0 +1,137 @@
+{
+ "municipio": "Zarratón",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://zarraton.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/AytoZarraton",
+   "youtube": "https://www.youtube.com/channel/UCtgOTeOrZsr4E816JEl2uIA"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.zarraton.es/"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://zarraton.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/AytoZarraton",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCtgOTeOrZsr4E816JEl2uIA",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://zarraton.es/lugares-de-interes/",
+   "tipo": "web municipal: lugares de interés",
+   "leida": true
+  },
+  {
+   "url": "https://zarraton.es/historia/",
+   "tipo": "web municipal: historia",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Zarratón",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Asunción de Nuestra Señora",
+   "accion": "correccion",
+   "id": "Q107157646",
+   "fuentes": [
+    "https://zarraton.es/lugares-de-interes/",
+    "https://porlarioja.blogspot.com/2025/08/zarraton-iglesia-de-la-asuncion.html"
+   ],
+   "nota": "el blog la fecha en el s. XII; la ficha y la web municipal la tienen por gótica"
+  },
+  {
+   "nombre": "Palacio de Casafuerte",
+   "accion": "alta",
+   "id": "palacio-casafuerte-zarraton",
+   "fuentes": [
+    "https://zarraton.es/historia/",
+    "https://porlarioja.blogspot.com/2025/08/zarraton-palacio-de-casafuerte.html"
+   ],
+   "nota": "Antiguo recinto fortificado convertido en palacio de los Condes de Casafuerte, que hacia el s. XVII perteneció a los Marqueses de Morata; hoy es hotel y restaurante (web municipal). El blog Por La Rioja lo fecha en el s. XVI. Coordenadas: centroide de la parcela catastral 9772701WN0097S (calle Migue"
+  }
+ ],
+ "altas": [
+  {
+   "id": "palacio-casafuerte-zarraton",
+   "nombre": "Palacio de Casafuerte",
+   "tipo": "palacio",
+   "lat": 42.51551,
+   "lon": -2.88207,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://zarraton.es/historia/",
+    "https://porlarioja.blogspot.com/2025/08/zarraton-palacio-de-casafuerte.html"
+   ],
+   "nota": "Antiguo recinto fortificado convertido en palacio de los Condes de Casafuerte, que hacia el s. XVII perteneció a los Marqueses de Morata; hoy es hotel y restaurante (web municipal). El blog Por La Rioja lo fecha en el s. XVI. Coordenadas: centroide de la parcela catastral 9772701WN0097S (calle Miguel Villanueva, 50), 42.51551,-2.88207, donde cae el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "zarraton.es",
+     "id": null,
+     "url": "https://zarraton.es/historia/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/zarraton-palacio-de-casafuerte.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MIGUEL VILLANUEVA 50)",
+     "id": "9772701WN0097S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9772701WN0097S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.515587,-2.881873)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/zarraton-palacio-de-casafuerte.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q107157646",
+   "motivo": "el blog la fecha en el s. XII; la ficha y la web municipal la tienen por gótica",
+   "src": [
+    "https://zarraton.es/lugares-de-interes/",
+    "https://porlarioja.blogspot.com/2025/08/zarraton-iglesia-de-la-asuncion.html"
+   ],
+   "set": {
+    "segun": {
+     "es": "Según algunas fuentes, del s. XII; según otras, gótica del s. XIII, con pórtico del s. XV.",
+     "en": "According to some sources, 12th century; according to others, Gothic from the 13th century, with a 15th-century porch.",
+     "fr": "Selon certaines sources, du XIIe siècle ; selon d’autres, gothique du XIIIe siècle, avec un porche du XVe siècle."
+    }
+   }
+  }
+ ]
+}

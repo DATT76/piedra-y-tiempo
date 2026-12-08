@@ -1,0 +1,71 @@
+{
+ "municipio": "Pazuengos",
+ "comarca": "Ezcaray",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://pazuengos.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org); Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Pazuengos",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Pazuengos",
+   "tipo": "Wikipedia",
+   "leida": true
+  },
+  {
+   "url": "(sin web municipal en el Excel)",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "el Excel no recoge web ni redes"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Martín",
+   "accion": "correccion",
+   "id": "osm-n-4195511421",
+   "fuentes": [
+    "https://www.openstreetmap.org/node/4195511421"
+   ],
+   "nota": "el nombre llevaba «. Siglo XVI.» pegado (procedía de la etiqueta OSM)"
+  },
+  {
+   "nombre": "Iglesia de San Miguel (Ollora), en ruinas",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/ollora-pazuengos.html"
+   ],
+   "nota": "s. XVIII (blog); sin parcela catastral ni edificio OSM en el punto"
+  },
+  {
+   "nombre": "Despoblado de Villanueva de Pazuengos",
+   "accion": "descartado",
+   "fuentes": [],
+   "nota": "yacimiento/despoblado, excluido antes como arqueológico"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "osm-n-4195511421",
+   "motivo": "el nombre llevaba «. Siglo XVI.» pegado (procedía de la etiqueta OSM)",
+   "src": [
+    "https://www.openstreetmap.org/node/4195511421"
+   ],
+   "set": {
+    "nombre": "Iglesia de San Martín"
+   }
+  }
+ ]
+}

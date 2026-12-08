@@ -1,0 +1,248 @@
+{
+ "municipio": "Sajazarra",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytosajazarra.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://aytosajazarra.larioja.org/"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://aytosajazarra.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+   "tipo": "web municipal: arte",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Sajazarra",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Castillo de Sajazarra",
+   "accion": "existe",
+   "id": "Q29445075",
+   "fuentes": [
+    "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra"
+   ],
+   "nota": "s. XV: coincide"
+  },
+  {
+   "nombre": "Iglesia de Santa María de la Asunción",
+   "accion": "existe",
+   "id": "Q29446608",
+   "fuentes": [
+    "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Cillas",
+   "accion": "existe",
+   "id": "osm-w-222454359",
+   "fuentes": [
+    "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra"
+   ],
+   "nota": "s. XIII reformada en los ss. XVI-XVIII: coincide"
+  },
+  {
+   "nombre": "Puerta del Arco",
+   "accion": "alta",
+   "id": "puerta-arco-sajazarra",
+   "fuentes": [
+    "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+    "https://porlarioja.blogspot.com/2021/03/sajazarra.html"
+   ],
+   "nota": "Única de las cuatro puertas de la muralla (segunda mitad del s. XIII) que se conserva, entre la iglesia y el Ayuntamiento viejo; es gótica de los ss. XIV o XV (web municipal y blog Por La Rioja). Coordenadas: edificio OSM way/1532908978 (historic=city_gate, «Arco Medieval»), 42.589492,-2.959547; el "
+  },
+  {
+   "nombre": "Casa de los Ruiz de Loizaga",
+   "accion": "alta",
+   "id": "osm-w-99952447",
+   "fuentes": [
+    "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+    "https://porlarioja.blogspot.com/2025/10/sajazarra-casa-de-ruiz-de-loizaga.html"
+   ],
+   "nota": "Caserón barroco de la segunda mitad del s. XVIII en la plaza Mayor, de tres plantas, con doble ingreso adintelado, reloj de sol y escudo de los Ruiz de Loizaga (web municipal; el blog coincide). Coordenadas: centroide del edificio OSM way/99952447, 42.5888,-2.960215, en la parcela catastral 3353401W"
+  },
+  {
+   "nombre": "Casa de Loma Osorio",
+   "accion": "alta",
+   "id": "casa-loma-osorio-sajazarra",
+   "fuentes": [
+    "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+    "https://porlarioja.blogspot.com/2025/10/sajazarra-casa-de-loma-osorio.html"
+   ],
+   "nota": "Casona barroca del s. XVII en la calle Olmo, 4, con escudo cuartelado en cruz e inscripción de Alonso Loma Osorio (web municipal; el blog coincide). Coordenadas: centroide de la parcela catastral 3453305WN0135S (calle Olmo, 4), 42.5889,-2.959812."
+  },
+  {
+   "nombre": "Puente romano",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.openstreetmap.org/way/285208547"
+   ],
+   "nota": "OSM lo marca como monumento, sin fecha en las fuentes municipales"
+  },
+  {
+   "nombre": "Ayuntamiento",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/sajazarra-ayuntamiento.html"
+   ],
+   "nota": "1893"
+  }
+ ],
+ "altas": [
+  {
+   "id": "puerta-arco-sajazarra",
+   "nombre": "Puerta del Arco",
+   "tipo": "muralla_puerta",
+   "lat": 42.589492,
+   "lon": -2.959547,
+   "siglos": [
+    14,
+    15
+   ],
+   "estilos": [
+    "gótico"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+    "https://porlarioja.blogspot.com/2021/03/sajazarra.html"
+   ],
+   "nota": "Única de las cuatro puertas de la muralla (segunda mitad del s. XIII) que se conserva, entre la iglesia y el Ayuntamiento viejo; es gótica de los ss. XIV o XV (web municipal y blog Por La Rioja). Coordenadas: edificio OSM way/1532908978 (historic=city_gate, «Arco Medieval»), 42.589492,-2.959547; el blog da 42.589486,-2.959514 (a 3 m).",
+   "fuentes": [
+    {
+     "fuente": "aytosajazarra.larioja.org",
+     "id": null,
+     "url": "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/03/sajazarra.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1532908978",
+     "url": "https://www.openstreetmap.org/way/1532908978",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.589486,-2.959514)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/03/sajazarra.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/1532908978"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "osm-w-99952447",
+   "nombre": "Casa de los Ruiz de Loizaga",
+   "tipo": "casa_senorial",
+   "lat": 42.5888,
+   "lon": -2.960215,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+    "https://porlarioja.blogspot.com/2025/10/sajazarra-casa-de-ruiz-de-loizaga.html"
+   ],
+   "nota": "Caserón barroco de la segunda mitad del s. XVIII en la plaza Mayor, de tres plantas, con doble ingreso adintelado, reloj de sol y escudo de los Ruiz de Loizaga (web municipal; el blog coincide). Coordenadas: centroide del edificio OSM way/99952447, 42.5888,-2.960215, en la parcela catastral 3353401WN0135S (plaza del Ayuntamiento, 2).",
+   "fuentes": [
+    {
+     "fuente": "aytosajazarra.larioja.org",
+     "id": null,
+     "url": "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/sajazarra-casa-de-ruiz-de-loizaga.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/99952447",
+     "url": "https://www.openstreetmap.org/way/99952447",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (PZ DEL AYUNTAMIENTO 2)",
+     "id": "3353401WN0135S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3353401WN0135S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/99952447"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "casa-loma-osorio-sajazarra",
+   "nombre": "Casa de Loma Osorio",
+   "tipo": "casa_senorial",
+   "lat": 42.5889,
+   "lon": -2.959812,
+   "siglos": [
+    17
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+    "https://porlarioja.blogspot.com/2025/10/sajazarra-casa-de-loma-osorio.html"
+   ],
+   "nota": "Casona barroca del s. XVII en la calle Olmo, 4, con escudo cuartelado en cruz e inscripción de Alonso Loma Osorio (web municipal; el blog coincide). Coordenadas: centroide de la parcela catastral 3453305WN0135S (calle Olmo, 4), 42.5889,-2.959812.",
+   "fuentes": [
+    {
+     "fuente": "aytosajazarra.larioja.org",
+     "id": null,
+     "url": "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/sajazarra-casa-de-loma-osorio.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL OLMO 4)",
+     "id": "3453305WN0135S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3453305WN0135S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

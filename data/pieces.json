@@ -2357,6 +2357,74 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [
+   "way/1573228001"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Anguciana",
+  "estilos": [
+   "barroco"
+  ],
+  "siglos": [
+   18
+  ],
+  "id": "osm-w-1573228001",
+  "nombre": "Ermita de la Concepción",
+  "tipo": "ermita",
+  "lat": 42.572282,
+  "lon": -2.897845,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/anguciana-ermita-de-la-concepcion.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1573228001",
+    "url": "https://www.openstreetmap.org/way/1573228001",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.572282,-2.898058)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/anguciana-ermita-de-la-concepcion.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/anguciana-ermita-de-la-concepcion.html"
+   ],
+   "nota": "Ermita barroca del s. XVIII, de sillería y nave de dos tramos (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1573228001 (building=church), 42.572282,-2.897845; el blog da 42.572282,-2.898058 (a 17 m). Una sola fuente."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
   "id": "Q56189859",
   "nombre": "Torre fuerte de Anguciana",
   "nombre_en": null,
@@ -5994,6 +6062,71 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": true,
+  "osm": [
+   "way/1575595658"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Briones",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "ermita-san-andres-briones",
+  "nombre": "Ermita de San Andrés (Briones)",
+  "tipo": "ermita",
+  "lat": 42.550023,
+  "lon": -2.787673,
+  "estado": "Ruinas sin datos",
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/briones-ermita-de-san-andres.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1575595658",
+    "url": "https://www.openstreetmap.org/way/1575595658",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.549867,-2.787974)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/briones-ermita-de-san-andres.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/briones-ermita-de-san-andres.html"
+   ],
+   "nota": "Ermita de sillería de arenisca del s. XVI, de planta rectangular en tres tramos con arcos fajones rebajados y cubierta de madera a dos aguas (blog Por La Rioja). OSM la registra como ruina (way/1575595658), junto al molino de San Andrés. Coordenadas: centroide de ese edificio OSM, 42.550023,-2.787673; el blog da 42.549867,-2.787974 (a 30 m). Una sola fuente de datación."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-1575596316",
   "nombre": "Ermita de Santa Lucía",
   "nombre_en": null,
@@ -6505,6 +6638,132 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, brinas.es",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Briñas",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-plaza-constitucion-1-brinas",
+  "nombre": "Casa de la Plaza de la Constitución, 1",
+  "tipo": "casa_senorial",
+  "lat": 42.601172,
+  "lon": -2.831352,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/brinas-casa-plaza-de-la-constitucion-n-1.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "brinas.es",
+    "id": null,
+    "url": "https://www.brinas.es/arquitectura-y-patrimonio/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ CONSTITUCION 1)",
+    "id": "3867901WN1136N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3867901WN1136N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/brinas-casa-plaza-de-la-constitucion-n-1.html",
+    "https://www.brinas.es/arquitectura-y-patrimonio/"
+   ],
+   "nota": "Casa hidalga del s. XVIII (blog Por La Rioja); la web municipal sitúa las casonas hidalgas de piedra arenisca del casco en los ss. XVII y XVIII. Coordenadas: centroide de la parcela catastral 3867901WN1136N (plaza de la Constitución, 1), 42.601172,-2.831352."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, brinas.es",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Briñas",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "casona-calle-real-12-brinas",
+  "nombre": "Casona de la Calle Real, 12",
+  "tipo": "casa_senorial",
+  "lat": 42.601189,
+  "lon": -2.831897,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/brinas-casona-calle-real-n-12.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "brinas.es",
+    "id": null,
+    "url": "https://www.brinas.es/arquitectura-y-patrimonio/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL REAL 12)",
+    "id": "3867605WN1136N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3867605WN1136N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/brinas-casona-calle-real-n-12.html",
+    "https://www.brinas.es/arquitectura-y-patrimonio/"
+   ],
+   "nota": "Casona de sillería del s. XVII (blog Por La Rioja); la web municipal sitúa las casonas del casco en los ss. XVII y XVIII. Coordenadas: centroide de la parcela catastral 3867605WN1136N (calle Real, 12), 42.601189,-2.831897; el blog da 42.601229,-2.831875 (a 5 m)."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q56190011",
   "nombre": "Crucero de Briñas",
   "nombre_en": null,
@@ -6608,6 +6867,78 @@
   "estilo_pendiente": false,
   "duda": null,
   "siglo_estado": "en_estudio",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, brinas.es",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": "Q126708667",
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": true,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Briñas",
+  "estilos": [],
+  "siglos": [
+   17,
+   18
+  ],
+  "id": "ermita-san-marcelo-brinas",
+  "nombre": "Ermita de San Marcelo",
+  "tipo": "ermita",
+  "lat": 42.60071,
+  "lon": -2.832786,
+  "estado": "Ruinas sin datos",
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/brinas-ermita-de-san-marcelo.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "brinas.es",
+    "id": null,
+    "url": "https://www.brinas.es/arquitectura-y-patrimonio/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL SAN MARCELO 10, solar)",
+    "id": "3867022WN1136N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3867022WN1136N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.600727,-2.832806)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/brinas-ermita-de-san-marcelo.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/brinas-ermita-de-san-marcelo.html",
+    "https://www.brinas.es/arquitectura-y-patrimonio/"
+   ],
+   "nota": "Ruinas de una ermita de sillería de los ss. XVII y XVIII (blog Por La Rioja); la web municipal recoge las «ruinas de la ermita». Coordenadas: centroide de la parcela catastral 3867022WN1136N (calle San Marcelo; solar sin edificar), 42.60071,-2.832786, donde cae el punto del blog."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
   "estilo_estado": "en_estudio"
  },
  {
@@ -7720,16 +8051,84 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): turismocasalarreina.es",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/1507499257"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Casalarreina",
+  "estilos": [],
+  "siglos": [
+   17,
+   18
+  ],
+  "id": "casa-marques-del-puerto-casalarreina",
+  "nombre": "Casa Palacio Marqués del Puerto",
+  "tipo": "casa_senorial",
+  "lat": 42.548667,
+  "lon": -2.911888,
+  "fuentes": [
+   {
+    "fuente": "Turismo Casalarreina (Ayuntamiento)",
+    "id": null,
+    "url": "https://turismocasalarreina.es/recursos/casa-palacio-marques-del-puerto/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1507499257",
+    "url": "https://www.openstreetmap.org/way/1507499257",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (CL SAN VITORES 1)",
+    "id": "7309101WN0170N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7309101WN0170N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://turismocasalarreina.es/recursos/casa-palacio-marques-del-puerto/"
+   ],
+   "nota": "Casa solariega de sillería, de planta cuadrada de 17 × 17 m, con vanos adintelados, alero de canes tallados y escudo en la fachada del jardín. La web de turismo la sitúa en el s. XVII y dice que pertenece a los ss. XVII y XVIII. Sigue en manos de la familia del marqués del Puerto. Coordenadas: edificio OSM way/1507499257 («Casa Palacio Marqués del Puerto»), 42.548667,-2.911888, en la parcela catastral 7309101WN0170N (calle San Vitores, 1). Solo hay una fuente de datación."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-1524552983",
   "nombre": "Ermita de San Román de Ajuarte",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "ermita",
-  "estilos": [],
+  "estilos": [
+   "románico"
+  ],
   "siglos": [
    12
   ],
-  "fecha_fuente": "consulta individual (media): es.wikipedia.org",
+  "fecha_fuente": "consulta individual (alta): es.wikipedia.org, turismocasalarreina.es, porlarioja.blogspot.com",
   "municipio": "Casalarreina",
   "comarca": "Haro",
   "comarca_metodo": "wikipedia",
@@ -7756,28 +8155,48 @@
     "url": "https://es.wikipedia.org/wiki/Casalarreina",
     "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
+   },
+   {
+    "fuente": "turismocasalarreina.es",
+    "id": null,
+    "url": "https://turismocasalarreina.es/recursos/ermita-de-san-roman-de-ajuarte/",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
+   },
+   {
+    "fuente": "porlarioja.blogspot.com",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/casalarreina-ermita-de-san-roman-de.html",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
    }
   ],
   "foto": null,
-  "por_revisar": true,
-  "motivo": "siglo documentado (media); estilo sin fuente",
+  "por_revisar": false,
+  "motivo": null,
   "ruinas": false,
   "datacion": {
    "siglos": [
     12
    ],
-   "estilos": [],
-   "confianza": "media",
-   "fuentes": [
-    "https://es.wikipedia.org/wiki/Casalarreina"
+   "estilos": [
+    "románico"
    ],
-   "nota": "Siglo/estilo citados en la página del municipio en es.wikipedia (extracción automática revisada a mano)"
+   "confianza": "alta",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Casalarreina",
+    "https://turismocasalarreina.es/recursos/ermita-de-san-roman-de-ajuarte/",
+    "https://porlarioja.blogspot.com/2025/08/casalarreina-ermita-de-san-roman-de.html"
+   ],
+   "nota": "Antigua iglesia del despoblado de Ajuarte, a unos 700 m al sur del pueblo. Ábside cuadrado románico de finales del s. XII; la nave de mampostería es posterior (el blog Por La Rioja cita un añadido de 1507). El Ayuntamiento la compró en 2023."
   },
-  "estilo_pendiente": true,
+  "estilo_pendiente": false,
   "duda": null,
   "siglo_estado": "confirmado",
-  "estilo_estado": "en_estudio"
+  "estilo_estado": "confirmado"
  },
  {
   "id": "osm-w-1515663770",
@@ -7922,6 +8341,183 @@
     "https://es.wikipedia.org/wiki/Monasterio_de_Nuestra_Se%C3%B1ora_de_la_Piedad_(Casalarreina)"
    ],
    "nota": "Obra iniciada 1514, iglesia consagrada 1522"
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): turismocasalarreina.es, casalarreina.es, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": true,
+  "osm": [
+   "way/1424852427"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Casalarreina",
+  "estilos": [
+   "renacentista"
+  ],
+  "siglos": [
+   16
+  ],
+  "id": "palacio-condestables-casalarreina",
+  "nombre": "Palacio de los Condestables de Castilla",
+  "tipo": "palacio",
+  "lat": 42.549068,
+  "lon": -2.912913,
+  "estado": "Parcialmente en ruinas",
+  "fuentes": [
+   {
+    "fuente": "Turismo Casalarreina (Ayuntamiento)",
+    "id": null,
+    "url": "https://turismocasalarreina.es/recursos/palacio-de-los-condestables-de-castilla/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "casalarreina.es",
+    "id": null,
+    "url": "https://www.casalarreina.es/lugar-de-interes/palacio-de-los-condestables-de-castilla/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-condestables.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1424852427",
+    "url": "https://www.openstreetmap.org/way/1424852427",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (AV DE LA PAZ 21)",
+    "id": "7210007WN0171S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7210007WN0171S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.549014,-2.912743)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-condestables.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [
+    "renacentista"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://turismocasalarreina.es/recursos/palacio-de-los-condestables-de-castilla/",
+    "https://www.casalarreina.es/lugar-de-interes/palacio-de-los-condestables-de-castilla/",
+    "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-condestables.html"
+   ],
+   "nota": "Casa-palacio de los Fernández de Velasco, condestables de Castilla, en la avenida de la Paz. Empezada como casa fuerte por Bernardino Fernández de Velasco; las obras se pararon en 1502 y se reanudaron en 1504 como casa-palacio. La web municipal la data en el s. XVI y la de turismo la califica de renacentista. Propiedad privada, en abandono; en 2008 se derrumbó la parte izquierda. Coordenadas: edificio OSM way/1424852427 (building=ruins), 42.549068,-2.912913, en la parcela catastral 7210007WN0171S (avenida de la Paz, 21). El blog Por La Rioja da 42.549014,-2.912743 (a unos 15 m)."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): turismocasalarreina.es, casalarreina.es, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [
+   "way/674331920"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Casalarreina",
+  "estilos": [
+   "barroco"
+  ],
+  "siglos": [
+   18
+  ],
+  "id": "palacio-pobes-casalarreina",
+  "nombre": "Palacio del Marqués de Pobes-Vargas",
+  "tipo": "palacio",
+  "lat": 42.547548,
+  "lon": -2.912736,
+  "fuentes": [
+   {
+    "fuente": "Turismo Casalarreina (Ayuntamiento)",
+    "id": null,
+    "url": "https://turismocasalarreina.es/recursos/palacio-del-marques-de-pobes-vargas/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "casalarreina.es",
+    "id": null,
+    "url": "https://www.casalarreina.es/lugar-de-interes/palacio-de-pobes-siglo-xviii/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-pobes.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/674331920",
+    "url": "https://www.openstreetmap.org/way/674331920",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (PZ DE LA FLORIDA 11)",
+    "id": "7207401WN0170N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7207401WN0170N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.547615,-2.912624)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-pobes.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://turismocasalarreina.es/recursos/palacio-del-marques-de-pobes-vargas/",
+    "https://www.casalarreina.es/lugar-de-interes/palacio-de-pobes-siglo-xviii/",
+    "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-pobes.html"
+   ],
+   "nota": "Palacio barroco de tres plantas en la plaza de la Florida, levantado en la primera mitad del s. XVIII para Francisco Xavier Gómez de Gayangos y María Luisa Ruiz Morquecho, cuyos escudos lleva. Se le conoce también como Palacio de Pobes. Jovellanos se alojó en él en 1795. Coordenadas: edificio OSM way/674331920 («Palacio de Pobes»), 42.547548,-2.912736, en la parcela catastral 7207401WN0170N (plaza de la Florida, 11). El blog Por La Rioja da 42.547615,-2.912624 (a unos 12 m)."
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -9144,6 +9740,82 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): aytocihuri.larioja.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": "Q43115940",
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/406149452"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Cihuri",
+  "estilos": [],
+  "siglos": [
+   13
+  ],
+  "id": "Q43115940",
+  "nombre": "Puente del Priorato (puente romano de Cihuri)",
+  "tipo": "puente",
+  "lat": 42.568485,
+  "lon": -2.919573,
+  "fuentes": [
+   {
+    "fuente": "aytocihuri.larioja.org",
+    "id": null,
+    "url": "https://aytocihuri.larioja.org/cihuri/arte/arte-en-cihuri",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/cihuri-puente-del-priorato.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/406149452",
+    "url": "https://www.openstreetmap.org/way/406149452",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.568507,-2.919664)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/cihuri-puente-del-priorato.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "segun": {
+   "es": "Según algunas fuentes, puente romano del s. II reconstruido en el s. XIII; según otras, solo uno de sus ojos podría ser romano.",
+   "en": "According to some sources, a 2nd-century Roman bridge rebuilt in the 13th century; according to others, only one of its arches might be Roman.",
+   "fr": "Selon certaines sources, pont romain du IIe siècle reconstruit au XIIIe ; selon d’autres, une seule de ses arches pourrait être romaine."
+  },
+  "datacion": {
+   "siglos": [
+    13
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://aytocihuri.larioja.org/cihuri/arte/arte-en-cihuri",
+    "https://porlarioja.blogspot.com/2025/06/cihuri-puente-del-priorato.html"
+   ],
+   "nota": "Puente de sillería arenisca junto a la Casa del Priorato, de tres ojos de distinta luz (dos de medio punto y uno apuntado), de 27,83 m. Declarado BIC en 1982. El blog Por La Rioja lo da por romano del s. II reconstruido en el s. XIII; la web municipal describe el ojo apuntado y dice que el de la orilla derecha «podría ser romano». Coordenadas: centroide del puente OSM way/406149452 («Puente del Priorato»), 42.568485,-2.919573."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q106595785",
   "nombre": "Ermita de los Remedios",
   "nombre_en": null,
@@ -10068,6 +10740,125 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Cuzcurrita de Río Tirón",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "casona-calle-mayor-2-cuzcurrita",
+  "nombre": "Casona de la Calle Mayor, 2",
+  "tipo": "casa_senorial",
+  "lat": 42.541305,
+  "lon": -2.964723,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-casona-calle_3.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 2)",
+    "id": "3001010WN0130S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3001010WN0130S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-casona-calle_3.html"
+   ],
+   "nota": "Casa del s. XVII de tres plantas en sillería (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3001010WN0130S (calle Mayor, 2), 42.541305,-2.964723."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, cuzcurrita.es",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Cuzcurrita de Río Tirón",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casona-calle-nueva-7-cuzcurrita",
+  "nombre": "Casona de la Calle Nueva, 7",
+  "tipo": "casa_senorial",
+  "lat": 42.542379,
+  "lon": -2.963618,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-casona-calle_15.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "cuzcurrita.es",
+    "id": null,
+    "url": "https://cuzcurrita.es/monumentos/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL NUEVA 7)",
+    "id": "3002704WN0130S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3002704WN0130S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-casona-calle_15.html",
+    "https://cuzcurrita.es/monumentos/"
+   ],
+   "nota": "Casona de sillería del s. XVIII (blog Por La Rioja); la web municipal menciona las casonas barrocas que rodean la iglesia. Coordenadas: centroide de la parcela catastral 3002704WN0130S (calle Nueva, 7), 42.542379,-2.963618."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q56190089",
   "nombre": "Castillo de los Velasco",
   "nombre_en": null,
@@ -10240,6 +11031,145 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): cuzcurrita.es, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Cuzcurrita de Río Tirón",
+  "estilos": [
+   "barroco"
+  ],
+  "siglos": [
+   18
+  ],
+  "id": "ermita-tironcillo-cuzcurrita",
+  "nombre": "Ermita de Nuestra Señora de Tironcillo",
+  "tipo": "ermita",
+  "lat": 42.559026,
+  "lon": -2.936537,
+  "fuentes": [
+   {
+    "fuente": "cuzcurrita.es",
+    "id": null,
+    "url": "https://cuzcurrita.es/monumentos/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-ermita-de_3.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (DS CUZCURRITA 58, Tironcillo)",
+    "id": "26056A50205035",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26056A50205035",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.559039,-2.936351)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-ermita-de_3.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://cuzcurrita.es/monumentos/",
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-ermita-de_3.html"
+   ],
+   "nota": "Ermita a unos 3 km del pueblo, de una nave de tres tramos con crucero cubierto por cúpula con yeserías: obra barroca de mediados del s. XVIII (web municipal). El blog Por La Rioja lee en una inscripción la fecha de 1744. Coordenadas: centroide de la parcela catastral 26056A50205035 (diseminado de Cuzcurrita, 58; paraje Tironcillo), 42.559026,-2.936537, donde cae el punto del blog."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/78510411"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Cuzcurrita de Río Tirón",
+  "estilos": [],
+  "siglos": [
+   15,
+   18
+  ],
+  "id": "puente-cuzcurrita",
+  "nombre": "Puente de Cuzcurrita",
+  "tipo": "puente",
+  "lat": 42.540723,
+  "lon": -2.964469,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-puente.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/78510411",
+    "url": "https://www.openstreetmap.org/way/78510411",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.540787,-2.964540)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-puente.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    15,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-puente.html"
+   ],
+   "nota": "Puente sobre el Tirón junto al castillo, de finales del s. XV, restaurado en el s. XVIII tras una riada (blog Por La Rioja). Coordenadas: centroide del puente OSM way/78510411, 42.540723,-2.964469; el blog da 42.540787,-2.964540 (a 9 m). Una sola fuente de datación."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "Q29452048",
@@ -11419,6 +12349,68 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Ezcaray",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ezcaray",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "casa-telegrafos-ezcaray",
+  "nombre": "Antigua casa de Telégrafos",
+  "tipo": "casa_senorial",
+  "lat": 42.324777,
+  "lon": -3.014996,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-antigua-casa-de-telegrafos.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL SAGASTIA 1)",
+    "id": "8960017VM9886S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8960017VM9886S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.324808,-3.015113)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-antigua-casa-de-telegrafos.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-antigua-casa-de-telegrafos.html"
+   ],
+   "nota": "Casa del s. XVII, hoy biblioteca, según el blog Por La Rioja. Catastro da a la parcela 8960017VM9886S (calle Sagastia, 1) uso cultural y año de construcción 1700. Coordenadas: centroide de esa parcela, 42.324777,-3.014996; el blog da 42.324808,-3.015113 (a 10 m). Una sola fuente de datación."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-1562234415",
   "nombre": "Casa de Don Ramón Martínez",
   "nombre_en": null,
@@ -11426,9 +12418,9 @@
   "tipo": "casa_senorial",
   "estilos": [],
   "siglos": [
-   17
+   18
   ],
-  "fecha_fuente": "osm:1700",
+  "fecha_fuente": "consulta individual (media): ezcaray.org",
   "municipio": "Ezcaray",
   "comarca": "Ezcaray",
   "comarca_metodo": "wikipedia",
@@ -11448,12 +12440,320 @@
     "id": "way/1562234415",
     "url": "https://www.openstreetmap.org/way/1562234415",
     "licencia": "ODbL"
+   },
+   {
+    "fuente": "ezcaray.org",
+    "id": null,
+    "url": "https://www.ezcaray.org/plano-turistico/",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "media"
    }
   ],
   "foto": null,
-  "por_revisar": false,
-  "motivo": null,
+  "por_revisar": true,
+  "motivo": "siglo documentado (media); estilo sin fuente",
   "ruinas": false,
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/"
+   ],
+   "nota": "El plano turístico del Ayuntamiento la sitúa en el s. XVIII."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): ezcaray.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/447285606"
+  ],
+  "comarca": "Ezcaray",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Ezcaray",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "osm-w-447285606",
+  "nombre": "Casa de los Gil de la Cuesta",
+  "tipo": "casa_senorial",
+  "lat": 42.326243,
+  "lon": -3.014087,
+  "fuentes": [
+   {
+    "fuente": "ezcaray.org",
+    "id": null,
+    "url": "https://www.ezcaray.org/plano-turistico/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-gil-de-la-cuesta.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/447285606",
+    "url": "https://www.openstreetmap.org/way/447285606",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.326214,-3.014259)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-gil-de-la-cuesta.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-gil-de-la-cuesta.html"
+   ],
+   "nota": "Casa del s. XVIII según el plano municipal y el blog Por La Rioja, junto a la iglesia de Santa María la Mayor. Coordenadas: centroide del edificio OSM way/447285606 («Casa de los Gil de la Cuesta»), 42.326243,-3.014087; el blog da 42.326214,-3.014259 (a 14 m)."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): ezcaray.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Ezcaray",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Ezcaray",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-masip-ezcaray",
+  "nombre": "Casa de los Masip",
+  "tipo": "casa_senorial",
+  "lat": 42.324988,
+  "lon": -3.015381,
+  "fuentes": [
+   {
+    "fuente": "ezcaray.org",
+    "id": null,
+    "url": "https://www.ezcaray.org/plano-turistico/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-masip.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL ARMANDO BUSCARINI 1)",
+    "id": "8861001VM9886S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8861001VM9886S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.324919,-3.015200)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-masip.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-masip.html"
+   ],
+   "nota": "Casa del s. XVIII según el plano municipal y el blog Por La Rioja. Coordenadas: centroide de la parcela catastral 8861001VM9886S (calle Armando Buscarini, 1), 42.324988,-3.015381; el blog da 42.324919,-3.015200 (a 5 m del borde de la parcela)."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): ezcaray.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/1562234551"
+  ],
+  "comarca": "Ezcaray",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ezcaray",
+  "estilos": [],
+  "siglos": [
+   17,
+   18
+  ],
+  "id": "osm-w-1562234551",
+  "nombre": "Casa de los Orduña o de los Cuezva",
+  "tipo": "casa_senorial",
+  "lat": 42.323938,
+  "lon": -3.015891,
+  "fuentes": [
+   {
+    "fuente": "ezcaray.org",
+    "id": null,
+    "url": "https://www.ezcaray.org/plano-turistico/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-cuezva.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1562234551",
+    "url": "https://www.openstreetmap.org/way/1562234551",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.323935,-3.015661)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-cuezva.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "segun": {
+   "es": "Según algunas fuentes, s. XVII; según otras, s. XVIII.",
+   "en": "According to some sources, 17th century; according to others, 18th century.",
+   "fr": "Selon certaines sources, XVIIe siècle ; selon d’autres, XVIIIe siècle."
+  },
+  "datacion": {
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-de-los-cuezva.html"
+   ],
+   "nota": "El plano municipal la llama «Casa de los Orduña / Cuezva» y la data en el s. XVII; el blog Por La Rioja (Casa de los Cuezva) la da del s. XVIII. Coordenadas: centroide del edificio OSM way/1562234551 («Casa de los Orduña»), 42.323938,-3.015891; el punto del blog queda a 18 m."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): ezcaray.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/447285607"
+  ],
+  "comarca": "Ezcaray",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Ezcaray",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "osm-w-447285607",
+  "nombre": "Casa parroquial de Ezcaray",
+  "tipo": "casa_senorial",
+  "lat": 42.326464,
+  "lon": -3.014373,
+  "fuentes": [
+   {
+    "fuente": "ezcaray.org",
+    "id": null,
+    "url": "https://www.ezcaray.org/plano-turistico/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-parroquial.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/447285607",
+    "url": "https://www.openstreetmap.org/way/447285607",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.326405,-3.014212)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-parroquial.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-casa-parroquial.html"
+   ],
+   "nota": "Casa parroquial de 1772 según el plano municipal y el blog Por La Rioja. Coordenadas: centroide del edificio OSM way/447285607 («Casa Parroquial»), 42.326464,-3.014373; el blog da 42.326405,-3.014212 (a 14 m)."
+  },
   "estilo_pendiente": true,
   "duda": null,
   "siglo_estado": "confirmado",
@@ -11607,11 +12907,14 @@
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "ermita",
-  "estilos": [],
-  "siglos": [
-   17
+  "estilos": [
+   "barroco"
   ],
-  "fecha_fuente": "consulta individual (media): es.wikipedia.org",
+  "siglos": [
+   17,
+   18
+  ],
+  "fecha_fuente": "consulta individual (alta): es.wikipedia.org, ezcaray.org",
   "municipio": "Ezcaray",
   "comarca": "Ezcaray",
   "comarca_metodo": "wikipedia",
@@ -11638,28 +12941,40 @@
     "url": "https://es.wikipedia.org/wiki/Ezcaray",
     "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
+   },
+   {
+    "fuente": "ezcaray.org",
+    "id": null,
+    "url": "https://www.ezcaray.org/plano-turistico/",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
    }
   ],
   "foto": null,
-  "por_revisar": true,
-  "motivo": "siglo documentado (media); estilo sin fuente",
+  "por_revisar": false,
+  "motivo": null,
   "ruinas": false,
   "datacion": {
    "siglos": [
-    17
+    17,
+    18
    ],
-   "estilos": [],
-   "confianza": "media",
+   "estilos": [
+    "barroco"
+   ],
+   "confianza": "alta",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Ezcaray"
+    "https://es.wikipedia.org/wiki/Ezcaray",
+    "https://www.ezcaray.org/plano-turistico/"
    ],
-   "nota": "Reedificada en 1670 (dato leído en resumen de búsqueda)"
+   "nota": "Ermita de trazas barrocas reedificada sobre otra anterior y acabada en 1670; en 1710 se adosó la casa de los ermitaños y el camarín tiene pinturas murales de 1706 (Wikipedia). La web municipal la sitúa en el s. XVII."
   },
-  "estilo_pendiente": true,
+  "estilo_pendiente": false,
   "duda": null,
   "siglo_estado": "confirmado",
-  "estilo_estado": "en_estudio"
+  "estilo_estado": "confirmado"
  },
  {
   "id": "osm-w-97129310",
@@ -11885,6 +13200,11 @@
   "por_revisar": false,
   "motivo": null,
   "ruinas": false,
+  "segun": {
+   "es": "Según algunas fuentes, s. XVI (gótico aragonés); según otras, s. XV, sobre una fábrica románica de los ss. XII-XIV.",
+   "en": "According to some sources, 16th century (Aragonese Gothic); according to others, 15th century, over a Romanesque building of the 12th–14th centuries.",
+   "fr": "Selon certaines sources, XVIe siècle (gothique aragonais) ; selon d’autres, XVe siècle, sur un édifice roman des XIIe-XIVe siècles."
+  },
   "datacion": {
    "siglos": [
     16
@@ -11966,6 +13286,70 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Ezcaray",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ezcaray",
+  "estilos": [],
+  "siglos": [
+   16,
+   18
+  ],
+  "id": "iglesia-san-juan-posadas-ezcaray",
+  "nombre": "Iglesia de San Juan (Posadas)",
+  "tipo": "iglesia",
+  "lat": 42.244016,
+  "lon": -3.038293,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/posadas-ezcaray.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (AL POSADAS 19, uso religioso)",
+    "id": "6970403VM9767B",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6970403VM9767B",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.244107,-3.038238)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/posadas-ezcaray.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/posadas-ezcaray.html"
+   ],
+   "nota": "Iglesia de la aldea de Posadas: nave de tres tramos en piedra toba con espadaña de dos huecos. Los muros serían de 1532 y la bóveda barroca del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6970403VM9767B (Posadas, 19), 42.244016,-3.038293; el blog da 42.244107,-3.038238 (a 2 m del borde)."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "lr-iglesia-de-santa-elena-de-turza",
   "nombre": "Iglesia de Santa Elena (Turza)",
   "nombre_en": null,
@@ -12032,6 +13416,139 @@
     "https://listaroja.hispanianostra.org/ficha/iglesia-santa-elena/"
    ],
    "nota": "Enciclopedia del Románico (Nájera, pila de Turza): «iglesia de los siglos XV y XVI»"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Ezcaray",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ezcaray",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "iglesia-ascension-urdanta-ezcaray",
+  "nombre": "Iglesia de la Ascensión (Urdanta)",
+  "tipo": "iglesia",
+  "lat": 42.278402,
+  "lon": -2.98725,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/05/urdanta-ezcaray.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (AL URDANTA 34, uso religioso)",
+    "id": "1108403WM0810G",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1108403WM0810G",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.278436,-2.987347)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/05/urdanta-ezcaray.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/urdanta-ezcaray.html"
+   ],
+   "nota": "Iglesia de la aldea de Urdanta, de sillarejo, mampostería y sillería, construida en el s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 1108403WM0810G (Urdanta, 34), 42.278402,-2.98725; el blog da 42.278436,-2.987347 (a 3 m del borde)."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): ezcaray.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "node/3241054151"
+  ],
+  "comarca": "Ezcaray",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ezcaray",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "palacio-azcarate-ezcaray",
+  "nombre": "Palacio Azcárate",
+  "tipo": "palacio",
+  "lat": 42.325869,
+  "lon": -3.014149,
+  "fuentes": [
+   {
+    "fuente": "ezcaray.org",
+    "id": null,
+    "url": "https://www.ezcaray.org/plano-turistico/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-palacio-de-blanca-de-azcarate.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL PADRE JOSE GARCIA 17)",
+    "id": "8961901VM9886S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8961901VM9886S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/3241054151",
+    "url": "https://www.openstreetmap.org/node/3241054151",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-palacio-de-blanca-de-azcarate.html"
+   ],
+   "nota": "Palacio de Blanca de Azcárate. El plano municipal lo señala sin fecha; el blog Por La Rioja dice que se edificó en 1750 y se remozó en 1800. Hoy es hotel. Coordenadas: centroide de la parcela catastral 8961901VM9886S (calle Padre José García, 17), 42.325869,-3.014149, que contiene el nodo OSM node/3241054151 («Palacio Azcárate»)."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -12170,6 +13687,221 @@
     "https://www.monumentalnet.org/monumento.php?r=LO-061000300-EZC-PAL-ARZ-BAR&seo=palacio-del-arzobispo-barroeta-ezcaray-la-rioja"
    ],
    "nota": "Construido en 1766"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): ezcaray.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/248368419"
+  ],
+  "comarca": "Ezcaray",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ezcaray",
+  "estilos": [],
+  "siglos": [
+   16,
+   18
+  ],
+  "id": "puente-arandia-ezcaray",
+  "nombre": "Puente Arandia",
+  "tipo": "puente",
+  "lat": 42.324568,
+  "lon": -3.011476,
+  "fuentes": [
+   {
+    "fuente": "ezcaray.org",
+    "id": null,
+    "url": "https://www.ezcaray.org/plano-turistico/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-de-alandia.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/248368419",
+    "url": "https://www.openstreetmap.org/way/248368419",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.324581,-3.011475)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-de-alandia.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "segun": {
+   "es": "Según algunas fuentes, del s. XVI; según otras, el puente actual es del s. XVIII, reedificado sobre otro del XVI.",
+   "en": "According to some sources, 16th century; according to others, the present bridge is 18th century, rebuilt over a 16th-century one.",
+   "fr": "Selon certaines sources, XVIe siècle ; selon d’autres, le pont actuel date du XVIIIe siècle et fut reconstruit sur un pont du XVIe."
+  },
+  "datacion": {
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-de-alandia.html"
+   ],
+   "nota": "Puente sobre el Oja también llamado de Alandia, Roto o de la India. Una riada de 1920 se llevó dos de sus cinco ojos. El plano municipal lo data en el s. XVI; el blog Por La Rioja dice que el actual es del s. XVIII, reedificado sobre otro del XVI. Coordenadas: centroide del puente OSM way/248368419 («Puente de la India»), 42.324568,-3.011476; el blog da 42.324581,-3.011475 (a 1 m)."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): ezcaray.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/89693104"
+  ],
+  "comarca": "Ezcaray",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Ezcaray",
+  "estilos": [],
+  "siglos": [
+   16,
+   18
+  ],
+  "id": "puente-canto-ezcaray",
+  "nombre": "Puente Canto",
+  "tipo": "puente",
+  "lat": 42.32053,
+  "lon": -3.013303,
+  "fuentes": [
+   {
+    "fuente": "ezcaray.org",
+    "id": null,
+    "url": "https://www.ezcaray.org/plano-turistico/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-del-canto.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/89693104",
+    "url": "https://www.openstreetmap.org/way/89693104",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.320532,-3.013335)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-del-canto.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://www.ezcaray.org/plano-turistico/",
+    "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-del-canto.html"
+   ],
+   "nota": "Puente de cuatro ojos de medio punto sobre el Oja. El plano municipal lo data en el s. XVI; el blog Por La Rioja añade que se modificó en el s. XVIII. Coordenadas: centroide del puente OSM way/89693104 («Puente Canto»), 42.32053,-3.013303; el blog da 42.320532,-3.013335 (a 3 m)."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/1174960083"
+  ],
+  "comarca": "Ezcaray",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ezcaray",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "puente-zambullon-zaldierna",
+  "nombre": "Puente del río Zambullón (Zaldierna)",
+  "tipo": "puente",
+  "lat": 42.281862,
+  "lon": -3.026499,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/zaldierna-ezcaray-puente-del-rio.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1174960083",
+    "url": "https://www.openstreetmap.org/way/1174960083",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.281829,-3.026502)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/zaldierna-ezcaray-puente-del-rio.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/zaldierna-ezcaray-puente-del-rio.html"
+   ],
+   "nota": "Puente de un arco de medio punto rebajado, de unos 10 m, en sillarejo, mampostería y sillería, en la aldea de Zaldierna; construido en el s. XVIII (blog Por La Rioja). Coordenadas: centroide del puente OSM way/1174960083, 42.281862,-3.026499; el blog da 42.281829,-3.026502 (a 3 m)."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -12368,6 +14100,92 @@
     "https://es.wikipedia.org/wiki/Fonzaleche"
    ],
    "nota": "Siglo/estilo citados en la página del municipio en es.wikipedia (extracción automática revisada a mano)"
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): fonzaleche.es, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Fonzaleche",
+  "estilos": [
+   "románico"
+  ],
+  "siglos": [
+   12,
+   13,
+   15,
+   16,
+   18
+  ],
+  "id": "iglesia-san-roman-villaseca",
+  "nombre": "Iglesia de San Román (Villaseca)",
+  "tipo": "iglesia",
+  "lat": 42.598554,
+  "lon": -2.977829,
+  "fuentes": [
+   {
+    "fuente": "fonzaleche.es",
+    "id": null,
+    "url": "https://fonzaleche.es/lugares-de-interes-villaseca/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/villaseca-fonzaleche-iglesia-de-san.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL IGLESIA-VILLASECA 4, uso religioso)",
+    "id": "1964210WN0116S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1964210WN0116S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.598682,-2.977851)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/villaseca-fonzaleche-iglesia-de-san.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "segun": {
+   "es": "Según algunas fuentes, de finales del s. XII; según otras, de comienzos del s. XIII.",
+   "en": "According to some sources, late 12th century; according to others, early 13th century.",
+   "fr": "Selon certaines sources, fin du XIIe siècle ; selon d’autres, début du XIIIe siècle."
+  },
+  "datacion": {
+   "siglos": [
+    12,
+    13,
+    15,
+    16,
+    18
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://fonzaleche.es/lugares-de-interes-villaseca/",
+    "https://porlarioja.blogspot.com/2025/09/villaseca-fonzaleche-iglesia-de-san.html"
+   ],
+   "nota": "Iglesia rural del románico tardío de la aldea de Villaseca. El blog Por La Rioja la da de finales del s. XII, con obras que siguieron hasta el s. XV, capillas laterales del XVI y remate de la torre del XVIII; la web municipal, de comienzos del s. XIII. Coordenadas: centroide de la parcela catastral de uso religioso 1964210WN0116S (calle Iglesia, 4, Villaseca), 42.598554,-2.977829, donde cae el punto del blog."
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -12600,7 +14418,7 @@
  },
  {
   "id": "osm-w-97899972",
-  "nombre": "Iglesia de San Esteban",
+  "nombre": "Iglesia de Santa María (San Esteban)",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "iglesia",
@@ -12759,6 +14577,81 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): aytogimileo.larioja.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/464760429"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Gimileo",
+  "estilos": [],
+  "siglos": [
+   16,
+   17,
+   18
+  ],
+  "id": "osm-w-464760429",
+  "nombre": "Iglesia de San Martín",
+  "tipo": "iglesia",
+  "lat": 42.55033,
+  "lon": -2.821462,
+  "fuentes": [
+   {
+    "fuente": "aytogimileo.larioja.org",
+    "id": null,
+    "url": "https://aytogimileo.larioja.org/gimileo/arte",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/05/gimileo.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/464760429",
+    "url": "https://www.openstreetmap.org/way/464760429",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.550323,-2.821703)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/05/gimileo.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytogimileo.larioja.org/gimileo/arte",
+    "https://porlarioja.blogspot.com/2025/05/gimileo.html"
+   ],
+   "nota": "Iglesia de sillería de la primera mitad del s. XVI, de nave de dos tramos y cabecera cuadrada con bóvedas de crucería estrelladas; la torre, de dos cuerpos, es de entre los ss. XVII y XVIII, y la portada adintelada está fechada en 1886 (web municipal y blog Por La Rioja). Coordenadas: centroide del edificio OSM way/464760429 («Iglesia de San Martín»), 42.55033,-2.821462; el blog da 42.550323,-2.821703 (a 20 m)."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "osm-n-7757619829",
@@ -13176,6 +15069,80 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): es.wikipedia.org, lariojaturismo.com, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": "Q5754634",
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Haro",
+  "estilos": [
+   "neoclásico"
+  ],
+  "siglos": [
+   18
+  ],
+  "id": "casa-consistorial-haro",
+  "nombre": "Casa consistorial de Haro",
+  "tipo": "palacio",
+  "lat": 42.577105,
+  "lon": -2.846322,
+  "fuentes": [
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Casa_consistorial_de_Haro",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "La Rioja Turismo",
+    "id": null,
+    "url": "https://lariojaturismo.com/lugar-de-interes/ayuntamiento-de-haro/2d8ef008-eedc-8d84-5ff5-36c391bc1f45",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/haro-ayuntamiento.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ DE LA PAZ 1)",
+    "id": "2740824WN1124S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2740824WN1124S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "neoclásico"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Casa_consistorial_de_Haro",
+    "https://lariojaturismo.com/lugar-de-interes/ayuntamiento-de-haro/2d8ef008-eedc-8d84-5ff5-36c391bc1f45",
+    "https://porlarioja.blogspot.com/2025/08/haro-ayuntamiento.html"
+   ],
+   "nota": "Ayuntamiento neoclásico de sillería en la plaza de la Paz, 1. Trazado por José de Ituño en 1768 y muy modificado por Ventura Rodríguez (informe de 17 de julio de 1769); obra del cantero Pedro Zaldibe, entregada en 1778. Lleva la inscripción «Reinando Carlos III / Año de MDCCLXIX» y el escudo barroco de la ciudad; el reloj es de 1857. Coordenadas: centroide de la parcela catastral 2740824WN1124S (plaza de la Paz, 1), 42.577105,-2.846322."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
   "id": "Q107157590",
   "nombre": "Convento de San Agustín",
   "nombre_en": null,
@@ -13540,9 +15507,13 @@
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "palacio",
-  "estilos": [],
-  "siglos": [],
-  "fecha_fuente": null,
+  "estilos": [
+   "barroco"
+  ],
+  "siglos": [
+   18
+  ],
+  "fecha_fuente": "consulta individual (alta): haroturismo.org, porlarioja.blogspot.com",
   "municipio": "Haro",
   "comarca": "Haro",
   "comarca_metodo": "wikipedia",
@@ -13562,16 +15533,46 @@
     "id": "way/834702414",
     "url": "https://www.openstreetmap.org/way/834702414",
     "licencia": "ODbL"
+   },
+   {
+    "fuente": "haroturismo.org",
+    "id": null,
+    "url": "https://www.haroturismo.org/es/patrimonio/palacios/palacio-de-la-plaza-de-la-cruz",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
+   },
+   {
+    "fuente": "porlarioja.blogspot.com",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-la-plaza-de-la-cruz.html",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
    }
   ],
   "foto": null,
-  "por_revisar": true,
-  "motivo": "fecha desconocida",
+  "por_revisar": false,
+  "motivo": null,
   "ruinas": false,
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/palacios/palacio-de-la-plaza-de-la-cruz",
+    "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-la-plaza-de-la-cruz.html"
+   ],
+   "nota": "También llamado Palacio del Círculo Jaimista. Planta cuadrada de tres plantas y un alto, con seis balcones de decoración mixtilínea y escudo barroco. Haro Turismo lo fecha a mediados del s. XVIII por su parecido con el Palacio de Tejada (1733); el blog Por La Rioja coincide."
+  },
   "estilo_pendiente": false,
   "duda": null,
-  "siglo_estado": "en_estudio",
-  "estilo_estado": "en_estudio"
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
  },
  {
   "id": "Q107157570",
@@ -13638,6 +15639,83 @@
     "https://www.haroturismo.org/es/patrimonio/palacios/palacio-de-las-bezaras"
    ],
    "nota": "Edificio barroco del s. XVIII"
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): haroturismo.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Haro",
+  "estilos": [
+   "renacentista",
+   "barroco"
+  ],
+  "siglos": [
+   16,
+   17
+  ],
+  "id": "palacio-condes-de-haro",
+  "nombre": "Palacio de los Condes de Haro",
+  "tipo": "palacio",
+  "lat": 42.578243,
+  "lon": -2.846154,
+  "fuentes": [
+   {
+    "fuente": "haroturismo.org",
+    "id": null,
+    "url": "https://www.haroturismo.org/es/patrimonio/palacios/palacio-de-los-condes-de-haro",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-los-condes-de-haro.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ DE LA IGLESIA 3)",
+    "id": "2741102WN1124S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2741102WN1124S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.578178,-2.845951)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-los-condes-de-haro.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [
+    "renacentista",
+    "barroco"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/palacios/palacio-de-los-condes-de-haro",
+    "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-los-condes-de-haro.html"
+   ],
+   "nota": "Palacio de tres plantas junto a la parroquia de Santo Tomás, de transición entre el Renacimiento sobrio de finales del s. XVI y el barroco de comienzos del XVII: portada de molduras mixtilíneas con dobles columnas salomónicas y frontón roto, gárgolas y escudos (Haro Turismo). El blog Por La Rioja añade que se reconstruyó en 1959 y se rehabilitó en 2006. Coordenadas: centroide de la parcela catastral 2741102WN1124S (plaza de la Iglesia, 3, la dirección que da el blog), 42.578243,-2.846154."
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -13737,8 +15815,8 @@
   "municipio": "Haro",
   "comarca": "Haro",
   "comarca_metodo": "wikipedia",
-  "lat": 42.588917,
-  "lon": -2.841722,
+  "lat": 42.589295,
+  "lon": -2.842486,
   "proteccion": "ninguna",
   "proteccion_extra": [
    "Patrimonio Mundial UNESCO"
@@ -14110,6 +16188,11 @@
   "por_revisar": true,
   "motivo": "siglo documentado (media); estilo sin fuente",
   "ruinas": false,
+  "segun": {
+   "es": "Según algunas fuentes, s. XIV; según otras, s. XV. Haro Turismo lo considera el único resto de la muralla que defendía la ciudad desde el s. XII («Torre de los presos»).",
+   "en": "According to some sources, 14th century; according to others, 15th century. Haro Turismo considers it the only remnant of the walls that defended the town from the 12th century (“Torre de los presos”).",
+   "fr": "Selon certaines sources, XIVe siècle ; selon d’autres, XVe siècle. Haro Turismo y voit le seul vestige de la muraille qui défendait la ville depuis le XIIe siècle (« Torre de los presos »)."
+  },
   "datacion": {
    "siglos": [
     14
@@ -20791,6 +22874,84 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): ochanduri.es, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ochánduri",
+  "estilos": [],
+  "siglos": [
+   13,
+   16,
+   17
+  ],
+  "id": "ermita-legarda-ochanduri",
+  "nombre": "Ermita de la Virgen de Legarda",
+  "tipo": "ermita",
+  "lat": 42.530071,
+  "lon": -2.994176,
+  "fuentes": [
+   {
+    "fuente": "ochanduri.es",
+    "id": null,
+    "url": "https://ochanduri.es/ermita-de-la-virgen-de-legarda/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/ochanduri-ermita-de-la-virgen-de-legarda.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (DS OCHANDURI, uso religioso)",
+    "id": "001100100WN00G",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001100100WN00G",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.529985,-2.994169)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/ochanduri-ermita-de-la-virgen-de-legarda.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "segun": {
+   "es": "Según algunas fuentes, de origen románico; según otras, gótica del s. XIII, con nave del s. XVI y cabecera del XVII.",
+   "en": "According to some sources, Romanesque in origin; according to others, 13th-century Gothic, with a 16th-century nave and 17th-century chevet.",
+   "fr": "Selon certaines sources, d’origine romane ; selon d’autres, gothique du XIIIe siècle, avec une nef du XVIe et un chevet du XVIIe."
+  },
+  "datacion": {
+   "siglos": [
+    13,
+    16,
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://ochanduri.es/ermita-de-la-virgen-de-legarda/",
+    "https://porlarioja.blogspot.com/2025/07/ochanduri-ermita-de-la-virgen-de-legarda.html"
+   ],
+   "nota": "Antigua iglesia de un poblado desaparecido, de origen románico, con una esbelta espadaña (web municipal). El blog Por La Rioja la describe como edificio de una nave del s. XIII de estilo gótico, con la nave del XVI, la cabecera y la sacristía del XVII y el retablo de 1690. Coordenadas: centroide de la parcela catastral de uso religioso 001100100WN00G (diseminado de Ochánduri), 42.530071,-2.994176; el blog da 42.529985,-2.994169."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-1082526205",
   "nombre": "Santa María de la Concepción",
   "nombre_en": null,
@@ -21144,6 +23305,68 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Ezcaray",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ojacastro",
+  "estilos": [],
+  "siglos": [
+   15
+  ],
+  "id": "iglesia-la-antigua-ojacastro",
+  "nombre": "Antigua iglesia de La Antigua",
+  "tipo": "iglesia",
+  "lat": 42.347948,
+  "lon": -3.007519,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/ojacastro-ex-iglesia-de-la-antigua.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL NUZA 20)",
+    "id": "9485414VM9898N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9485414VM9898N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.347894,-3.007432)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/ojacastro-ex-iglesia-de-la-antigua.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    15
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ojacastro-ex-iglesia-de-la-antigua.html"
+   ],
+   "nota": "Antigua iglesia de la población, del s. XV, hoy convertida en vivienda particular (calle Nuza, 20), según el blog Por La Rioja. Coordenadas: centroide de la parcela catastral 9485414VM9898N (calle Nuza, 20), 42.347948,-3.007519, la misma dirección que da el blog. Una sola fuente de datación."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "osm-n-7803645002",
@@ -21504,6 +23727,68 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ollauri",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "antigua-posada-ollauri",
+  "nombre": "Antigua posada de Ollauri",
+  "tipo": "casa_senorial",
+  "lat": 42.542109,
+  "lon": -2.833544,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/ollauri-antigua-posada.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL GROIZARD 14)",
+    "id": "3791408WN1130S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3791408WN1130S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.542085,-2.833418)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/ollauri-antigua-posada.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ollauri-antigua-posada.html"
+   ],
+   "nota": "Casa de sillería del s. XVIII que fue la antigua posada, en la calle Groizard, 14 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3791408WN1130S (calle Groizard, 14), 42.542109,-2.833544. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-823861995",
   "nombre": "Ermita de Santa Eulalia",
   "nombre_en": null,
@@ -21619,6 +23904,138 @@
     "https://es.wikipedia.org/wiki/Ollauri"
    ],
    "nota": "Siglo/estilo citados en la página del municipio en es.wikipedia (extracción automática revisada a mano)"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ollauri",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "palacio-condes-rodezno-ollauri",
+  "nombre": "Palacio de los Condes de Rodezno",
+  "tipo": "palacio",
+  "lat": 42.542326,
+  "lon": -2.834038,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/ollauri-palacio-de-los-condes-de-rodezno.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL CARNICERIA 8)",
+    "id": "3792006WN1130S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3792006WN1130S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.542314,-2.833881)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/ollauri-palacio-de-los-condes-de-rodezno.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ollauri-palacio-de-los-condes-de-rodezno.html"
+   ],
+   "nota": "Palacio de sillería del s. XVIII en la calle Carnicería (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3792006WN1130S (calle Carnicería, 8), 42.542326,-2.834038, donde cae el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/823860016"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ollauri",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "palacio-marques-teran-ollauri",
+  "nombre": "Palacio del Marqués de Terán",
+  "tipo": "palacio",
+  "lat": 42.542766,
+  "lon": -2.832722,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/03/ollauri.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ DE LA PAZ 5)",
+    "id": "3892901WN1130S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3892901WN1130S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/823860016",
+    "url": "https://www.openstreetmap.org/way/823860016",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.542426,-2.832541)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/03/ollauri.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/ollauri.html"
+   ],
+   "nota": "Palacio de sillería del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3892901WN1130S (plaza de la Paz, 5; 1.792 m²), 42.542766,-2.832722, donde cae el punto del blog y que contiene el edificio OSM way/823860016 (historic=manor). Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -21826,7 +24243,7 @@
  },
  {
   "id": "osm-n-4195511421",
-  "nombre": "Iglesia de San Martín. Siglo XVI.",
+  "nombre": "Iglesia de San Martín",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "iglesia",
@@ -23172,6 +25589,72 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/823853686"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Rodezno",
+  "estilos": [],
+  "siglos": [
+   16,
+   18
+  ],
+  "id": "osm-w-823853686",
+  "nombre": "Iglesia de San Martín (Cuzcurritilla)",
+  "tipo": "iglesia",
+  "lat": 42.544938,
+  "lon": -2.848085,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/04/cuzcurritilla-rodezno.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/823853686",
+    "url": "https://www.openstreetmap.org/way/823853686",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.544815,-2.848066)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/04/cuzcurritilla-rodezno.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/cuzcurritilla-rodezno.html"
+   ],
+   "nota": "Iglesia de sillería del barrio de Cuzcurritilla, de la primera mitad del s. XVI, con nave de dos tramos, cabecera rectangular y torre de un cuerpo; la sacristía es del s. XVIII. Está medio abandonada (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/823853686 («Iglesia de San Martín»), 42.544938,-2.848085; el blog da 42.544815,-2.848066 (a 13 m)."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-276178315",
   "nombre": "Nuestra Señora de la Asunción",
   "nombre_en": null,
@@ -23230,6 +25713,148 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): aytosajazarra.larioja.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Sajazarra",
+  "estilos": [
+   "barroco"
+  ],
+  "siglos": [
+   17
+  ],
+  "id": "casa-loma-osorio-sajazarra",
+  "nombre": "Casa de Loma Osorio",
+  "tipo": "casa_senorial",
+  "lat": 42.5889,
+  "lon": -2.959812,
+  "fuentes": [
+   {
+    "fuente": "aytosajazarra.larioja.org",
+    "id": null,
+    "url": "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/sajazarra-casa-de-loma-osorio.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL OLMO 4)",
+    "id": "3453305WN0135S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3453305WN0135S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+    "https://porlarioja.blogspot.com/2025/10/sajazarra-casa-de-loma-osorio.html"
+   ],
+   "nota": "Casona barroca del s. XVII en la calle Olmo, 4, con escudo cuartelado en cruz e inscripción de Alonso Loma Osorio (web municipal; el blog coincide). Coordenadas: centroide de la parcela catastral 3453305WN0135S (calle Olmo, 4), 42.5889,-2.959812."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): aytosajazarra.larioja.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [
+   "way/99952447"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Sajazarra",
+  "estilos": [
+   "barroco"
+  ],
+  "siglos": [
+   18
+  ],
+  "id": "osm-w-99952447",
+  "nombre": "Casa de los Ruiz de Loizaga",
+  "tipo": "casa_senorial",
+  "lat": 42.5888,
+  "lon": -2.960215,
+  "fuentes": [
+   {
+    "fuente": "aytosajazarra.larioja.org",
+    "id": null,
+    "url": "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/sajazarra-casa-de-ruiz-de-loizaga.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/99952447",
+    "url": "https://www.openstreetmap.org/way/99952447",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (PZ DEL AYUNTAMIENTO 2)",
+    "id": "3353401WN0135S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3353401WN0135S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+    "https://porlarioja.blogspot.com/2025/10/sajazarra-casa-de-ruiz-de-loizaga.html"
+   ],
+   "nota": "Caserón barroco de la segunda mitad del s. XVIII en la plaza Mayor, de tres plantas, con doble ingreso adintelado, reloj de sol y escudo de los Ruiz de Loizaga (web municipal; el blog coincide). Coordenadas: centroide del edificio OSM way/99952447, 42.5888,-2.960215, en la parcela catastral 3353401WN0135S (plaza del Ayuntamiento, 2)."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
  },
  {
   "id": "Q29445075",
@@ -23370,6 +25995,83 @@
     "https://es.wikipedia.org/wiki/Sajazarra"
    ],
    "nota": "Edificio románico del s. XIII, reformado entre los ss. XVI y XVIII y en 1945"
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): aytosajazarra.larioja.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [
+   "way/1532908978"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Sajazarra",
+  "estilos": [
+   "gótico"
+  ],
+  "siglos": [
+   14,
+   15
+  ],
+  "id": "puerta-arco-sajazarra",
+  "nombre": "Puerta del Arco",
+  "tipo": "muralla_puerta",
+  "lat": 42.589492,
+  "lon": -2.959547,
+  "fuentes": [
+   {
+    "fuente": "aytosajazarra.larioja.org",
+    "id": null,
+    "url": "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/03/sajazarra.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1532908978",
+    "url": "https://www.openstreetmap.org/way/1532908978",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.589486,-2.959514)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/03/sajazarra.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    14,
+    15
+   ],
+   "estilos": [
+    "gótico"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytosajazarra.larioja.org/municipio/arte/arteensajazarra",
+    "https://porlarioja.blogspot.com/2021/03/sajazarra.html"
+   ],
+   "nota": "Única de las cuatro puertas de la muralla (segunda mitad del s. XIII) que se conserva, entre la iglesia y el Ayuntamiento viejo; es gótica de los ss. XIV o XV (web municipal y blog Por La Rioja). Coordenadas: edificio OSM way/1532908978 (historic=city_gate, «Arco Medieval»), 42.589492,-2.959547; el blog da 42.589486,-2.959514 (a 3 m)."
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -24621,6 +27323,85 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): es.wikipedia.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [
+   "way/1053768781"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "San Torcuato",
+  "estilos": [
+   "renacentista"
+  ],
+  "siglos": [
+   15,
+   16,
+   17
+  ],
+  "id": "iglesia-san-pablo-san-torcuato",
+  "nombre": "Iglesia de San Pablo",
+  "tipo": "iglesia",
+  "lat": 42.48302,
+  "lon": -2.891837,
+  "fuentes": [
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/San_Torcuato",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/04/sann-torcuato.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1053768781",
+    "url": "https://www.openstreetmap.org/way/1053768781",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.482838,-2.891930)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/04/sann-torcuato.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    15,
+    16,
+    17
+   ],
+   "estilos": [
+    "renacentista"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/San_Torcuato",
+    "https://porlarioja.blogspot.com/2021/04/sann-torcuato.html"
+   ],
+   "nota": "Iglesia renacentista de los ss. XV y XVI, de sillería, con nave de tres tramos (dos, según Wikipedia), crucero y cabecera rectangular; la torre la hizo Pedro Ezquerra de Rozas en el s. XVII. Coordenadas: centroide del edificio OSM way/1053768781 junto a la calle de la Iglesia, 42.48302,-2.891837; el blog da 42.482838,-2.891930 (a 21 m)."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
   "id": "osm-w-248819179",
   "nombre": "Basílica Nuestra Señora de los Remedios",
   "nombre_en": null,
@@ -24692,6 +27473,174 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "San Vicente de la Sonsierra",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "casa-juan-xxiii-1-san-vicente",
+  "nombre": "Casa blasonada de la Calle Juan XXIII, 1",
+  "tipo": "casa_senorial",
+  "lat": 42.562263,
+  "lon": -2.757816,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-casa.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL JUAN XXIII 1)",
+    "id": "9924604WN1192S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9924604WN1192S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-casa.html"
+   ],
+   "nota": "Casa blasonada de tres plantas en sillería, del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9924604WN1192S (calle Juan XXIII, 1), 42.562263,-2.757816. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "San Vicente de la Sonsierra",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "casa-juan-xxiii-2-san-vicente",
+  "nombre": "Casa blasonada de la Calle Juan XXIII, 2",
+  "tipo": "casa_senorial",
+  "lat": 42.562186,
+  "lon": -2.757675,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-casa_2.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL JUAN XXIII 2)",
+    "id": "0025916WN2102S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0025916WN2102S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-casa_2.html"
+   ],
+   "nota": "Casa blasonada de tres plantas en sillería, del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 0025916WN2102S (calle Juan XXIII, 2), 42.562186,-2.757675. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "San Vicente de la Sonsierra",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "casa-consistorial-san-vicente",
+  "nombre": "Casa consistorial de San Vicente de la Sonsierra",
+  "tipo": "palacio",
+  "lat": 42.562554,
+  "lon": -2.759017,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-ayuntamiento.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ MAYOR 1)",
+    "id": "9825019WN1192N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9825019WN1192N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/san-vicente-de-la-sonsierra-ayuntamiento.html"
+   ],
+   "nota": "Edificio de dos plantas en sillería del s. XVII que alberga el Ayuntamiento (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 9825019WN1192N (plaza Mayor, 1), 42.562554,-2.759017. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "Q28502073",
@@ -24816,6 +27765,72 @@
     "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/patrimonio-religioso/58-ermitas/328-recursos-328"
    ],
    "nota": "Eremitorio con raíces en el s. VI, usado por mozárabes en los ss. IX-X; ermita del s. XVII"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "node/7875367183"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "San Vicente de la Sonsierra",
+  "estilos": [],
+  "siglos": [
+   9,
+   10
+  ],
+  "id": "eremitorios-gobate",
+  "nombre": "Eremitorios de Gobate (Rivas de Tereso)",
+  "tipo": "ermita",
+  "lat": 42.600655,
+  "lon": -2.740642,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/rivas-de-tereso-san-vicente-de-la.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/7875367183",
+    "url": "https://www.openstreetmap.org/node/7875367183",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.600688,-2.740686)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/rivas-de-tereso-san-vicente-de-la.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    9,
+    10
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/rivas-de-tereso-san-vicente-de-la.html"
+   ],
+   "nota": "Dos pequeñas cuevas excavadas en la roca, con tumbas antropomorfas también excavadas en su interior, datadas en los ss. IX-X (blog Por La Rioja). Coordenadas: nodo OSM 7875367183 «Eremitorio de Gobate I», 42.600655,-2.740642; el blog da 42.600688,-2.740686 (a 5 m). Una sola fuente de datación."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -28499,6 +31514,132 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Tirgo",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "palacio-calle-la-paz-tirgo",
+  "nombre": "Palacio de la Calle la Paz",
+  "tipo": "palacio",
+  "lat": 42.54538,
+  "lon": -2.951032,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/tirgo-palacio-calle-la-paz.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL LA PAZ 12)",
+    "id": "4005614WN0140N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4005614WN0140N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.545343,-2.951035)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/tirgo-palacio-calle-la-paz.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/tirgo-palacio-calle-la-paz.html"
+   ],
+   "nota": "Palacio de dos plantas y ático en sillería, del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4005614WN0140N (calle La Paz, 12), 42.54538,-2.951032, donde cae el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/78510406"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Tirgo",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "puente-tirgo",
+  "nombre": "Puente de Tirgo",
+  "tipo": "puente",
+  "lat": 42.546899,
+  "lon": -2.950623,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/04/tirgo.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/78510406",
+    "url": "https://www.openstreetmap.org/way/78510406",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.546868,-2.950538)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/04/tirgo.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/tirgo.html"
+   ],
+   "nota": "Puente construido en 1741 por el cantero Gabriel de la Riva, que cobró 6.000 reales (blog Por La Rioja). Coordenadas: centroide del puente OSM way/78510406, 42.546899,-2.950623; el blog da 42.546868,-2.950538 (a 7 m). Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-n-13449134139",
   "nombre": "Iglesia de San Esteb",
   "nombre_en": null,
@@ -29536,17 +32677,82 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Treviana",
+  "estilos": [
+   "barroco"
+  ],
+  "siglos": [
+   18
+  ],
+  "id": "casa-calle-navarra-1-3-treviana",
+  "nombre": "Casa de la Calle Navarra, 1-3",
+  "tipo": "casa_senorial",
+  "lat": 42.557722,
+  "lon": -3.051966,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/treviana-casa-calle-navarra-n-1-3.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL NAVARRA 3)",
+    "id": "5819801VN9151N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5819801VN9151N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/treviana-casa-calle-navarra-n-1-3.html"
+   ],
+   "nota": "Casa barroca de comienzos del s. XVIII, toda en sillería (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5819801VN9151N (calle Navarra, 3), 42.557722,-3.051966. Una sola fuente."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
   "id": "osm-w-501038077",
   "nombre": "Ermita de Nuestra Señora de la Junquera",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "ermita",
-  "estilos": [],
+  "estilos": [
+   "románico",
+   "gótico"
+  ],
   "siglos": [
    13,
-   17
+   15,
+   17,
+   18
   ],
-  "fecha_fuente": "consulta individual (media): es.wikipedia.org, es.wikipedia.org",
+  "fecha_fuente": "consulta individual (alta): aytotreviana.larioja.org, porlarioja.blogspot.com",
   "municipio": "Treviana",
   "comarca": "Haro",
   "comarca_metodo": "wikipedia",
@@ -29568,43 +32774,48 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "Wikipedia (es)",
+    "fuente": "aytotreviana.larioja.org",
     "id": null,
-    "url": "https://es.wikipedia.org/wiki/Junquera_(La_Rioja)",
-    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
+    "url": "https://aytotreviana.larioja.org/treviana/arte/ermita-de-nuestra-senora-de-la-junquera",
+    "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
    },
    {
-    "fuente": "Wikipedia (es)",
+    "fuente": "porlarioja.blogspot.com",
     "id": null,
-    "url": "https://es.wikipedia.org/wiki/Treviana",
-    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
+    "url": "https://porlarioja.blogspot.com/2021/05/treviana.html",
+    "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
    }
   ],
   "foto": null,
-  "por_revisar": true,
-  "motivo": "siglo documentado (media); estilo sin fuente",
+  "por_revisar": false,
+  "motivo": null,
   "ruinas": false,
   "datacion": {
    "siglos": [
     13,
-    17
+    15,
+    17,
+    18
    ],
-   "estilos": [],
-   "confianza": "media",
+   "estilos": [
+    "románico",
+    "gótico"
+   ],
+   "confianza": "alta",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Junquera_(La_Rioja)",
-    "https://es.wikipedia.org/wiki/Treviana"
+    "https://aytotreviana.larioja.org/treviana/arte/ermita-de-nuestra-senora-de-la-junquera",
+    "https://porlarioja.blogspot.com/2021/05/treviana.html"
    ],
-   "nota": "Cabecera de la primitiva iglesia del s. XIII; ampliación en cruz latina del s. XVII; torre gótica"
+   "nota": "Cabecera del s. XIII, del antiguo poblado de Juncaria; torre gótica del s. XV; resto del edificio del s. XVII y casa del ermitaño del XVIII; restaurada en 1987."
   },
-  "estilo_pendiente": true,
+  "estilo_pendiente": false,
   "duda": null,
   "siglo_estado": "confirmado",
-  "estilo_estado": "en_estudio"
+  "estilo_estado": "confirmado"
  },
  {
   "id": "Q43115826",
@@ -29619,14 +32830,15 @@
   "siglos": [
    13,
    16,
-   17
+   17,
+   18
   ],
-  "fecha_fuente": "consulta individual (media): aytotreviana.larioja.org, monumentalnet.org",
+  "fecha_fuente": "consulta individual (alta): aytotreviana.larioja.org, porlarioja.blogspot.com",
   "municipio": "Treviana",
   "comarca": "Haro",
   "comarca_metodo": "wikipedia",
-  "lat": 42.557041,
-  "lon": -3.051081,
+  "lat": 42.558424,
+  "lon": -3.050964,
   "proteccion": "BIC",
   "proteccion_extra": [],
   "codigo_bic": [
@@ -29653,18 +32865,18 @@
    {
     "fuente": "aytotreviana.larioja.org",
     "id": null,
-    "url": "https://aytotreviana.larioja.org/treviana/historia",
+    "url": "https://aytotreviana.larioja.org/treviana/arte/iglesia-de-santa-maria-la-mayor-s-xvi-y-xvii",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
    },
    {
-    "fuente": "monumentalnet.org",
+    "fuente": "porlarioja.blogspot.com",
     "id": null,
-    "url": "https://www.monumentalnet.org/monumento.php?r=LO-155000100-TRE-IGL-STA-MIA-MAY&seo=iglesia-de-santa-maria-la-mayor",
+    "url": "https://porlarioja.blogspot.com/2025/08/treviana-iglesia-de-santa-maria-la-mayor.html",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
    }
   ],
   "foto": {
@@ -29684,18 +32896,19 @@
    "siglos": [
     13,
     16,
-    17
+    17,
+    18
    ],
    "estilos": [
     "gótico",
     "románico"
    ],
-   "confianza": "media",
+   "confianza": "alta",
    "fuentes": [
-    "https://aytotreviana.larioja.org/treviana/historia",
-    "https://www.monumentalnet.org/monumento.php?r=LO-155000100-TRE-IGL-STA-MIA-MAY&seo=iglesia-de-santa-maria-la-mayor"
+    "https://aytotreviana.larioja.org/treviana/arte/iglesia-de-santa-maria-la-mayor-s-xvi-y-xvii",
+    "https://porlarioja.blogspot.com/2025/08/treviana-iglesia-de-santa-maria-la-mayor.html"
    ],
-   "nota": "Construida s. XVI con esquema tardogótico, ampliada s. XVII; conserva capilla románica del s. XIII del templo anterior"
+   "nota": "Templo de una nave de gótico tardío acabado hacia 1500, convertido en los ss. XVI y XVII en iglesia de tres naves (Luis de Aza); baptisterio, pórtico y retablo mayor del s. XVIII (web municipal). Conserva restos del templo románico del s. XIII."
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -30171,6 +33384,70 @@
     "https://www.josemanuelramirezmartinez.es/la-iglesia-parroquial-de-san-andres-de-valganon/"
    ],
    "nota": "Antigua ermita ampliada como parroquia en el s. XVIII (obras documentadas 1722-1725)"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/1324546908"
+  ],
+  "comarca": "Ezcaray",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Valgañón",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-grande-valganon",
+  "nombre": "La Casa Grande",
+  "tipo": "casa_senorial",
+  "lat": 42.317376,
+  "lon": -3.067525,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/05/valganon.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1324546908",
+    "url": "https://www.openstreetmap.org/way/1324546908",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (PZ DON PEDRO GONZALO DEL RIO 3)",
+    "id": "4552802VM9845S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4552802VM9845S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/valganon.html"
+   ],
+   "nota": "Casona del s. XVIII de mampostería y sillería en la plaza de Don Pedro Gonzalo del Río, 3 (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1324546908 («La Casa Grande», historic=manor), 42.317376,-3.067525, en la parcela catastral 4552802VM9845S de esa misma dirección. Una sola fuente de datación."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -32496,6 +35773,11 @@
   "por_revisar": false,
   "motivo": null,
   "ruinas": false,
+  "segun": {
+   "es": "Según algunas fuentes, del s. XII; según otras, gótica del s. XIII, con pórtico del s. XV.",
+   "en": "According to some sources, 12th century; according to others, Gothic from the 13th century, with a 15th-century porch.",
+   "fr": "Selon certaines sources, du XIIe siècle ; selon d’autres, gothique du XIIIe siècle, avec un porche du XVe siècle."
+  },
   "datacion": {
    "siglos": [
     13,
@@ -32514,6 +35796,77 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): zarraton.es, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Zarratón",
+  "estilos": [],
+  "siglos": [
+   16,
+   17
+  ],
+  "id": "palacio-casafuerte-zarraton",
+  "nombre": "Palacio de Casafuerte",
+  "tipo": "palacio",
+  "lat": 42.51551,
+  "lon": -2.88207,
+  "fuentes": [
+   {
+    "fuente": "zarraton.es",
+    "id": null,
+    "url": "https://zarraton.es/historia/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/zarraton-palacio-de-casafuerte.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MIGUEL VILLANUEVA 50)",
+    "id": "9772701WN0097S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9772701WN0097S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.515587,-2.881873)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/zarraton-palacio-de-casafuerte.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://zarraton.es/historia/",
+    "https://porlarioja.blogspot.com/2025/08/zarraton-palacio-de-casafuerte.html"
+   ],
+   "nota": "Antiguo recinto fortificado convertido en palacio de los Condes de Casafuerte, que hacia el s. XVII perteneció a los Marqueses de Morata; hoy es hotel y restaurante (web municipal). El blog Por La Rioja lo fecha en el s. XVI. Coordenadas: centroide de la parcela catastral 9772701WN0097S (calle Miguel Villanueva, 50), 42.51551,-2.88207, donde cae el punto del blog."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "osm-w-1329243611",
@@ -32586,12 +35939,16 @@
   "nombre_fr": null,
   "tipo": "iglesia",
   "estilos": [
-   "románico"
+   "románico",
+   "gótico"
   ],
   "siglos": [
-   12
+   12,
+   15,
+   16,
+   17
   ],
-  "fecha_fuente": "consulta individual (alta): es.wikipedia.org",
+  "fecha_fuente": "consulta individual (alta): zorraquin.es",
   "municipio": "Zorraquín",
   "comarca": "Ezcaray",
   "comarca_metodo": "wikipedia",
@@ -32619,10 +35976,10 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "Wikipedia (es)",
+    "fuente": "zorraquin.es",
     "id": null,
-    "url": "https://es.wikipedia.org/wiki/Zorraqu%C3%ADn",
-    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
+    "url": "https://www.zorraquin.es/arte/",
+    "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "alta"
    }
@@ -32644,21 +36001,137 @@
   "proteccion_fuente": "https://www.larioja.org/larioja-client/cm/territorio/images?idMmedia=1528313",
   "datacion": {
    "siglos": [
-    12
+    12,
+    15,
+    16,
+    17
    ],
    "estilos": [
-    "románico"
+    "románico",
+    "gótico"
    ],
    "confianza": "alta",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Zorraqu%C3%ADn"
+    "https://www.zorraquin.es/arte/"
    ],
-   "nota": "Iglesia románica construida en el último tercio del s. XII"
+   "nota": "Iglesia románica (puerta de medio punto con capitel que se identifica con San Vítores) con presbiterio gótico de los ss. XV-XVI y espadaña convertida en falsa torre en el s. XVII. Conserva una celosía mozárabe de piedra calada del s. X sobre el altar mayor (web municipal)."
   },
   "estilo_pendiente": false,
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ábalos",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-de-guardia-abalos",
+  "nombre": "Casa de Guardia o de las Verjas",
+  "tipo": "casa_senorial",
+  "lat": 42.573532,
+  "lon": -2.710003,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-guardia-o-de-las-verjas.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ MARTIN FDEZ DE NAVARRETE 3)",
+    "id": "3937013WN2133N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3937013WN2133N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-guardia-o-de-las-verjas.html"
+   ],
+   "nota": "Casa de sillería del s. XVIII de los Guardia Angulo, con escudo en esquina y un calado bajo la plaza (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3937013WN2133N (plaza Martín Fernández de Navarrete, 3), 42.573532,-2.710003. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ábalos",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "casa-familia-hornillos-abalos",
+  "nombre": "Casa de la Familia Hornillos",
+  "tipo": "casa_senorial",
+  "lat": 42.572907,
+  "lon": -2.70975,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-la-familia-hornillos.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ FERMIN GURBINDO 2)",
+    "id": "3936001WN2133N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3936001WN2133N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-la-familia-hornillos.html"
+   ],
+   "nota": "Casa de dos plantas de sillería del s. XVII, recrecida al rehabilitarla como hotel (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3936001WN2133N (plaza Fermín Gurbindo, 2; uso hostelería), 42.572907,-2.70975. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "casa-del-canton-abalos",
@@ -32927,6 +36400,71 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": true,
+  "osm": [
+   "way/1165427749"
+  ],
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Ábalos",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "ermita-san-roque-abalos",
+  "nombre": "Ermita de San Roque (Ábalos)",
+  "tipo": "ermita",
+  "lat": 42.56487,
+  "lon": -2.715534,
+  "estado": "Parcialmente en ruinas",
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/abalos-ermita-de-san-roque.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1165427749",
+    "url": "https://www.openstreetmap.org/way/1165427749",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.564860,-2.715503)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/abalos-ermita-de-san-roque.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/abalos-ermita-de-san-roque.html"
+   ],
+   "nota": "Ermita de mampostería, de tres tramos con puerta adintelada y pórtico; «parece del s. XVIII», con bóvedas de lunetos y arcos de medio punto ya caídos (blog Por La Rioja). Coordenadas: centroide de la ruina OSM way/1165427749, 42.56487,-2.715534, en el paraje catastral San Roque (polígono 12, parcela 93); el blog da 42.564860,-2.715503 (a 2 m). Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "osm-w-338152740",

@@ -1,0 +1,66 @@
+{
+ "municipio": "Cidamón",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://cidamon.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org); Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Cidamón",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Cidamón",
+   "tipo": "Wikipedia",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Casa Palacio de los Manso de Zúñiga",
+   "accion": "existe",
+   "id": "Q52849279",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/search?q=Cidamón"
+   ],
+   "nota": "el blog llama «Iglesia de los Ángeles» al punto de esta casa palacio (a 7 m); la iglesia de Cidamón es la de Santo Tomás, en ruinas"
+  },
+  {
+   "nombre": "Ermita del Buen Suceso",
+   "accion": "existe",
+   "id": "osm-w-199207751",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/search?q=Cidamón"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de Santo Tomás (ruinas)",
+   "accion": "existe",
+   "id": "osm-w-319282531",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/search?q=Cidamón"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Fuente",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cidamon-fuente.html"
+   ],
+   "nota": "fuente de 1796, no es edificio del alcance"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

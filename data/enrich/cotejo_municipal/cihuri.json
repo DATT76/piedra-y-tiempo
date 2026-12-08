@@ -1,0 +1,145 @@
+{
+ "municipio": "Cihuri",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytocihuri.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/712629142212032 (sin confirmar: agregador)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.cihuri.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://aytocihuri.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/712629142212032",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://aytocihuri.larioja.org/cihuri/arte/arte-en-cihuri",
+   "tipo": "web municipal: arte",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Cihuri",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Priorato de Cihuri (Casa del Priorato)",
+   "accion": "existe",
+   "id": "osm-w-822867094",
+   "fuentes": [
+    "https://aytocihuri.larioja.org/cihuri/arte/arte-en-cihuri"
+   ],
+   "nota": "mediados del s. XVII: coincide"
+  },
+  {
+   "nombre": "Puente del Priorato (puente romano de Cihuri)",
+   "accion": "alta",
+   "id": "Q43115940",
+   "fuentes": [
+    "https://aytocihuri.larioja.org/cihuri/arte/arte-en-cihuri",
+    "https://porlarioja.blogspot.com/2025/06/cihuri-puente-del-priorato.html"
+   ],
+   "nota": "Puente de sillería arenisca junto a la Casa del Priorato, de tres ojos de distinta luz (dos de medio punto y uno apuntado), de 27,83 m. Declarado BIC en 1982. El blog Por La Rioja lo da por romano del s. II reconstruido en el s. XIII; la web municipal describe el ojo apuntado y dice que el de la ori"
+  },
+  {
+   "nombre": "Iglesia de San Juan Bautista",
+   "accion": "descartado",
+   "fuentes": [
+    "https://aytocihuri.larioja.org/cihuri/arte/arte-en-cihuri"
+   ],
+   "nota": "neoclásica del s. XIX"
+  },
+  {
+   "nombre": "Puente del Molino",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/cihuri-puente-del-molino.html"
+   ],
+   "nota": "s. XIX"
+  },
+  {
+   "nombre": "Ermita de la Esclavitud",
+   "accion": "descartado",
+   "fuentes": [],
+   "nota": "reconstruida en 2019 (ya excluida)"
+  },
+  {
+   "nombre": "Lavadero de lana (s. XVII)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/12/cihuri-lavadero-de-lana.html"
+   ],
+   "nota": "instalación, no es edificio del alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "Q43115940",
+   "nombre": "Puente del Priorato (puente romano de Cihuri)",
+   "tipo": "puente",
+   "lat": 42.568485,
+   "lon": -2.919573,
+   "siglos": [
+    13
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://aytocihuri.larioja.org/cihuri/arte/arte-en-cihuri",
+    "https://porlarioja.blogspot.com/2025/06/cihuri-puente-del-priorato.html"
+   ],
+   "nota": "Puente de sillería arenisca junto a la Casa del Priorato, de tres ojos de distinta luz (dos de medio punto y uno apuntado), de 27,83 m. Declarado BIC en 1982. El blog Por La Rioja lo da por romano del s. II reconstruido en el s. XIII; la web municipal describe el ojo apuntado y dice que el de la orilla derecha «podría ser romano». Coordenadas: centroide del puente OSM way/406149452 («Puente del Priorato»), 42.568485,-2.919573.",
+   "fuentes": [
+    {
+     "fuente": "aytocihuri.larioja.org",
+     "id": null,
+     "url": "https://aytocihuri.larioja.org/cihuri/arte/arte-en-cihuri",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/cihuri-puente-del-priorato.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/406149452",
+     "url": "https://www.openstreetmap.org/way/406149452",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.568507,-2.919664)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/cihuri-puente-del-priorato.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/406149452"
+   ],
+   "ruinas": false,
+   "segun": {
+    "es": "Según algunas fuentes, puente romano del s. II reconstruido en el s. XIII; según otras, solo uno de sus ojos podría ser romano.",
+    "en": "According to some sources, a 2nd-century Roman bridge rebuilt in the 13th century; according to others, only one of its arches might be Roman.",
+    "fr": "Selon certaines sources, pont romain du IIe siècle reconstruit au XIIIe ; selon d’autres, une seule de ses arches pourrait être romaine."
+   },
+   "wikidata": "Q43115940"
+  }
+ ],
+ "correcciones": []
+}

@@ -1,0 +1,237 @@
+{
+ "municipio": "Treviana",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytotreviana.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.treviana.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://aytotreviana.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytotreviana.larioja.org/treviana/arte/iglesia-de-santa-maria-la-mayor-s-xvi-y-xvii",
+   "tipo": "web municipal: iglesia",
+   "leida": true
+  },
+  {
+   "url": "https://aytotreviana.larioja.org/treviana/arte/ermita-de-nuestra-senora-de-la-junquera",
+   "tipo": "web municipal: Junquera",
+   "leida": true
+  },
+  {
+   "url": "https://aytotreviana.larioja.org/treviana/arte/capilla-de-la-concepcion-o-de-san-pedro",
+   "tipo": "web municipal: capilla",
+   "leida": true
+  },
+  {
+   "url": "https://aytotreviana.larioja.org/treviana/rutas",
+   "tipo": "web municipal: rutas",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Treviana",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María la Mayor",
+   "accion": "correccion",
+   "id": "Q43115826",
+   "fuentes": [
+    "https://aytotreviana.larioja.org/treviana/arte/iglesia-de-santa-maria-la-mayor-s-xvi-y-xvii",
+    "https://www.openstreetmap.org/way/101092300",
+    "https://porlarioja.blogspot.com/2025/08/treviana-iglesia-de-santa-maria-la-mayor.html"
+   ],
+   "nota": "coordenadas de Wikidata a 154 m del templo: se ponen las del edificio OSM way/101092300; se añade el s. XVIII (baptisterio, pórtico y retablo, según la web municipal)"
+  },
+  {
+   "nombre": "Ermita de Nuestra Señora de la Junquera",
+   "accion": "correccion",
+   "id": "osm-w-501038077",
+   "fuentes": [
+    "https://aytotreviana.larioja.org/treviana/arte/ermita-de-nuestra-senora-de-la-junquera",
+    "https://porlarioja.blogspot.com/2021/05/treviana.html"
+   ],
+   "nota": "se añade la torre gótica del s. XV y la casa del ermitaño del XVIII"
+  },
+  {
+   "nombre": "Capilla de la Concepción",
+   "accion": "existe",
+   "id": "osm-w-674331887",
+   "fuentes": [
+    "https://aytotreviana.larioja.org/treviana/arte/capilla-de-la-concepcion-o-de-san-pedro"
+   ],
+   "nota": "finales del s. XII o comienzos del XIII: coincide"
+  },
+  {
+   "nombre": "Casa de la Calle Navarra, 1-3",
+   "accion": "alta",
+   "id": "casa-calle-navarra-1-3-treviana",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/treviana-casa-calle-navarra-n-1-3.html"
+   ],
+   "nota": "Casa barroca de comienzos del s. XVIII, toda en sillería (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5819801VN9151N (calle Navarra, 3), 42.557722,-3.051966. Una sola fuente."
+  },
+  {
+   "nombre": "Casa Calle Ceferino Sáenz Rodríguez, 1 (s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/treviana-casa-calle-ceferino-saenz_25.html"
+   ],
+   "nota": "el punto del blog cae en la calle y no en la parcela de la dirección"
+  },
+  {
+   "nombre": "Casa Calle Ceferino Sáenz Rodríguez, 3 (s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/treviana-casa-calle-ceferino-saenz.html"
+   ],
+   "nota": "el punto del blog cae en la calle y no en la parcela de la dirección"
+  },
+  {
+   "nombre": "Casa Avenida de La Rioja, 61-63 (s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/treviana-casa-avenida-de-la-rioja-n-61.html"
+   ],
+   "nota": "el punto del blog cae en la calle y no en la parcela de la dirección"
+  },
+  {
+   "nombre": "Torre medieval (s. XII) y ruinas de Arcefoncea",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytotreviana.larioja.org/treviana/rutas"
+   ],
+   "nota": "citadas en las rutas municipales, sin ubicación"
+  },
+  {
+   "nombre": "Ayuntamiento",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2022/05/treviana-ayuntamiento-coordenadas-42.html"
+   ],
+   "nota": "neoclásico de 1849"
+  },
+  {
+   "nombre": "Crucero",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/treviana-crucero.html"
+   ],
+   "nota": "s. XIX"
+  },
+  {
+   "nombre": "Fuente de la Plaza",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2022/05/treviana-fuente-de-la-plaza-coordenadas.html"
+   ],
+   "nota": "1905"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-calle-navarra-1-3-treviana",
+   "nombre": "Casa de la Calle Navarra, 1-3",
+   "tipo": "casa_senorial",
+   "lat": 42.557722,
+   "lon": -3.051966,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/treviana-casa-calle-navarra-n-1-3.html"
+   ],
+   "nota": "Casa barroca de comienzos del s. XVIII, toda en sillería (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5819801VN9151N (calle Navarra, 3), 42.557722,-3.051966. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/treviana-casa-calle-navarra-n-1-3.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL NAVARRA 3)",
+     "id": "5819801VN9151N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5819801VN9151N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q43115826",
+   "motivo": "coordenadas de Wikidata a 154 m del templo: se ponen las del edificio OSM way/101092300; se añade el s. XVIII (baptisterio, pórtico y retablo, según la web municipal)",
+   "src": [
+    "https://aytotreviana.larioja.org/treviana/arte/iglesia-de-santa-maria-la-mayor-s-xvi-y-xvii",
+    "https://www.openstreetmap.org/way/101092300",
+    "https://porlarioja.blogspot.com/2025/08/treviana-iglesia-de-santa-maria-la-mayor.html"
+   ],
+   "set": {
+    "lat": 42.558424,
+    "lon": -3.050964
+   },
+   "datacion": {
+    "siglos": [
+     13,
+     16,
+     17,
+     18
+    ],
+    "estilos": [
+     "gótico",
+     "románico"
+    ],
+    "conf": "alta",
+    "src": [
+     "https://aytotreviana.larioja.org/treviana/arte/iglesia-de-santa-maria-la-mayor-s-xvi-y-xvii",
+     "https://porlarioja.blogspot.com/2025/08/treviana-iglesia-de-santa-maria-la-mayor.html"
+    ],
+    "nota": "Templo de una nave de gótico tardío acabado hacia 1500, convertido en los ss. XVI y XVII en iglesia de tres naves (Luis de Aza); baptisterio, pórtico y retablo mayor del s. XVIII (web municipal). Conserva restos del templo románico del s. XIII."
+   }
+  },
+  {
+   "id": "osm-w-501038077",
+   "motivo": "se añade la torre gótica del s. XV y la casa del ermitaño del XVIII",
+   "src": [
+    "https://aytotreviana.larioja.org/treviana/arte/ermita-de-nuestra-senora-de-la-junquera",
+    "https://porlarioja.blogspot.com/2021/05/treviana.html"
+   ],
+   "datacion": {
+    "siglos": [
+     13,
+     15,
+     17,
+     18
+    ],
+    "estilos": [
+     "románico",
+     "gótico"
+    ],
+    "conf": "alta",
+    "src": [
+     "https://aytotreviana.larioja.org/treviana/arte/ermita-de-nuestra-senora-de-la-junquera",
+     "https://porlarioja.blogspot.com/2021/05/treviana.html"
+    ],
+    "nota": "Cabecera del s. XIII, del antiguo poblado de Juncaria; torre gótica del s. XV; resto del edificio del s. XVII y casa del ermitaño del XVIII; restaurada en 1987."
+   }
+  }
+ ]
+}

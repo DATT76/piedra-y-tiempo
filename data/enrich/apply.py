@@ -83,6 +83,9 @@ with open(BASE+'pieces_revision.csv','w',newline='',encoding='utf-8-sig') as f:
 X=list(csv.DictReader(open(BASE+'enrich/excluidos_v0.csv',encoding='utf-8-sig')))
 with open(BASE+'excluidos.csv','w',newline='',encoding='utf-8-sig') as f:
     w=csv.writer(f);w.writerow(['id','nombre','motivo','fuente','lat','lon','url'])
-    for x in X: w.writerow([x['id'],x['nombre'],x['motivo'],x['fuente'],x['lat'],x['lon'],''])
+    VIV={p['id'] for p in P}  # cotejo municipal: no listar como excluida una pieza recuperada con fuente
+    for x in X:
+        if x['id'] in VIV: continue
+        w.writerow([x['id'],x['nombre'],x['motivo'],x['fuente'],x['lat'],x['lon'],''])
     for x in excl_new: w.writerow([x['id'],x['nombre'],x['motivo'],x['fuente'],x['lat'],x['lon'],x['url']])
 print(dict(stats),'actualizadas',n_upd,'total',len(P))

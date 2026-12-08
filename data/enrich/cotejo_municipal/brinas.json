@@ -1,0 +1,256 @@
+{
+ "municipio": "Briñas",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.brinas.es/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://www.brinas.es/; Web en Guía de la Comunicación: www.brinas.org (distinta; se mantiene la verificada)."
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "https://www.brinas.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.brinas.es/arquitectura-y-patrimonio/",
+   "tipo": "web municipal: arquitectura y patrimonio",
+   "leida": true
+  },
+  {
+   "url": "https://www.brinas.es/el-puente-de-brinas-y-su-azarosa-vida/",
+   "tipo": "web municipal: Puente de Briñas",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Briñas",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Asunción",
+   "accion": "existe",
+   "id": "Q107156766",
+   "fuentes": [
+    "https://www.brinas.es/arquitectura-y-patrimonio/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Humilladero",
+   "accion": "existe",
+   "id": "Q107156738",
+   "fuentes": [
+    "https://www.brinas.es/arquitectura-y-patrimonio/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Crucero",
+   "accion": "existe",
+   "id": "Q56190011",
+   "fuentes": [
+    "https://www.brinas.es/arquitectura-y-patrimonio/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Cruz de piedra",
+   "accion": "existe",
+   "id": "Q107156948",
+   "fuentes": [
+    "https://www.brinas.es/arquitectura-y-patrimonio/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Casa de la Plaza de la Constitución, 1",
+   "accion": "alta",
+   "id": "casa-plaza-constitucion-1-brinas",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/brinas-casa-plaza-de-la-constitucion-n-1.html",
+    "https://www.brinas.es/arquitectura-y-patrimonio/"
+   ],
+   "nota": "Casa hidalga del s. XVIII (blog Por La Rioja); la web municipal sitúa las casonas hidalgas de piedra arenisca del casco en los ss. XVII y XVIII. Coordenadas: centroide de la parcela catastral 3867901WN1136N (plaza de la Constitución, 1), 42.601172,-2.831352."
+  },
+  {
+   "nombre": "Casona de la Calle Real, 12",
+   "accion": "alta",
+   "id": "casona-calle-real-12-brinas",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/brinas-casona-calle-real-n-12.html",
+    "https://www.brinas.es/arquitectura-y-patrimonio/"
+   ],
+   "nota": "Casona de sillería del s. XVII (blog Por La Rioja); la web municipal sitúa las casonas del casco en los ss. XVII y XVIII. Coordenadas: centroide de la parcela catastral 3867605WN1136N (calle Real, 12), 42.601189,-2.831897; el blog da 42.601229,-2.831875 (a 5 m)."
+  },
+  {
+   "nombre": "Ermita de San Marcelo",
+   "accion": "alta",
+   "id": "ermita-san-marcelo-brinas",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/brinas-ermita-de-san-marcelo.html",
+    "https://www.brinas.es/arquitectura-y-patrimonio/"
+   ],
+   "nota": "Ruinas de una ermita de sillería de los ss. XVII y XVIII (blog Por La Rioja); la web municipal recoge las «ruinas de la ermita». Coordenadas: centroide de la parcela catastral 3867022WN1136N (calle San Marcelo; solar sin edificar), 42.60071,-2.832786, donde cae el punto del blog."
+  },
+  {
+   "nombre": "Casona de la Plaza de la Iglesia, 9 (s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/brinas-casona-plaza-de-la-iglesia-n-9.html"
+   ],
+   "nota": "el punto del blog cae en un solar sin edificar (plaza de la Iglesia, 8)"
+  },
+  {
+   "nombre": "Casa de la Calle Real, 4 (s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/brinas-casa-calle-real-n-4.html"
+   ],
+   "nota": "el punto del blog cae en la plaza de la Constitución, 4, y la parcela de calle Real, 4 está a 110 m: ubicación contradictoria"
+  },
+  {
+   "nombre": "Fuente románica",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/brinas-fuente-romanica.html"
+   ],
+   "nota": "fuente, no es edificio del alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-plaza-constitucion-1-brinas",
+   "nombre": "Casa de la Plaza de la Constitución, 1",
+   "tipo": "casa_senorial",
+   "lat": 42.601172,
+   "lon": -2.831352,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/brinas-casa-plaza-de-la-constitucion-n-1.html",
+    "https://www.brinas.es/arquitectura-y-patrimonio/"
+   ],
+   "nota": "Casa hidalga del s. XVIII (blog Por La Rioja); la web municipal sitúa las casonas hidalgas de piedra arenisca del casco en los ss. XVII y XVIII. Coordenadas: centroide de la parcela catastral 3867901WN1136N (plaza de la Constitución, 1), 42.601172,-2.831352.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/brinas-casa-plaza-de-la-constitucion-n-1.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "brinas.es",
+     "id": null,
+     "url": "https://www.brinas.es/arquitectura-y-patrimonio/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ CONSTITUCION 1)",
+     "id": "3867901WN1136N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3867901WN1136N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casona-calle-real-12-brinas",
+   "nombre": "Casona de la Calle Real, 12",
+   "tipo": "casa_senorial",
+   "lat": 42.601189,
+   "lon": -2.831897,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/brinas-casona-calle-real-n-12.html",
+    "https://www.brinas.es/arquitectura-y-patrimonio/"
+   ],
+   "nota": "Casona de sillería del s. XVII (blog Por La Rioja); la web municipal sitúa las casonas del casco en los ss. XVII y XVIII. Coordenadas: centroide de la parcela catastral 3867605WN1136N (calle Real, 12), 42.601189,-2.831897; el blog da 42.601229,-2.831875 (a 5 m).",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/brinas-casona-calle-real-n-12.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "brinas.es",
+     "id": null,
+     "url": "https://www.brinas.es/arquitectura-y-patrimonio/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL REAL 12)",
+     "id": "3867605WN1136N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3867605WN1136N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-san-marcelo-brinas",
+   "nombre": "Ermita de San Marcelo",
+   "tipo": "ermita",
+   "lat": 42.60071,
+   "lon": -2.832786,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/brinas-ermita-de-san-marcelo.html",
+    "https://www.brinas.es/arquitectura-y-patrimonio/"
+   ],
+   "nota": "Ruinas de una ermita de sillería de los ss. XVII y XVIII (blog Por La Rioja); la web municipal recoge las «ruinas de la ermita». Coordenadas: centroide de la parcela catastral 3867022WN1136N (calle San Marcelo; solar sin edificar), 42.60071,-2.832786, donde cae el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/brinas-ermita-de-san-marcelo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "brinas.es",
+     "id": null,
+     "url": "https://www.brinas.es/arquitectura-y-patrimonio/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL SAN MARCELO 10, solar)",
+     "id": "3867022WN1136N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3867022WN1136N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.600727,-2.832806)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/brinas-ermita-de-san-marcelo.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": true,
+   "estado": "Ruinas sin datos",
+   "wikidata": "Q126708667"
+  }
+ ],
+ "correcciones": []
+}

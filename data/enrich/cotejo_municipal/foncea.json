@@ -1,0 +1,71 @@
+{
+ "municipio": "Foncea",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://foncea.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org); Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Foncea",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "(sin web municipal en el Excel)",
+   "tipo": "web municipal",
+   "leida": false
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Miguel",
+   "accion": "existe",
+   "id": "osm-w-1246260925",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/search?q=Foncea"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Torre Mocha",
+   "accion": "existe",
+   "id": "Q56190256",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Muralla (s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/foncea-muralla.html"
+   ],
+   "nota": "el punto del blog cae en una vivienda; no hay tramo de muralla en OSM"
+  },
+  {
+   "nombre": "Hospital (1536, reedificado en 1617)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/foncea-hospital.html"
+   ],
+   "nota": "sin coordenadas"
+  },
+  {
+   "nombre": "Ermita del Cristo de la Antigua",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/foncea-ermita-del-cristo-de-la-antigua.html"
+   ],
+   "nota": "construida en el s. XX con material de una iglesia románica"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

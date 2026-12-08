@@ -1,0 +1,78 @@
+{
+ "municipio": "Villalba de Rioja",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://villalbaderioja.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org); Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "(sin web municipal en el Excel)",
+   "tipo": "web municipal",
+   "leida": false
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Villalba_de_Rioja",
+   "tipo": "Wikipedia",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Villalba+de+Rioja",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "San Pelayo",
+   "accion": "existe",
+   "id": "osm-w-221103660",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villalba-de-rioja-iglesia-de-san-pelayo.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de los Remedios",
+   "accion": "existe",
+   "id": "osm-w-101272898",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villalba-de-rioja-ermita-de-la-virgen.html"
+   ],
+   "nota": "ya tiene «según…» (XVI/XVIII)"
+  },
+  {
+   "nombre": "Rollo de Villalba",
+   "accion": "existe",
+   "id": "Q56190692",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villalba-de-rioja-rollo.html"
+   ],
+   "nota": "1743: coincide"
+  },
+  {
+   "nombre": "El Calvario",
+   "accion": "existe",
+   "id": "osm-n-2319859305",
+   "fuentes": [],
+   "nota": "sin fecha en las fuentes"
+  },
+  {
+   "nombre": "Torre fuerte (casa palacio de Ruiz del Castillo, s. XIV)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/villalba-de-rioja.html"
+   ],
+   "nota": "solo el punto del blog, en una parcela residencial grande sin torre en OSM"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

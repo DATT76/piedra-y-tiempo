@@ -1,0 +1,129 @@
+{
+ "municipio": "Briones",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "repasado",
+ "excel": {
+  "web": "https://www.ayuntamientobriones.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ayuntamientobriones.org; Redes del ayuntamiento no enlazadas en su web; el buscador sugiere facebook.com/ayuntamiento.briones e Instagram @aytodebriones (sin confirmar, no incluidas como enlace)."
+ },
+ "fichas_previas": 8,
+ "fuentes": [
+  {
+   "url": "https://www.ayuntamientobriones.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Briones",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de San Andrés (Briones)",
+   "accion": "alta",
+   "id": "ermita-san-andres-briones",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/briones-ermita-de-san-andres.html"
+   ],
+   "nota": "Ermita de sillería de arenisca del s. XVI, de planta rectangular en tres tramos con arcos fajones rebajados y cubierta de madera a dos aguas (blog Por La Rioja). OSM la registra como ruina (way/1575595658), junto al molino de San Andrés. Coordenadas: centroide de ese edificio OSM, 42.550023,-2.78767"
+  },
+  {
+   "nombre": "Puerta de la Villa",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/briones-puerta-de-la-villa.html"
+   ],
+   "nota": "sin fecha y sin elemento en OSM"
+  },
+  {
+   "nombre": "Puerta de la Media Luna (1076?, documentada en 1236)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/briones-puerta-de-la-media-luna.html"
+   ],
+   "nota": "sin elemento en OSM; fecha «probable»"
+  },
+  {
+   "nombre": "Ermita de los Santos Mártires (gótica, s. XV)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/briones-ermita-de-los-santos-martires.html"
+   ],
+   "nota": "paraje catastral Mártires, pero sin edificio en OSM ni Catastro"
+  },
+  {
+   "nombre": "Ermita de San Bartolomé (semirrupestre)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/briones-ermita-de-san-bartolome.html"
+   ],
+   "nota": "sin fecha"
+  },
+  {
+   "nombre": "Ermita del Calvario",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/briones-ermita-del-calvario.html"
+   ],
+   "nota": "s. XIX"
+  },
+  {
+   "nombre": "Ermita de la Virgen de las Viñas",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/briones-ermita-de-la-virgen-de-las-vinas.html"
+   ],
+   "nota": "s. XXI"
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-san-andres-briones",
+   "nombre": "Ermita de San Andrés (Briones)",
+   "tipo": "ermita",
+   "lat": 42.550023,
+   "lon": -2.787673,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/briones-ermita-de-san-andres.html"
+   ],
+   "nota": "Ermita de sillería de arenisca del s. XVI, de planta rectangular en tres tramos con arcos fajones rebajados y cubierta de madera a dos aguas (blog Por La Rioja). OSM la registra como ruina (way/1575595658), junto al molino de San Andrés. Coordenadas: centroide de ese edificio OSM, 42.550023,-2.787673; el blog da 42.549867,-2.787974 (a 30 m). Una sola fuente de datación.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/briones-ermita-de-san-andres.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1575595658",
+     "url": "https://www.openstreetmap.org/way/1575595658",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.549867,-2.787974)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/briones-ermita-de-san-andres.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/1575595658"
+   ],
+   "ruinas": true,
+   "estado": "Ruinas sin datos"
+  }
+ ],
+ "correcciones": [],
+ "nota": "Municipio revisado en una tarea anterior; repaso ligero contra el blog Por La Rioja, OSM y Catastro."
+}

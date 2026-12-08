@@ -1,0 +1,158 @@
+{
+ "municipio": "Ojacastro",
+ "comarca": "Ezcaray",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.ojacastro.es/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ojacastro.org"
+ },
+ "fichas_previas": 6,
+ "fuentes": [
+  {
+   "url": "https://www.ojacastro.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.ojacastro.es/ojacastro-arte/",
+   "tipo": "web municipal: arte y patrimonio",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Ojacastro",
+   "tipo": "blog Por La Rioja (incluye aldeas)",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Julián y Santa Basilisa",
+   "accion": "existe",
+   "id": "osm-w-98659773",
+   "fuentes": [
+    "https://www.ojacastro.es/portfolio-item/iglesia-de-san-julian-y-de-santa-basilisa-2/"
+   ],
+   "nota": "web: s. XVI con restos románicos; la ficha dice ss. XV-XVI. El blog le asigna por error las coordenadas de la ermita del Ángel"
+  },
+  {
+   "nombre": "Ermita de la Ascensión (Santasensio de los Cantos)",
+   "accion": "existe",
+   "id": "osm-w-836362668",
+   "fuentes": [
+    "https://www.ojacastro.es/portfolio-item/ermita-de-la-ascension-2/"
+   ],
+   "nota": "ss. XII-XIII, románico tardío: coincide"
+  },
+  {
+   "nombre": "Ermita del Ángel",
+   "accion": "existe",
+   "id": "osm-w-835566913",
+   "fuentes": [
+    "https://www.ojacastro.es/ojacastro-arte/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Santa Bárbara (en ruinas)",
+   "accion": "existe",
+   "id": "osm-w-836072916",
+   "fuentes": [
+    "https://www.ojacastro.es/portfolio-item/ermita-de-santa-barbara/"
+   ],
+   "nota": "en ruinas: coincide; sin fecha en la web"
+  },
+  {
+   "nombre": "Rollo o picota",
+   "accion": "existe",
+   "id": "Q56190506",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/search?q=Ojacastro"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Quílez (ruinas)",
+   "accion": "existe",
+   "id": "osm-n-7803645002",
+   "fuentes": [],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Antigua iglesia de La Antigua",
+   "accion": "alta",
+   "id": "iglesia-la-antigua-ojacastro",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ojacastro-ex-iglesia-de-la-antigua.html"
+   ],
+   "nota": "Antigua iglesia de la población, del s. XV, hoy convertida en vivienda particular (calle Nuza, 20), según el blog Por La Rioja. Coordenadas: centroide de la parcela catastral 9485414VM9898N (calle Nuza, 20), 42.347948,-3.007519, la misma dirección que da el blog. Una sola fuente de datación."
+  },
+  {
+   "nombre": "Iglesia de Santa Marta (Arviza)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/arviza-ojacastro.html"
+   ],
+   "nota": "s. XVII, restaurada en 1927 (blog); el punto cae en parcela agraria y cerca solo hay ruinas sin nombre en OSM"
+  },
+  {
+   "nombre": "Iglesia de Santa María (Amunartia)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/amunartia-ojacastro.html"
+   ],
+   "nota": "obra del s. XIX"
+  },
+  {
+   "nombre": "Nevera",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/ojacastro-nevera.html"
+   ],
+   "nota": "no es edificio del alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-la-antigua-ojacastro",
+   "nombre": "Antigua iglesia de La Antigua",
+   "tipo": "iglesia",
+   "lat": 42.347948,
+   "lon": -3.007519,
+   "siglos": [
+    15
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/ojacastro-ex-iglesia-de-la-antigua.html"
+   ],
+   "nota": "Antigua iglesia de la población, del s. XV, hoy convertida en vivienda particular (calle Nuza, 20), según el blog Por La Rioja. Coordenadas: centroide de la parcela catastral 9485414VM9898N (calle Nuza, 20), 42.347948,-3.007519, la misma dirección que da el blog. Una sola fuente de datación.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/ojacastro-ex-iglesia-de-la-antigua.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL NUZA 20)",
+     "id": "9485414VM9898N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9485414VM9898N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.347894,-3.007432)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/ojacastro-ex-iglesia-de-la-antigua.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

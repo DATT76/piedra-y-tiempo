@@ -1,0 +1,73 @@
+{
+ "municipio": "San Asensio",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "repasado",
+ "excel": {
+  "web": "https://www.sanasensioweb.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/102825269550168 (sin confirmar: «Ayto. San Asensio» (agregador))",
+   "otras": "App Bandomovil: https://www.bandomovil.com/sanasensio"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://www.sanasensioweb.org/; Web en Guía de la Comunicación: www.sanasensio.org (distinta; se mantiene la verificada)."
+ },
+ "fichas_previas": 8,
+ "fuentes": [
+  {
+   "url": "https://www.sanasensioweb.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/102825269550168",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=San+Asensio",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Monasterio de La Estrella",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/san-asensio-monasterio-de-la-estrella.html"
+   ],
+   "nota": "el blog lo da del s. XV (obras acabadas hacia 1430); se excluyó antes como edificio neo y el Catastro fecha la construcción en 1945: revisar"
+  },
+  {
+   "nombre": "Casa calle Horno Nuevo, 11 (s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/san-asensio-casa-calle-horno-nuevo-n-11.html"
+   ],
+   "nota": "el punto cae en una parcela de 2004 de otra calle"
+  },
+  {
+   "nombre": "Castillo de Davalillo",
+   "accion": "existe",
+   "id": "Q5757275",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/san-asensio-castillo-de-davalillo.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Nuestra Señora de Davalillo",
+   "accion": "existe",
+   "id": "Q120483356",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/san-asensio-ermita-de-davalillo.html"
+   ],
+   "nota": "coincide con la ficha"
+  }
+ ],
+ "altas": [],
+ "correcciones": [],
+ "nota": "Municipio revisado en una tarea anterior; repaso ligero contra el blog Por La Rioja, OSM y Catastro."
+}

@@ -1,0 +1,114 @@
+{
+ "municipio": "San Torcuato",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://santorcuato.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://santorcuato.sedelectronica.es/info.0; Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "(sin web municipal en el Excel)",
+   "tipo": "web municipal",
+   "leida": false
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/San_Torcuato",
+   "tipo": "Wikipedia",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=San+Torcuato",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Pablo",
+   "accion": "alta",
+   "id": "iglesia-san-pablo-san-torcuato",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/San_Torcuato",
+    "https://porlarioja.blogspot.com/2021/04/sann-torcuato.html"
+   ],
+   "nota": "Iglesia renacentista de los ss. XV y XVI, de sillería, con nave de tres tramos (dos, según Wikipedia), crucero y cabecera rectangular; la torre la hizo Pedro Ezquerra de Rozas en el s. XVII. Coordenadas: centroide del edificio OSM way/1053768781 junto a la calle de la Iglesia, 42.48302,-2.891837; el"
+  },
+  {
+   "nombre": "Ermita de Santa Gertrudis",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/ermita-de-santa-gertrudis-coordenadas-42.html"
+   ],
+   "nota": "el blog dice «pudiera ser del XVII o XVIII»; punto en parcela agraria"
+  },
+  {
+   "nombre": "Iglesia de Santo Tomás (ruinas)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.openstreetmap.org/way/319282531"
+   ],
+   "nota": "solo OSM way/319282531, sin fecha en ninguna fuente"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-pablo-san-torcuato",
+   "nombre": "Iglesia de San Pablo",
+   "tipo": "iglesia",
+   "lat": 42.48302,
+   "lon": -2.891837,
+   "siglos": [
+    15,
+    16,
+    17
+   ],
+   "estilos": [
+    "renacentista"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://es.wikipedia.org/wiki/San_Torcuato",
+    "https://porlarioja.blogspot.com/2021/04/sann-torcuato.html"
+   ],
+   "nota": "Iglesia renacentista de los ss. XV y XVI, de sillería, con nave de tres tramos (dos, según Wikipedia), crucero y cabecera rectangular; la torre la hizo Pedro Ezquerra de Rozas en el s. XVII. Coordenadas: centroide del edificio OSM way/1053768781 junto a la calle de la Iglesia, 42.48302,-2.891837; el blog da 42.482838,-2.891930 (a 21 m).",
+   "fuentes": [
+    {
+     "fuente": "Wikipedia (es)",
+     "id": null,
+     "url": "https://es.wikipedia.org/wiki/San_Torcuato",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/04/sann-torcuato.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1053768781",
+     "url": "https://www.openstreetmap.org/way/1053768781",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.482838,-2.891930)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/04/sann-torcuato.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/1053768781"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

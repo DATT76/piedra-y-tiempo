@@ -1,0 +1,95 @@
+{
+ "municipio": "Gimileo",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytogimileo.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://aytogimileo.larioja.org/; Web en Guía de la Comunicación: www.gimileo.org (distinta; se mantiene la verificada)."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytogimileo.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytogimileo.larioja.org/gimileo/arte",
+   "tipo": "web municipal: arte",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/2025/05/gimileo.html",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Martín",
+   "accion": "alta",
+   "id": "osm-w-464760429",
+   "fuentes": [
+    "https://aytogimileo.larioja.org/gimileo/arte",
+    "https://porlarioja.blogspot.com/2025/05/gimileo.html"
+   ],
+   "nota": "Iglesia de sillería de la primera mitad del s. XVI, de nave de dos tramos y cabecera cuadrada con bóvedas de crucería estrelladas; la torre, de dos cuerpos, es de entre los ss. XVII y XVIII, y la portada adintelada está fechada en 1886 (web municipal y blog Por La Rioja). Coordenadas: centroide del "
+  }
+ ],
+ "altas": [
+  {
+   "id": "osm-w-464760429",
+   "nombre": "Iglesia de San Martín",
+   "tipo": "iglesia",
+   "lat": 42.55033,
+   "lon": -2.821462,
+   "siglos": [
+    16,
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://aytogimileo.larioja.org/gimileo/arte",
+    "https://porlarioja.blogspot.com/2025/05/gimileo.html"
+   ],
+   "nota": "Iglesia de sillería de la primera mitad del s. XVI, de nave de dos tramos y cabecera cuadrada con bóvedas de crucería estrelladas; la torre, de dos cuerpos, es de entre los ss. XVII y XVIII, y la portada adintelada está fechada en 1886 (web municipal y blog Por La Rioja). Coordenadas: centroide del edificio OSM way/464760429 («Iglesia de San Martín»), 42.55033,-2.821462; el blog da 42.550323,-2.821703 (a 20 m).",
+   "fuentes": [
+    {
+     "fuente": "aytogimileo.larioja.org",
+     "id": null,
+     "url": "https://aytogimileo.larioja.org/gimileo/arte",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/05/gimileo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/464760429",
+     "url": "https://www.openstreetmap.org/way/464760429",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.550323,-2.821703)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/05/gimileo.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/464760429"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [],
+ "nota": "No tenía ninguna ficha."
+}

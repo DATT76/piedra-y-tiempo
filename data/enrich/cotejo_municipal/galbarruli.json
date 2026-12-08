@@ -1,0 +1,83 @@
+{
+ "municipio": "Galbárruli",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://galbarruli.es/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://galbarruli.es/; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://galbarruli.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://galbarruli.es/galbarruli/iglesia-de-santa-maria",
+   "tipo": "web municipal: iglesia de Santa María",
+   "leida": true
+  },
+  {
+   "url": "https://galbarruli.es/castilseco/iglesia-de-san-julian",
+   "tipo": "web municipal: Castilseco",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Galbárruli",
+   "tipo": "Wikipedia",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Galbárruli",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María (San Esteban)",
+   "accion": "correccion",
+   "id": "osm-w-97899972",
+   "fuentes": [
+    "https://galbarruli.es/galbarruli/iglesia-de-santa-maria",
+    "https://es.wikipedia.org/wiki/Galbárruli"
+   ],
+   "nota": "la web municipal documenta la advocación de Santa María (Virgen de la Antigua), con citas de 1386, 1847 y 1916; Wikipedia y OSM la llaman de San Esteban. Se pone el nombre municipal y se deja el otro entre paréntesis"
+  },
+  {
+   "nombre": "Iglesia de San Julián (Castilseco)",
+   "accion": "existe",
+   "id": "Q16577732",
+   "fuentes": [
+    "https://galbarruli.es/castilseco/iglesia-de-san-julian"
+   ],
+   "nota": "cabecera de finales del s. XII y nave del XIII: coincide"
+  },
+  {
+   "nombre": "Ermita rupestre de San Martín (Castilseco)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/castilseco-galbarruli-ermita-de-san.html"
+   ],
+   "nota": "cueva excavada en la roca, documentada en el s. XII (blog); el punto cae en parcela agraria, sin elemento en OSM"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "osm-w-97899972",
+   "motivo": "la web municipal documenta la advocación de Santa María (Virgen de la Antigua), con citas de 1386, 1847 y 1916; Wikipedia y OSM la llaman de San Esteban. Se pone el nombre municipal y se deja el otro entre paréntesis",
+   "src": [
+    "https://galbarruli.es/galbarruli/iglesia-de-santa-maria",
+    "https://es.wikipedia.org/wiki/Galbárruli"
+   ],
+   "set": {
+    "nombre": "Iglesia de Santa María (San Esteban)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,441 @@
+{
+ "municipio": "Haro",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.haro.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/Ayuntamiento-de-Haro-1638554873139317",
+   "instagram": "https://www.instagram.com/aytoharo",
+   "x/twitter": "https://x.com/aytoharo",
+   "youtube": "https://www.youtube.com/@ayuntamientodeharo2813"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.haro.org"
+ },
+ "fichas_previas": 16,
+ "fuentes": [
+  {
+   "url": "https://www.haro.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/Ayuntamiento-de-Haro-1638554873139317",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/aytoharo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/aytoharo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/@ayuntamientodeharo2813",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.haro.org/",
+   "tipo": "web municipal (sin fichas de patrimonio propias; remite a Haro Turismo)",
+   "leida": true
+  },
+  {
+   "url": "https://www.haroturismo.org/es/patrimonio/",
+   "tipo": "Haro Turismo (oficina municipal de turismo)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Haro",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Casa_consistorial_de_Haro",
+   "tipo": "Wikipedia",
+   "leida": true
+  },
+  {
+   "url": "https://lariojaturismo.com/lugar-de-interes/ayuntamiento-de-haro/2d8ef008-eedc-8d84-5ff5-36c391bc1f45",
+   "tipo": "La Rioja Turismo",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Basílica de Nuestra Señora de la Vega",
+   "accion": "existe",
+   "id": "Q5721966",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/"
+   ],
+   "nota": "coincide (coordenadas a menos de 40 m de las del blog)"
+  },
+  {
+   "nombre": "Iglesia de Santo Tomás",
+   "accion": "existe",
+   "id": "Q5117180",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/"
+   ],
+   "nota": "coincide (coordenadas a menos de 40 m de las del blog)"
+  },
+  {
+   "nombre": "Palacio de Bendaña",
+   "accion": "existe",
+   "id": "Q107157540",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/"
+   ],
+   "nota": "coincide (coordenadas a menos de 40 m de las del blog)"
+  },
+  {
+   "nombre": "Palacio de Tejada",
+   "accion": "existe",
+   "id": "osm-w-957759455",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/"
+   ],
+   "nota": "coincide (coordenadas a menos de 40 m de las del blog)"
+  },
+  {
+   "nombre": "Palacio de las Bezaras",
+   "accion": "existe",
+   "id": "Q107157570",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/"
+   ],
+   "nota": "coincide (coordenadas a menos de 40 m de las del blog)"
+  },
+  {
+   "nombre": "Palacio de los Salazar",
+   "accion": "existe",
+   "id": "Q6058468",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/"
+   ],
+   "nota": "coincide (coordenadas a menos de 40 m de las del blog)"
+  },
+  {
+   "nombre": "Puerta de Santa Bárbara",
+   "accion": "existe",
+   "id": "Q107157256",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/"
+   ],
+   "nota": "coincide (coordenadas a menos de 40 m de las del blog)"
+  },
+  {
+   "nombre": "Puerta de San Bernardo",
+   "accion": "existe",
+   "id": "Q107157527",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/"
+   ],
+   "nota": "coincide (coordenadas a menos de 40 m de las del blog)"
+  },
+  {
+   "nombre": "Puente sobre el río Tirón",
+   "accion": "existe",
+   "id": "Q107157155",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/"
+   ],
+   "nota": "coincide (coordenadas a menos de 40 m de las del blog)"
+  },
+  {
+   "nombre": "Convento de San Agustín",
+   "accion": "existe",
+   "id": "Q107157590",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/"
+   ],
+   "nota": "coincide (coordenadas a menos de 40 m de las del blog)"
+  },
+  {
+   "nombre": "Ermita de San Felices",
+   "accion": "existe",
+   "id": "osm-w-229047560",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/"
+   ],
+   "nota": "coincide (coordenadas a menos de 40 m de las del blog)"
+  },
+  {
+   "nombre": "Antigua muralla",
+   "accion": "existe",
+   "id": "osm-r-15449430",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/"
+   ],
+   "nota": "coincide (coordenadas a menos de 40 m de las del blog)"
+  },
+  {
+   "nombre": "Santa María de Atamauri (ruinas)",
+   "accion": "existe",
+   "id": "osm-w-319831202",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/"
+   ],
+   "nota": "coincide (coordenadas a menos de 40 m de las del blog)"
+  },
+  {
+   "nombre": "Palacio de la Plaza de la Cruz",
+   "accion": "correccion",
+   "id": "osm-w-834702414",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/palacios/palacio-de-la-plaza-de-la-cruz",
+    "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-la-plaza-de-la-cruz.html"
+   ],
+   "nota": "la ficha no tenía datación: barroco de mediados del s. XVIII"
+  },
+  {
+   "nombre": "Torre-fuerte de Haro (Torreón)",
+   "accion": "correccion",
+   "id": "Q107157207",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/museos/museo-del-torreon",
+    "https://porlarioja.blogspot.com/2025/06/altitud-478-metros.html"
+   ],
+   "nota": "la ficha la daba del s. XIV; otras fuentes la dan del s. XV o la vinculan a la muralla del s. XII"
+  },
+  {
+   "nombre": "Puente de Briñas",
+   "accion": "correccion",
+   "id": "Q6091346",
+   "fuentes": [
+    "https://www.openstreetmap.org/way/24266537",
+    "https://porlarioja.blogspot.com/2025/08/haro-puente-de-brinas.html"
+   ],
+   "nota": "el punto estaba en la orilla, a unos 75 m del centro del puente: se lleva al centroide del puente en OSM"
+  },
+  {
+   "nombre": "Palacio de los Condes de Haro",
+   "accion": "alta",
+   "id": "palacio-condes-de-haro",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/palacios/palacio-de-los-condes-de-haro",
+    "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-los-condes-de-haro.html"
+   ],
+   "nota": "Palacio de tres plantas junto a la parroquia de Santo Tomás, de transición entre el Renacimiento sobrio de finales del s. XVI y el barroco de comienzos del XVII: portada de molduras mixtilíneas con dobles columnas salomónicas y frontón roto, gárgolas y escudos (Haro Turismo). El blog Por La Rioja añ"
+  },
+  {
+   "nombre": "Casa consistorial de Haro",
+   "accion": "alta",
+   "id": "casa-consistorial-haro",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Casa_consistorial_de_Haro",
+    "https://lariojaturismo.com/lugar-de-interes/ayuntamiento-de-haro/2d8ef008-eedc-8d84-5ff5-36c391bc1f45",
+    "https://porlarioja.blogspot.com/2025/08/haro-ayuntamiento.html"
+   ],
+   "nota": "Ayuntamiento neoclásico de sillería en la plaza de la Paz, 1. Trazado por José de Ituño en 1768 y muy modificado por Ventura Rodríguez (informe de 17 de julio de 1769); obra del cantero Pedro Zaldibe, entregada en 1778. Lleva la inscripción «Reinando Carlos III / Año de MDCCLXIX» y el escudo barroco"
+  },
+  {
+   "nombre": "Palacio de los Condestables (ruinas, s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-los-condestables.html"
+   ],
+   "nota": "solo el blog; el punto cae en una parcela de jardín sin edificio en OSM ni Catastro"
+  },
+  {
+   "nombre": "Castillo (restos de muro)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/haro-castillo.html"
+   ],
+   "nota": "sin coordenadas ni fecha en el blog"
+  },
+  {
+   "nombre": "Torre de la Estrella (ruinas)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.haroturismo.org/es/haro-y-su-entorno/punto-interes/ruinas-torre-medieval"
+   ],
+   "nota": "se excluyó como fuerte carlista de 1823; Haro Turismo dice que su origen es posiblemente del s. XIII y que se remodeló en el s. XIX: fuentes contradictorias"
+  },
+  {
+   "nombre": "Palacio de las Sevillanas",
+   "accion": "descartado",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/palacios/palacio-de-las-sevillanas"
+   ],
+   "nota": "fecha de 1924 en la portada"
+  },
+  {
+   "nombre": "Casa Pisón",
+   "accion": "descartado",
+   "fuentes": [
+    "https://www.haroturismo.org/es/patrimonio/palacios/casa-pison"
+   ],
+   "nota": "sin fecha en la fuente"
+  },
+  {
+   "nombre": "Teatro Bretón, Banco de España, Estación Enológica, Plaza de Toros, esculturas",
+   "accion": "descartado",
+   "fuentes": [],
+   "nota": "ss. XIX-XX o fuera del alcance"
+  }
+ ],
+ "altas": [
+  {
+   "id": "palacio-condes-de-haro",
+   "nombre": "Palacio de los Condes de Haro",
+   "tipo": "palacio",
+   "lat": 42.578243,
+   "lon": -2.846154,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [
+    "renacentista",
+    "barroco"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://www.haroturismo.org/es/patrimonio/palacios/palacio-de-los-condes-de-haro",
+    "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-los-condes-de-haro.html"
+   ],
+   "nota": "Palacio de tres plantas junto a la parroquia de Santo Tomás, de transición entre el Renacimiento sobrio de finales del s. XVI y el barroco de comienzos del XVII: portada de molduras mixtilíneas con dobles columnas salomónicas y frontón roto, gárgolas y escudos (Haro Turismo). El blog Por La Rioja añade que se reconstruyó en 1959 y se rehabilitó en 2006. Coordenadas: centroide de la parcela catastral 2741102WN1124S (plaza de la Iglesia, 3, la dirección que da el blog), 42.578243,-2.846154.",
+   "fuentes": [
+    {
+     "fuente": "haroturismo.org",
+     "id": null,
+     "url": "https://www.haroturismo.org/es/patrimonio/palacios/palacio-de-los-condes-de-haro",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-los-condes-de-haro.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ DE LA IGLESIA 3)",
+     "id": "2741102WN1124S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2741102WN1124S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.578178,-2.845951)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-los-condes-de-haro.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-consistorial-haro",
+   "nombre": "Casa consistorial de Haro",
+   "tipo": "palacio",
+   "lat": 42.577105,
+   "lon": -2.846322,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "neoclásico"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://es.wikipedia.org/wiki/Casa_consistorial_de_Haro",
+    "https://lariojaturismo.com/lugar-de-interes/ayuntamiento-de-haro/2d8ef008-eedc-8d84-5ff5-36c391bc1f45",
+    "https://porlarioja.blogspot.com/2025/08/haro-ayuntamiento.html"
+   ],
+   "nota": "Ayuntamiento neoclásico de sillería en la plaza de la Paz, 1. Trazado por José de Ituño en 1768 y muy modificado por Ventura Rodríguez (informe de 17 de julio de 1769); obra del cantero Pedro Zaldibe, entregada en 1778. Lleva la inscripción «Reinando Carlos III / Año de MDCCLXIX» y el escudo barroco de la ciudad; el reloj es de 1857. Coordenadas: centroide de la parcela catastral 2740824WN1124S (plaza de la Paz, 1), 42.577105,-2.846322.",
+   "fuentes": [
+    {
+     "fuente": "Wikipedia (es)",
+     "id": null,
+     "url": "https://es.wikipedia.org/wiki/Casa_consistorial_de_Haro",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "La Rioja Turismo",
+     "id": null,
+     "url": "https://lariojaturismo.com/lugar-de-interes/ayuntamiento-de-haro/2d8ef008-eedc-8d84-5ff5-36c391bc1f45",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/haro-ayuntamiento.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ DE LA PAZ 1)",
+     "id": "2740824WN1124S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2740824WN1124S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false,
+   "wikidata": "Q5754634"
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-834702414",
+   "motivo": "la ficha no tenía datación: barroco de mediados del s. XVIII",
+   "src": [
+    "https://www.haroturismo.org/es/patrimonio/palacios/palacio-de-la-plaza-de-la-cruz",
+    "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-la-plaza-de-la-cruz.html"
+   ],
+   "datacion": {
+    "siglos": [
+     18
+    ],
+    "estilos": [
+     "barroco"
+    ],
+    "conf": "alta",
+    "src": [
+     "https://www.haroturismo.org/es/patrimonio/palacios/palacio-de-la-plaza-de-la-cruz",
+     "https://porlarioja.blogspot.com/2025/08/haro-palacio-de-la-plaza-de-la-cruz.html"
+    ],
+    "nota": "También llamado Palacio del Círculo Jaimista. Planta cuadrada de tres plantas y un alto, con seis balcones de decoración mixtilínea y escudo barroco. Haro Turismo lo fecha a mediados del s. XVIII por su parecido con el Palacio de Tejada (1733); el blog Por La Rioja coincide."
+   }
+  },
+  {
+   "id": "Q107157207",
+   "motivo": "la ficha la daba del s. XIV; otras fuentes la dan del s. XV o la vinculan a la muralla del s. XII",
+   "src": [
+    "https://www.haroturismo.org/es/patrimonio/museos/museo-del-torreon",
+    "https://porlarioja.blogspot.com/2025/06/altitud-478-metros.html"
+   ],
+   "set": {
+    "segun": {
+     "es": "Según algunas fuentes, s. XIV; según otras, s. XV. Haro Turismo lo considera el único resto de la muralla que defendía la ciudad desde el s. XII («Torre de los presos»).",
+     "en": "According to some sources, 14th century; according to others, 15th century. Haro Turismo considers it the only remnant of the walls that defended the town from the 12th century (“Torre de los presos”).",
+     "fr": "Selon certaines sources, XIVe siècle ; selon d’autres, XVe siècle. Haro Turismo y voit le seul vestige de la muraille qui défendait la ville depuis le XIIe siècle (« Torre de los presos »)."
+    }
+   }
+  },
+  {
+   "id": "Q6091346",
+   "motivo": "el punto estaba en la orilla, a unos 75 m del centro del puente: se lleva al centroide del puente en OSM",
+   "src": [
+    "https://www.openstreetmap.org/way/24266537",
+    "https://porlarioja.blogspot.com/2025/08/haro-puente-de-brinas.html"
+   ],
+   "set": {
+    "lat": 42.589295,
+    "lon": -2.842486
+   }
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "municipio": "Cuzcurrita de Río Tirón",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://cuzcurrita.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/Cuzcurrita-de-Rio-Tirón-62274585928",
+   "youtube": "https://www.youtube.com/channel/UCcuO4CCbUrbQ3L3bBYoYuhQ",
+   "otras": "Red de entidad local enlazada desde la web municipal (instagram): https://www.instagram.com/carrerapopularsubidaalbolo"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://cuzcurrita.es/"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://cuzcurrita.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/Cuzcurrita-de-Rio-Tirón-62274585928",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCcuO4CCbUrbQ3L3bBYoYuhQ",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://cuzcurrita.es/monumentos/",
+   "tipo": "web municipal: monumentos",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Cuzcurrita",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Miguel",
+   "accion": "existe",
+   "id": "Q29452048",
+   "fuentes": [
+    "https://cuzcurrita.es/monumentos/"
+   ],
+   "nota": "1753-1766, barroco: coincide"
+  },
+  {
+   "nombre": "Ermita de Nuestra Señora de Sorejana",
+   "accion": "existe",
+   "id": "Q43115542",
+   "fuentes": [
+    "https://cuzcurrita.es/monumentos/"
+   ],
+   "nota": "románico tardío con tramos góticos del s. XIV: coincide"
+  },
+  {
+   "nombre": "Castillo de los Velasco",
+   "accion": "existe",
+   "id": "Q56190089",
+   "fuentes": [
+    "https://cuzcurrita.es/monumentos/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Puente de Cuzcurrita",
+   "accion": "alta",
+   "id": "puente-cuzcurrita",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-puente.html"
+   ],
+   "nota": "Puente sobre el Tirón junto al castillo, de finales del s. XV, restaurado en el s. XVIII tras una riada (blog Por La Rioja). Coordenadas: centroide del puente OSM way/78510411, 42.540723,-2.964469; el blog da 42.540787,-2.964540 (a 9 m). Una sola fuente de datación."
+  },
+  {
+   "nombre": "Ermita de Nuestra Señora de Tironcillo",
+   "accion": "alta",
+   "id": "ermita-tironcillo-cuzcurrita",
+   "fuentes": [
+    "https://cuzcurrita.es/monumentos/",
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-ermita-de_3.html"
+   ],
+   "nota": "Ermita a unos 3 km del pueblo, de una nave de tres tramos con crucero cubierto por cúpula con yeserías: obra barroca de mediados del s. XVIII (web municipal). El blog Por La Rioja lee en una inscripción la fecha de 1744. Coordenadas: centroide de la parcela catastral 26056A50205035 (diseminado de Cu"
+  },
+  {
+   "nombre": "Casona de la Calle Nueva, 7",
+   "accion": "alta",
+   "id": "casona-calle-nueva-7-cuzcurrita",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-casona-calle_15.html",
+    "https://cuzcurrita.es/monumentos/"
+   ],
+   "nota": "Casona de sillería del s. XVIII (blog Por La Rioja); la web municipal menciona las casonas barrocas que rodean la iglesia. Coordenadas: centroide de la parcela catastral 3002704WN0130S (calle Nueva, 7), 42.542379,-2.963618."
+  },
+  {
+   "nombre": "Casona de la Calle Mayor, 2",
+   "accion": "alta",
+   "id": "casona-calle-mayor-2-cuzcurrita",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-casona-calle_3.html"
+   ],
+   "nota": "Casa del s. XVII de tres plantas en sillería (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3001010WN0130S (calle Mayor, 2), 42.541305,-2.964723."
+  },
+  {
+   "nombre": "Casona de la Calle del Cierzo, 5 (s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-casona-calle.html"
+   ],
+   "nota": "el punto del blog cae en calle del Cierzo, 10"
+  },
+  {
+   "nombre": "Casona de la Plaza Mayor, 5",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-casona-plaza.html"
+   ],
+   "nota": "sin fecha en el blog"
+  },
+  {
+   "nombre": "Rollo",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-rollo.html"
+   ],
+   "nota": "«de origen medieval», reconstruido en 1865: datación muy dudosa"
+  },
+  {
+   "nombre": "Lavadero",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-lavadero.html"
+   ],
+   "nota": "1862"
+  }
+ ],
+ "altas": [
+  {
+   "id": "puente-cuzcurrita",
+   "nombre": "Puente de Cuzcurrita",
+   "tipo": "puente",
+   "lat": 42.540723,
+   "lon": -2.964469,
+   "siglos": [
+    15,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-puente.html"
+   ],
+   "nota": "Puente sobre el Tirón junto al castillo, de finales del s. XV, restaurado en el s. XVIII tras una riada (blog Por La Rioja). Coordenadas: centroide del puente OSM way/78510411, 42.540723,-2.964469; el blog da 42.540787,-2.964540 (a 9 m). Una sola fuente de datación.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-puente.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/78510411",
+     "url": "https://www.openstreetmap.org/way/78510411",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.540787,-2.964540)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-puente.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/78510411"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-tironcillo-cuzcurrita",
+   "nombre": "Ermita de Nuestra Señora de Tironcillo",
+   "tipo": "ermita",
+   "lat": 42.559026,
+   "lon": -2.936537,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://cuzcurrita.es/monumentos/",
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-ermita-de_3.html"
+   ],
+   "nota": "Ermita a unos 3 km del pueblo, de una nave de tres tramos con crucero cubierto por cúpula con yeserías: obra barroca de mediados del s. XVIII (web municipal). El blog Por La Rioja lee en una inscripción la fecha de 1744. Coordenadas: centroide de la parcela catastral 26056A50205035 (diseminado de Cuzcurrita, 58; paraje Tironcillo), 42.559026,-2.936537, donde cae el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "cuzcurrita.es",
+     "id": null,
+     "url": "https://cuzcurrita.es/monumentos/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-ermita-de_3.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (DS CUZCURRITA 58, Tironcillo)",
+     "id": "26056A50205035",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=26056A50205035",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.559039,-2.936351)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-ermita-de_3.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casona-calle-nueva-7-cuzcurrita",
+   "nombre": "Casona de la Calle Nueva, 7",
+   "tipo": "casa_senorial",
+   "lat": 42.542379,
+   "lon": -2.963618,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-casona-calle_15.html",
+    "https://cuzcurrita.es/monumentos/"
+   ],
+   "nota": "Casona de sillería del s. XVIII (blog Por La Rioja); la web municipal menciona las casonas barrocas que rodean la iglesia. Coordenadas: centroide de la parcela catastral 3002704WN0130S (calle Nueva, 7), 42.542379,-2.963618.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-casona-calle_15.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "cuzcurrita.es",
+     "id": null,
+     "url": "https://cuzcurrita.es/monumentos/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL NUEVA 7)",
+     "id": "3002704WN0130S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3002704WN0130S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casona-calle-mayor-2-cuzcurrita",
+   "nombre": "Casona de la Calle Mayor, 2",
+   "tipo": "casa_senorial",
+   "lat": 42.541305,
+   "lon": -2.964723,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-casona-calle_3.html"
+   ],
+   "nota": "Casa del s. XVII de tres plantas en sillería (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 3001010WN0130S (calle Mayor, 2), 42.541305,-2.964723.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/cuzcurrita-de-rio-tiron-casona-calle_3.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 2)",
+     "id": "3001010WN0130S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3001010WN0130S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

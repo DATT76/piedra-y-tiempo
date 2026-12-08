@@ -1,0 +1,349 @@
+{
+ "municipio": "Casalarreina",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.casalarreina.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/casalarreina",
+   "instagram": "https://www.instagram.com/casalarreina",
+   "x/twitter": "https://x.com/casalarreina"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.casalarreina.es/"
+ },
+ "fichas_previas": 6,
+ "fuentes": [
+  {
+   "url": "https://www.casalarreina.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/casalarreina",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/casalarreina",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://x.com/casalarreina",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.casalarreina.es/lugares-de-interes/",
+   "tipo": "web municipal: lugares de interés",
+   "leida": true
+  },
+  {
+   "url": "https://turismocasalarreina.es/patrimonio/",
+   "tipo": "web de turismo del Ayuntamiento",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Casalarreina",
+   "tipo": "Wikipedia (segunda fuente)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Casalarreina",
+   "tipo": "blog Por La Rioja (coordenadas)",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Monasterio de Nuestra Señora de la Piedad",
+   "accion": "existe",
+   "id": "Q6898354",
+   "fuentes": [
+    "https://turismocasalarreina.es/recursos/monasterio-de-nuestra-senora-de-la-piedad/"
+   ],
+   "nota": "1514-1522, gótico (estilo Reyes Católicos) con portada plateresca: coincide"
+  },
+  {
+   "nombre": "Iglesia de San Martín",
+   "accion": "existe",
+   "id": "osm-w-1515663770",
+   "fuentes": [
+    "https://turismocasalarreina.es/recursos/iglesia-de-san-martin/",
+    "https://porlarioja.blogspot.com/2025/08/casalarreina-iglesia-de-san-martin.html"
+   ],
+   "nota": "iniciada en 1533: coincide"
+  },
+  {
+   "nombre": "Ermita de San Román de Ajuarte",
+   "accion": "correccion",
+   "id": "osm-w-1524552983",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Casalarreina",
+    "https://turismocasalarreina.es/recursos/ermita-de-san-roman-de-ajuarte/",
+    "https://porlarioja.blogspot.com/2025/08/casalarreina-ermita-de-san-roman-de.html"
+   ],
+   "nota": "faltaba el estilo: ábside románico de finales del s. XII (nave añadida después)"
+  },
+  {
+   "nombre": "Palacio de los Condestables de Castilla",
+   "accion": "alta",
+   "id": "palacio-condestables-casalarreina",
+   "fuentes": [
+    "https://turismocasalarreina.es/recursos/palacio-de-los-condestables-de-castilla/",
+    "https://www.casalarreina.es/lugar-de-interes/palacio-de-los-condestables-de-castilla/",
+    "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-condestables.html"
+   ],
+   "nota": "Casa-palacio de los Fernández de Velasco, condestables de Castilla, en la avenida de la Paz. Empezada como casa fuerte por Bernardino Fernández de Velasco; las obras se pararon en 1502 y se reanudaron en 1504 como casa-palacio. La web municipal la data en el s. XVI y la de turismo la califica de ren"
+  },
+  {
+   "nombre": "Palacio del Marqués de Pobes-Vargas",
+   "accion": "alta",
+   "id": "palacio-pobes-casalarreina",
+   "fuentes": [
+    "https://turismocasalarreina.es/recursos/palacio-del-marques-de-pobes-vargas/",
+    "https://www.casalarreina.es/lugar-de-interes/palacio-de-pobes-siglo-xviii/",
+    "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-pobes.html"
+   ],
+   "nota": "Palacio barroco de tres plantas en la plaza de la Florida, levantado en la primera mitad del s. XVIII para Francisco Xavier Gómez de Gayangos y María Luisa Ruiz Morquecho, cuyos escudos lleva. Se le conoce también como Palacio de Pobes. Jovellanos se alojó en él en 1795. Coordenadas: edificio OSM wa"
+  },
+  {
+   "nombre": "Casa Palacio Marqués del Puerto",
+   "accion": "alta",
+   "id": "casa-marques-del-puerto-casalarreina",
+   "fuentes": [
+    "https://turismocasalarreina.es/recursos/casa-palacio-marques-del-puerto/"
+   ],
+   "nota": "Casa solariega de sillería, de planta cuadrada de 17 × 17 m, con vanos adintelados, alero de canes tallados y escudo en la fachada del jardín. La web de turismo la sitúa en el s. XVII y dice que pertenece a los ss. XVII y XVIII. Sigue en manos de la familia del marqués del Puerto. Coordenadas: edifi"
+  },
+  {
+   "nombre": "Puente sobre el río Oja",
+   "accion": "descartado",
+   "fuentes": [
+    "https://www.casalarreina.es/lugar-de-interes/puente-sobre-el-rio-oja/"
+   ],
+   "nota": "obra de 1827-1831 (Antonio Bolaño): s. XIX, fuera del alcance"
+  },
+  {
+   "nombre": "Fuente de Pobes",
+   "accion": "descartado",
+   "fuentes": [
+    "https://www.casalarreina.es/lugar-de-interes/fuente-pobes/"
+   ],
+   "nota": "fuente y merendero, no es edificio del alcance"
+  },
+  {
+   "nombre": "Plaza de la Florida y Portales",
+   "accion": "descartado",
+   "fuentes": [
+    "https://www.casalarreina.es/lugar-de-interes/plaza-de-la-florida/"
+   ],
+   "nota": "espacio urbano, no es una pieza; el palacio de Pobes va aparte"
+  },
+  {
+   "nombre": "Casa consistorial de Casalarreina",
+   "accion": "descartado",
+   "fuentes": [],
+   "nota": "sin datación en las fuentes municipales (Wikidata Q126830879)"
+  }
+ ],
+ "altas": [
+  {
+   "id": "palacio-condestables-casalarreina",
+   "nombre": "Palacio de los Condestables de Castilla",
+   "tipo": "palacio",
+   "lat": 42.549068,
+   "lon": -2.912913,
+   "siglos": [
+    16
+   ],
+   "estilos": [
+    "renacentista"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://turismocasalarreina.es/recursos/palacio-de-los-condestables-de-castilla/",
+    "https://www.casalarreina.es/lugar-de-interes/palacio-de-los-condestables-de-castilla/",
+    "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-condestables.html"
+   ],
+   "nota": "Casa-palacio de los Fernández de Velasco, condestables de Castilla, en la avenida de la Paz. Empezada como casa fuerte por Bernardino Fernández de Velasco; las obras se pararon en 1502 y se reanudaron en 1504 como casa-palacio. La web municipal la data en el s. XVI y la de turismo la califica de renacentista. Propiedad privada, en abandono; en 2008 se derrumbó la parte izquierda. Coordenadas: edificio OSM way/1424852427 (building=ruins), 42.549068,-2.912913, en la parcela catastral 7210007WN0171S (avenida de la Paz, 21). El blog Por La Rioja da 42.549014,-2.912743 (a unos 15 m).",
+   "fuentes": [
+    {
+     "fuente": "Turismo Casalarreina (Ayuntamiento)",
+     "id": null,
+     "url": "https://turismocasalarreina.es/recursos/palacio-de-los-condestables-de-castilla/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "casalarreina.es",
+     "id": null,
+     "url": "https://www.casalarreina.es/lugar-de-interes/palacio-de-los-condestables-de-castilla/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-condestables.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1424852427",
+     "url": "https://www.openstreetmap.org/way/1424852427",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (AV DE LA PAZ 21)",
+     "id": "7210007WN0171S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7210007WN0171S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.549014,-2.912743)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-condestables.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/1424852427"
+   ],
+   "ruinas": true,
+   "estado": "Parcialmente en ruinas"
+  },
+  {
+   "id": "palacio-pobes-casalarreina",
+   "nombre": "Palacio del Marqués de Pobes-Vargas",
+   "tipo": "palacio",
+   "lat": 42.547548,
+   "lon": -2.912736,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://turismocasalarreina.es/recursos/palacio-del-marques-de-pobes-vargas/",
+    "https://www.casalarreina.es/lugar-de-interes/palacio-de-pobes-siglo-xviii/",
+    "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-pobes.html"
+   ],
+   "nota": "Palacio barroco de tres plantas en la plaza de la Florida, levantado en la primera mitad del s. XVIII para Francisco Xavier Gómez de Gayangos y María Luisa Ruiz Morquecho, cuyos escudos lleva. Se le conoce también como Palacio de Pobes. Jovellanos se alojó en él en 1795. Coordenadas: edificio OSM way/674331920 («Palacio de Pobes»), 42.547548,-2.912736, en la parcela catastral 7207401WN0170N (plaza de la Florida, 11). El blog Por La Rioja da 42.547615,-2.912624 (a unos 12 m).",
+   "fuentes": [
+    {
+     "fuente": "Turismo Casalarreina (Ayuntamiento)",
+     "id": null,
+     "url": "https://turismocasalarreina.es/recursos/palacio-del-marques-de-pobes-vargas/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "casalarreina.es",
+     "id": null,
+     "url": "https://www.casalarreina.es/lugar-de-interes/palacio-de-pobes-siglo-xviii/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-pobes.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/674331920",
+     "url": "https://www.openstreetmap.org/way/674331920",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (PZ DE LA FLORIDA 11)",
+     "id": "7207401WN0170N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7207401WN0170N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.547615,-2.912624)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/casalarreina-palacio-de-los-pobes.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/674331920"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "casa-marques-del-puerto-casalarreina",
+   "nombre": "Casa Palacio Marqués del Puerto",
+   "tipo": "casa_senorial",
+   "lat": 42.548667,
+   "lon": -2.911888,
+   "siglos": [
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://turismocasalarreina.es/recursos/casa-palacio-marques-del-puerto/"
+   ],
+   "nota": "Casa solariega de sillería, de planta cuadrada de 17 × 17 m, con vanos adintelados, alero de canes tallados y escudo en la fachada del jardín. La web de turismo la sitúa en el s. XVII y dice que pertenece a los ss. XVII y XVIII. Sigue en manos de la familia del marqués del Puerto. Coordenadas: edificio OSM way/1507499257 («Casa Palacio Marqués del Puerto»), 42.548667,-2.911888, en la parcela catastral 7309101WN0170N (calle San Vitores, 1). Solo hay una fuente de datación.",
+   "fuentes": [
+    {
+     "fuente": "Turismo Casalarreina (Ayuntamiento)",
+     "id": null,
+     "url": "https://turismocasalarreina.es/recursos/casa-palacio-marques-del-puerto/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/1507499257",
+     "url": "https://www.openstreetmap.org/way/1507499257",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (CL SAN VITORES 1)",
+     "id": "7309101WN0170N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7309101WN0170N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/1507499257"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-1524552983",
+   "motivo": "faltaba el estilo: ábside románico de finales del s. XII (nave añadida después)",
+   "src": [
+    "https://es.wikipedia.org/wiki/Casalarreina",
+    "https://turismocasalarreina.es/recursos/ermita-de-san-roman-de-ajuarte/",
+    "https://porlarioja.blogspot.com/2025/08/casalarreina-ermita-de-san-roman-de.html"
+   ],
+   "datacion": {
+    "siglos": [
+     12
+    ],
+    "estilos": [
+     "románico"
+    ],
+    "conf": "alta",
+    "src": [
+     "https://es.wikipedia.org/wiki/Casalarreina",
+     "https://turismocasalarreina.es/recursos/ermita-de-san-roman-de-ajuarte/",
+     "https://porlarioja.blogspot.com/2025/08/casalarreina-ermita-de-san-roman-de.html"
+    ],
+    "nota": "Antigua iglesia del despoblado de Ajuarte, a unos 700 m al sur del pueblo. Ábside cuadrado románico de finales del s. XII; la nave de mampostería es posterior (el blog Por La Rioja cita un añadido de 1507). El Ayuntamiento la compró en 2023."
+   }
+  }
+ ]
+}

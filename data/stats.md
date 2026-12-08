@@ -1,18 +1,18 @@
 # Estadísticas
 
-Total: 475
+Total: 525
 
 ## Tipo
-- ermita: 160
-- iglesia: 159
+- ermita: 167
+- iglesia: 166
+- palacio: 33
 - cruz_rollo: 33
+- casa_senorial: 28
 - castillo: 27
-- palacio: 23
 - monasterio: 14
 - torre: 13
-- casa_senorial: 9
-- muralla_puerta: 8
-- puente: 6
+- puente: 12
+- muralla_puerta: 9
 - santuario: 6
 - capilla: 5
 - hospital: 4
@@ -20,54 +20,54 @@ Total: 475
 - catedral: 3
 - colegiata: 1
 
-## Estilo (solo 185 tienen estilo)
-- barroco: 73
-- gótico: 48
-- románico: 45
-- renacentista: 28
+## Estilo (solo 201 tienen estilo)
+- barroco: 82
+- gótico: 51
+- románico: 48
+- renacentista: 31
 - clasicista: 10
 - mozárabe: 3
 - mudéjar: 3
-- neoclásico: 2
+- neoclásico: 3
 - visigodo: 2
 - prerrománico: 2
 - plateresco: 1
 - paleocristiano: 1
 
-## Siglo (33 sin siglo)
+## Siglo (32 sin siglo)
 - s. 5: 1
 - s. 6: 4
 - s. 7: 3
-- s. 9: 2
-- s. 10: 14
+- s. 9: 3
+- s. 10: 15
 - s. 11: 9
-- s. 12: 45
-- s. 13: 51
-- s. 14: 35
-- s. 15: 52
-- s. 16: 199
-- s. 17: 128
-- s. 18: 151
+- s. 12: 46
+- s. 13: 54
+- s. 14: 36
+- s. 15: 59
+- s. 16: 212
+- s. 17: 147
+- s. 18: 185
 
 ## Comarca (aprox.)
-- Haro: 93
+- Haro: 130
 - Logroño: 88
 - Arnedo: 45
 - Anguiano: 40
 - Santo Domingo de la Calzada: 37
 - Nájera: 35
+- Ezcaray: 35
 - Camero Nuevo: 33
 - Camero Viejo: 32
 - Cervera: 23
-- Ezcaray: 22
 - Calahorra: 16
 - Alfaro: 11
 
 ## Protección
-- ninguna: 335
+- ninguna: 385
 - BIC: 140
 
-Con foto: 173 · por_revisar: 289 · municipios con piezas: 139/174 · nombre EN: 0 · nombre FR: 0
+Con foto: 173 · por_revisar: 324 · municipios con piezas: 141/174 · nombre EN: 0 · nombre FR: 0
 
 ## Licencias de foto
 - CC BY-SA 4.0: 90
@@ -82,6 +82,6 @@ Con foto: 173 · por_revisar: 289 · municipios con piezas: 139/174 · nombre EN
 - CC BY 4.0: 1
 
 ## Enriquecimiento (consulta individual)
-- piezas con datación consultada una a una: 442 (confianza: media 279, alta 148, baja 15)
-- con siglo y estilo: 185 · solo siglo: 257 · sin siglo: 33
+- piezas con datación consultada una a una: 494 (confianza: media 311, alta 168, baja 15)
+- con siglo y estilo: 201 · solo siglo: 292 · sin siglo: 32
 - por_revisar queda activo si falta siglo o estilo documentado, o la confianza es baja

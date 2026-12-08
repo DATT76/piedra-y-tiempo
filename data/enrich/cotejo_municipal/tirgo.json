@@ -1,0 +1,159 @@
+{
+ "municipio": "Tirgo",
+ "comarca": "Haro",
+ "tanda": "1",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://ayuntamientodetirgo.es/",
+  "redes": {
+   "otras": "Red de entidad local enlazada desde la web municipal (facebook): https://www.facebook.com/Fiestas-de-Tirgo-914648401959914 | Red de entidad local enlazada desde la web municipal (instagram): https://www.instagram.com/tirgoenfiestas | Red de entidad local enlazada desde la web municipal (x): https://x.com/fiestastirgo"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://ayuntamientodetirgo.es/"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://ayuntamientodetirgo.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://ayuntamientodetirgo.es/index.php/historia/",
+   "tipo": "web municipal: historia",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Tirgo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia Parroquial del Salvador",
+   "accion": "existe",
+   "id": "Q43110929",
+   "fuentes": [
+    "https://ayuntamientodetirgo.es/index.php/historia/",
+    "https://porlarioja.blogspot.com/2025/08/tirgo-iglesia-de-el-salvador.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Puente de Tirgo",
+   "accion": "alta",
+   "id": "puente-tirgo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/tirgo.html"
+   ],
+   "nota": "Puente construido en 1741 por el cantero Gabriel de la Riva, que cobró 6.000 reales (blog Por La Rioja). Coordenadas: centroide del puente OSM way/78510406, 42.546899,-2.950623; el blog da 42.546868,-2.950538 (a 7 m). Una sola fuente."
+  },
+  {
+   "nombre": "Palacio de la Calle la Paz",
+   "accion": "alta",
+   "id": "palacio-calle-la-paz-tirgo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/tirgo-palacio-calle-la-paz.html"
+   ],
+   "nota": "Palacio de dos plantas y ático en sillería, del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4005614WN0140N (calle La Paz, 12), 42.54538,-2.951032, donde cae el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Torre fuerte de San Martín (ss. XIII-XV)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/tirgo-torre-fuerte-de-san-martin.html"
+   ],
+   "nota": "el punto del blog cae en una parcela catastral de uso industrial (plaza de España, 8); no hay torre en OSM"
+  },
+  {
+   "nombre": "Casona Calle de la Iglesia, 7",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/tirgo-casona-calle-de-la-iglesia-n-7.html"
+   ],
+   "nota": "construida en 1881"
+  }
+ ],
+ "altas": [
+  {
+   "id": "puente-tirgo",
+   "nombre": "Puente de Tirgo",
+   "tipo": "puente",
+   "lat": 42.546899,
+   "lon": -2.950623,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/04/tirgo.html"
+   ],
+   "nota": "Puente construido en 1741 por el cantero Gabriel de la Riva, que cobró 6.000 reales (blog Por La Rioja). Coordenadas: centroide del puente OSM way/78510406, 42.546899,-2.950623; el blog da 42.546868,-2.950538 (a 7 m). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/04/tirgo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/78510406",
+     "url": "https://www.openstreetmap.org/way/78510406",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.546868,-2.950538)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/04/tirgo.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/78510406"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "palacio-calle-la-paz-tirgo",
+   "nombre": "Palacio de la Calle la Paz",
+   "tipo": "palacio",
+   "lat": 42.54538,
+   "lon": -2.951032,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/tirgo-palacio-calle-la-paz.html"
+   ],
+   "nota": "Palacio de dos plantas y ático en sillería, del s. XVII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4005614WN0140N (calle La Paz, 12), 42.54538,-2.951032, donde cae el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/tirgo-palacio-calle-la-paz.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL LA PAZ 12)",
+     "id": "4005614WN0140N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4005614WN0140N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.545343,-2.951035)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/tirgo-palacio-calle-la-paz.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}
