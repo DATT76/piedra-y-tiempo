@@ -1,0 +1,100 @@
+{
+ "municipio": "Corporales",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytocorporales.larioja.org/",
+  "redes": {},
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org)"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytocorporales.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Corporales",
+   "tipo": "blog Por La Rioja (incluye Morales)",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Corporales",
+   "tipo": "Wikipedia",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Román (Morales)",
+   "accion": "alta",
+   "id": "iglesia-san-roman-morales",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/morales-corporales.html"
+   ],
+   "nota": "Iglesia del s. XVIII de mampostería y sillarejo en la aldea de Morales, notable por sus cuatro espadañas (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 0272603WM0907S (calle Iglesia, Morales, 10), 42.42593,-3.01067; edificio OSM way/974367596 a 8 m. Una sola fue"
+  },
+  {
+   "nombre": "Iglesia de San Martín (Corporales; s. XVI, reformada en el XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/corporales.html"
+   ],
+   "nota": "el punto del blog cae en un vial (calle Real, 10) y no hay templo en OSM ni parcela religiosa: falta ubicación precisa"
+  },
+  {
+   "nombre": "Torre fuerte de Corporales",
+   "accion": "duda",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Corporales"
+   ],
+   "nota": "vendida en 1357 a la catedral de Santo Domingo (Wikipedia); sin ubicación"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-roman-morales",
+   "nombre": "Iglesia de San Román (Morales)",
+   "tipo": "iglesia",
+   "lat": 42.42593,
+   "lon": -3.01067,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/02/morales-corporales.html"
+   ],
+   "nota": "Iglesia del s. XVIII de mampostería y sillarejo en la aldea de Morales, notable por sus cuatro espadañas (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 0272603WM0907S (calle Iglesia, Morales, 10), 42.42593,-3.01067; edificio OSM way/974367596 a 8 m. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/02/morales-corporales.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL IGLESIA. MORALES 10, uso religioso)",
+     "id": "0272603WM0907S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0272603WM0907S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/974367596",
+     "url": "https://www.openstreetmap.org/way/974367596",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/974367596"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

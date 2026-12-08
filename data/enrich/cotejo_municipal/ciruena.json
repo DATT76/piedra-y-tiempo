@@ -1,0 +1,55 @@
+{
+ "municipio": "Cirueña",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytociruenia.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ciruenia.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytociruenia.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Cirueña",
+   "tipo": "blog Por La Rioja (incluye Ciriñuela)",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Ermita de los Remedios",
+   "accion": "existe",
+   "id": "Q106595785",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/ciruena-ermita-de-la-virgen-de-los.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Millán (Ciriñuela)",
+   "accion": "existe",
+   "id": "Q106592904",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/cirinuela-ciruena.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Andrés",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/ciruena.html"
+   ],
+   "nota": "construida en 1965 sobre un templo prerrománico (ya excluida)"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

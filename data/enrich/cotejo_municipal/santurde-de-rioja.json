@@ -1,0 +1,186 @@
+{
+ "municipio": "Santurde de Rioja",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.santurdederioja.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=100058506281568 | https://www.facebook.com/ludoteca.santurde.1",
+   "instagram": "https://www.instagram.com/ayto_santurde_de_rioja",
+   "otras": "Sede electrónica: https://santurdederioja.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.santurdederioja.org/"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://www.santurdederioja.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/profile.php?id=100058506281568",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.facebook.com/ludoteca.santurde.1",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ayto_santurde_de_rioja",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.santurdederioja.es/santurde/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://www.santurdederioja.es/historia/",
+   "tipo": "web municipal: historia",
+   "leida": true
+  },
+  {
+   "url": "https://www.santurdederioja.es/ova_por/iglesia-de-san-andres-galeria/",
+   "tipo": "web municipal: iglesia",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Santurde+de+Rioja",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Andrés",
+   "accion": "correccion",
+   "id": "osm-n-9942010054",
+   "fuentes": [
+    "https://www.santurdederioja.es/ova_por/iglesia-de-san-andres-galeria/",
+    "https://porlarioja.blogspot.com/2025/07/santurde-de-rioja-iglesia-de-san-andres.html"
+   ],
+   "nota": "se añaden la construcción hacia 1500 y las capillas, pórtico y torre clasicistas del s. XVII (capilla de Juan de Urizarna hacia 1620)"
+  },
+  {
+   "nombre": "Ermita de la Virgen de la Cuesta",
+   "accion": "correccion",
+   "id": "osm-w-442910691",
+   "fuentes": [
+    "https://www.santurdederioja.es/santurde/",
+    "https://porlarioja.blogspot.com/2025/10/santurde-de-rioja-ermita-de-la-virgen.html"
+   ],
+   "nota": "el blog añade reformas del s. XVIII (y reedificación a finales del XIX)"
+  },
+  {
+   "nombre": "Torre de Santurde de Rioja",
+   "accion": "existe",
+   "id": "Q56190554",
+   "fuentes": [
+    "https://www.santurdederioja.es/historia/"
+   ],
+   "nota": "ss. XIV-XV: coincide"
+  },
+  {
+   "nombre": "Residencia de Jesús Obrero",
+   "accion": "alta",
+   "id": "residencia-jesus-obrero-santurde",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/santurde-de-rioja-residencia-de-jesus.html"
+   ],
+   "nota": "Edificio de sillería y mampostería del s. XVII en la plaza del Fundador, 14 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 1733176WM0913S (plaza del Fundador, 14), 42.389992,-2.98045. Una sola fuente."
+  }
+ ],
+ "altas": [
+  {
+   "id": "residencia-jesus-obrero-santurde",
+   "nombre": "Residencia de Jesús Obrero",
+   "tipo": "casa_senorial",
+   "lat": 42.389992,
+   "lon": -2.98045,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/santurde-de-rioja-residencia-de-jesus.html"
+   ],
+   "nota": "Edificio de sillería y mampostería del s. XVII en la plaza del Fundador, 14 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 1733176WM0913S (plaza del Fundador, 14), 42.389992,-2.98045. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/santurde-de-rioja-residencia-de-jesus.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ DEL FUNDADOR 14)",
+     "id": "1733176WM0913S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1733176WM0913S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-n-9942010054",
+   "motivo": "se añaden la construcción hacia 1500 y las capillas, pórtico y torre clasicistas del s. XVII (capilla de Juan de Urizarna hacia 1620)",
+   "src": [
+    "https://www.santurdederioja.es/ova_por/iglesia-de-san-andres-galeria/",
+    "https://porlarioja.blogspot.com/2025/07/santurde-de-rioja-iglesia-de-san-andres.html"
+   ],
+   "set": {
+    "nombre": "Iglesia de San Andrés"
+   },
+   "datacion": {
+    "siglos": [
+     16,
+     17
+    ],
+    "estilos": [
+     "gótico",
+     "clasicista"
+    ],
+    "conf": "alta",
+    "src": [
+     "https://www.santurdederioja.es/ova_por/iglesia-de-san-andres-galeria/",
+     "https://porlarioja.blogspot.com/2025/07/santurde-de-rioja-iglesia-de-san-andres.html"
+    ],
+    "nota": "Iglesia del s. XVI (hacia 1500, estilo Reyes Católicos) de sillería y mampostería; capilla sur de principios del XVI; capilla norte de 1614 y la de Juan de Urizarna hacia 1620, con pórtico y torre clasicistas (web municipal y blog Por La Rioja)."
+   }
+  },
+  {
+   "id": "osm-w-442910691",
+   "motivo": "el blog añade reformas del s. XVIII (y reedificación a finales del XIX)",
+   "src": [
+    "https://www.santurdederioja.es/santurde/",
+    "https://porlarioja.blogspot.com/2025/10/santurde-de-rioja-ermita-de-la-virgen.html"
+   ],
+   "datacion": {
+    "siglos": [
+     16,
+     18
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://www.santurdederioja.es/santurde/",
+     "https://porlarioja.blogspot.com/2025/10/santurde-de-rioja-ermita-de-la-virgen.html"
+    ],
+    "nota": "Ermita del s. XVI (web municipal), con reformas en el s. XVIII y reedificada a finales del XIX (blog Por La Rioja)."
+   }
+  }
+ ]
+}

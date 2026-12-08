@@ -1,0 +1,114 @@
+{
+ "municipio": "Arenzana de Arriba",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://arenzanadearriba.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://arenzanadearriba.sedelectronica.es/info.0; Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "(sin web municipal en el Excel)",
+   "tipo": "web municipal",
+   "leida": false
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Arenzana+de+Arriba",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Asunción (Arenzana de Arriba)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-arenzana-arriba",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/arenzana-de-arriba.html"
+   ],
+   "nota": "Rodrigo de Ezquerra contrató las obras en 1546; después se hizo cargo Martín Ibáñez de Mutio y en 1569 las llevaba Juan de Huequel; torre adosada de dos cuerpos (blog Por La Rioja). El blog no da coordenadas y la sitúa en la plaza del Generalísimo, 12, hoy plaza de Juan Carlos I. Coordenadas: centro"
+  },
+  {
+   "nombre": "Casona de la Plaza Juan Carlos I",
+   "accion": "alta",
+   "id": "casona-plaza-juan-carlos-arenzana-arriba",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arenzana-de-arriba-casona.html"
+   ],
+   "nota": "Casa del s. XVI con reformas posteriores y dos escudos en la fachada (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5230405WM2953S (plaza Juan Carlos I, 8 A), 42.387615,-2.694555, donde cae el punto del blog; el blog no da número. Una sola fuente."
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-asuncion-arenzana-arriba",
+   "nombre": "Iglesia de la Asunción (Arenzana de Arriba)",
+   "tipo": "iglesia",
+   "lat": 42.387757,
+   "lon": -2.694837,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/02/arenzana-de-arriba.html"
+   ],
+   "nota": "Rodrigo de Ezquerra contrató las obras en 1546; después se hizo cargo Martín Ibáñez de Mutio y en 1569 las llevaba Juan de Huequel; torre adosada de dos cuerpos (blog Por La Rioja). El blog no da coordenadas y la sitúa en la plaza del Generalísimo, 12, hoy plaza de Juan Carlos I. Coordenadas: centroide de la única parcela catastral de uso religioso del pueblo, 5230301WM2953S (plaza Juan Carlos I, 12), 42.387757,-2.694837. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/02/arenzana-de-arriba.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ JUAN CARLOS I 12, uso religioso)",
+     "id": "5230301WM2953S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5230301WM2953S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casona-plaza-juan-carlos-arenzana-arriba",
+   "nombre": "Casona de la Plaza Juan Carlos I",
+   "tipo": "casa_senorial",
+   "lat": 42.387615,
+   "lon": -2.694555,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/arenzana-de-arriba-casona.html"
+   ],
+   "nota": "Casa del s. XVI con reformas posteriores y dos escudos en la fachada (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5230405WM2953S (plaza Juan Carlos I, 8 A), 42.387615,-2.694555, donde cae el punto del blog; el blog no da número. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/arenzana-de-arriba-casona.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ JUAN CARLOS I 8(A))",
+     "id": "5230405WM2953S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5230405WM2953S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

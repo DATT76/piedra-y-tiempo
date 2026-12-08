@@ -1,0 +1,95 @@
+{
+ "municipio": "Santa Coloma",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytosantacoloma.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=100075780536503",
+   "instagram": "https://www.instagram.com/vivesantacoloma"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.santacoloma.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://aytosantacoloma.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/profile.php?id=100075780536503",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/vivesantacoloma",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://aytosantacoloma.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "sin páginas de patrimonio legibles en el rastreo"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Santa+Coloma",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María de la Asunción",
+   "accion": "correccion",
+   "id": "Q41262642",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/santa-coloma.html"
+   ],
+   "nota": "el blog añade la torre de principios del s. XVII; nombre con mayúscula inicial"
+  },
+  {
+   "nombre": "Monumento a la Convención de Santa Coloma",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/santa-coloma-monumento-la-convencion-de.html"
+   ],
+   "nota": "escultura de 2008"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "Q41262642",
+   "motivo": "el blog añade la torre de principios del s. XVII; nombre con mayúscula inicial",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/04/santa-coloma.html"
+   ],
+   "set": {
+    "nombre": "Iglesia de Santa María de la Asunción"
+   },
+   "datacion": {
+    "siglos": [
+     6,
+     7,
+     10,
+     16,
+     17
+    ],
+    "estilos": [
+     "visigodo"
+    ],
+    "conf": "alta",
+    "src": [
+     "https://porlarioja.blogspot.com/2021/04/santa-coloma.html"
+    ],
+    "nota": "Martyrium anejo de finales del s. VI o primera mitad del VII (Pyrenae 55(2), 2024); iglesia acabada en 1546 por el cantero Juan Martínez de Mutio y torre de principios del XVII (blog Por La Rioja). BIC desde 1982."
+   }
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "municipio": "Azofra",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoazofra.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/778654192269083 (sin confirmar: agregador)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.azofra.org/; el dominio antiguo no responde; web actual en subdominio larioja.org; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytoazofra.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/778654192269083",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://aytoazofra.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "sin páginas de patrimonio legibles en el rastreo"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Azofra",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Nuestra Señora de los Ángeles",
+   "accion": "existe",
+   "id": "Q106596016",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/azofra-iglesia-de-nuestra-senora-de-los.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Rollo de Azofra",
+   "accion": "existe",
+   "id": "Q24138031",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/azofra.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Casa de las Amas",
+   "accion": "alta",
+   "id": "casa-de-las-amas-azofra",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/azofra-casa-de-las-amas.html"
+   ],
+   "nota": "Palacio del s. XVII, hoy hotel (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 6371501WM1967S (calle Mayor, 5), 42.42463,-2.80148. Una sola fuente."
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-de-las-amas-azofra",
+   "nombre": "Casa de las Amas",
+   "tipo": "palacio",
+   "lat": 42.42463,
+   "lon": -2.80148,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/azofra-casa-de-las-amas.html"
+   ],
+   "nota": "Palacio del s. XVII, hoy hotel (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 6371501WM1967S (calle Mayor, 5), 42.42463,-2.80148. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/azofra-casa-de-las-amas.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 5)",
+     "id": "6371501WM1967S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6371501WM1967S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

@@ -1,0 +1,58 @@
+{
+ "municipio": "Cordovín",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytocordovin.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/AyuntamientoDeCordovin"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.cordovin.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytocordovin.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/AyuntamientoDeCordovin",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://aytocordovin.larioja.org/ermita2",
+   "tipo": "web municipal: ermita",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Cordovín",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Miguel",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/cordovin.html"
+   ],
+   "nota": "inaugurada en 1832"
+  },
+  {
+   "nombre": "Ermita de San Cristóbal",
+   "accion": "descartado",
+   "fuentes": [
+    "https://aytocordovin.larioja.org/ermita2"
+   ],
+   "nota": "1895 (ya excluida)"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

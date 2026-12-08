@@ -1,0 +1,41 @@
+{
+ "municipio": "Alesón",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "www.aleson.es (según Guía de la Comunicación; no responde desde aquí)",
+  "redes": {
+   "otras": "Sede electrónica: https://aleson.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://aleson.sedelectronica.es/info.2; Solo sede electrónica (Gestiona) localizada; Web de la Guía de la Comunicación no verificable (no responde). Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "http://www.aleson.es",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "el Excel ya indica que no responde; tampoco responde desde aquí"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/2025/02/aleson.html",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Martín",
+   "accion": "existe",
+   "id": "Q106610502",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/aleson.html"
+   ],
+   "nota": "comienzos del s. XVI, terminada en los siguientes: coincide"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

@@ -1,0 +1,141 @@
+{
+ "municipio": "Camprovín",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://camprovin.com/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=100014962026269",
+   "instagram": "https://www.instagram.com/turismocamprovin",
+   "youtube": "https://www.youtube.com/channel/UC7TWF87vGMU9OY2SAUHex-A/featured"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://camprovin.com/"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://camprovin.com/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/profile.php?id=100014962026269",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/turismocamprovin",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/channel/UC7TWF87vGMU9OY2SAUHex-A/featured",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://camprovin.com/historia-de-camprovin/",
+   "tipo": "web municipal: historia",
+   "leida": true
+  },
+  {
+   "url": "https://camprovin.com/?avada_portfolio=iglesia-san-martin",
+   "tipo": "web municipal: iglesia",
+   "leida": true
+  },
+  {
+   "url": "https://camprovin.com/?avada_portfolio=ermita",
+   "tipo": "web municipal: ermita",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Camprovín",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Martín (Camprovín)",
+   "accion": "alta",
+   "id": "iglesia-san-martin-camprovin",
+   "fuentes": [
+    "https://camprovin.com/historia-de-camprovin/",
+    "https://camprovin.com/?avada_portfolio=iglesia-san-martin",
+    "https://porlarioja.blogspot.com/2025/04/camprovin.html"
+   ],
+   "nota": "Templo de tres naves y cabecera de sillería, comenzado hacia 1545 y terminado hacia 1580 por Martín Pérez de Solarte; perteneció al monasterio de San Millán de 1076 a 1835; la torre se hundió en 1835 y se rehízo en 1965 en estilo racionalista (web municipal); retablo clasicista (blog Por La Rioja). "
+  },
+  {
+   "nombre": "Virgen del Tajo",
+   "accion": "existe",
+   "id": "osm-w-1028347304",
+   "fuentes": [
+    "https://camprovin.com/?avada_portfolio=ermita"
+   ],
+   "nota": "planta del s. XII, rehecha en el XVII, restaurada en 1947: coincide"
+  },
+  {
+   "nombre": "Iglesia de San Román (Mahave)",
+   "accion": "duda",
+   "fuentes": [
+    "https://camprovin.com/historia-de-camprovin/"
+   ],
+   "nota": "ficha sin fecha y sin datos en la web ni en el blog"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-martin-camprovin",
+   "nombre": "Iglesia de San Martín (Camprovín)",
+   "tipo": "iglesia",
+   "lat": 42.35413,
+   "lon": -2.72281,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://camprovin.com/historia-de-camprovin/",
+    "https://camprovin.com/?avada_portfolio=iglesia-san-martin",
+    "https://porlarioja.blogspot.com/2025/04/camprovin.html"
+   ],
+   "nota": "Templo de tres naves y cabecera de sillería, comenzado hacia 1545 y terminado hacia 1580 por Martín Pérez de Solarte; perteneció al monasterio de San Millán de 1076 a 1835; la torre se hundió en 1835 y se rehízo en 1965 en estilo racionalista (web municipal); retablo clasicista (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 2993807WM2829S (plaza de la Iglesia, 2), 42.35413,-2.72281.",
+   "fuentes": [
+    {
+     "fuente": "camprovin.com",
+     "id": null,
+     "url": "https://camprovin.com/historia-de-camprovin/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "camprovin.com",
+     "id": null,
+     "url": "https://camprovin.com/?avada_portfolio=iglesia-san-martin",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/04/camprovin.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ IGLESIA 2, uso religioso)",
+     "id": "2993807WM2829S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2993807WM2829S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

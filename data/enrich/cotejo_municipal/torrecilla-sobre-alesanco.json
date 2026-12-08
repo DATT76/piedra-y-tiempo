@@ -1,0 +1,44 @@
+{
+ "municipio": "Torrecilla sobre Alesanco",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytotorrecillasobrealesanco.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.torrecillasobrealesanco.org/; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://aytotorrecillasobrealesanco.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytotorrecillasobrealesanco.larioja.org/torrecilla-sobre-alesanco/monumentos",
+   "tipo": "web municipal: monumentos",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/2021/05/torrecilla-sobre-alesanco.html",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Asunción",
+   "accion": "existe",
+   "id": "Q106595900",
+   "fuentes": [
+    "https://aytotorrecillasobrealesanco.larioja.org/torrecilla-sobre-alesanco/monumentos",
+    "https://porlarioja.blogspot.com/2021/05/torrecilla-sobre-alesanco.html"
+   ],
+   "nota": "ss. XVI-XVII: coincide (ahora con fuente municipal)"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

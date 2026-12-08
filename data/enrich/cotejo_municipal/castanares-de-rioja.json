@@ -1,0 +1,201 @@
+{
+ "municipio": "Castañares de Rioja",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytocastanaresderioja.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/198840380483197 (sin confirmar: agregador)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://aytocastanaresderioja.larioja.org/"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://aytocastanaresderioja.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/198840380483197",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://aytocastanaresderioja.larioja.org/turismo/historiadecatanares/historia",
+   "tipo": "web municipal: historia",
+   "leida": true
+  },
+  {
+   "url": "https://aytocastanaresderioja.larioja.org/turismo/arte/parroquia-de-la-virgen-de-la-natividad",
+   "tipo": "web municipal: parroquia",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Castañares+de+Rioja",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Natividad",
+   "accion": "correccion",
+   "id": "osm-w-688971618",
+   "fuentes": [
+    "https://aytocastanaresderioja.larioja.org/turismo/historiadecatanares/historia",
+    "https://aytocastanaresderioja.larioja.org/turismo/arte/parroquia-de-la-virgen-de-la-natividad",
+    "https://porlarioja.blogspot.com/2025/04/castanares-de-rioja.html"
+   ],
+   "nota": "se añade el s. XVII (torre y portada desde 1606) y el gótico de la cabecera de época de los Reyes Católicos; la fecha de la cabecera difiere"
+  },
+  {
+   "nombre": "Ermita de San Miguel (Castañares de Rioja)",
+   "accion": "alta",
+   "id": "ermita-san-miguel-castanares",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/castaneres-de-rioja-ermita-de-san-miguel.html"
+   ],
+   "nota": "Ermita de mampostería con esquinas de sillería, del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 000200400WN00F (diseminado de Castañares, 10), 42.51527,-2.92341, donde cae el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de los Ruiz de Zelada",
+   "accion": "alta",
+   "id": "casa-ruiz-de-zelada-castanares",
+   "fuentes": [
+    "https://aytocastanaresderioja.larioja.org/turismo/historiadecatanares/historia",
+    "https://porlarioja.blogspot.com/2025/08/castaners-de-rioja-casa-ruiz-de-zelada.html"
+   ],
+   "nota": "Casona de sillería de los Ruiz de Zelada, en la calle Mayor, 89. La web municipal la remonta a 1724; el blog Por La Rioja la fecha en 1754. Coordenadas: centroide de la parcela catastral 5769603WN0056N (calle Mayor, 89), 42.51306,-2.93082."
+  },
+  {
+   "nombre": "Casa blasonada, calle Mayor 83 (s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/castanares-de-rioja-casa-blasonada.html"
+   ],
+   "nota": "el punto del blog cae en la parcela de calle Mayor, 81"
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-san-miguel-castanares",
+   "nombre": "Ermita de San Miguel (Castañares de Rioja)",
+   "tipo": "ermita",
+   "lat": 42.51527,
+   "lon": -2.92341,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/08/castaneres-de-rioja-ermita-de-san-miguel.html"
+   ],
+   "nota": "Ermita de mampostería con esquinas de sillería, del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 000200400WN00F (diseminado de Castañares, 10), 42.51527,-2.92341, donde cae el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/castaneres-de-rioja-ermita-de-san-miguel.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (DS CASTAÑARES RIOJA 10, uso religioso)",
+     "id": "000200400WN00F",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=000200400WN00F",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.515360,-2.923580)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/castaneres-de-rioja-ermita-de-san-miguel.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-ruiz-de-zelada-castanares",
+   "nombre": "Casa de los Ruiz de Zelada",
+   "tipo": "casa_senorial",
+   "lat": 42.51306,
+   "lon": -2.93082,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://aytocastanaresderioja.larioja.org/turismo/historiadecatanares/historia",
+    "https://porlarioja.blogspot.com/2025/08/castaners-de-rioja-casa-ruiz-de-zelada.html"
+   ],
+   "nota": "Casona de sillería de los Ruiz de Zelada, en la calle Mayor, 89. La web municipal la remonta a 1724; el blog Por La Rioja la fecha en 1754. Coordenadas: centroide de la parcela catastral 5769603WN0056N (calle Mayor, 89), 42.51306,-2.93082.",
+   "fuentes": [
+    {
+     "fuente": "aytocastanaresderioja.larioja.org",
+     "id": null,
+     "url": "https://aytocastanaresderioja.larioja.org/turismo/historiadecatanares/historia",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/08/castaners-de-rioja-casa-ruiz-de-zelada.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 89)",
+     "id": "5769603WN0056N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5769603WN0056N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false,
+   "segun": {
+    "es": "Según algunas fuentes, de 1724; según otras, de 1754.",
+    "en": "According to some sources, from 1724; according to others, from 1754.",
+    "fr": "Selon certaines sources, de 1724 ; selon d’autres, de 1754."
+   }
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-688971618",
+   "motivo": "se añade el s. XVII (torre y portada desde 1606) y el gótico de la cabecera de época de los Reyes Católicos; la fecha de la cabecera difiere",
+   "src": [
+    "https://aytocastanaresderioja.larioja.org/turismo/historiadecatanares/historia",
+    "https://aytocastanaresderioja.larioja.org/turismo/arte/parroquia-de-la-virgen-de-la-natividad",
+    "https://porlarioja.blogspot.com/2025/04/castanares-de-rioja.html"
+   ],
+   "set": {
+    "segun": {
+     "es": "Según algunas fuentes, la cabecera se terminó en 1519; según otras, en 1529.",
+     "en": "According to some sources, the chancel was finished in 1519; according to others, in 1529.",
+     "fr": "Selon certaines sources, le chevet fut achevé en 1519 ; selon d’autres, en 1529."
+    }
+   },
+   "datacion": {
+    "siglos": [
+     16,
+     17
+    ],
+    "estilos": [
+     "gótico",
+     "clasicista"
+    ],
+    "conf": "alta",
+    "src": [
+     "https://aytocastanaresderioja.larioja.org/turismo/historiadecatanares/historia",
+     "https://porlarioja.blogspot.com/2025/04/castanares-de-rioja.html"
+    ],
+    "nota": "Cabecera de época de los Reyes Católicos, obra de Juan de Lesaca; el resto, clasicista, desde 1578 por Juan de Arteaga; torre y portada comenzadas en 1606 por Pedro de la Maza y Juan de Sisniega (web municipal y blog Por La Rioja)."
+   }
+  }
+ ]
+}

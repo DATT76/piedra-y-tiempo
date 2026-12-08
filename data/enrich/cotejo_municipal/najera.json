@@ -1,0 +1,274 @@
+{
+ "municipio": "Nájera",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://najera.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/ayuntamientodenajera",
+   "instagram": "https://www.instagram.com/aytonajera"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.najera.es"
+ },
+ "fichas_previas": 6,
+ "fuentes": [
+  {
+   "url": "https://najera.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/ayuntamientodenajera",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/aytonajera",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://najera.es/que-visitar",
+   "tipo": "web municipal: qué visitar",
+   "leida": true
+  },
+  {
+   "url": "https://najera.es/najera/historia/najera-en-la-historia/",
+   "tipo": "web municipal: historia",
+   "leida": true
+  },
+  {
+   "url": "https://najera.es/convento-de-santa-elena/",
+   "tipo": "web municipal: Santa Elena",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Nájera",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Capilla de la Madre de Dios",
+   "accion": "existe",
+   "id": "Q106596201",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/najera-iglesia-de-madre-de-dios.html"
+   ],
+   "nota": "mediados del s. XVI: coincide (el blog atribuye el encargo a Rodrigo Jiménez de Cabredo)"
+  },
+  {
+   "nombre": "Convento de Santa Elena",
+   "accion": "existe",
+   "id": "Q106603495",
+   "fuentes": [
+    "https://najera.es/convento-de-santa-elena/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de la Santa Cruz",
+   "accion": "existe",
+   "id": "Q43118160",
+   "fuentes": [
+    "https://najera.es/que-visitar",
+    "https://porlarioja.blogspot.com/2025/07/najera-iglesia-de-la-santa-cruz.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Castillo de la Mota",
+   "accion": "existe",
+   "id": "Q56190471",
+   "fuentes": [
+    "https://najera.es/que-visitar",
+    "https://porlarioja.blogspot.com/2025/06/najera-castillo-de-la-mota.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Miguel Arcángel",
+   "accion": "existe",
+   "id": "Q126960138",
+   "fuentes": [],
+   "nota": "sin fecha en las fuentes (hoy casa de la cultura)"
+  },
+  {
+   "nombre": "Monasterio de Santa María la Real de Nájera",
+   "accion": "correccion",
+   "id": "Q3320252",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/najera.html"
+   ],
+   "nota": "la fecha de inicio del templo gótico difiere entre fuentes"
+  },
+  {
+   "nombre": "Antiguo Palacio Abacial (Museo Najerillense)",
+   "accion": "alta",
+   "id": "palacio-abacial-najera",
+   "fuentes": [
+    "https://najera.es/que-visitar",
+    "https://porlarioja.blogspot.com/2025/09/najera-antiguo-palacio-abacial.html"
+   ],
+   "nota": "Edificio del s. XVIII construido como residencia del abad de Santa María la Real, unido al monasterio por una pasarela sobre la calle; en su planta baja estuvo desde 1785 la botica, vendida en 1921 a un museo de farmacia de Masnou; hoy alberga el Museo Najerillense (web municipal y blog Por La Rioja"
+  },
+  {
+   "nombre": "Palacio de Rodezno",
+   "accion": "alta",
+   "id": "palacio-de-rodezno-najera",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/najera-palacio-de-rodezno.html"
+   ],
+   "nota": "Palacio de sillería de tres alturas terminado en 1675, con un coste de 14.000 ducados pagados por Francisco Marín de Rodezno; rehabilitado como centro de día de ASPRODEMA (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 1962809WM2916D (calle Mayor, 9; uso sanidad y beneficencia), "
+  },
+  {
+   "nombre": "Ruinas del Alcázar",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/najera-ruinas-del-alcazar.html",
+    "https://najera.es/najera/historia/najera-en-la-historia/"
+   ],
+   "nota": "«se cree» del s. X, abandonado en el XVI; asaltado en 1520 (web municipal); restos en OSM (node/2964261566) ya excluidos por tipo desconocido: datación muy dudosa"
+  },
+  {
+   "nombre": "Exconvento de San Francisco (ampliado según planos de 1639)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/najera-exconvento-de-san-francisco.html"
+   ],
+   "nota": "el punto cae en un solar sin edificar y no hay edificio en OSM"
+  },
+  {
+   "nombre": "Cuevas (ss. III-X)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/najera-cuevas.html"
+   ],
+   "nota": "cuevas excavadas: falta decidir si entran como eremitorio o son arqueología"
+  },
+  {
+   "nombre": "Ruinas de la Casa de la Falange",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/najera-ruinas-de-la-casa-de-la-falange.html"
+   ],
+   "nota": "solo quedan sillares tras los derribos de 1994 y 2001"
+  },
+  {
+   "nombre": "Puente San Juan de Ortega",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/najera-puente-san-juan-de-ortega.html"
+   ],
+   "nota": "1865-1866 (ya excluido)"
+  },
+  {
+   "nombre": "Plaza de toros «La Farola»",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/najera-plaza-de-toros-la-farola.html"
+   ],
+   "nota": "2009"
+  }
+ ],
+ "altas": [
+  {
+   "id": "palacio-abacial-najera",
+   "nombre": "Antiguo Palacio Abacial (Museo Najerillense)",
+   "tipo": "palacio",
+   "lat": 42.416112,
+   "lon": -2.735177,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://najera.es/que-visitar",
+    "https://porlarioja.blogspot.com/2025/09/najera-antiguo-palacio-abacial.html"
+   ],
+   "nota": "Edificio del s. XVIII construido como residencia del abad de Santa María la Real, unido al monasterio por una pasarela sobre la calle; en su planta baja estuvo desde 1785 la botica, vendida en 1921 a un museo de farmacia de Masnou; hoy alberga el Museo Najerillense (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso cultural 1962820WM2916B (plaza de Navarra, 1), 42.416112,-2.735177, donde cae el punto del blog. El museo (Q5947696) estaba excluido como «museo»; aquí se da de alta el edificio.",
+   "fuentes": [
+    {
+     "fuente": "najera.es",
+     "id": null,
+     "url": "https://najera.es/que-visitar",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/najera-antiguo-palacio-abacial.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ NAVARRA 1, uso cultural)",
+     "id": "1962820WM2916B",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1962820WM2916B",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.416038,-2.735219)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/najera-antiguo-palacio-abacial.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "palacio-de-rodezno-najera",
+   "nombre": "Palacio de Rodezno",
+   "tipo": "palacio",
+   "lat": 42.416513,
+   "lon": -2.7344,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/najera-palacio-de-rodezno.html"
+   ],
+   "nota": "Palacio de sillería de tres alturas terminado en 1675, con un coste de 14.000 ducados pagados por Francisco Marín de Rodezno; rehabilitado como centro de día de ASPRODEMA (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 1962809WM2916D (calle Mayor, 9; uso sanidad y beneficencia), 42.416513,-2.7344. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/najera-palacio-de-rodezno.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 9)",
+     "id": "1962809WM2916D",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1962809WM2916D",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q3320252",
+   "motivo": "la fecha de inicio del templo gótico difiere entre fuentes",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/03/najera.html"
+   ],
+   "set": {
+    "segun": {
+     "es": "Según algunas fuentes, el templo actual se empezó en 1422; según otras, en 1432 (terminado en 1516).",
+     "en": "According to some sources, the present church was begun in 1422; according to others, in 1432 (finished in 1516).",
+     "fr": "Selon certaines sources, l’église actuelle fut commencée en 1422 ; selon d’autres, en 1432 (achevée en 1516)."
+    }
+   }
+  }
+ ]
+}

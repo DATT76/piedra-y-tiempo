@@ -965,6 +965,45 @@
     "foto": null,
     "por_revisar": true,
     "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Alesanco)",
+    "municipio": "Alesanco",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-consistorial-alesanco",
+    "nombre": "Casa consistorial de Alesanco",
+    "tipo": "palacio",
+    "lat": 42.414,
+    "lon": -2.81731,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/alesanco-ayuntamiento.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ CONSTITUCION 6)",
+        "id": "5059401WM1955N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5059401WM1955N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
     "osm": [
       "way/1573228001"
     ],
@@ -997,6 +1036,311 @@
         "id": null,
         "url": "https://porlarioja.blogspot.com/2025/07/anguciana-ermita-de-la-concepcion.html",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Arenzana de Abajo)",
+    "municipio": "Arenzana de Abajo",
+    "estilos": [],
+    "siglos": [],
+    "id": "casona-encanado-10-arenzana-abajo",
+    "nombre": "Casona de la Calle Encañado, 10",
+    "tipo": "casa_senorial",
+    "lat": 42.38626,
+    "lon": -2.71831,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/arenzana-de-abajo-casona.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytoarenzanadeabajo.larioja.org",
+        "id": null,
+        "url": "https://aytoarenzanadeabajo.larioja.org/turismo/arte/casas-blasonadas",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL ENCAÑADO 10)",
+        "id": "3229706WM2932N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3229706WM2932N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Arenzana de Arriba)",
+    "municipio": "Arenzana de Arriba",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-asuncion-arenzana-arriba",
+    "nombre": "Iglesia de la Asunción (Arenzana de Arriba)",
+    "tipo": "iglesia",
+    "lat": 42.387757,
+    "lon": -2.694837,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/02/arenzana-de-arriba.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ JUAN CARLOS I 12, uso religioso)",
+        "id": "5230301WM2953S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5230301WM2953S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Arenzana de Arriba)",
+    "municipio": "Arenzana de Arriba",
+    "estilos": [],
+    "siglos": [],
+    "id": "casona-plaza-juan-carlos-arenzana-arriba",
+    "nombre": "Casona de la Plaza Juan Carlos I",
+    "tipo": "casa_senorial",
+    "lat": 42.387615,
+    "lon": -2.694555,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/arenzana-de-arriba-casona.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ JUAN CARLOS I 8(A))",
+        "id": "5230405WM2953S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5230405WM2953S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Azofra)",
+    "municipio": "Azofra",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-de-las-amas-azofra",
+    "nombre": "Casa de las Amas",
+    "tipo": "palacio",
+    "lat": 42.42463,
+    "lon": -2.80148,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/azofra-casa-de-las-amas.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAYOR 5)",
+        "id": "6371501WM1967S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6371501WM1967S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Badarán)",
+    "municipio": "Badarán",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-palacio-badaran",
+    "nombre": "Casa palacio de los Torrecilla Manso",
+    "tipo": "casa_senorial",
+    "lat": 42.36674,
+    "lon": -2.80851,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/badaran-casa-palacio.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL OBISPO 1)",
+        "id": "5907001WM1950N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5907001WM1950N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Baños de Rioja)",
+    "municipio": "Baños de Rioja",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-magdalena-banos-de-rioja",
+    "nombre": "Iglesia de la Magdalena",
+    "tipo": "iglesia",
+    "lat": 42.512188,
+    "lon": -2.945292,
+    "fuentes": [
+      {
+        "fuente": "aytobanosderioja.larioja.org",
+        "id": null,
+        "url": "https://aytobanosderioja.larioja.org/banos-de-rioja/arte/iglesia-parroquial-de-la-magdalena",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/banos-de-rioja-iglesia-de-la-magdalena.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAYOR 7(D), uso religioso)",
+        "id": "4668201WN0046N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4668201WN0046N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.512102,-2.945287)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/banos-de-rioja-iglesia-de-la-magdalena.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/96075166"
+    ],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Bobadilla)",
+    "municipio": "Bobadilla",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-juan-bautista-bobadilla",
+    "nombre": "Iglesia de San Juan Bautista (Bobadilla)",
+    "tipo": "iglesia",
+    "lat": 42.31721,
+    "lon": -2.75997,
+    "fuentes": [
+      {
+        "fuente": "aytobobadilla.larioja.org",
+        "id": null,
+        "url": "https://aytobobadilla.larioja.org/bobadilla/arte",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/03/bobadilla_67.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL IGLESIA 2, uso religioso)",
+        "id": "9852601WM1895S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9852601WM1895S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/96075166",
+        "url": "https://www.openstreetmap.org/way/96075166",
+        "licencia": "ODbL"
       }
     ]
   },
@@ -1201,6 +1545,310 @@
     "wikipedia_es": null,
     "foto": null,
     "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Camprovín)",
+    "municipio": "Camprovín",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-martin-camprovin",
+    "nombre": "Iglesia de San Martín (Camprovín)",
+    "tipo": "iglesia",
+    "lat": 42.35413,
+    "lon": -2.72281,
+    "fuentes": [
+      {
+        "fuente": "camprovin.com",
+        "id": null,
+        "url": "https://camprovin.com/historia-de-camprovin/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "camprovin.com",
+        "id": null,
+        "url": "https://camprovin.com/?avada_portfolio=iglesia-san-martin",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/04/camprovin.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ IGLESIA 2, uso religioso)",
+        "id": "2993807WM2829S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2993807WM2829S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/248390515"
+    ],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Cañas)",
+    "municipio": "Cañas",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-asuncion-canas",
+    "nombre": "Iglesia de la Asunción (Cañas)",
+    "tipo": "iglesia",
+    "lat": 42.392066,
+    "lon": -2.849267,
+    "fuentes": [
+      {
+        "fuente": "aytocanias.larioja.org",
+        "id": null,
+        "url": "https://aytocanias.larioja.org/canas/arte/iglesia-parroquial-de-la-asuncion",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/04/canas.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/248390515",
+        "url": "https://www.openstreetmap.org/way/248390515",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.392051,-2.848963)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/04/canas.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Cañas)",
+    "municipio": "Cañas",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-santa-maria-canas",
+    "nombre": "Ermita de Santa María (Cañas)",
+    "tipo": "ermita",
+    "lat": 42.38774,
+    "lon": -2.85949,
+    "fuentes": [
+      {
+        "fuente": "aytocanias.larioja.org",
+        "id": null,
+        "url": "https://aytocanias.larioja.org/canas/arte/ermita-de-santa-maria",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/canas-ermita-de-santa-maria.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (DS CAÑAS 33, uso religioso)",
+        "id": "001700200WM19C",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001700200WM19C",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Canillas de Río Tuerto)",
+    "municipio": "Canillas de Río Tuerto",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-martin-canillas",
+    "nombre": "Iglesia de San Martín (Canillas de Río Tuerto)",
+    "tipo": "iglesia",
+    "lat": 42.39957,
+    "lon": -2.84155,
+    "fuentes": [
+      {
+        "fuente": "aytocanillasderiotuerto.larioja.org",
+        "id": null,
+        "url": "https://aytocanillasderiotuerto.larioja.org/canillas-de-rio-tuerto/monumentos",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/canillas-de-rio-tuerto-iglesia-de-san.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ MAYOR 10, uso religioso)",
+        "id": "3143901WM1934S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3143901WM1934S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.399626,-2.841343)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/canillas-de-rio-tuerto-iglesia-de-san.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Canillas de Río Tuerto)",
+    "municipio": "Canillas de Río Tuerto",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-manso-zuniga-canillas",
+    "nombre": "Palacio de los Manso de Zúñiga",
+    "tipo": "palacio",
+    "lat": 42.399753,
+    "lon": -2.84096,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/04/canillas-de-rio-tuerto.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Wikipedia (es)",
+        "id": null,
+        "url": "https://es.wikipedia.org/wiki/Canillas_de_Río_Tuerto",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "aytocanillasderiotuerto.larioja.org",
+        "id": null,
+        "url": "https://aytocanillasderiotuerto.larioja.org/canillas-de-rio-tuerto/monumentos",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.399753,-2.840960)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/04/canillas-de-rio-tuerto.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "Catastro (CL VALVANERA 1(A))",
+        "id": "3344002WM1934S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3344002WM1934S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/95858712"
+    ],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Cárdenas)",
+    "municipio": "Cárdenas",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-asuncion-cardenas",
+    "nombre": "Iglesia de la Asunción (Cárdenas)",
+    "tipo": "iglesia",
+    "lat": 42.37428,
+    "lon": -2.76645,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/04/cardenas.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL LUIS MERINO 1, uso religioso)",
+        "id": "9315303WM1991N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9315303WM1991N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/95858712",
+        "url": "https://www.openstreetmap.org/way/95858712",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
     "ruinas": true,
     "osm": [
       "way/1424852427"
@@ -1375,6 +2023,96 @@
     "proteccion": "ninguna",
     "proteccion_extra": [],
     "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Castañares de Rioja)",
+    "municipio": "Castañares de Rioja",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-san-miguel-castanares",
+    "nombre": "Ermita de San Miguel (Castañares de Rioja)",
+    "tipo": "ermita",
+    "lat": 42.51527,
+    "lon": -2.92341,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/castaneres-de-rioja-ermita-de-san-miguel.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (DS CASTAÑARES RIOJA 10, uso religioso)",
+        "id": "000200400WN00F",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=000200400WN00F",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.515360,-2.923580)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/castaneres-de-rioja-ermita-de-san-miguel.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Castañares de Rioja)",
+    "municipio": "Castañares de Rioja",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-ruiz-de-zelada-castanares",
+    "nombre": "Casa de los Ruiz de Zelada",
+    "tipo": "casa_senorial",
+    "lat": 42.51306,
+    "lon": -2.93082,
+    "fuentes": [
+      {
+        "fuente": "aytocastanaresderioja.larioja.org",
+        "id": null,
+        "url": "https://aytocastanaresderioja.larioja.org/turismo/historiadecatanares/historia",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/08/castaners-de-rioja-casa-ruiz-de-zelada.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAYOR 89)",
+        "id": "5769603WN0056N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5769603WN0056N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
     "wikidata": "Q43115940",
     "wikipedia_es": null,
     "foto": null,
@@ -1418,6 +2156,53 @@
         "id": null,
         "url": "https://porlarioja.blogspot.com/2025/06/cihuri-puente-del-priorato.html",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/974367596"
+    ],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Corporales)",
+    "municipio": "Corporales",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-roman-morales",
+    "nombre": "Iglesia de San Román (Morales)",
+    "tipo": "iglesia",
+    "lat": 42.42593,
+    "lon": -3.01067,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/02/morales-corporales.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL IGLESIA. MORALES 10, uso religioso)",
+        "id": "0272603WM0907S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0272603WM0907S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/974367596",
+        "url": "https://www.openstreetmap.org/way/974367596",
+        "licencia": "ODbL"
       }
     ]
   },
@@ -2271,6 +3056,45 @@
     "por_revisar": true,
     "ruinas": false,
     "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Grañón)",
+    "municipio": "Grañón",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-senorial-calle-cano-13-granon",
+    "nombre": "Casa señorial de la Calle Caño, 13",
+    "tipo": "casa_senorial",
+    "lat": 42.450085,
+    "lon": -3.026563,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/granon-casa-senorial.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL DEL CAÑO 13)",
+        "id": "7899857VM9979N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7899857VM9979N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
     "comarca": "Haro",
     "comarca_metodo": "excel_directorio",
     "motivo": "ficha añadida en el cotejo municipal (Haro)",
@@ -2356,6 +3180,460 @@
         "fuente": "Catastro (PZ DE LA PAZ 1)",
         "id": "2740824WN1124S",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2740824WN1124S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/97504404"
+    ],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Herramélluri)",
+    "municipio": "Herramélluri",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-esteban-herramelluri",
+    "nombre": "Iglesia de San Esteban (Herramélluri)",
+    "tipo": "iglesia",
+    "lat": 42.5024,
+    "lon": -3.01935,
+    "fuentes": [
+      {
+        "fuente": "herramelluri.es",
+        "id": null,
+        "url": "https://www.herramelluri.es/iglesia-parroquial-de-san-esteban/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/herramelluri-iglesia-de-san-esteban.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL RIO 7, uso religioso)",
+        "id": "8557201VN9085N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8557201VN9085N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/97504404",
+        "url": "https://www.openstreetmap.org/way/97504404",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Herramélluri)",
+    "municipio": "Herramélluri",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-grande-herramelluri",
+    "nombre": "Casa Grande (Herramélluri)",
+    "tipo": "palacio",
+    "lat": 42.50213,
+    "lon": -3.01928,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/06/herramelluri-casa-grande.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL RIO 18)",
+        "id": "8556413VN9085N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8556413VN9085N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Huércanos)",
+    "municipio": "Huércanos",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-san-pantaleon-huercanos",
+    "nombre": "Ermita de San Pantaleón",
+    "tipo": "ermita",
+    "lat": 42.42758,
+    "lon": -2.69744,
+    "fuentes": [
+      {
+        "fuente": "huercanos.org",
+        "id": null,
+        "url": "https://www.huercanos.org/municipio/cultura",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/huercanos-ermita-de-san-pantaleon.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (AV SAN PANTALEON 37(A), uso religioso)",
+        "id": "5074207WM2957C",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5074207WM2957C",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/98654980"
+    ],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Leiva)",
+    "municipio": "Leiva",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-purificacion-leiva",
+    "nombre": "Iglesia de la Purificación (Leiva)",
+    "tipo": "iglesia",
+    "lat": 42.50359,
+    "lon": -3.04644,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/leiva-iglesia-de-la-purificacion.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL IGLESIA 39, uso religioso)",
+        "id": "6258501VN9065N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6258501VN9065N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/98654980",
+        "url": "https://www.openstreetmap.org/way/98654980",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": "Q5757402",
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/180534988"
+    ],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Leiva)",
+    "municipio": "Leiva",
+    "estilos": [],
+    "siglos": [],
+    "id": "Q5757402",
+    "nombre": "Castillo de Leiva",
+    "tipo": "castillo",
+    "lat": 42.501515,
+    "lon": -3.047794,
+    "fuentes": [
+      {
+        "fuente": "Wikipedia (es)",
+        "id": null,
+        "url": "https://es.wikipedia.org/wiki/Castillo_de_Leiva",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/leiva-castillo.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/180534988",
+        "url": "https://www.openstreetmap.org/way/180534988",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/176692999"
+    ],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Leiva)",
+    "municipio": "Leiva",
+    "estilos": [],
+    "siglos": [],
+    "id": "puente-leiva",
+    "nombre": "Puente de Leiva",
+    "tipo": "puente",
+    "lat": 42.50492,
+    "lon": -3.04221,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/02/leiva.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/176692999",
+        "url": "https://www.openstreetmap.org/way/176692999",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.505322,-3.042493)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/02/leiva.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Manjarrés)",
+    "municipio": "Manjarrés",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-asuncion-manjarres",
+    "nombre": "Iglesia de la Asunción (Manjarrés)",
+    "tipo": "iglesia",
+    "lat": 42.39217,
+    "lon": -2.67546,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/02/manjarres.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL DE LA IGLESIA 4, uso religioso)",
+        "id": "6836815WM2963N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6836815WM2963N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/99076702"
+    ],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Manzanares de Rioja)",
+    "municipio": "Manzanares de Rioja",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-asuncion-manzanares",
+    "nombre": "Iglesia de la Asunción (Manzanares de Rioja)",
+    "tipo": "iglesia",
+    "lat": 42.39517,
+    "lon": -2.89484,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/02/manzanares-de-rioja.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ LA IGLESIA 9, uso religioso)",
+        "id": "8839001WM0983N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8839001WM0983N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/99076702",
+        "url": "https://www.openstreetmap.org/way/99076702",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Nájera)",
+    "municipio": "Nájera",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-abacial-najera",
+    "nombre": "Antiguo Palacio Abacial (Museo Najerillense)",
+    "tipo": "palacio",
+    "lat": 42.416112,
+    "lon": -2.735177,
+    "fuentes": [
+      {
+        "fuente": "najera.es",
+        "id": null,
+        "url": "https://najera.es/que-visitar",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/najera-antiguo-palacio-abacial.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ NAVARRA 1, uso cultural)",
+        "id": "1962820WM2916B",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1962820WM2916B",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.416038,-2.735219)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/najera-antiguo-palacio-abacial.html",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Nájera)",
+    "municipio": "Nájera",
+    "estilos": [],
+    "siglos": [],
+    "id": "palacio-de-rodezno-najera",
+    "nombre": "Palacio de Rodezno",
+    "tipo": "palacio",
+    "lat": 42.416513,
+    "lon": -2.7344,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/09/najera-palacio-de-rodezno.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAYOR 9)",
+        "id": "1962809WM2916D",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1962809WM2916D",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
@@ -3026,6 +4304,425 @@
     "foto": null,
     "por_revisar": true,
     "ruinas": false,
+    "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santo Domingo de la Calzada)",
+    "municipio": "Santo Domingo de la Calzada",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-martinez-de-pison-santo-domingo",
+    "nombre": "Casa del alcalde Martínez de Pisón",
+    "tipo": "casa_senorial",
+    "lat": 42.440901,
+    "lon": -2.955998,
+    "fuentes": [
+      {
+        "fuente": "Wikipedia (es)",
+        "id": null,
+        "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-del.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAYOR 89)",
+        "id": "3790015WM0939S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3790015WM0939S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "node/4090452512",
+        "url": "https://www.openstreetmap.org/node/4090452512",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santo Domingo de la Calzada)",
+    "municipio": "Santo Domingo de la Calzada",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-de-los-ocio-santo-domingo",
+    "nombre": "Casa de los Ocio",
+    "tipo": "casa_senorial",
+    "lat": 42.440709,
+    "lon": -2.955482,
+    "fuentes": [
+      {
+        "fuente": "Wikipedia (es)",
+        "id": null,
+        "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-los.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAYOR 83)",
+        "id": "3889002WM0938N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3889002WM0938N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "node/4090452513",
+        "url": "https://www.openstreetmap.org/node/4090452513",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santo Domingo de la Calzada)",
+    "municipio": "Santo Domingo de la Calzada",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-de-los-salcedo-santo-domingo",
+    "nombre": "Casa de los Salcedo",
+    "tipo": "casa_senorial",
+    "lat": 42.44079,
+    "lon": -2.95175,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-los_36.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "openstreetmap.org",
+        "id": null,
+        "url": "https://www.openstreetmap.org/node/4090452516",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAYOR 28)",
+        "id": "4089118WM0948N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4089118WM0948N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "node/4090452516",
+        "url": "https://www.openstreetmap.org/node/4090452516",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santo Domingo de la Calzada)",
+    "municipio": "Santo Domingo de la Calzada",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-cofradia-del-santo",
+    "nombre": "Casa de la Cofradía del Santo",
+    "tipo": "casa_senorial",
+    "lat": 42.44106,
+    "lon": -2.95256,
+    "fuentes": [
+      {
+        "fuente": "Wikipedia (es)",
+        "id": null,
+        "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-la.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAYOR 42)",
+        "id": "4089125WM0948N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4089125WM0948N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santo Domingo de la Calzada)",
+    "municipio": "Santo Domingo de la Calzada",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-antiguas-carnicerias-santo-domingo",
+    "nombre": "Casa de las Antiguas Carnicerías",
+    "tipo": "casa_senorial",
+    "lat": 42.440901,
+    "lon": -2.954446,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-la_2.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Wikipedia (es)",
+        "id": null,
+        "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL MAYOR 63)",
+        "id": "3889012WM0938N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3889012WM0938N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santo Domingo de la Calzada)",
+    "municipio": "Santo Domingo de la Calzada",
+    "estilos": [],
+    "siglos": [],
+    "id": "carcel-real-santo-domingo",
+    "nombre": "Cárcel Real",
+    "tipo": "palacio",
+    "lat": 42.441542,
+    "lon": -2.952498,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-carcel-real.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ ESPAÑA 5)",
+        "id": "4089104WM0948N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4089104WM0948N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santo Domingo de la Calzada)",
+    "municipio": "Santo Domingo de la Calzada",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-consistorial-santo-domingo",
+    "nombre": "Casa consistorial de Santo Domingo de la Calzada",
+    "tipo": "palacio",
+    "lat": 42.441777,
+    "lon": -2.952351,
+    "fuentes": [
+      {
+        "fuente": "Wikipedia (es)",
+        "id": null,
+        "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-ayuntamiento.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ ESPAÑA 4)",
+        "id": "4089103WM0948N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4089103WM0948N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santurde de Rioja)",
+    "municipio": "Santurde de Rioja",
+    "estilos": [],
+    "siglos": [],
+    "id": "residencia-jesus-obrero-santurde",
+    "nombre": "Residencia de Jesús Obrero",
+    "tipo": "casa_senorial",
+    "lat": 42.389992,
+    "lon": -2.98045,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/santurde-de-rioja-residencia-de-jesus.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ DEL FUNDADOR 14)",
+        "id": "1733176WM0913S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1733176WM0913S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/100219141"
+    ],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Santurdejo)",
+    "municipio": "Santurdejo",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-jorge-santurdejo",
+    "nombre": "Iglesia de San Jorge (Santurdejo)",
+    "tipo": "iglesia",
+    "lat": 42.377776,
+    "lon": -2.954489,
+    "fuentes": [
+      {
+        "fuente": "santurdejo.es",
+        "id": null,
+        "url": "https://www.santurdejo.es/turismo/patrimonio/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/07/santurdejo-iglesia-de-san-jorge.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/100219141",
+        "url": "https://www.openstreetmap.org/way/100219141",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Catastro (CL LA IGLESIA 1)",
+        "id": "3819609WM0931N",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3819609WM0931N",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
     "osm": [
       "way/78510406"
     ],
@@ -3158,6 +4855,59 @@
     "por_revisar": true,
     "ruinas": false,
     "osm": [
+      "way/285569747"
+    ],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Uruñuela)",
+    "municipio": "Uruñuela",
+    "estilos": [],
+    "siglos": [],
+    "id": "ermita-patrocinio-urunuela",
+    "nombre": "Ermita de Nuestra Señora del Patrocinio",
+    "tipo": "ermita",
+    "lat": 42.43855,
+    "lon": -2.71007,
+    "fuentes": [
+      {
+        "fuente": "aytourunuela.larioja.org",
+        "id": null,
+        "url": "https://aytourunuela.larioja.org/urunuela/patrimonio/ermita-de-nuestra-senora-del-patrocinio",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/urunuela-ermita-del-patrocinio.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PS DE LA ERMITA 1(A), uso religioso)",
+        "id": "3986205WM2938F",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3986205WM2938F",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/285569747",
+        "url": "https://www.openstreetmap.org/way/285569747",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
       "way/1324546908"
     ],
     "comarca": "Ezcaray",
@@ -3188,6 +4938,188 @@
         "fuente": "Catastro (PZ DON PEDRO GONZALO DEL RIO 3)",
         "id": "4552802VM9845S",
         "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4552802VM9845S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Villalobar de Rioja)",
+    "municipio": "Villalobar de Rioja",
+    "estilos": [],
+    "siglos": [],
+    "id": "casa-solariega-villalobar",
+    "nombre": "Casa solariega de la Avenida Villa Alfovare",
+    "tipo": "casa_senorial",
+    "lat": 42.4906,
+    "lon": -2.96449,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2025/10/villalobar-de-rioja-casa-solariega.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (AV VILLA ALFOVARE 20)",
+        "id": "2944619WN0024S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2944619WN0024S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Nájera",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Villar de Torre)",
+    "municipio": "Villar de Torre",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-asuncion-villar-de-torre",
+    "nombre": "Iglesia de Nuestra Señora de la Asunción (Villar de Torre)",
+    "tipo": "iglesia",
+    "lat": 42.37062,
+    "lon": -2.8665,
+    "fuentes": [
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/05/villar-de-torre.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ AYUNTAMIENTO 18, uso religioso)",
+        "id": "1212001WM1911S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1212001WM1911S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [
+      "way/102625977"
+    ],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Villarta-Quintana)",
+    "municipio": "Villarta-Quintana",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-santa-maria-villarta",
+    "nombre": "Iglesia de Santa María (Villarta)",
+    "tipo": "iglesia",
+    "lat": 42.43269,
+    "lon": -3.04573,
+    "fuentes": [
+      {
+        "fuente": "villarta-quintana.com",
+        "id": null,
+        "url": "https://www.villarta-quintana.com/Que-Visitar/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/05/villarta-quintana.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (PZ IGLESIA 2, uso religioso)",
+        "id": "6380101VM9968S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6380101VM9968S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/102625977",
+        "url": "https://www.openstreetmap.org/way/102625977",
+        "licencia": "ODbL"
+      }
+    ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "motivo": "ficha añadida en el cotejo municipal (Villarta-Quintana)",
+    "municipio": "Villarta-Quintana",
+    "estilos": [],
+    "siglos": [],
+    "id": "iglesia-san-roman-quintanar",
+    "nombre": "Iglesia de San Román (Quintanar de Rioja)",
+    "tipo": "iglesia",
+    "lat": 42.40822,
+    "lon": -3.0946,
+    "fuentes": [
+      {
+        "fuente": "villarta-quintana.com",
+        "id": null,
+        "url": "https://www.villarta-quintana.com/Que-Visitar/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "blog Por La Rioja",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/03/quintanar-de-rioja-villarta-quintana.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Catastro (CL CERRO-QUINTANAR 24, uso religioso)",
+        "id": "2352902VM9925S",
+        "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2352902VM9925S",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      },
+      {
+        "fuente": "blog Por La Rioja (coordenadas 42.408224,-3.094673)",
+        "id": null,
+        "url": "https://porlarioja.blogspot.com/2021/03/quintanar-de-rioja-villarta-quintana.html",
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]

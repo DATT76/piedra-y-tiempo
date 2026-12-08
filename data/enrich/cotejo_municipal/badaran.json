@@ -1,0 +1,101 @@
+{
+ "municipio": "Badarán",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytobadaran.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/badaranlarioja"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.badaran.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://aytobadaran.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/badaranlarioja",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://aytobadaran.larioja.org/badaran/arte",
+   "tipo": "web municipal: arte",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Badarán",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Expectación",
+   "accion": "existe",
+   "id": "osm-w-95221930",
+   "fuentes": [
+    "https://aytobadaran.larioja.org/badaran/arte"
+   ],
+   "nota": "s. XVII; retablo de 1701-1705: coincide"
+  },
+  {
+   "nombre": "Casa palacio de los Torrecilla Manso",
+   "accion": "alta",
+   "id": "casa-palacio-badaran",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/badaran-casa-palacio.html"
+   ],
+   "nota": "Edificio del s. XVII de dos plantas de mampostería con sillería en las esquinas y escudo de los Torrecilla Manso (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5907001WM1950N (calle del Obispo, 1), 42.36674,-2.80851. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de la calle Nueva, 1",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/badaran-casa.html"
+   ],
+   "nota": "sin fecha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-palacio-badaran",
+   "nombre": "Casa palacio de los Torrecilla Manso",
+   "tipo": "casa_senorial",
+   "lat": 42.36674,
+   "lon": -2.80851,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/badaran-casa-palacio.html"
+   ],
+   "nota": "Edificio del s. XVII de dos plantas de mampostería con sillería en las esquinas y escudo de los Torrecilla Manso (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5907001WM1950N (calle del Obispo, 1), 42.36674,-2.80851. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/badaran-casa-palacio.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL OBISPO 1)",
+     "id": "5907001WM1950N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5907001WM1950N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

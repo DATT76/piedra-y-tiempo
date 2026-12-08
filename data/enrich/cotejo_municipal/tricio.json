@@ -1,0 +1,67 @@
+{
+ "municipio": "Tricio",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "facebook": "https://www.facebook.com/579363518885143 (sin confirmar: agregador)",
+   "otras": "Sede electrónica: https://tricio.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org); Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://www.facebook.com/579363518885143",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "(sin web municipal en el Excel)",
+   "tipo": "web municipal",
+   "leida": false
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Tricio",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Basílica de Santa María de Arcos",
+   "accion": "existe",
+   "id": "Q16489562",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2022/04/tricio-ermita-de-santa-maria-de-los.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia de San Miguel (Tricio)",
+   "accion": "correccion",
+   "id": "osm-n-13410845565",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/tricio-iglesia-de-san-miguel.html"
+   ],
+   "nota": "el nombre de OSM («Iglesia de Tricio») no da la advocación"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "osm-n-13410845565",
+   "motivo": "el nombre de OSM («Iglesia de Tricio») no da la advocación",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/tricio-iglesia-de-san-miguel.html"
+   ],
+   "set": {
+    "nombre": "Iglesia de San Miguel (Tricio)"
+   }
+  }
+ ]
+}

@@ -4,7 +4,7 @@ sys.path.insert(0,os.path.dirname(__file__))
 from skel import skel
 OUT=os.path.dirname(os.path.abspath(__file__))+'/..'
 class M:
-    def __init__(s,mun,tanda='1'): s.d=skel(mun,tanda)
+    def __init__(s,mun,tanda=None): s.d=skel(mun,tanda or os.environ.get('TANDA','1'))
     def src(s,url,tipo,leida=True,nota=None):
         x={'url':url,'tipo':tipo,'leida':leida}
         if nota:x['nota']=nota

@@ -1,0 +1,103 @@
+{
+ "municipio": "Tormantos",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.tormantos.es/",
+  "redes": {
+   "otras": "Sede electrónica: https://tormantos.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.tormantos.org"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://www.tormantos.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.tormantos.es/portfolio-item/iglesia-parroquial-de-san-esteban/",
+   "tipo": "web municipal: iglesia",
+   "leida": true
+  },
+  {
+   "url": "https://www.tormantos.es/portfolio-item/palacio-de-don-ruy-lopez-davalos/",
+   "tipo": "web municipal: palacio",
+   "leida": true
+  },
+  {
+   "url": "https://www.tormantos.es/portfolio-item/la-torre-de-tormantos/",
+   "tipo": "web municipal: torre",
+   "leida": true
+  },
+  {
+   "url": "https://www.tormantos.es/historia/",
+   "tipo": "web municipal: historia",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Tormantos",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Esteban",
+   "accion": "correccion",
+   "id": "osm-n-13449134139",
+   "fuentes": [
+    "https://www.tormantos.es/portfolio-item/iglesia-parroquial-de-san-esteban/",
+    "https://www.tormantos.es/historia/"
+   ],
+   "nota": "nombre truncado en OSM («San Esteb»); se añade el s. XVIII (retablo barroco y torre nueva de 1772-1804)"
+  },
+  {
+   "nombre": "Palacio de Ruy López Dávalos (s. XV)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.tormantos.es/portfolio-item/palacio-de-don-ruy-lopez-davalos/",
+    "https://porlarioja.blogspot.com/2021/04/tormantos.html"
+   ],
+   "nota": "confirmado por la web municipal, pero el punto del blog cae en una vivienda de 1920 (calle Medio, 5) y no hay dirección"
+  },
+  {
+   "nombre": "Arco (1738, antigua capilla de San Sebastián)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.tormantos.es/historia/"
+   ],
+   "nota": "citado por la web municipal, sin ubicación"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "osm-n-13449134139",
+   "motivo": "nombre truncado en OSM («San Esteb»); se añade el s. XVIII (retablo barroco y torre nueva de 1772-1804)",
+   "src": [
+    "https://www.tormantos.es/portfolio-item/iglesia-parroquial-de-san-esteban/",
+    "https://www.tormantos.es/historia/"
+   ],
+   "set": {
+    "nombre": "Iglesia de San Esteban"
+   },
+   "datacion": {
+    "siglos": [
+     16,
+     18
+    ],
+    "estilos": [],
+    "conf": "alta",
+    "src": [
+     "https://www.tormantos.es/portfolio-item/iglesia-parroquial-de-san-esteban/",
+     "https://www.tormantos.es/historia/"
+    ],
+    "nota": "Construida en el s. XVI sobre otra románica; retablos barrocos del XVIII; la torre nueva se decidió en 1772 y se terminó en 1804 (web municipal)."
+   }
+  }
+ ]
+}

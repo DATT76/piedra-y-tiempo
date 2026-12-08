@@ -1,0 +1,101 @@
+{
+ "municipio": "Castroviejo",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://castroviejo.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org); Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "(sin web municipal en el Excel)",
+   "tipo": "web municipal",
+   "leida": false
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Castroviejo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Ildefonso",
+   "accion": "correccion",
+   "id": "osm-w-96073934",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/castroviejo-iglesia-de-san-ildefonso.html"
+   ],
+   "nota": "el blog la da de la segunda mitad del s. XVI con torre acabada en el XVIII; la ficha (Wikipedia) decía s. XVII"
+  },
+  {
+   "nombre": "Ermita de las Santitas",
+   "accion": "correccion",
+   "id": "osm-n-11480959521",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/castroviejo-ermita-de-las-santitas.html"
+   ],
+   "nota": "el blog la data en el s. XVIII; la ficha (Wikipedia) decía s. XVI"
+  },
+  {
+   "nombre": "Presa del río Yalde",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/castroviejo.html"
+   ],
+   "nota": "2004"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "osm-w-96073934",
+   "motivo": "el blog la da de la segunda mitad del s. XVI con torre acabada en el XVIII; la ficha (Wikipedia) decía s. XVII",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/castroviejo-iglesia-de-san-ildefonso.html"
+   ],
+   "set": {
+    "segun": {
+     "es": "Según algunas fuentes, del s. XVII; según otras, de la segunda mitad del s. XVI, con la torre acabada en el XVIII.",
+     "en": "According to some sources, 17th century; according to others, second half of the 16th century, with the tower finished in the 18th.",
+     "fr": "Selon certaines sources, du XVIIe siècle ; selon d’autres, de la seconde moitié du XVIe siècle, avec la tour achevée au XVIIIe."
+    }
+   },
+   "datacion": {
+    "siglos": [
+     16,
+     17,
+     18
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/07/castroviejo-iglesia-de-san-ildefonso.html",
+     "https://es.wikipedia.org/wiki/Castroviejo"
+    ],
+    "nota": "Templo de sillería y mampostería de la segunda mitad del s. XVI con torre acabada en el XVIII y retablos barrocos (blog Por La Rioja); Wikipedia lo da del s. XVII."
+   }
+  },
+  {
+   "id": "osm-n-11480959521",
+   "motivo": "el blog la data en el s. XVIII; la ficha (Wikipedia) decía s. XVI",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/castroviejo-ermita-de-las-santitas.html"
+   ],
+   "set": {
+    "nombre": "Ermita de las Santitas",
+    "segun": {
+     "es": "Según algunas fuentes, del s. XVI; según otras, del s. XVIII.",
+     "en": "According to some sources, 16th century; according to others, 18th century.",
+     "fr": "Selon certaines sources, du XVIe siècle ; selon d’autres, du XVIIIe siècle."
+    }
+   }
+  }
+ ]
+}

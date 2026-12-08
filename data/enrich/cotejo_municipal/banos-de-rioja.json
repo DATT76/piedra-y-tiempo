@@ -1,0 +1,140 @@
+{
+ "municipio": "Baños de Rioja",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytobanosderioja.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.banosderioja.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytobanosderioja.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytobanosderioja.larioja.org/banos-de-rioja/arte/iglesia-parroquial-de-la-magdalena",
+   "tipo": "web municipal: iglesia",
+   "leida": true
+  },
+  {
+   "url": "https://aytobanosderioja.larioja.org/banos-de-rioja/arte/torre-fuerte",
+   "tipo": "web municipal: torre fuerte",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Baños+de+Rioja",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Magdalena",
+   "accion": "alta",
+   "id": "iglesia-magdalena-banos-de-rioja",
+   "fuentes": [
+    "https://aytobanosderioja.larioja.org/banos-de-rioja/arte/iglesia-parroquial-de-la-magdalena",
+    "https://porlarioja.blogspot.com/2025/07/banos-de-rioja-iglesia-de-la-magdalena.html"
+   ],
+   "nota": "Iglesia parroquial de sillería que aprovecha elementos de un templo románico del s. XIII (pila bautismal románica del XIII), con ampliaciones y reformas en los ss. XV, XVI y XVII; retablo mayor del XVII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religi"
+  },
+  {
+   "nombre": "Torreón de Baños de Rioja",
+   "accion": "correccion",
+   "id": "Q56189995",
+   "fuentes": [
+    "https://aytobanosderioja.larioja.org/banos-de-rioja/arte/torre-fuerte",
+    "https://porlarioja.blogspot.com/2025/03/banos-de-rioja.html"
+   ],
+   "nota": "la ficha anotaba una inconsistencia (finales del s. XIII / hacia 1200); la web municipal la fecha en el s. XIII y la describe como prototipo de torre gótica de la región"
+  },
+  {
+   "nombre": "Ermita del Pilar",
+   "accion": "existe",
+   "id": "osm-w-1052828192",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/banos-de-rioja-ermita-del-pilar.html"
+   ],
+   "nota": "sin fecha en las fuentes"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-magdalena-banos-de-rioja",
+   "nombre": "Iglesia de la Magdalena",
+   "tipo": "iglesia",
+   "lat": 42.512188,
+   "lon": -2.945292,
+   "siglos": [
+    13,
+    15,
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://aytobanosderioja.larioja.org/banos-de-rioja/arte/iglesia-parroquial-de-la-magdalena",
+    "https://porlarioja.blogspot.com/2025/07/banos-de-rioja-iglesia-de-la-magdalena.html"
+   ],
+   "nota": "Iglesia parroquial de sillería que aprovecha elementos de un templo románico del s. XIII (pila bautismal románica del XIII), con ampliaciones y reformas en los ss. XV, XVI y XVII; retablo mayor del XVII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 4668201WN0046N (calle Mayor, 7 D), 42.512188,-2.945292, donde cae el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "aytobanosderioja.larioja.org",
+     "id": null,
+     "url": "https://aytobanosderioja.larioja.org/banos-de-rioja/arte/iglesia-parroquial-de-la-magdalena",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/banos-de-rioja-iglesia-de-la-magdalena.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 7(D), uso religioso)",
+     "id": "4668201WN0046N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4668201WN0046N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.512102,-2.945287)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/banos-de-rioja-iglesia-de-la-magdalena.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q56189995",
+   "motivo": "la ficha anotaba una inconsistencia (finales del s. XIII / hacia 1200); la web municipal la fecha en el s. XIII y la describe como prototipo de torre gótica de la región",
+   "src": [
+    "https://aytobanosderioja.larioja.org/banos-de-rioja/arte/torre-fuerte",
+    "https://porlarioja.blogspot.com/2025/03/banos-de-rioja.html"
+   ],
+   "datacion": {
+    "siglos": [
+     13
+    ],
+    "estilos": [
+     "gótico"
+    ],
+    "conf": "alta",
+    "src": [
+     "https://aytobanosderioja.larioja.org/banos-de-rioja/arte/torre-fuerte",
+     "https://porlarioja.blogspot.com/2025/03/banos-de-rioja.html"
+    ],
+    "nota": "Torre medieval del s. XIII, prototipo de torre gótica en la región (web municipal); 19 m de altura y muros de 1,60 m; restaurada en 2004 como alojamiento turístico (blog Por La Rioja)."
+   }
+  }
+ ]
+}

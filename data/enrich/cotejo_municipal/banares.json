@@ -1,0 +1,93 @@
+{
+ "municipio": "Bañares",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytobanares.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/BanaresInforma",
+   "instagram": "https://www.instagram.com/banaresinforma",
+   "youtube": "https://www.youtube.com/channel/UCCPogEnEGGDF8rhZyMV0Yvg"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.banares.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://aytobanares.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/BanaresInforma",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/banaresinforma",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCCPogEnEGGDF8rhZyMV0Yvg",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://aytobanares.larioja.org/turismo/iglesia-parroquial-la-santa-cruz",
+   "tipo": "web municipal: iglesia",
+   "leida": true
+  },
+  {
+   "url": "https://aytobanares.larioja.org/turismo/ermita",
+   "tipo": "web municipal: ermita",
+   "leida": true
+  },
+  {
+   "url": "https://aytobanares.larioja.org/turismo/castillo",
+   "tipo": "web municipal: castillo",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Bañares",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa Cruz",
+   "accion": "existe",
+   "id": "Q43094155",
+   "fuentes": [
+    "https://aytobanares.larioja.org/turismo/iglesia-parroquial-la-santa-cruz"
+   ],
+   "nota": "gótica, comenzada hacia 1490: coincide"
+  },
+  {
+   "nombre": "Ermita de Santa María la Antigua",
+   "accion": "existe",
+   "id": "Q22829854",
+   "fuentes": [
+    "https://aytobanares.larioja.org/turismo/ermita"
+   ],
+   "nota": "románico del s. XII, trasladada en 1975: coincide"
+  },
+  {
+   "nombre": "Castillo de Bañares",
+   "accion": "existe",
+   "id": "Q107157331",
+   "fuentes": [
+    "https://aytobanares.larioja.org/turismo/castillo"
+   ],
+   "nota": "ss. XIV-XV, en ruinas: coincide"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

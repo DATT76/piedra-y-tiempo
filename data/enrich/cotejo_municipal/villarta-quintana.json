@@ -1,0 +1,158 @@
+{
+ "municipio": "Villarta-Quintana",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.villarta-quintana.com/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.villartaquintana.org; Web en Guía de la Comunicación: aytovillartaquintana.larioja.org (distinta; se mantiene la verificada)."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://www.villarta-quintana.com/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.villarta-quintana.com/Que-Visitar/",
+   "tipo": "web municipal: qué visitar",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Villarta-Quintana",
+   "tipo": "blog Por La Rioja (incluye Quintana y Quintanar)",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María (Villarta)",
+   "accion": "alta",
+   "id": "iglesia-santa-maria-villarta",
+   "fuentes": [
+    "https://www.villarta-quintana.com/Que-Visitar/",
+    "https://porlarioja.blogspot.com/2021/05/villarta-quintana.html"
+   ],
+   "nota": "Iglesia del s. XVIII de sillería bien escuadrada, con torre de cuatro cuerpos cuyos dos últimos son de 1960 (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6380101VM9968S (plaza de la Iglesia, 2), 42.43269,-3.04573; templo OSM way/102625977 a 24 m"
+  },
+  {
+   "nombre": "Iglesia de San Román (Quintanar de Rioja)",
+   "accion": "alta",
+   "id": "iglesia-san-roman-quintanar",
+   "fuentes": [
+    "https://www.villarta-quintana.com/Que-Visitar/",
+    "https://porlarioja.blogspot.com/2021/03/quintanar-de-rioja-villarta-quintana.html"
+   ],
+   "nota": "Iglesia de mampostería y sillarejo de la aldea de Quintanar: cabecera del s. XV y resto del XVII, con torre del XX (blog Por La Rioja); la web municipal la describe como iniciada en el s. XV y terminada hacia 1703. Coordenadas: centroide de la parcela catastral de uso religioso 2352902VM9925S (calle"
+  },
+  {
+   "nombre": "Ermita de San Esteban (Quintana)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/03/quintana-villarta-quintana.html",
+    "https://www.villarta-quintana.com/Que-Visitar/"
+   ],
+   "nota": "construida en el s. XIX aprovechando muros del XVII"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-santa-maria-villarta",
+   "nombre": "Iglesia de Santa María (Villarta)",
+   "tipo": "iglesia",
+   "lat": 42.43269,
+   "lon": -3.04573,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://www.villarta-quintana.com/Que-Visitar/",
+    "https://porlarioja.blogspot.com/2021/05/villarta-quintana.html"
+   ],
+   "nota": "Iglesia del s. XVIII de sillería bien escuadrada, con torre de cuatro cuerpos cuyos dos últimos son de 1960 (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6380101VM9968S (plaza de la Iglesia, 2), 42.43269,-3.04573; templo OSM way/102625977 a 24 m.",
+   "fuentes": [
+    {
+     "fuente": "villarta-quintana.com",
+     "id": null,
+     "url": "https://www.villarta-quintana.com/Que-Visitar/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/05/villarta-quintana.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ IGLESIA 2, uso religioso)",
+     "id": "6380101VM9968S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6380101VM9968S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/102625977",
+     "url": "https://www.openstreetmap.org/way/102625977",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/102625977"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "iglesia-san-roman-quintanar",
+   "nombre": "Iglesia de San Román (Quintanar de Rioja)",
+   "tipo": "iglesia",
+   "lat": 42.40822,
+   "lon": -3.0946,
+   "siglos": [
+    15,
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://www.villarta-quintana.com/Que-Visitar/",
+    "https://porlarioja.blogspot.com/2021/03/quintanar-de-rioja-villarta-quintana.html"
+   ],
+   "nota": "Iglesia de mampostería y sillarejo de la aldea de Quintanar: cabecera del s. XV y resto del XVII, con torre del XX (blog Por La Rioja); la web municipal la describe como iniciada en el s. XV y terminada hacia 1703. Coordenadas: centroide de la parcela catastral de uso religioso 2352902VM9925S (calle Cerro, Quintanar, 24), 42.40822,-3.0946, donde cae el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "villarta-quintana.com",
+     "id": null,
+     "url": "https://www.villarta-quintana.com/Que-Visitar/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/03/quintanar-de-rioja-villarta-quintana.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL CERRO-QUINTANAR 24, uso religioso)",
+     "id": "2352902VM9925S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2352902VM9925S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.408224,-3.094673)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/03/quintanar-de-rioja-villarta-quintana.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

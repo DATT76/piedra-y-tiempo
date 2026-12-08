@@ -1,0 +1,51 @@
+{
+ "municipio": "Villarejo",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytovillarejo.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.ayuntamientodevillarejo.org/; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytovillarejo.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytovillarejo.larioja.org/",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "sin información de patrimonio"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Villarejo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Concepción (ss. XVII-XIX)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/villarejo.html"
+   ],
+   "nota": "el punto del blog cae en un solar sin edificar y no hay templo en OSM"
+  },
+  {
+   "nombre": "Ermita de Santa Ana (s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/villarejo-ermita-de-santa-ana.html"
+   ],
+   "nota": "punto en parcela agraria, sin edificio en OSM ni en Catastro"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

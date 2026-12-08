@@ -1,0 +1,96 @@
+{
+ "municipio": "Cárdenas",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://cardenas.sedelectronica.es/info.0",
+  "redes": {
+   "otras": "Sede electrónica: https://cardenas.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://cardenas.sedelectronica.es/info.0; Solo sede electrónica (Gestiona) localizada; Web tomada de la Guía de la Comunicación (cardenas.sedelectronica.es) y verificada (200). Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://cardenas.sedelectronica.es/info.0",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://cardenas.sedelectronica.es/info.0",
+   "tipo": "web municipal",
+   "leida": true,
+   "nota": "sede electrónica sin información de patrimonio"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Cárdenas",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Asunción (Cárdenas)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-cardenas",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/cardenas.html"
+   ],
+   "nota": "Iglesia de sillería y mampostería de los ss. XVI y XVII, con altar mayor de mediados del XVII; la torre actual es de 1988-1989 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9315303WM1991N, 42.37428,-2.76645; templo OSM way/95858712 a 9 m del punto del blog. Una"
+  },
+  {
+   "nombre": "Ermita de la Virgen del Pilar",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/cardenas-ermita-de-la-virgen-del-pilar.html"
+   ],
+   "nota": "1993-1995 (ya excluida)"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-asuncion-cardenas",
+   "nombre": "Iglesia de la Asunción (Cárdenas)",
+   "tipo": "iglesia",
+   "lat": 42.37428,
+   "lon": -2.76645,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/04/cardenas.html"
+   ],
+   "nota": "Iglesia de sillería y mampostería de los ss. XVI y XVII, con altar mayor de mediados del XVII; la torre actual es de 1988-1989 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9315303WM1991N, 42.37428,-2.76645; templo OSM way/95858712 a 9 m del punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/04/cardenas.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL LUIS MERINO 1, uso religioso)",
+     "id": "9315303WM1991N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9315303WM1991N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/95858712",
+     "url": "https://www.openstreetmap.org/way/95858712",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/95858712"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

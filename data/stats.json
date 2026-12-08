@@ -1,40 +1,40 @@
 {
- "total": 525,
+ "total": 567,
  "por_tipo": [
   [
-   "ermita",
-   167
+   "iglesia",
+   182
   ],
   [
-   "iglesia",
-   166
+   "ermita",
+   171
   ],
   [
    "palacio",
-   33
+   42
+  ],
+  [
+   "casa_senorial",
+   40
   ],
   [
    "cruz_rollo",
    33
   ],
   [
-   "casa_senorial",
-   28
-  ],
-  [
    "castillo",
-   27
+   28
   ],
   [
    "monasterio",
    14
   ],
   [
-   "torre",
+   "puente",
    13
   ],
   [
-   "puente",
+   "torre",
    12
   ],
   [
@@ -69,23 +69,23 @@
  "por_estilo": [
   [
    "barroco",
-   82
+   86
   ],
   [
    "gótico",
-   51
+   56
   ],
   [
    "románico",
-   48
+   49
   ],
   [
    "renacentista",
-   31
+   32
   ],
   [
    "clasicista",
-   10
+   12
   ],
   [
    "mozárabe",
@@ -116,7 +116,7 @@
    1
   ]
  ],
- "sin_estilo": 324,
+ "sin_estilo": 356,
  "por_siglo": [
   [
    5,
@@ -144,34 +144,34 @@
   ],
   [
    12,
-   46
+   47
   ],
   [
    13,
-   54
+   56
   ],
   [
    14,
-   36
+   37
   ],
   [
    15,
-   59
+   66
   ],
   [
    16,
-   212
+   228
   ],
   [
    17,
-   147
+   173
   ],
   [
    18,
-   185
+   212
   ]
  ],
- "sin_siglo": 32,
+ "sin_siglo": 31,
  "por_comarca": [
   [
    "Haro",
@@ -182,20 +182,20 @@
    88
   ],
   [
+   "Santo Domingo de la Calzada",
+   60
+  ],
+  [
+   "Nájera",
+   54
+  ],
+  [
    "Arnedo",
    45
   ],
   [
    "Anguiano",
    40
-  ],
-  [
-   "Santo Domingo de la Calzada",
-   37
-  ],
-  [
-   "Nájera",
-   35
   ],
   [
    "Ezcaray",
@@ -225,7 +225,7 @@
  "proteccion": [
   [
    "ninguna",
-   385
+   427
   ],
   [
    "BIC",
@@ -233,8 +233,8 @@
   ]
  ],
  "con_foto": 173,
- "por_revisar": 324,
- "municipios_con_piezas": 141,
+ "por_revisar": 356,
+ "municipios_con_piezas": 150,
  "con_en": 0,
  "con_fr": 0,
  "fuente_principal": [
@@ -248,7 +248,7 @@
   ],
   [
    "blog Por La Rioja",
-   28
+   51
   ],
   [
    "Mancomunidad Rioja Alta",
@@ -256,6 +256,10 @@
   ],
   [
    "ezcaray.org",
+   7
+  ],
+  [
+   "Wikipedia (es)",
    7
   ],
   [
@@ -271,11 +275,11 @@
    3
   ],
   [
-   "Hispania Nostra – Lista Roja",
+   "aytocanias.larioja.org",
    2
   ],
   [
-   "Wikipedia (es)",
+   "Hispania Nostra – Lista Roja",
    2
   ],
   [
@@ -287,11 +291,35 @@
    2
   ],
   [
+   "villarta-quintana.com",
+   2
+  ],
+  [
    "Ayuntamiento de Ábalos (guía histórica y turística)",
    2
   ],
   [
    "Ayuntamiento de Albelda de Iregua",
+   1
+  ],
+  [
+   "aytobanosderioja.larioja.org",
+   1
+  ],
+  [
+   "aytobobadilla.larioja.org",
+   1
+  ],
+  [
+   "camprovin.com",
+   1
+  ],
+  [
+   "aytocanillasderiotuerto.larioja.org",
+   1
+  ],
+  [
+   "aytocastanaresderioja.larioja.org",
    1
   ],
   [
@@ -315,11 +343,31 @@
    1
   ],
   [
+   "herramelluri.es",
+   1
+  ],
+  [
+   "huercanos.org",
+   1
+  ],
+  [
    "Hispania Nostra – Lista Verde",
    1
   ],
   [
+   "najera.es",
+   1
+  ],
+  [
    "ochanduri.es",
+   1
+  ],
+  [
+   "santurdejo.es",
+   1
+  ],
+  [
+   "aytourunuela.larioja.org",
    1
   ],
   [
@@ -370,23 +418,23 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 494,
+  "con_consulta_individual": 536,
   "confianza": [
    [
     "media",
-    311
+    326
    ],
    [
     "alta",
-    168
+    196
    ],
    [
     "baja",
-    15
+    14
    ]
   ],
-  "siglo_y_estilo": 201,
-  "solo_siglo": 292,
-  "sin_siglo": 32
+  "siglo_y_estilo": 211,
+  "solo_siglo": 325,
+  "sin_siglo": 31
  }
 }

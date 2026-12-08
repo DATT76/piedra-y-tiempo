@@ -1,0 +1,157 @@
+{
+ "municipio": "Grañón",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.granon.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Ayuntamiento-Granon/100080778010103",
+   "instagram": "https://www.instagram.com/ayuntamiento_granon"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.granon.org"
+ },
+ "fichas_previas": 4,
+ "fuentes": [
+  {
+   "url": "https://www.granon.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/people/Ayuntamiento-Granon/100080778010103",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ayuntamiento_granon",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://granon.es/iglesia-parroquial-san-juan-bautista/",
+   "tipo": "web municipal: iglesia",
+   "leida": true
+  },
+  {
+   "url": "https://granon.es/ermita-de-nuestra-senora-del-carrasquedo/",
+   "tipo": "web municipal: Carrasquedo",
+   "leida": true
+  },
+  {
+   "url": "https://granon.es/ermita-de-los-judios/",
+   "tipo": "web municipal: ermita de los Judíos",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Grañón",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Juan Bautista",
+   "accion": "correccion",
+   "id": "Q99669069",
+   "fuentes": [
+    "https://granon.es/iglesia-parroquial-san-juan-bautista/"
+   ],
+   "nota": "la web municipal añade la sacristía nueva y la torre de los ss. XVII y XVIII"
+  },
+  {
+   "nombre": "Ermita de Carrasquedo",
+   "accion": "existe",
+   "id": "osm-n-2330805599",
+   "fuentes": [
+    "https://granon.es/ermita-de-nuestra-senora-del-carrasquedo/"
+   ],
+   "nota": "barroca de finales del s. XVII: coincide"
+  },
+  {
+   "nombre": "Ermita de los Judíos",
+   "accion": "existe",
+   "id": "osm-w-97899803",
+   "fuentes": [
+    "https://granon.es/ermita-de-los-judios/"
+   ],
+   "nota": "crucero plateresco; retablo de 1540: coincide"
+  },
+  {
+   "nombre": "Casa señorial de la Calle Caño, 13",
+   "accion": "alta",
+   "id": "casa-senorial-calle-cano-13-granon",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/granon-casa-senorial.html"
+   ],
+   "nota": "Edificio de sillería y sillarejo del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 7899857VM9979N (calle del Caño, 13), 42.450085,-3.026563; el Catastro da 2020 como año de construcción, probablemente por rehabilitación. Una sola fuente."
+  },
+  {
+   "nombre": "Cruz de los Valientes",
+   "accion": "existe",
+   "id": "osm-n-7757619829",
+   "fuentes": [],
+   "nota": "sin fecha en las fuentes"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-senorial-calle-cano-13-granon",
+   "nombre": "Casa señorial de la Calle Caño, 13",
+   "tipo": "casa_senorial",
+   "lat": 42.450085,
+   "lon": -3.026563,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/granon-casa-senorial.html"
+   ],
+   "nota": "Edificio de sillería y sillarejo del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 7899857VM9979N (calle del Caño, 13), 42.450085,-3.026563; el Catastro da 2020 como año de construcción, probablemente por rehabilitación. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/granon-casa-senorial.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL DEL CAÑO 13)",
+     "id": "7899857VM9979N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7899857VM9979N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q99669069",
+   "motivo": "la web municipal añade la sacristía nueva y la torre de los ss. XVII y XVIII",
+   "src": [
+    "https://granon.es/iglesia-parroquial-san-juan-bautista/"
+   ],
+   "datacion": {
+    "siglos": [
+     15,
+     16,
+     17,
+     18
+    ],
+    "estilos": [],
+    "conf": "alta",
+    "src": [
+     "https://granon.es/iglesia-parroquial-san-juan-bautista/"
+    ],
+    "nota": "Construida entre los ss. XV y XVI; sacristía nueva y torre de los ss. XVII y XVIII; pila bautismal del s. XII del primitivo monasterio de San Juan; retablo mayor hacia 1541 (Juan de Beaugrant) (web municipal)."
+   }
+  }
+ ]
+}

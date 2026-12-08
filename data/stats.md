@@ -1,17 +1,17 @@
 # Estadísticas
 
-Total: 525
+Total: 567
 
 ## Tipo
-- ermita: 167
-- iglesia: 166
-- palacio: 33
+- iglesia: 182
+- ermita: 171
+- palacio: 42
+- casa_senorial: 40
 - cruz_rollo: 33
-- casa_senorial: 28
-- castillo: 27
+- castillo: 28
 - monasterio: 14
-- torre: 13
-- puente: 12
+- puente: 13
+- torre: 12
 - muralla_puerta: 9
 - santuario: 6
 - capilla: 5
@@ -20,12 +20,12 @@ Total: 525
 - catedral: 3
 - colegiata: 1
 
-## Estilo (solo 201 tienen estilo)
-- barroco: 82
-- gótico: 51
-- románico: 48
-- renacentista: 31
-- clasicista: 10
+## Estilo (solo 211 tienen estilo)
+- barroco: 86
+- gótico: 56
+- románico: 49
+- renacentista: 32
+- clasicista: 12
 - mozárabe: 3
 - mudéjar: 3
 - neoclásico: 3
@@ -34,28 +34,28 @@ Total: 525
 - plateresco: 1
 - paleocristiano: 1
 
-## Siglo (32 sin siglo)
+## Siglo (31 sin siglo)
 - s. 5: 1
 - s. 6: 4
 - s. 7: 3
 - s. 9: 3
 - s. 10: 15
 - s. 11: 9
-- s. 12: 46
-- s. 13: 54
-- s. 14: 36
-- s. 15: 59
-- s. 16: 212
-- s. 17: 147
-- s. 18: 185
+- s. 12: 47
+- s. 13: 56
+- s. 14: 37
+- s. 15: 66
+- s. 16: 228
+- s. 17: 173
+- s. 18: 212
 
 ## Comarca (aprox.)
 - Haro: 130
 - Logroño: 88
+- Santo Domingo de la Calzada: 60
+- Nájera: 54
 - Arnedo: 45
 - Anguiano: 40
-- Santo Domingo de la Calzada: 37
-- Nájera: 35
 - Ezcaray: 35
 - Camero Nuevo: 33
 - Camero Viejo: 32
@@ -64,10 +64,10 @@ Total: 525
 - Alfaro: 11
 
 ## Protección
-- ninguna: 385
+- ninguna: 427
 - BIC: 140
 
-Con foto: 173 · por_revisar: 324 · municipios con piezas: 141/174 · nombre EN: 0 · nombre FR: 0
+Con foto: 173 · por_revisar: 356 · municipios con piezas: 150/174 · nombre EN: 0 · nombre FR: 0
 
 ## Licencias de foto
 - CC BY-SA 4.0: 90
@@ -82,6 +82,6 @@ Con foto: 173 · por_revisar: 324 · municipios con piezas: 141/174 · nombre EN
 - CC BY 4.0: 1
 
 ## Enriquecimiento (consulta individual)
-- piezas con datación consultada una a una: 494 (confianza: media 311, alta 168, baja 15)
-- con siglo y estilo: 201 · solo siglo: 292 · sin siglo: 32
+- piezas con datación consultada una a una: 536 (confianza: media 326, alta 196, baja 14)
+- con siglo y estilo: 211 · solo siglo: 325 · sin siglo: 31
 - por_revisar queda activo si falta siglo o estilo documentado, o la confianza es baja

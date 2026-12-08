@@ -1612,14 +1612,72 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Alesanco",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-consistorial-alesanco",
+  "nombre": "Casa consistorial de Alesanco",
+  "tipo": "palacio",
+  "lat": 42.414,
+  "lon": -2.81731,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/alesanco-ayuntamiento.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ CONSTITUCION 6)",
+    "id": "5059401WM1955N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5059401WM1955N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alesanco-ayuntamiento.html"
+   ],
+   "nota": "Edificio de ladrillo del s. XVIII en la plaza de la Constitución, 6 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5059401WM1955N (plaza de la Constitución, 6), 42.414,-2.81731. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q106595873",
   "nombre": "Ermita de la Virgen del Prado",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "ermita",
   "estilos": [],
-  "siglos": [],
-  "fecha_fuente": "consulta individual (baja): porlarioja.blogspot.com",
+  "siglos": [
+   15
+  ],
+  "fecha_fuente": "consulta individual (media): aytoalesanco.larioja.org",
   "municipio": "Alesanco",
   "comarca": "Nájera",
   "comarca_metodo": "wikipedia",
@@ -1639,12 +1697,12 @@
     "licencia": "CC0"
    },
    {
-    "fuente": "porlarioja.blogspot.com",
+    "fuente": "aytoalesanco.larioja.org",
     "id": null,
-    "url": "https://porlarioja.blogspot.com/2025/07/alesanco-ermita-de-la-virgen-del-prado.html",
+    "url": "https://aytoalesanco.larioja.org/alesanco/cultura-y-ocio/cofradia-de-san-esteban-martir",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "baja"
+    "confianza": "media"
    }
   ],
   "foto": {
@@ -1658,20 +1716,22 @@
    "atribucion_requerida": "true"
   },
   "por_revisar": true,
-  "motivo": "datación con confianza baja: verificar",
+  "motivo": "siglo documentado (media); estilo sin fuente",
   "ruinas": false,
   "datacion": {
-   "siglos": [],
-   "estilos": [],
-   "confianza": "baja",
-   "fuentes": [
-    "https://porlarioja.blogspot.com/2025/07/alesanco-ermita-de-la-virgen-del-prado.html"
+   "siglos": [
+    15
    ],
-   "nota": "Construida sobre las ruinas de la ermita románica de San Pelayo; fábrica con pilastras toscanas, sin fecha (blog Por La Rioja)"
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://aytoalesanco.larioja.org/alesanco/cultura-y-ocio/cofradia-de-san-esteban-martir"
+   ],
+   "nota": "«Tenemos otra [ermita] del siglo XV dedicada a Nuestra Señora la Virgen del Prado» (web municipal); levantada sobre las ruinas de una iglesia románica de San Pelayo y ampliada después."
   },
   "estilo_pendiente": true,
   "duda": null,
-  "siglo_estado": "en_estudio",
+  "siglo_estado": "confirmado",
   "estilo_estado": "en_estudio"
  },
  {
@@ -1680,11 +1740,14 @@
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "iglesia",
-  "estilos": [],
-  "siglos": [
-   16
+  "estilos": [
+   "gótico"
   ],
-  "fecha_fuente": "consulta individual (media): es.wikipedia.org",
+  "siglos": [
+   16,
+   17
+  ],
+  "fecha_fuente": "consulta individual (alta): aytoalesanco.larioja.org, porlarioja.blogspot.com",
   "municipio": "Alesanco",
   "comarca": "Nájera",
   "comarca_metodo": "wikipedia",
@@ -1712,12 +1775,20 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "Wikipedia (es)",
+    "fuente": "aytoalesanco.larioja.org",
     "id": null,
-    "url": "https://es.wikipedia.org/wiki/Alesanco",
-    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
+    "url": "https://aytoalesanco.larioja.org/alesanco/arte/parroquia-de-nuestra-senora-santa-maria-de-la-asuncion",
+    "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
+   },
+   {
+    "fuente": "porlarioja.blogspot.com",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/02/alesanco.html",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
    }
   ],
   "foto": {
@@ -1730,24 +1801,28 @@
    "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
    "atribucion_requerida": "true"
   },
-  "por_revisar": true,
-  "motivo": "siglo documentado (media); estilo sin fuente",
+  "por_revisar": false,
+  "motivo": null,
   "ruinas": false,
   "datacion": {
    "siglos": [
-    16
+    16,
+    17
    ],
-   "estilos": [],
-   "confianza": "media",
+   "estilos": [
+    "gótico"
+   ],
+   "confianza": "alta",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Alesanco"
+    "https://aytoalesanco.larioja.org/alesanco/arte/parroquia-de-nuestra-senora-santa-maria-de-la-asuncion",
+    "https://porlarioja.blogspot.com/2025/02/alesanco.html"
    ],
-   "nota": "Iglesia de la Asunción, del s. XVI"
+   "nota": "Iglesia de la primera mitad del s. XVI, de tradición gótica; un siglo más tarde se amplió la nave y se construyeron nuevas dependencias (web municipal); terminada a finales del XVII; retablo mayor barroco de 1769 (blog Por La Rioja)."
   },
-  "estilo_pendiente": true,
+  "estilo_pendiente": false,
   "duda": null,
   "siglo_estado": "confirmado",
-  "estilo_estado": "en_estudio"
+  "estilo_estado": "confirmado"
  },
  {
   "id": "Q106610502",
@@ -3162,6 +3237,73 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, aytoarenzanadeabajo.larioja.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Arenzana de Abajo",
+  "estilos": [
+   "barroco"
+  ],
+  "siglos": [
+   17
+  ],
+  "id": "casona-encanado-10-arenzana-abajo",
+  "nombre": "Casona de la Calle Encañado, 10",
+  "tipo": "casa_senorial",
+  "lat": 42.38626,
+  "lon": -2.71831,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/arenzana-de-abajo-casona.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "aytoarenzanadeabajo.larioja.org",
+    "id": null,
+    "url": "https://aytoarenzanadeabajo.larioja.org/turismo/arte/casas-blasonadas",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL ENCAÑADO 10)",
+    "id": "3229706WM2932N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3229706WM2932N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arenzana-de-abajo-casona.html",
+    "https://aytoarenzanadeabajo.larioja.org/turismo/arte/casas-blasonadas"
+   ],
+   "nota": "Casa de mampostería con algo de sillería fechada en 1664, con escudo barroco de los Verano Barrenechea (blog Por La Rioja); la web municipal destaca las casas blasonadas de la villa. Coordenadas: centroide de la parcela catastral 3229706WM2932N (calle Encañado, 10; año de construcción 1664 en Catastro), 42.38626,-2.71831."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
   "id": "Q56189872",
   "nombre": "Crucero de Arenzana de Abajo",
   "nombre_en": null,
@@ -3236,9 +3378,11 @@
   "tipo": "iglesia",
   "estilos": [],
   "siglos": [
-   16
+   15,
+   16,
+   17
   ],
-  "fecha_fuente": "consulta individual (media): es.wikipedia.org",
+  "fecha_fuente": "consulta individual (alta): aytoarenzanadeabajo.larioja.org, porlarioja.blogspot.com",
   "municipio": "Arenzana de Abajo",
   "comarca": "Nájera",
   "comarca_metodo": "wikipedia",
@@ -3260,12 +3404,20 @@
     "licencia": "CC0"
    },
    {
-    "fuente": "Wikipedia (es)",
+    "fuente": "aytoarenzanadeabajo.larioja.org",
     "id": null,
-    "url": "https://es.wikipedia.org/wiki/Arenzana_de_Abajo",
-    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
+    "url": "https://aytoarenzanadeabajo.larioja.org/turismo/arte/iglesia-parroquial-de-ntra-sra-de-la-asuncion",
+    "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
+   },
+   {
+    "fuente": "porlarioja.blogspot.com",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/02/arenzana-de-abajo.html",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
    }
   ],
   "foto": {
@@ -3279,18 +3431,21 @@
    "atribucion_requerida": "true"
   },
   "por_revisar": true,
-  "motivo": "siglo documentado (media); estilo sin fuente",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
   "ruinas": false,
   "datacion": {
    "siglos": [
-    16
+    15,
+    16,
+    17
    ],
    "estilos": [],
-   "confianza": "media",
+   "confianza": "alta",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Arenzana_de_Abajo"
+    "https://aytoarenzanadeabajo.larioja.org/turismo/arte/iglesia-parroquial-de-ntra-sra-de-la-asuncion",
+    "https://porlarioja.blogspot.com/2025/02/arenzana-de-abajo.html"
    ],
-   "nota": "Iglesia parroquial del s. XVI"
+   "nota": "Templo de sillería de los dos últimos tercios del s. XVI; Juan Pérez de Solarte concluyó las naves (web municipal; el blog sitúa su intervención en 1561); cuerpo inferior de la torre del s. XV y segundo cuerpo de 1651, por Bartolomé de la Carrera (blog Por La Rioja). Monumento Nacional."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -3372,6 +3527,118 @@
     "https://es.wikipedia.org/wiki/Arenzana_de_Abajo"
    ],
    "nota": "Ermita del Carmen, siglo XVII"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Arenzana de Arriba",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "casona-plaza-juan-carlos-arenzana-arriba",
+  "nombre": "Casona de la Plaza Juan Carlos I",
+  "tipo": "casa_senorial",
+  "lat": 42.387615,
+  "lon": -2.694555,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/arenzana-de-arriba-casona.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ JUAN CARLOS I 8(A))",
+    "id": "5230405WM2953S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5230405WM2953S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/arenzana-de-arriba-casona.html"
+   ],
+   "nota": "Casa del s. XVI con reformas posteriores y dos escudos en la fachada (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5230405WM2953S (plaza Juan Carlos I, 8 A), 42.387615,-2.694555, donde cae el punto del blog; el blog no da número. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Arenzana de Arriba",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-asuncion-arenzana-arriba",
+  "nombre": "Iglesia de la Asunción (Arenzana de Arriba)",
+  "tipo": "iglesia",
+  "lat": 42.387757,
+  "lon": -2.694837,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/02/arenzana-de-arriba.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ JUAN CARLOS I 12, uso religioso)",
+    "id": "5230301WM2953S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5230301WM2953S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/02/arenzana-de-arriba.html"
+   ],
+   "nota": "Rodrigo de Ezquerra contrató las obras en 1546; después se hizo cargo Martín Ibáñez de Mutio y en 1569 las llevaba Juan de Huequel; torre adosada de dos cuerpos (blog Por La Rioja). El blog no da coordenadas y la sitúa en la plaza del Generalísimo, 12, hoy plaza de Juan Carlos I. Coordenadas: centroide de la única parcela catastral de uso religioso del pueblo, 5230301WM2953S (plaza Juan Carlos I, 12), 42.387757,-2.694837. Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -4978,6 +5245,62 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Azofra",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "casa-de-las-amas-azofra",
+  "nombre": "Casa de las Amas",
+  "tipo": "palacio",
+  "lat": 42.42463,
+  "lon": -2.80148,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/azofra-casa-de-las-amas.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 5)",
+    "id": "6371501WM1967S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6371501WM1967S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/azofra-casa-de-las-amas.html"
+   ],
+   "nota": "Palacio del s. XVII, hoy hotel (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 6371501WM1967S (calle Mayor, 5), 42.42463,-2.80148. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q106596016",
   "nombre": "Iglesia de Nuestra Señora de los Ángeles (Azofra)",
   "nombre_en": null,
@@ -5120,6 +5443,62 @@
     "https://www.senditur.com/en/population/azofra/"
    ],
    "nota": "Rollo jurisdiccional del s. XVI. Mismo objeto que el «Crucero de Azofra» de IDERioja (BIC, Camino de Santiago): se fusionan aquí"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Badarán",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "casa-palacio-badaran",
+  "nombre": "Casa palacio de los Torrecilla Manso",
+  "tipo": "casa_senorial",
+  "lat": 42.36674,
+  "lon": -2.80851,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/badaran-casa-palacio.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL OBISPO 1)",
+    "id": "5907001WM1950N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5907001WM1950N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/badaran-casa-palacio.html"
+   ],
+   "nota": "Edificio del s. XVII de dos plantas de mampostería con sillería en las esquinas y escudo de los Torrecilla Manso (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5907001WM1950N (calle del Obispo, 1), 42.36674,-2.80851. Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -5465,17 +5844,93 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): aytobanosderioja.larioja.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Baños de Rioja",
+  "estilos": [],
+  "siglos": [
+   13,
+   15,
+   16,
+   17
+  ],
+  "id": "iglesia-magdalena-banos-de-rioja",
+  "nombre": "Iglesia de la Magdalena",
+  "tipo": "iglesia",
+  "lat": 42.512188,
+  "lon": -2.945292,
+  "fuentes": [
+   {
+    "fuente": "aytobanosderioja.larioja.org",
+    "id": null,
+    "url": "https://aytobanosderioja.larioja.org/banos-de-rioja/arte/iglesia-parroquial-de-la-magdalena",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/banos-de-rioja-iglesia-de-la-magdalena.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 7(D), uso religioso)",
+    "id": "4668201WN0046N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4668201WN0046N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.512102,-2.945287)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/banos-de-rioja-iglesia-de-la-magdalena.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    13,
+    15,
+    16,
+    17
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytobanosderioja.larioja.org/banos-de-rioja/arte/iglesia-parroquial-de-la-magdalena",
+    "https://porlarioja.blogspot.com/2025/07/banos-de-rioja-iglesia-de-la-magdalena.html"
+   ],
+   "nota": "Iglesia parroquial de sillería que aprovecha elementos de un templo románico del s. XIII (pila bautismal románica del XIII), con ampliaciones y reformas en los ss. XV, XVI y XVII; retablo mayor del XVII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 4668201WN0046N (calle Mayor, 7 D), 42.512188,-2.945292, donde cae el punto del blog."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q56189995",
   "nombre": "Torreón de Baños de Rioja",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "torre",
-  "estilos": [],
+  "estilos": [
+   "gótico"
+  ],
   "siglos": [
-   12,
    13
   ],
-  "fecha_fuente": "consulta individual (media): castillosnet.org, lariojaturismo.com, porlarioja.blogspot.com",
+  "fecha_fuente": "consulta individual (alta): aytobanosderioja.larioja.org, porlarioja.blogspot.com",
   "municipio": "Baños de Rioja",
   "comarca": "Santo Domingo de la Calzada",
   "comarca_metodo": "wikipedia",
@@ -5495,20 +5950,12 @@
     "licencia": "CC0"
    },
    {
-    "fuente": "castillosnet.org",
+    "fuente": "aytobanosderioja.larioja.org",
     "id": null,
-    "url": "https://www.castillosnet.org/monumento.php?r=LO-CAS-023",
+    "url": "https://aytobanosderioja.larioja.org/banos-de-rioja/arte/torre-fuerte",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
-   },
-   {
-    "fuente": "lariojaturismo.com",
-    "id": null,
-    "url": "https://lariojaturismo.com/lugar-de-interes/torreon-de-baos-de-rioja/7d13e303-519f-410b-9d80-b14946823270",
-    "licencia": "fuente consultada (solo dato factual)",
-    "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
    },
    {
     "fuente": "porlarioja.blogspot.com",
@@ -5516,7 +5963,7 @@
     "url": "https://porlarioja.blogspot.com/2025/03/banos-de-rioja.html",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
    }
   ],
   "foto": {
@@ -5529,8 +5976,8 @@
    "url_licencia": "https://creativecommons.org/licenses/by/2.5",
    "atribucion_requerida": "true"
   },
-  "por_revisar": true,
-  "motivo": "siglo documentado (media); estilo sin fuente",
+  "por_revisar": false,
+  "motivo": null,
   "ruinas": false,
   "duda": null,
   "segun": {
@@ -5540,21 +5987,21 @@
   },
   "datacion": {
    "siglos": [
-    12,
     13
    ],
-   "estilos": [],
-   "confianza": "media",
+   "estilos": [
+    "gótico"
+   ],
+   "confianza": "alta",
    "fuentes": [
-    "https://www.castillosnet.org/monumento.php?r=LO-CAS-023",
-    "https://lariojaturismo.com/lugar-de-interes/torreon-de-baos-de-rioja/7d13e303-519f-410b-9d80-b14946823270",
+    "https://aytobanosderioja.larioja.org/banos-de-rioja/arte/torre-fuerte",
     "https://porlarioja.blogspot.com/2025/03/banos-de-rioja.html"
    ],
-   "nota": "Finales s. XIII (promovida por Diego López III de Haro); las fuentes dicen \"hacia 1200\": inconsistencia"
+   "nota": "Torre medieval del s. XIII, prototipo de torre gótica en la región (web municipal); 19 m de altura y muros de 1,60 m; restaurada en 2004 como alojamiento turístico (blog Por La Rioja)."
   },
-  "estilo_pendiente": true,
+  "estilo_pendiente": false,
   "siglo_estado": "confirmado",
-  "estilo_estado": "en_estudio"
+  "estilo_estado": "confirmado"
  },
  {
   "id": "osm-w-95831701",
@@ -5753,6 +6200,81 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): aytobobadilla.larioja.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/96075166"
+  ],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Bobadilla",
+  "estilos": [],
+  "siglos": [
+   14,
+   15,
+   16
+  ],
+  "id": "iglesia-san-juan-bautista-bobadilla",
+  "nombre": "Iglesia de San Juan Bautista (Bobadilla)",
+  "tipo": "iglesia",
+  "lat": 42.31721,
+  "lon": -2.75997,
+  "fuentes": [
+   {
+    "fuente": "aytobobadilla.larioja.org",
+    "id": null,
+    "url": "https://aytobobadilla.larioja.org/bobadilla/arte",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/03/bobadilla_67.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL IGLESIA 2, uso religioso)",
+    "id": "9852601WM1895S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9852601WM1895S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/96075166",
+    "url": "https://www.openstreetmap.org/way/96075166",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    14,
+    15,
+    16
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytobobadilla.larioja.org/bobadilla/arte",
+    "https://porlarioja.blogspot.com/2025/03/bobadilla_67.html"
+   ],
+   "nota": "Construcción iniciada a finales del s. XIV y terminada en el primer tercio del XVI, de sillería y mampostería, con escudo de los Zúñiga en la cabecera; retablo mayor manierista; torre y fachada restauradas en 2006 (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9852601WM1895S (calle Iglesia, 2), 42.31721,-2.75997; templo OSM way/96075166."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "Q56190007",
@@ -7661,6 +8183,76 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): camprovin.com, camprovin.com, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Camprovín",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-san-martin-camprovin",
+  "nombre": "Iglesia de San Martín (Camprovín)",
+  "tipo": "iglesia",
+  "lat": 42.35413,
+  "lon": -2.72281,
+  "fuentes": [
+   {
+    "fuente": "camprovin.com",
+    "id": null,
+    "url": "https://camprovin.com/historia-de-camprovin/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "camprovin.com",
+    "id": null,
+    "url": "https://camprovin.com/?avada_portfolio=iglesia-san-martin",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/04/camprovin.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ IGLESIA 2, uso religioso)",
+    "id": "2993807WM2829S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2993807WM2829S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://camprovin.com/historia-de-camprovin/",
+    "https://camprovin.com/?avada_portfolio=iglesia-san-martin",
+    "https://porlarioja.blogspot.com/2025/04/camprovin.html"
+   ],
+   "nota": "Templo de tres naves y cabecera de sillería, comenzado hacia 1545 y terminado hacia 1580 por Martín Pérez de Solarte; perteneció al monasterio de San Millán de 1076 a 1835; la torre se hundió en 1835 y se rehízo en 1965 en estilo racionalista (web municipal); retablo clasicista (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 2993807WM2829S (plaza de la Iglesia, 2), 42.35413,-2.72281."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q138284560",
   "nombre": "Iglesia de San Román (Mahave)",
   "nombre_en": null,
@@ -8049,6 +8641,157 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): aytocanillasderiotuerto.larioja.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Canillas de Río Tuerto",
+  "estilos": [],
+  "siglos": [
+   13,
+   16,
+   17,
+   18
+  ],
+  "id": "iglesia-san-martin-canillas",
+  "nombre": "Iglesia de San Martín (Canillas de Río Tuerto)",
+  "tipo": "iglesia",
+  "lat": 42.39957,
+  "lon": -2.84155,
+  "fuentes": [
+   {
+    "fuente": "aytocanillasderiotuerto.larioja.org",
+    "id": null,
+    "url": "https://aytocanillasderiotuerto.larioja.org/canillas-de-rio-tuerto/monumentos",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/canillas-de-rio-tuerto-iglesia-de-san.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ MAYOR 10, uso religioso)",
+    "id": "3143901WM1934S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3143901WM1934S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.399626,-2.841343)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/canillas-de-rio-tuerto-iglesia-de-san.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    13,
+    16,
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytocanillasderiotuerto.larioja.org/canillas-de-rio-tuerto/monumentos",
+    "https://porlarioja.blogspot.com/2025/07/canillas-de-rio-tuerto-iglesia-de-san.html"
+   ],
+   "nota": "Iglesia de los ss. XIII-XVIII, convertida en mausoleo de los Manso de Zúñiga (web municipal); nave de tres tramos de sillería y mampostería; retablo mayor de Santiago del Amo, de 1713 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3143901WM1934S (plaza Mayor, 10), 42.39957,-2.84155, donde cae el punto del blog."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, es.wikipedia.org, aytocanillasderiotuerto.larioja.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Canillas de Río Tuerto",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "palacio-manso-zuniga-canillas",
+  "nombre": "Palacio de los Manso de Zúñiga",
+  "tipo": "palacio",
+  "lat": 42.399753,
+  "lon": -2.84096,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/04/canillas-de-rio-tuerto.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Canillas_de_Río_Tuerto",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "aytocanillasderiotuerto.larioja.org",
+    "id": null,
+    "url": "https://aytocanillasderiotuerto.larioja.org/canillas-de-rio-tuerto/monumentos",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.399753,-2.840960)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/04/canillas-de-rio-tuerto.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "Catastro (CL VALVANERA 1(A))",
+    "id": "3344002WM1934S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3344002WM1934S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/canillas-de-rio-tuerto.html",
+    "https://es.wikipedia.org/wiki/Canillas_de_Río_Tuerto",
+    "https://aytocanillasderiotuerto.larioja.org/canillas-de-rio-tuerto/monumentos"
+   ],
+   "nota": "Palacete de los Manso de Zúñiga, condes de Hervías, junto a la iglesia, con planta baja de sillería y alta de ladrillo, del s. XVII (blog Por La Rioja); expediente de BIC incoado el 18 de febrero de 1985 (Wikipedia). Coordenadas: punto del blog, 42.399753,-2.84096, dentro de la parcela catastral 3344002WM1934S (calle Valvanera, 1 A), que coincide con la calle que da el blog."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "nombre_en": null,
@@ -8525,18 +9268,150 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): aytocastanaresderioja.larioja.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Castañares de Rioja",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-ruiz-de-zelada-castanares",
+  "nombre": "Casa de los Ruiz de Zelada",
+  "tipo": "casa_senorial",
+  "lat": 42.51306,
+  "lon": -2.93082,
+  "fuentes": [
+   {
+    "fuente": "aytocastanaresderioja.larioja.org",
+    "id": null,
+    "url": "https://aytocastanaresderioja.larioja.org/turismo/historiadecatanares/historia",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/castaners-de-rioja-casa-ruiz-de-zelada.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 89)",
+    "id": "5769603WN0056N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5769603WN0056N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "segun": {
+   "es": "Según algunas fuentes, de 1724; según otras, de 1754.",
+   "en": "According to some sources, from 1724; according to others, from 1754.",
+   "fr": "Selon certaines sources, de 1724 ; selon d’autres, de 1754."
+  },
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytocastanaresderioja.larioja.org/turismo/historiadecatanares/historia",
+    "https://porlarioja.blogspot.com/2025/08/castaners-de-rioja-casa-ruiz-de-zelada.html"
+   ],
+   "nota": "Casona de sillería de los Ruiz de Zelada, en la calle Mayor, 89. La web municipal la remonta a 1724; el blog Por La Rioja la fecha en 1754. Coordenadas: centroide de la parcela catastral 5769603WN0056N (calle Mayor, 89), 42.51306,-2.93082."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Castañares de Rioja",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "ermita-san-miguel-castanares",
+  "nombre": "Ermita de San Miguel (Castañares de Rioja)",
+  "tipo": "ermita",
+  "lat": 42.51527,
+  "lon": -2.92341,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/castaneres-de-rioja-ermita-de-san-miguel.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (DS CASTAÑARES RIOJA 10, uso religioso)",
+    "id": "000200400WN00F",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=000200400WN00F",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.515360,-2.923580)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/08/castaneres-de-rioja-ermita-de-san-miguel.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/08/castaneres-de-rioja-ermita-de-san-miguel.html"
+   ],
+   "nota": "Ermita de mampostería con esquinas de sillería, del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 000200400WN00F (diseminado de Castañares, 10), 42.51527,-2.92341, donde cae el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-688971618",
   "nombre": "Iglesia de nuestra Señora de la Natividad",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "iglesia",
   "estilos": [
+   "gótico",
    "clasicista"
   ],
   "siglos": [
-   16
+   16,
+   17
   ],
-  "fecha_fuente": "consulta individual (media): es.wikipedia.org, porlarioja.blogspot.com",
+  "fecha_fuente": "consulta individual (alta): aytocastanaresderioja.larioja.org, porlarioja.blogspot.com",
   "municipio": "Castañares de Rioja",
   "comarca": "Santo Domingo de la Calzada",
   "comarca_metodo": "wikipedia",
@@ -8558,12 +9433,12 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "Wikipedia (es)",
+    "fuente": "aytocastanaresderioja.larioja.org",
     "id": null,
-    "url": "https://es.wikipedia.org/wiki/Casta%C3%B1ares_de_Rioja",
-    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
+    "url": "https://aytocastanaresderioja.larioja.org/turismo/historiadecatanares/historia",
+    "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
    },
    {
     "fuente": "porlarioja.blogspot.com",
@@ -8571,26 +9446,33 @@
     "url": "https://porlarioja.blogspot.com/2025/04/castanares-de-rioja.html",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
    }
   ],
   "foto": null,
   "por_revisar": false,
   "motivo": null,
   "ruinas": false,
+  "segun": {
+   "es": "Según algunas fuentes, la cabecera se terminó en 1519; según otras, en 1529.",
+   "en": "According to some sources, the chancel was finished in 1519; according to others, in 1529.",
+   "fr": "Selon certaines sources, le chevet fut achevé en 1519 ; selon d’autres, en 1529."
+  },
   "datacion": {
    "siglos": [
-    16
+    16,
+    17
    ],
    "estilos": [
+    "gótico",
     "clasicista"
    ],
-   "confianza": "media",
+   "confianza": "alta",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Casta%C3%B1ares_de_Rioja",
+    "https://aytocastanaresderioja.larioja.org/turismo/historiadecatanares/historia",
     "https://porlarioja.blogspot.com/2025/04/castanares-de-rioja.html"
    ],
-   "nota": "Parroquia del s. XVI en sillería. Estilo: el resto del conjunto es clasicista, desde 1578 (Juan de Arteaga) (blog Por La Rioja)"
+   "nota": "Cabecera de época de los Reyes Católicos, obra de Juan de Lesaca; el resto, clasicista, desde 1578 por Juan de Arteaga; torre y portada comenzadas en 1606 por Pedro de la Maza y Juan de Sisniega (web municipal y blog Por La Rioja)."
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -8599,7 +9481,7 @@
  },
  {
   "id": "osm-n-11480959521",
-  "nombre": "Ermita Las Santitas",
+  "nombre": "Ermita de las Santitas",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "ermita",
@@ -8651,9 +9533,9 @@
   "ruinas": false,
   "duda": null,
   "segun": {
-   "es": "Según algunas fuentes, s. XVI; según otras, s. XVIII.",
+   "es": "Según algunas fuentes, del s. XVI; según otras, del s. XVIII.",
    "en": "According to some sources, 16th century; according to others, 18th century.",
-   "fr": "Selon certaines sources, XVIe siècle ; selon d’autres, XVIIIe siècle."
+   "fr": "Selon certaines sources, du XVIe siècle ; selon d’autres, du XVIIIe siècle."
   },
   "datacion": {
    "siglos": [
@@ -8679,9 +9561,11 @@
   "tipo": "iglesia",
   "estilos": [],
   "siglos": [
-   17
+   16,
+   17,
+   18
   ],
-  "fecha_fuente": "consulta individual (media): es.wikipedia.org",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, es.wikipedia.org",
   "municipio": "Castroviejo",
   "comarca": "Nájera",
   "comarca_metodo": "wikipedia",
@@ -8703,6 +9587,14 @@
     "licencia": "ODbL"
    },
    {
+    "fuente": "porlarioja.blogspot.com",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/castroviejo-iglesia-de-san-ildefonso.html",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "media"
+   },
+   {
     "fuente": "Wikipedia (es)",
     "id": null,
     "url": "https://es.wikipedia.org/wiki/Castroviejo",
@@ -8715,21 +9607,173 @@
   "por_revisar": true,
   "motivo": "siglo documentado (media); estilo sin fuente",
   "ruinas": false,
+  "segun": {
+   "es": "Según algunas fuentes, del s. XVII; según otras, de la segunda mitad del s. XVI, con la torre acabada en el XVIII.",
+   "en": "According to some sources, 17th century; according to others, second half of the 16th century, with the tower finished in the 18th.",
+   "fr": "Selon certaines sources, du XVIIe siècle ; selon d’autres, de la seconde moitié du XVIe siècle, avec la tour achevée au XVIIIe."
+  },
   "datacion": {
    "siglos": [
-    17
+    16,
+    17,
+    18
    ],
    "estilos": [],
    "confianza": "media",
    "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/castroviejo-iglesia-de-san-ildefonso.html",
     "https://es.wikipedia.org/wiki/Castroviejo"
    ],
-   "nota": "Siglo/estilo citados en la página del municipio en es.wikipedia (extracción automática revisada a mano)"
+   "nota": "Templo de sillería y mampostería de la segunda mitad del s. XVI con torre acabada en el XVIII y retablos barrocos (blog Por La Rioja); Wikipedia lo da del s. XVII."
   },
   "estilo_pendiente": true,
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): aytocanias.larioja.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Cañas",
+  "estilos": [],
+  "siglos": [
+   16,
+   17
+  ],
+  "id": "ermita-santa-maria-canas",
+  "nombre": "Ermita de Santa María (Cañas)",
+  "tipo": "ermita",
+  "lat": 42.38774,
+  "lon": -2.85949,
+  "fuentes": [
+   {
+    "fuente": "aytocanias.larioja.org",
+    "id": null,
+    "url": "https://aytocanias.larioja.org/canas/arte/ermita-de-santa-maria",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/canas-ermita-de-santa-maria.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (DS CAÑAS 33, uso religioso)",
+    "id": "001700200WM19C",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001700200WM19C",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytocanias.larioja.org/canas/arte/ermita-de-santa-maria",
+    "https://porlarioja.blogspot.com/2025/07/canas-ermita-de-santa-maria.html"
+   ],
+   "nota": "Ermita de mampostería del s. XVI, rehecha y abovedada hacia 1627 por Pedro de la Cuesta, de una nave de tres tramos y cabecera rectangular; retablo del XVII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 001700200WM19C (diseminado de Cañas, 33), 42.38774,-2.85949, donde cae el punto del blog."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): aytocanias.larioja.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [
+   "way/248390515"
+  ],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Cañas",
+  "estilos": [
+   "románico"
+  ],
+  "siglos": [
+   12,
+   16,
+   18
+  ],
+  "id": "iglesia-asuncion-canas",
+  "nombre": "Iglesia de la Asunción (Cañas)",
+  "tipo": "iglesia",
+  "lat": 42.392066,
+  "lon": -2.849267,
+  "fuentes": [
+   {
+    "fuente": "aytocanias.larioja.org",
+    "id": null,
+    "url": "https://aytocanias.larioja.org/canas/arte/iglesia-parroquial-de-la-asuncion",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/04/canas.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/248390515",
+    "url": "https://www.openstreetmap.org/way/248390515",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.392051,-2.848963)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/04/canas.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    12,
+    16,
+    18
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytocanias.larioja.org/canas/arte/iglesia-parroquial-de-la-asuncion",
+    "https://porlarioja.blogspot.com/2025/04/canas.html"
+   ],
+   "nota": "Iglesia de sillería de una nave de tres tramos: muros de la nave del s. XII, cabecera, sacristía y torre del XVI y cubierta barroca del XVIII; retablo mayor con un primer cuerpo de 1540 (web municipal y blog Por La Rioja). Coordenadas: centroide del templo OSM way/248390515, 42.392066,-2.849267; el blog da 42.392051,-2.848963 (a 25 m)."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
  },
  {
   "id": "Q2718385",
@@ -10751,6 +11795,70 @@
   "foto": null,
   "por_revisar": true,
   "ruinas": false,
+  "osm": [
+   "way/974367596"
+  ],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Corporales",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "iglesia-san-roman-morales",
+  "nombre": "Iglesia de San Román (Morales)",
+  "tipo": "iglesia",
+  "lat": 42.42593,
+  "lon": -3.01067,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/02/morales-corporales.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL IGLESIA. MORALES 10, uso religioso)",
+    "id": "0272603WM0907S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=0272603WM0907S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/974367596",
+    "url": "https://www.openstreetmap.org/way/974367596",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/morales-corporales.html"
+   ],
+   "nota": "Iglesia del s. XVIII de mampostería y sillarejo en la aldea de Morales, notable por sus cuatro espadañas (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 0272603WM0907S (calle Iglesia, Morales, 10), 42.42593,-3.01067; edificio OSM way/974367596 a 8 m. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
   "osm": [],
   "comarca": "Haro",
   "comarca_metodo": "excel_directorio",
@@ -11251,6 +12359,72 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/95858712"
+  ],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Cárdenas",
+  "estilos": [],
+  "siglos": [
+   16,
+   17
+  ],
+  "id": "iglesia-asuncion-cardenas",
+  "nombre": "Iglesia de la Asunción (Cárdenas)",
+  "tipo": "iglesia",
+  "lat": 42.37428,
+  "lon": -2.76645,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/04/cardenas.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL LUIS MERINO 1, uso religioso)",
+    "id": "9315303WM1991N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9315303WM1991N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/95858712",
+    "url": "https://www.openstreetmap.org/way/95858712",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/cardenas.html"
+   ],
+   "nota": "Iglesia de sillería y mampostería de los ss. XVI y XVII, con altar mayor de mediados del XVII; la torre actual es de 1988-1989 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9315303WM1991N, 42.37428,-2.76645; templo OSM way/95858712 a 9 m del punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "osm-w-100218750",
@@ -14654,6 +15828,62 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Grañón",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-senorial-calle-cano-13-granon",
+  "nombre": "Casa señorial de la Calle Caño, 13",
+  "tipo": "casa_senorial",
+  "lat": 42.450085,
+  "lon": -3.026563,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/granon-casa-senorial.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL DEL CAÑO 13)",
+    "id": "7899857VM9979N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=7899857VM9979N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/granon-casa-senorial.html"
+   ],
+   "nota": "Edificio de sillería y sillarejo del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 7899857VM9979N (calle del Caño, 13), 42.450085,-3.026563; el Catastro da 2020 como año de construcción, probablemente por rehabilitación. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-n-7757619829",
   "nombre": "Cruz de los Valientes",
   "nombre_en": null,
@@ -14838,9 +16068,11 @@
   "estilos": [],
   "siglos": [
    15,
-   16
+   16,
+   17,
+   18
   ],
-  "fecha_fuente": "consulta individual (media): es.wikipedia.org",
+  "fecha_fuente": "consulta individual (alta): granon.es",
   "municipio": "Grañón",
   "comarca": "Santo Domingo de la Calzada",
   "comarca_metodo": "wikipedia",
@@ -14868,12 +16100,12 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "Wikipedia (es)",
+    "fuente": "granon.es",
     "id": null,
-    "url": "https://es.wikipedia.org/wiki/Gra%C3%B1%C3%B3n",
-    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
+    "url": "https://granon.es/iglesia-parroquial-san-juan-bautista/",
+    "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
    }
   ],
   "foto": {
@@ -14887,21 +16119,23 @@
    "atribucion_requerida": "true"
   },
   "por_revisar": true,
-  "motivo": "siglo documentado (media); estilo sin fuente",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
   "ruinas": false,
   "proteccion_nota": "BIC incoado — Anexo VIII, Gobierno de La Rioja",
   "proteccion_fuente": "https://www.larioja.org/larioja-client/cm/territorio/images?idMmedia=1528313",
   "datacion": {
    "siglos": [
     15,
-    16
+    16,
+    17,
+    18
    ],
    "estilos": [],
-   "confianza": "media",
+   "confianza": "alta",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Gra%C3%B1%C3%B3n"
+    "https://granon.es/iglesia-parroquial-san-juan-bautista/"
    ],
-   "nota": "Construcción de los ss. XV y XVI; sacristía nueva y torre posteriores"
+   "nota": "Construida entre los ss. XV y XVI; sacristía nueva y torre de los ss. XVII y XVIII; pila bautismal del s. XII del primitivo monasterio de San Juan; retablo mayor hacia 1541 (Juan de Beaugrant) (web municipal)."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -16414,6 +17648,135 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Herramélluri",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-grande-herramelluri",
+  "nombre": "Casa Grande (Herramélluri)",
+  "tipo": "palacio",
+  "lat": 42.50213,
+  "lon": -3.01928,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/herramelluri-casa-grande.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL RIO 18)",
+    "id": "8556413VN9085N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8556413VN9085N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/herramelluri-casa-grande.html"
+   ],
+   "nota": "Palacio de sillería del s. XVIII en la calle del Río, 18 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 8556413VN9085N (calle del Río, 18), 42.50213,-3.01928. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): herramelluri.es, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/97504404"
+  ],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Herramélluri",
+  "estilos": [],
+  "siglos": [
+   16,
+   18
+  ],
+  "id": "iglesia-san-esteban-herramelluri",
+  "nombre": "Iglesia de San Esteban (Herramélluri)",
+  "tipo": "iglesia",
+  "lat": 42.5024,
+  "lon": -3.01935,
+  "fuentes": [
+   {
+    "fuente": "herramelluri.es",
+    "id": null,
+    "url": "https://www.herramelluri.es/iglesia-parroquial-de-san-esteban/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/06/herramelluri-iglesia-de-san-esteban.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL RIO 7, uso religioso)",
+    "id": "8557201VN9085N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8557201VN9085N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/97504404",
+    "url": "https://www.openstreetmap.org/way/97504404",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://www.herramelluri.es/iglesia-parroquial-de-san-esteban/",
+    "https://porlarioja.blogspot.com/2025/06/herramelluri-iglesia-de-san-esteban.html"
+   ],
+   "nota": "Iglesia parroquial de San Esteban protomártir, de sillería, levantada en el s. XVI, de una nave de tres tramos; altar mayor del XVIII (blog Por La Rioja); la web municipal describe sus capillas y altares. Coordenadas: centroide de la parcela catastral de uso religioso 8557201VN9085N (calle del Río, 7), 42.5024,-3.01935; templo OSM way/97504404 a 17 m."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-1074850340",
   "nombre": "Iglesia de la Natividad",
   "nombre_en": null,
@@ -16623,15 +17986,17 @@
  },
  {
   "id": "osm-w-98049030",
-  "nombre": "Iglesia Parroquial de San Martin",
+  "nombre": "Iglesia Parroquial de San Martín",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "iglesia",
   "estilos": [],
   "siglos": [
-   16
+   16,
+   17,
+   18
   ],
-  "fecha_fuente": "consulta individual (alta): aytohormilla.larioja.org",
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, aytohormilla.larioja.org",
   "municipio": "Hormilla",
   "comarca": "Nájera",
   "comarca_metodo": "wikipedia",
@@ -16653,6 +18018,14 @@
     "licencia": "ODbL"
    },
    {
+    "fuente": "porlarioja.blogspot.com",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/02/hormilla.html",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
+   },
+   {
     "fuente": "aytohormilla.larioja.org",
     "id": null,
     "url": "https://aytohormilla.larioja.org/municipio/arte",
@@ -16667,14 +18040,17 @@
   "ruinas": false,
   "datacion": {
    "siglos": [
-    16
+    16,
+    17,
+    18
    ],
    "estilos": [],
    "confianza": "alta",
    "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/hormilla.html",
     "https://aytohormilla.larioja.org/municipio/arte"
    ],
-   "nota": "Parte principal de la 1ª mitad del s. XVI"
+   "nota": "Proyecto de Juan Pérez de Solarte, del s. XVI; torre, capilla de la cabecera, capilla sur, sacristía y último tramo de la nave de los ss. XVII y XVIII (blog Por La Rioja); retablo mayor clasicista de mediados del XVII (web municipal)."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -16849,6 +18225,69 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): huercanos.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Huércanos",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "ermita-san-pantaleon-huercanos",
+  "nombre": "Ermita de San Pantaleón",
+  "tipo": "ermita",
+  "lat": 42.42758,
+  "lon": -2.69744,
+  "fuentes": [
+   {
+    "fuente": "huercanos.org",
+    "id": null,
+    "url": "https://www.huercanos.org/municipio/cultura",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/huercanos-ermita-de-san-pantaleon.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (AV SAN PANTALEON 37(A), uso religioso)",
+    "id": "5074207WM2957C",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5074207WM2957C",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://www.huercanos.org/municipio/cultura",
+    "https://porlarioja.blogspot.com/2025/07/huercanos-ermita-de-san-pantaleon.html"
+   ],
+   "nota": "Ermita del patrono de la villa, erigida tras la creación de la cofradía de San Pantaleón en 1657 (web municipal), de mampostería con sillería en las esquinas (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 5074207WM2957C (avenida San Pantaleón, 37 A), 42.42758,-2.69744, donde cae el punto del blog."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-n-2308363014",
   "nombre": "Hospital de San Antón",
   "nombre_en": null,
@@ -16920,9 +18359,11 @@
   "tipo": "iglesia",
   "estilos": [],
   "siglos": [
-   16
+   16,
+   17,
+   18
   ],
-  "fecha_fuente": "consulta individual (media): es.wikipedia.org",
+  "fecha_fuente": "consulta individual (alta): huercanos.org, huercanos.org",
   "municipio": "Huércanos",
   "comarca": "Nájera",
   "comarca_metodo": "wikipedia",
@@ -16942,12 +18383,20 @@
     "licencia": "CC0"
    },
    {
-    "fuente": "Wikipedia (es)",
+    "fuente": "huercanos.org",
     "id": null,
-    "url": "https://es.wikipedia.org/wiki/Hu%C3%A9rcanos",
-    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
+    "url": "https://www.huercanos.org/turismo/patrimonio",
+    "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
+   },
+   {
+    "fuente": "huercanos.org",
+    "id": null,
+    "url": "https://www.huercanos.org/municipio/cultura",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
    }
   ],
   "foto": {
@@ -16961,18 +18410,21 @@
    "atribucion_requerida": "true"
   },
   "por_revisar": true,
-  "motivo": "siglo documentado (media); estilo sin fuente",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
   "ruinas": false,
   "datacion": {
    "siglos": [
-    16
+    16,
+    17,
+    18
    ],
    "estilos": [],
-   "confianza": "media",
+   "confianza": "alta",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Hu%C3%A9rcanos"
+    "https://www.huercanos.org/turismo/patrimonio",
+    "https://www.huercanos.org/municipio/cultura"
    ],
-   "nota": "Obras iniciadas en 1554 por Pedro de Rasines y Rodrigo de Ezquerra"
+   "nota": "Obras iniciadas en junio de 1554 por Pedro de Rasines y Rodrigo de Ezquerra, retrasadas por la peste; capillas cubiertas en el s. XVII y portada barroca de principios del XVIII; muy reformada en el XX (web municipal)."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -17986,6 +19438,73 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): es.wikipedia.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": "Q5757402",
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/180534988"
+  ],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Leiva",
+  "estilos": [],
+  "siglos": [
+   15,
+   17
+  ],
+  "id": "Q5757402",
+  "nombre": "Castillo de Leiva",
+  "tipo": "castillo",
+  "lat": 42.501515,
+  "lon": -3.047794,
+  "fuentes": [
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Castillo_de_Leiva",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/leiva-castillo.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/180534988",
+    "url": "https://www.openstreetmap.org/way/180534988",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    15,
+    17
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Castillo_de_Leiva",
+    "https://porlarioja.blogspot.com/2025/09/leiva-castillo.html"
+   ],
+   "nota": "Palacio fuerte de planta rectangular con cuatro torres en las esquinas, comenzado en 1478 por Ladrón de Leiva sobre una torre fuerte de hacia 1335, y terminado por su hijo Juan de Leiva; muy transformado desde el s. XVII y en el XX; en restauración desde 2000 (Wikipedia y blog Por La Rioja). Estaba excluido por error como «fecha posterior al s. XVIII». Coordenadas: centroide del castillo OSM way/180534988, 42.501515,-3.047794 (el punto del blog repite el del crucero y no vale)."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q56190332",
   "nombre": "Crucero de Leiva",
   "nombre_en": null,
@@ -18123,6 +19642,140 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [
+   "way/98654980"
+  ],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Leiva",
+  "estilos": [
+   "gótico"
+  ],
+  "siglos": [
+   16,
+   17
+  ],
+  "id": "iglesia-purificacion-leiva",
+  "nombre": "Iglesia de la Purificación (Leiva)",
+  "tipo": "iglesia",
+  "lat": 42.50359,
+  "lon": -3.04644,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/leiva-iglesia-de-la-purificacion.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL IGLESIA 39, uso religioso)",
+    "id": "6258501VN9065N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6258501VN9065N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/98654980",
+    "url": "https://www.openstreetmap.org/way/98654980",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [
+    "gótico"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/leiva-iglesia-de-la-purificacion.html"
+   ],
+   "nota": "Iglesia de sillería en estilo Reyes Católicos, comenzada hacia 1529 por Martín de Arteaga y terminada por Juan de Arteaga en 1573; portada de Hernando de Elorriaga de 1611; retablo mayor romanista (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6258501VN9065N (calle Iglesia, 39), 42.50359,-3.04644; templo OSM way/98654980 a 22 m. Una sola fuente de datación."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/176692999"
+  ],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Leiva",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "puente-leiva",
+  "nombre": "Puente de Leiva",
+  "tipo": "puente",
+  "lat": 42.50492,
+  "lon": -3.04221,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/02/leiva.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/176692999",
+    "url": "https://www.openstreetmap.org/way/176692999",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.505322,-3.042493)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/02/leiva.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/leiva.html"
+   ],
+   "nota": "Puente de sillería arenisca trazado en 1758; de sus tres ojos solo queda uno a la vista; restaurado en 1991 (blog Por La Rioja). Coordenadas: puente OSM way/176692999, a 4 m del punto del blog (42.505322,-3.042493). Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "Q52857587",
@@ -19845,6 +21498,126 @@
     "https://porlarioja.blogspot.com/2021/02/lumbreras.html"
    ],
    "nota": "Torre fuerte de planta cuadrangular, s. XIV, atribuida a Pedro Manrique (blog Por La Rioja)"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Manjarrés",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-asuncion-manjarres",
+  "nombre": "Iglesia de la Asunción (Manjarrés)",
+  "tipo": "iglesia",
+  "lat": 42.39217,
+  "lon": -2.67546,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/02/manjarres.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL DE LA IGLESIA 4, uso religioso)",
+    "id": "6836815WM2963N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6836815WM2963N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/manjarres.html"
+   ],
+   "nota": "Iglesia de sillería de la primera mitad del s. XVI, con retablo mayor romanista de 1575 atribuido a Pedro de Arbulo (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6836815WM2963N (calle de la Iglesia, 4), 42.39217,-2.67546. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/99076702"
+  ],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Manzanares de Rioja",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-asuncion-manzanares",
+  "nombre": "Iglesia de la Asunción (Manzanares de Rioja)",
+  "tipo": "iglesia",
+  "lat": 42.39517,
+  "lon": -2.89484,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/02/manzanares-de-rioja.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ LA IGLESIA 9, uso religioso)",
+    "id": "8839001WM0983N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8839001WM0983N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/99076702",
+    "url": "https://www.openstreetmap.org/way/99076702",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/manzanares-de-rioja.html"
+   ],
+   "nota": "Iglesia del s. XVI de mampostería y sillarejo, reedificada en el s. XIX, con torre de dos cuerpos (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 8839001WM0983N (plaza de la Iglesia, 9), 42.39517,-2.89484; templo OSM way/99076702 a 9 m. Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -22430,6 +24203,75 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): najera.es, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Nájera",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "palacio-abacial-najera",
+  "nombre": "Antiguo Palacio Abacial (Museo Najerillense)",
+  "tipo": "palacio",
+  "lat": 42.416112,
+  "lon": -2.735177,
+  "fuentes": [
+   {
+    "fuente": "najera.es",
+    "id": null,
+    "url": "https://najera.es/que-visitar",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/najera-antiguo-palacio-abacial.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ NAVARRA 1, uso cultural)",
+    "id": "1962820WM2916B",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1962820WM2916B",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.416038,-2.735219)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/najera-antiguo-palacio-abacial.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://najera.es/que-visitar",
+    "https://porlarioja.blogspot.com/2025/09/najera-antiguo-palacio-abacial.html"
+   ],
+   "nota": "Edificio del s. XVIII construido como residencia del abad de Santa María la Real, unido al monasterio por una pasarela sobre la calle; en su planta baja estuvo desde 1785 la botica, vendida en 1921 a un museo de farmacia de Masnou; hoy alberga el Museo Najerillense (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso cultural 1962820WM2916B (plaza de Navarra, 1), 42.416112,-2.735177, donde cae el punto del blog. El museo (Q5947696) estaba excluido como «museo»; aquí se da de alta el edificio."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q106596201",
   "nombre": "Capilla de la Madre de Dios (Nájera)",
   "nombre_en": null,
@@ -22812,6 +24654,11 @@
   "por_revisar": true,
   "motivo": "siglo documentado (alta); estilo sin fuente",
   "ruinas": false,
+  "segun": {
+   "es": "Según algunas fuentes, el templo actual se empezó en 1422; según otras, en 1432 (terminado en 1516).",
+   "en": "According to some sources, the present church was begun in 1422; according to others, in 1432 (finished in 1516).",
+   "fr": "Selon certaines sources, l’église actuelle fut commencée en 1422 ; selon d’autres, en 1432 (achevée en 1516)."
+  },
   "datacion": {
    "siglos": [
     15,
@@ -22824,6 +24671,62 @@
     "https://es.wikipedia.org/wiki/Monasterio_de_Santa_Mar%C3%ADa_la_Real_(N%C3%A1jera)"
    ],
    "nota": "Nuevo templo desde 1422 sobre el románico; reformas 1486-1513; portada 1621-1625; retablo barroco"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Nájera",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "palacio-de-rodezno-najera",
+  "nombre": "Palacio de Rodezno",
+  "tipo": "palacio",
+  "lat": 42.416513,
+  "lon": -2.7344,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/09/najera-palacio-de-rodezno.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 9)",
+    "id": "1962809WM2916D",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1962809WM2916D",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/najera-palacio-de-rodezno.html"
+   ],
+   "nota": "Palacio de sillería de tres alturas terminado en 1675, con un coste de 14.000 ducados pagados por Francisco Marín de Rodezno; rehabilitado como centro de día de ASPRODEMA (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 1962809WM2916D (calle Mayor, 9; uso sanidad y beneficencia), 42.416513,-2.7344. Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -28567,7 +30470,7 @@
  },
  {
   "id": "Q41262642",
-  "nombre": "iglesia de Santa María de la Asunción",
+  "nombre": "Iglesia de Santa María de la Asunción",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "iglesia",
@@ -28578,9 +30481,10 @@
    6,
    7,
    10,
-   16
+   16,
+   17
   ],
-  "fecha_fuente": "consulta individual (alta): doi.org, dialnet.unirioja.es, porlarioja.blogspot.com",
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com",
   "municipio": "Santa Coloma",
   "comarca": "Nájera",
   "comarca_metodo": "wikipedia",
@@ -28616,22 +30520,6 @@
     "licencia": "CC BY-SA (solo enlace)"
    },
    {
-    "fuente": "doi.org",
-    "id": null,
-    "url": "https://doi.org/10.1344/Pyrenae2024.vol55num2.8",
-    "licencia": "fuente consultada (solo dato factual)",
-    "uso": "datación/estilo",
-    "confianza": "alta"
-   },
-   {
-    "fuente": "dialnet.unirioja.es",
-    "id": null,
-    "url": "https://dialnet.unirioja.es/descarga/articulo/8373649.pdf",
-    "licencia": "fuente consultada (solo dato factual)",
-    "uso": "datación/estilo",
-    "confianza": "alta"
-   },
-   {
     "fuente": "porlarioja.blogspot.com",
     "id": null,
     "url": "https://porlarioja.blogspot.com/2021/04/santa-coloma.html",
@@ -28658,18 +30546,17 @@
     6,
     7,
     10,
-    16
+    16,
+    17
    ],
    "estilos": [
     "visigodo"
    ],
    "confianza": "alta",
    "fuentes": [
-    "https://doi.org/10.1344/Pyrenae2024.vol55num2.8",
-    "https://dialnet.unirioja.es/descarga/articulo/8373649.pdf",
     "https://porlarioja.blogspot.com/2021/04/santa-coloma.html"
    ],
-   "nota": "Pyrenae 55(2) 2024: el martyrium anejo a la parroquia se construyó a finales del s. VI o 1.ª mitad del VII, con bóvedas de toba del s. X; la iglesia, terminada antes de 1546"
+   "nota": "Martyrium anejo de finales del s. VI o primera mitad del VII (Pyrenae 55(2), 2024); iglesia acabada en 1546 por el cantero Juan Martínez de Mutio y torre de principios del XVII (blog Por La Rioja). BIC desde 1982."
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -29246,6 +31133,136 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): es.wikipedia.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Santo Domingo de la Calzada",
+  "estilos": [
+   "barroco"
+  ],
+  "siglos": [
+   18
+  ],
+  "id": "casa-consistorial-santo-domingo",
+  "nombre": "Casa consistorial de Santo Domingo de la Calzada",
+  "tipo": "palacio",
+  "lat": 42.441777,
+  "lon": -2.952351,
+  "fuentes": [
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-ayuntamiento.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ ESPAÑA 4)",
+    "id": "4089103WM0948N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4089103WM0948N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-ayuntamiento.html"
+   ],
+   "nota": "Edificio barroco de planta rectangular y dos alturas que cierra la plaza de España por el norte, levantado sobre la muralla del s. XIV; su eje central es la única puerta de la ciudad conservada (Wikipedia); de sillería, del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4089103WM0948N (plaza de España, 4), 42.441777,-2.952351."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): es.wikipedia.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Santo Domingo de la Calzada",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "casa-cofradia-del-santo",
+  "nombre": "Casa de la Cofradía del Santo",
+  "tipo": "casa_senorial",
+  "lat": 42.44106,
+  "lon": -2.95256,
+  "fuentes": [
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-la.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 42)",
+    "id": "4089125WM0948N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4089125WM0948N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-la.html"
+   ],
+   "nota": "Mandada edificar hacia 1556 por el corregidor Diego de Ocio y Vallejo y su esposa, cuyos escudos lleva en la fachada; desde 1968 es albergue de peregrinos y sede de la cofradía, y en ella se crían el gallo y la gallina de la catedral (Wikipedia y blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4089125WM0948N (calle Mayor, 42), 42.44106,-2.95256."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q106576406",
   "nombre": "Casa de la calle Mayor, 56",
   "nombre_en": null,
@@ -29310,6 +31327,215 @@
   "duda": null,
   "siglo_estado": "confirmado",
   "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, es.wikipedia.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Santo Domingo de la Calzada",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-antiguas-carnicerias-santo-domingo",
+  "nombre": "Casa de las Antiguas Carnicerías",
+  "tipo": "casa_senorial",
+  "lat": 42.440901,
+  "lon": -2.954446,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-la_2.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 63)",
+    "id": "3889012WM0938N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3889012WM0938N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-la_2.html",
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "Edificio de dos plantas de 1759, de sillería abajo y mampostería revocada arriba (blog Por La Rioja); las inscripciones de la puerta recuerdan la canalización del río Molinar en tiempos de Felipe II (Wikipedia). Coordenadas: centroide de la parcela catastral 3889012WM0938N (calle Mayor, 63), 42.440901,-2.954446."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): es.wikipedia.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Santo Domingo de la Calzada",
+  "estilos": [
+   "barroco"
+  ],
+  "siglos": [
+   17
+  ],
+  "id": "casa-de-los-ocio-santo-domingo",
+  "nombre": "Casa de los Ocio",
+  "tipo": "casa_senorial",
+  "lat": 42.440709,
+  "lon": -2.955482,
+  "fuentes": [
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-los.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 83)",
+    "id": "3889002WM0938N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3889002WM0938N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/4090452513",
+    "url": "https://www.openstreetmap.org/node/4090452513",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-los.html"
+   ],
+   "nota": "Edificio barroco construido hacia 1652 por Juan José Esteban de Ocio y Mendoza, con el escudo de los Ocio en la primera planta (Wikipedia; el texto del blog Por La Rioja mezcla el de otra entrada pero da la misma fecha). Coordenadas: centroide de la parcela catastral 3889002WM0938N (calle Mayor, 83), 42.440709,-2.955482; la placa del recorrido monumental (OSM node/4090452513, «s. XVII») está sobre la fachada."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, openstreetmap.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": false,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": null,
+  "municipio": "Santo Domingo de la Calzada",
+  "estilos": [
+   "barroco"
+  ],
+  "siglos": [
+   18
+  ],
+  "id": "casa-de-los-salcedo-santo-domingo",
+  "nombre": "Casa de los Salcedo",
+  "tipo": "casa_senorial",
+  "lat": 42.44079,
+  "lon": -2.95175,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-los_36.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "openstreetmap.org",
+    "id": null,
+    "url": "https://www.openstreetmap.org/node/4090452516",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 28)",
+    "id": "4089118WM0948N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4089118WM0948N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/4090452516",
+    "url": "https://www.openstreetmap.org/node/4090452516",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "confianza": "alta",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-los_36.html",
+    "https://www.openstreetmap.org/node/4090452516"
+   ],
+   "nota": "Casa barroca de mediados del s. XVIII (blog Por La Rioja; placa del recorrido monumental, «s. XVIII»). Coordenadas: centroide de la parcela catastral 4089118WM0948N (calle Mayor, 28), 42.44079,-2.95175; placa OSM node/4090452516 a 5 m."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
  },
  {
   "id": "ide-337075",
@@ -29383,6 +31609,75 @@
   "estilo_pendiente": false,
   "siglo_estado": "confirmado",
   "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): es.wikipedia.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Santo Domingo de la Calzada",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "casa-martinez-de-pison-santo-domingo",
+  "nombre": "Casa del alcalde Martínez de Pisón",
+  "tipo": "casa_senorial",
+  "lat": 42.440901,
+  "lon": -2.955998,
+  "fuentes": [
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-del.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL MAYOR 89)",
+    "id": "3790015WM0939S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3790015WM0939S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/4090452512",
+    "url": "https://www.openstreetmap.org/node/4090452512",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-del.html"
+   ],
+   "nota": "Mandada edificar por el alcalde Juan Martínez de Pisón hacia 1633, con su escudo en la fachada (Wikipedia; el blog Por La Rioja la fecha en 1633). Coordenadas: centroide de la parcela catastral 3790015WM0939S (calle Mayor, 89), 42.440901,-2.955998; la placa del recorrido monumental (OSM node/4090452512, «s. XVII») está a 15 m."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
  },
  {
   "id": "Q2942804",
@@ -29586,6 +31881,62 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Santo Domingo de la Calzada",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "carcel-real-santo-domingo",
+  "nombre": "Cárcel Real",
+  "tipo": "palacio",
+  "lat": 42.441542,
+  "lon": -2.952498,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-carcel-real.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ ESPAÑA 5)",
+    "id": "4089104WM0948N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4089104WM0948N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-carcel-real.html"
+   ],
+   "nota": "Edificio de dos plantas de sillería del s. XVIII en la plaza de España (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4089104WM0948N (plaza de España, 5; año de construcción 1700), 42.441542,-2.952498, donde cae el punto del blog. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q106576692",
   "nombre": "Ermita de Nuestra Señora de la Plaza",
   "nombre_en": null,
@@ -29595,10 +31946,12 @@
    "gótico"
   ],
   "siglos": [
+   15,
    16,
+   17,
    18
   ],
-  "fecha_fuente": "consulta individual (media): santodomingoturismo.es",
+  "fecha_fuente": "consulta individual (alta): porlarioja.blogspot.com, es.wikipedia.org",
   "municipio": "Santo Domingo de la Calzada",
   "comarca": "Santo Domingo de la Calzada",
   "comarca_metodo": "wikipedia",
@@ -29626,12 +31979,20 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "santodomingoturismo.es",
+    "fuente": "porlarioja.blogspot.com",
     "id": null,
-    "url": "https://santodomingoturismo.es/wp/las-ermitas/",
+    "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-ermita-de_1.html",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
    }
   ],
   "foto": {
@@ -29649,17 +32010,20 @@
   "ruinas": false,
   "datacion": {
    "siglos": [
+    15,
     16,
+    17,
     18
    ],
    "estilos": [
     "gótico"
    ],
-   "confianza": "media",
+   "confianza": "alta",
    "fuentes": [
-    "https://santodomingoturismo.es/wp/las-ermitas/"
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-ermita-de_1.html",
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
    ],
-   "nota": "Edificio gótico del s. XVI con fachada barroca"
+   "nota": "Comenzada en 1487 y no terminada hasta 1710 (blog Por La Rioja); edificio gótico con fachada barroca."
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -30089,6 +32453,11 @@
   "ruinas": false,
   "duda": null,
   "estado": "Fábrica actual reconstruida en 1861-1864 (Martínez Ocio, Berceo)",
+  "segun": {
+   "es": "Según algunas fuentes, fundado por Santo Domingo en el s. XI; según otras, el puente actual es del s. XIX, levantado sobre los restos del primitivo.",
+   "en": "According to some sources, founded by Saint Dominic in the 11th century; according to others, the present bridge dates from the 19th century, built on the remains of the original one.",
+   "fr": "Selon certaines sources, fondé par saint Dominique au XIe siècle ; selon d’autres, le pont actuel date du XIXe siècle, bâti sur les restes du premier."
+  },
   "datacion": {
    "siglos": [
     11
@@ -30318,9 +32687,10 @@
   "tipo": "ermita",
   "estilos": [],
   "siglos": [
-   16
+   16,
+   18
   ],
-  "fecha_fuente": "consulta individual (alta): santurdederioja.es",
+  "fecha_fuente": "consulta individual (media): santurdederioja.es, porlarioja.blogspot.com",
   "municipio": "Santurde de Rioja",
   "comarca": "Santo Domingo de la Calzada",
   "comarca_metodo": "vecino_mas_cercano",
@@ -30344,26 +32714,36 @@
    {
     "fuente": "santurdederioja.es",
     "id": null,
-    "url": "https://www.santurdederioja.es/ova_dep/",
+    "url": "https://www.santurdederioja.es/santurde/",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "alta"
+    "confianza": "media"
+   },
+   {
+    "fuente": "porlarioja.blogspot.com",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/santurde-de-rioja-ermita-de-la-virgen.html",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "media"
    }
   ],
   "foto": null,
   "por_revisar": true,
-  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "motivo": "siglo documentado (media); estilo sin fuente",
   "ruinas": false,
   "datacion": {
    "siglos": [
-    16
+    16,
+    18
    ],
    "estilos": [],
-   "confianza": "alta",
+   "confianza": "media",
    "fuentes": [
-    "https://www.santurdederioja.es/ova_dep/"
+    "https://www.santurdederioja.es/santurde/",
+    "https://porlarioja.blogspot.com/2025/10/santurde-de-rioja-ermita-de-la-virgen.html"
    ],
-   "nota": "Ermita del s. XVI (web municipal)"
+   "nota": "Ermita del s. XVI (web municipal), con reformas en el s. XVIII y reedificada a finales del XIX (blog Por La Rioja)."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -30372,15 +32752,19 @@
  },
  {
   "id": "osm-n-9942010054",
-  "nombre": "Parroquia San Andrés",
+  "nombre": "Iglesia de San Andrés",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "iglesia",
-  "estilos": [],
-  "siglos": [
-   16
+  "estilos": [
+   "gótico",
+   "clasicista"
   ],
-  "fecha_fuente": "consulta individual (alta): santurdederioja.es",
+  "siglos": [
+   16,
+   17
+  ],
+  "fecha_fuente": "consulta individual (alta): santurdederioja.es, porlarioja.blogspot.com",
   "municipio": "Santurde de Rioja",
   "comarca": "Santo Domingo de la Calzada",
   "comarca_metodo": "vecino_mas_cercano",
@@ -30404,26 +32788,95 @@
    {
     "fuente": "santurdederioja.es",
     "id": null,
-    "url": "https://www.santurdederioja.es/ova_dep/",
+    "url": "https://www.santurdederioja.es/ova_por/iglesia-de-san-andres-galeria/",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
+   },
+   {
+    "fuente": "porlarioja.blogspot.com",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/santurde-de-rioja-iglesia-de-san-andres.html",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "alta"
    }
   ],
   "foto": null,
-  "por_revisar": true,
-  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "por_revisar": false,
+  "motivo": null,
   "ruinas": false,
   "datacion": {
    "siglos": [
-    16
+    16,
+    17
    ],
-   "estilos": [],
+   "estilos": [
+    "gótico",
+    "clasicista"
+   ],
    "confianza": "alta",
    "fuentes": [
-    "https://www.santurdederioja.es/ova_dep/"
+    "https://www.santurdederioja.es/ova_por/iglesia-de-san-andres-galeria/",
+    "https://porlarioja.blogspot.com/2025/07/santurde-de-rioja-iglesia-de-san-andres.html"
    ],
-   "nota": "Iglesia del s. XVI en sillería y mampostería (web municipal)"
+   "nota": "Iglesia del s. XVI (hacia 1500, estilo Reyes Católicos) de sillería y mampostería; capilla sur de principios del XVI; capilla norte de 1614 y la de Juan de Urizarna hacia 1620, con pórtico y torre clasicistas (web municipal y blog Por La Rioja)."
+  },
+  "estilo_pendiente": false,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "confirmado"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Santurde de Rioja",
+  "estilos": [],
+  "siglos": [
+   17
+  ],
+  "id": "residencia-jesus-obrero-santurde",
+  "nombre": "Residencia de Jesús Obrero",
+  "tipo": "casa_senorial",
+  "lat": 42.389992,
+  "lon": -2.98045,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/santurde-de-rioja-residencia-de-jesus.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ DEL FUNDADOR 14)",
+    "id": "1733176WM0913S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1733176WM0913S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/santurde-de-rioja-residencia-de-jesus.html"
+   ],
+   "nota": "Edificio de sillería y mampostería del s. XVII en la plaza del Fundador, 14 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 1733176WM0913S (plaza del Fundador, 14), 42.389992,-2.98045. Una sola fuente."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -30502,6 +32955,82 @@
     "https://turismorioja.com/rutas_y_patrimonio/torre-fuerte-de-santurde/"
    ],
    "nota": "Probablemente s. XIV-XV; primera referencia escrita 1478"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): santurdejo.es, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/100219141"
+  ],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Santurdejo",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "iglesia-san-jorge-santurdejo",
+  "nombre": "Iglesia de San Jorge (Santurdejo)",
+  "tipo": "iglesia",
+  "lat": 42.377776,
+  "lon": -2.954489,
+  "fuentes": [
+   {
+    "fuente": "santurdejo.es",
+    "id": null,
+    "url": "https://www.santurdejo.es/turismo/patrimonio/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/07/santurdejo-iglesia-de-san-jorge.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/100219141",
+    "url": "https://www.openstreetmap.org/way/100219141",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Catastro (CL LA IGLESIA 1)",
+    "id": "3819609WM0931N",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3819609WM0931N",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "segun": {
+   "es": "Según algunas fuentes, barroca; según otras, neoclásica.",
+   "en": "According to some sources, Baroque; according to others, Neoclassical.",
+   "fr": "Selon certaines sources, baroque ; selon d’autres, néoclassique."
+  },
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://www.santurdejo.es/turismo/patrimonio/",
+    "https://porlarioja.blogspot.com/2025/07/santurdejo-iglesia-de-san-jorge.html"
+   ],
+   "nota": "Iglesia parroquial de tres naves, de mampostería con esquinazos de sillería y torre de dos cuerpos; obra de 1780 (blog Por La Rioja), muy reformada en el último cuarto del s. XIX (web municipal). Coordenadas: punto del blog, 42.377776,-2.954489, sobre el templo OSM way/100219141 (a 13 m de su centroide) y en la parcela catastral 3819609WM0931N (calle La Iglesia, 1)."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -31641,15 +34170,16 @@
  },
  {
   "id": "osm-n-13449134139",
-  "nombre": "Iglesia de San Esteb",
+  "nombre": "Iglesia de San Esteban",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "iglesia",
   "estilos": [],
   "siglos": [
-   16
+   16,
+   18
   ],
-  "fecha_fuente": "consulta individual (alta): tormantos.es",
+  "fecha_fuente": "consulta individual (alta): tormantos.es, tormantos.es",
   "municipio": "Tormantos",
   "comarca": "Santo Domingo de la Calzada",
   "comarca_metodo": "wikipedia",
@@ -31673,7 +34203,15 @@
    {
     "fuente": "tormantos.es",
     "id": null,
-    "url": "https://www.tormantos.es/portfolio-item/iglesia-parroquial-de-san-esteban-2/",
+    "url": "https://www.tormantos.es/portfolio-item/iglesia-parroquial-de-san-esteban/",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "alta"
+   },
+   {
+    "fuente": "tormantos.es",
+    "id": null,
+    "url": "https://www.tormantos.es/historia/",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "alta"
@@ -31687,14 +34225,16 @@
   "proteccion_fuente": "https://www.larioja.org/larioja-client/cm/territorio/images?idMmedia=1528313",
   "datacion": {
    "siglos": [
-    16
+    16,
+    18
    ],
    "estilos": [],
    "confianza": "alta",
    "fuentes": [
-    "https://www.tormantos.es/portfolio-item/iglesia-parroquial-de-san-esteban-2/"
+    "https://www.tormantos.es/portfolio-item/iglesia-parroquial-de-san-esteban/",
+    "https://www.tormantos.es/historia/"
    ],
-   "nota": "Construida en el s. XVI sobre otra románica (web municipal)"
+   "nota": "Construida en el s. XVI sobre otra románica; retablos barrocos del XVIII; la torre nueva se decidió en 1772 y se terminó en 1804 (web municipal)."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -33011,7 +35551,7 @@
  },
  {
   "id": "osm-n-13410845565",
-  "nombre": "Iglesia de Tricio",
+  "nombre": "Iglesia de San Miguel (Tricio)",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "iglesia",
@@ -33074,16 +35614,92 @@
   "estilo_estado": "confirmado"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): aytourunuela.larioja.org, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/285569747"
+  ],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Uruñuela",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "ermita-patrocinio-urunuela",
+  "nombre": "Ermita de Nuestra Señora del Patrocinio",
+  "tipo": "ermita",
+  "lat": 42.43855,
+  "lon": -2.71007,
+  "fuentes": [
+   {
+    "fuente": "aytourunuela.larioja.org",
+    "id": null,
+    "url": "https://aytourunuela.larioja.org/urunuela/patrimonio/ermita-de-nuestra-senora-del-patrocinio",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/urunuela-ermita-del-patrocinio.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PS DE LA ERMITA 1(A), uso religioso)",
+    "id": "3986205WM2938F",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3986205WM2938F",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/285569747",
+    "url": "https://www.openstreetmap.org/way/285569747",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://aytourunuela.larioja.org/urunuela/patrimonio/ermita-de-nuestra-senora-del-patrocinio",
+    "https://porlarioja.blogspot.com/2025/10/urunuela-ermita-del-patrocinio.html"
+   ],
+   "nota": "Ermita a las afueras, junto a la carretera de Nájera, de principios del s. XVIII (web municipal), de cruz latina y una nave, de mampostería y sillería; retablo mayor de 1760 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3986205WM2938F (paseo de la Ermita, 1 A), 42.43855,-2.71007; templo OSM way/285569747 a 15 m."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-285569749",
   "nombre": "Iglesia de San Servando y San Germán",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "iglesia",
-  "estilos": [],
-  "siglos": [
-   16
+  "estilos": [
+   "renacentista",
+   "clasicista"
   ],
-  "fecha_fuente": "consulta individual (media): vallenajerilla.com, culturaleza.es",
+  "siglos": [
+   16,
+   17,
+   18
+  ],
+  "fecha_fuente": "consulta individual (alta): aytourunuela.larioja.org, porlarioja.blogspot.com",
   "municipio": "Uruñuela",
   "comarca": "Nájera",
   "comarca_metodo": "wikipedia",
@@ -33105,44 +35721,49 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "vallenajerilla.com",
+    "fuente": "aytourunuela.larioja.org",
     "id": null,
-    "url": "https://www.vallenajerilla.com/pueblos/urunuela/iglesia.htm",
+    "url": "https://aytourunuela.larioja.org/urunuela/patrimonio/iglesia-de-san-servando-y-san-german",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
    },
    {
-    "fuente": "culturaleza.es",
+    "fuente": "porlarioja.blogspot.com",
     "id": null,
-    "url": "https://culturaleza.es/cultura/iglesia-de-san-servando-y-san-german-urunuela",
+    "url": "https://porlarioja.blogspot.com/2025/10/urunuela-iglesia-de-san-servando-y-san.html",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
-    "confianza": "media"
+    "confianza": "alta"
    }
   ],
   "foto": null,
-  "por_revisar": true,
-  "motivo": "siglo documentado (media); estilo sin fuente",
+  "por_revisar": false,
+  "motivo": null,
   "ruinas": false,
   "proteccion_nota": "BIC incoado — Anexo VIII, Gobierno de La Rioja",
   "proteccion_fuente": "https://www.larioja.org/larioja-client/cm/territorio/images?idMmedia=1528313",
   "datacion": {
    "siglos": [
-    16
+    16,
+    17,
+    18
    ],
-   "estilos": [],
-   "confianza": "media",
+   "estilos": [
+    "renacentista",
+    "clasicista"
+   ],
+   "confianza": "alta",
    "fuentes": [
-    "https://www.vallenajerilla.com/pueblos/urunuela/iglesia.htm",
-    "https://culturaleza.es/cultura/iglesia-de-san-servando-y-san-german-urunuela"
+    "https://aytourunuela.larioja.org/urunuela/patrimonio/iglesia-de-san-servando-y-san-german",
+    "https://porlarioja.blogspot.com/2025/10/urunuela-iglesia-de-san-servando-y-san.html"
    ],
-   "nota": "Levantada hacia 1548. Una fuente secundaria la da como BIC: verificar protección"
+   "nota": "Edificada sobre la primitiva iglesia de San Sebastián entre los ss. XVI y XVII, renacentista y clasicista; coro hacia 1620; torre hacia 1650, reconstruida en 1714, con remate de 1937; retablo churrigueresco de Francisco de la Cueva, de 1718 (web municipal y blog Por La Rioja)."
   },
-  "estilo_pendiente": true,
+  "estilo_pendiente": false,
   "duda": null,
   "siglo_estado": "confirmado",
-  "estilo_estado": "en_estudio"
+  "estilo_estado": "confirmado"
  },
  {
   "id": "Q56190682",
@@ -34406,8 +37027,64 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Villalobar de Rioja",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "casa-solariega-villalobar",
+  "nombre": "Casa solariega de la Avenida Villa Alfovare",
+  "tipo": "casa_senorial",
+  "lat": 42.4906,
+  "lon": -2.96449,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2025/10/villalobar-de-rioja-casa-solariega.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (AV VILLA ALFOVARE 20)",
+    "id": "2944619WN0024S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2944619WN0024S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villalobar-de-rioja-casa-solariega.html"
+   ],
+   "nota": "Obra de sillería del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2944619WN0024S (avenida Villa Alfovare, 20), 42.4906,-2.96449, donde cae el punto del blog; el blog no da número. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-n-7279696275",
-  "nombre": "Iglesia de la asuncion",
+  "nombre": "Iglesia de la Asunción",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "iglesia",
@@ -34415,10 +37092,11 @@
    "románico"
   ],
   "siglos": [
+   12,
    13,
    16
   ],
-  "fecha_fuente": "consulta individual (media): villalobar.es",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
   "municipio": "Villalobar de Rioja",
   "comarca": "Santo Domingo de la Calzada",
   "comarca_metodo": "wikipedia",
@@ -34440,9 +37118,9 @@
     "licencia": "ODbL"
    },
    {
-    "fuente": "villalobar.es",
+    "fuente": "porlarioja.blogspot.com",
     "id": null,
-    "url": "https://www.villalobar.es/portfolio_page/iglesia-de-n-a-senora-de-la-asuncion/",
+    "url": "https://porlarioja.blogspot.com/2025/10/villalobar-de-rioja-iglesia-de-la.html",
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "media"
@@ -34454,6 +37132,7 @@
   "ruinas": false,
   "datacion": {
    "siglos": [
+    12,
     13,
     16
    ],
@@ -34462,9 +37141,9 @@
    ],
    "confianza": "media",
    "fuentes": [
-    "https://www.villalobar.es/portfolio_page/iglesia-de-n-a-senora-de-la-asuncion/"
+    "https://porlarioja.blogspot.com/2025/10/villalobar-de-rioja-iglesia-de-la.html"
    ],
-   "nota": "Románica de inicios del s. XIII, ampliada a mediados del XVI (dato leído en resumen de búsqueda)"
+   "nota": "Levantada a finales del s. XII y principios del XIII, de lo que solo queda la portada; el resto es del XVI; el torreón que hace de campanario es del s. XII (blog Por La Rioja)."
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -34675,11 +37354,67 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Nájera",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Villar de Torre",
+  "estilos": [],
+  "siglos": [
+   16
+  ],
+  "id": "iglesia-asuncion-villar-de-torre",
+  "nombre": "Iglesia de Nuestra Señora de la Asunción (Villar de Torre)",
+  "tipo": "iglesia",
+  "lat": 42.37062,
+  "lon": -2.8665,
+  "fuentes": [
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/05/villar-de-torre.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ AYUNTAMIENTO 18, uso religioso)",
+    "id": "1212001WM1911S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1212001WM1911S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/villar-de-torre.html"
+   ],
+   "nota": "Iglesia del s. XVI de mampostería con esquinazos de sillería; retablo mayor de la época de la construcción (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 1212001WM1911S (plaza del Ayuntamiento, 18), 42.37062,-2.8665. Una sola fuente."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q126831112",
   "nombre": "casa consistorial de Villar de Torre",
   "nombre_en": null,
   "nombre_fr": null,
-  "tipo": "torre",
+  "tipo": "palacio",
   "estilos": [],
   "siglos": [],
   "fecha_fuente": null,
@@ -34780,6 +37515,150 @@
     "https://porlarioja.blogspot.com/2021/05/villarroya.html"
    ],
    "nota": "Iglesia edificada a finales del XVII y principios del XVIII; torre de 1714 (blog Por La Rioja)"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (media): villarta-quintana.com, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "municipio": "Villarta-Quintana",
+  "estilos": [],
+  "siglos": [
+   15,
+   17,
+   18
+  ],
+  "id": "iglesia-san-roman-quintanar",
+  "nombre": "Iglesia de San Román (Quintanar de Rioja)",
+  "tipo": "iglesia",
+  "lat": 42.40822,
+  "lon": -3.0946,
+  "fuentes": [
+   {
+    "fuente": "villarta-quintana.com",
+    "id": null,
+    "url": "https://www.villarta-quintana.com/Que-Visitar/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/03/quintanar-de-rioja-villarta-quintana.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (CL CERRO-QUINTANAR 24, uso religioso)",
+    "id": "2352902VM9925S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2352902VM9925S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "blog Por La Rioja (coordenadas 42.408224,-3.094673)",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/03/quintanar-de-rioja-villarta-quintana.html",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    15,
+    17,
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://www.villarta-quintana.com/Que-Visitar/",
+    "https://porlarioja.blogspot.com/2021/03/quintanar-de-rioja-villarta-quintana.html"
+   ],
+   "nota": "Iglesia de mampostería y sillarejo de la aldea de Quintanar: cabecera del s. XV y resto del XVII, con torre del XX (blog Por La Rioja); la web municipal la describe como iniciada en el s. XV y terminada hacia 1703. Coordenadas: centroide de la parcela catastral de uso religioso 2352902VM9925S (calle Cerro, Quintanar, 24), 42.40822,-3.0946, donde cae el punto del blog."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "nombre_en": null,
+  "nombre_fr": null,
+  "fecha_fuente": "consulta individual (alta): villarta-quintana.com, porlarioja.blogspot.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "osm": [
+   "way/102625977"
+  ],
+  "comarca": "Santo Domingo de la Calzada",
+  "comarca_metodo": "excel_directorio",
+  "motivo": "siglo documentado (alta); estilo sin fuente",
+  "municipio": "Villarta-Quintana",
+  "estilos": [],
+  "siglos": [
+   18
+  ],
+  "id": "iglesia-santa-maria-villarta",
+  "nombre": "Iglesia de Santa María (Villarta)",
+  "tipo": "iglesia",
+  "lat": 42.43269,
+  "lon": -3.04573,
+  "fuentes": [
+   {
+    "fuente": "villarta-quintana.com",
+    "id": null,
+    "url": "https://www.villarta-quintana.com/Que-Visitar/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "blog Por La Rioja",
+    "id": null,
+    "url": "https://porlarioja.blogspot.com/2021/05/villarta-quintana.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Catastro (PZ IGLESIA 2, uso religioso)",
+    "id": "6380101VM9968S",
+    "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6380101VM9968S",
+    "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/102625977",
+    "url": "https://www.openstreetmap.org/way/102625977",
+    "licencia": "ODbL"
+   }
+  ],
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "alta",
+   "fuentes": [
+    "https://www.villarta-quintana.com/Que-Visitar/",
+    "https://porlarioja.blogspot.com/2021/05/villarta-quintana.html"
+   ],
+   "nota": "Iglesia del s. XVIII de sillería bien escuadrada, con torre de cuatro cuerpos cuyos dos últimos son de 1960 (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6380101VM9968S (plaza de la Iglesia, 2), 42.43269,-3.04573; templo OSM way/102625977 a 24 m."
   },
   "estilo_pendiente": true,
   "duda": null,

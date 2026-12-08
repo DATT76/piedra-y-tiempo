@@ -1,0 +1,166 @@
+{
+ "municipio": "Huércanos",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.huercanos.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/1004479879622648 (sin confirmar: agregador)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://www.huercanos.org/"
+ },
+ "fichas_previas": 3,
+ "fuentes": [
+  {
+   "url": "https://www.huercanos.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/1004479879622648",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.huercanos.org/turismo/patrimonio",
+   "tipo": "web municipal: patrimonio",
+   "leida": true
+  },
+  {
+   "url": "https://www.huercanos.org/municipio/cultura",
+   "tipo": "web municipal: cultura",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Huércanos",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Pedro",
+   "accion": "correccion",
+   "id": "Q106610654",
+   "fuentes": [
+    "https://www.huercanos.org/turismo/patrimonio",
+    "https://www.huercanos.org/municipio/cultura",
+    "https://porlarioja.blogspot.com/2025/07/huercanos-iglesia-de-san-pedro.html"
+   ],
+   "nota": "la web municipal añade las capillas del s. XVII y la portada barroca de principios del XVIII"
+  },
+  {
+   "nombre": "Rollo de Huércanos",
+   "accion": "existe",
+   "id": "Q56190301",
+   "fuentes": [
+    "https://www.huercanos.org/turismo/patrimonio"
+   ],
+   "nota": "privilegio de 1443, rehecho en los años 90: coincide"
+  },
+  {
+   "nombre": "Hospital de San Antón",
+   "accion": "existe",
+   "id": "osm-n-2308363014",
+   "fuentes": [],
+   "nota": "sin datos nuevos"
+  },
+  {
+   "nombre": "Ermita de San Pantaleón",
+   "accion": "alta",
+   "id": "ermita-san-pantaleon-huercanos",
+   "fuentes": [
+    "https://www.huercanos.org/municipio/cultura",
+    "https://porlarioja.blogspot.com/2025/07/huercanos-ermita-de-san-pantaleon.html"
+   ],
+   "nota": "Ermita del patrono de la villa, erigida tras la creación de la cofradía de San Pantaleón en 1657 (web municipal), de mampostería con sillería en las esquinas (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 5074207WM2957C (avenida San Pantaleón, 37 A), 42.42758,-2"
+  },
+  {
+   "nombre": "Casa de los García Baquero (primera mitad del s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.huercanos.org/turismo/patrimonio",
+    "https://porlarioja.blogspot.com/2025/07/huercanos-casa-de-los-garcia-baquero.html"
+   ],
+   "nota": "fecha confirmada por la web municipal y el blog (doctor Diego Marín); el blog no da coordenadas y la ficha excluida de Wikidata (Q106610692, calle García Baquero, 2) no tiene parcela en Catastro"
+  },
+  {
+   "nombre": "Ayuntamiento (calle García Baquero, 15)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.huercanos.org/turismo/patrimonio",
+    "https://porlarioja.blogspot.com/2025/07/huercanos-ayuntamiento.html"
+   ],
+   "nota": "la web lo da de la segunda mitad del s. XVII y el blog del XVI; el n.º 15 no aparece en Catastro y el punto cae en otra parcela"
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-san-pantaleon-huercanos",
+   "nombre": "Ermita de San Pantaleón",
+   "tipo": "ermita",
+   "lat": 42.42758,
+   "lon": -2.69744,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://www.huercanos.org/municipio/cultura",
+    "https://porlarioja.blogspot.com/2025/07/huercanos-ermita-de-san-pantaleon.html"
+   ],
+   "nota": "Ermita del patrono de la villa, erigida tras la creación de la cofradía de San Pantaleón en 1657 (web municipal), de mampostería con sillería en las esquinas (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 5074207WM2957C (avenida San Pantaleón, 37 A), 42.42758,-2.69744, donde cae el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "huercanos.org",
+     "id": null,
+     "url": "https://www.huercanos.org/municipio/cultura",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/huercanos-ermita-de-san-pantaleon.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (AV SAN PANTALEON 37(A), uso religioso)",
+     "id": "5074207WM2957C",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5074207WM2957C",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q106610654",
+   "motivo": "la web municipal añade las capillas del s. XVII y la portada barroca de principios del XVIII",
+   "src": [
+    "https://www.huercanos.org/turismo/patrimonio",
+    "https://www.huercanos.org/municipio/cultura",
+    "https://porlarioja.blogspot.com/2025/07/huercanos-iglesia-de-san-pedro.html"
+   ],
+   "datacion": {
+    "siglos": [
+     16,
+     17,
+     18
+    ],
+    "estilos": [],
+    "conf": "alta",
+    "src": [
+     "https://www.huercanos.org/turismo/patrimonio",
+     "https://www.huercanos.org/municipio/cultura"
+    ],
+    "nota": "Obras iniciadas en junio de 1554 por Pedro de Rasines y Rodrigo de Ezquerra, retrasadas por la peste; capillas cubiertas en el s. XVII y portada barroca de principios del XVIII; muy reformada en el XX (web municipal)."
+   }
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "municipio": "Hormilleja",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytohormilleja.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.hormilleja.org/; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytohormilleja.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytohormilleja.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "sin páginas de patrimonio legibles en el rastreo"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Hormilleja",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa Catalina",
+   "accion": "existe",
+   "id": "osm-w-732953427",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/hormilleja-iglesia-de-santa-catalina.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Santa Cruz de Valpierre",
+   "accion": "existe",
+   "id": "osm-n-9758914255",
+   "fuentes": [],
+   "nota": "sin fecha en las fuentes"
+  },
+  {
+   "nombre": "Casa blasonada de la familia Fernández (calle Mayor, 11; s. XVII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/hormilleja-casa-blasonada.html"
+   ],
+   "nota": "el punto del blog cae en la parcela del n.º 9"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

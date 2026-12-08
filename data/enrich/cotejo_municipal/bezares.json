@@ -1,0 +1,57 @@
+{
+ "municipio": "Bezares",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://bezares.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org); Solo sede electrónica (Gestiona) localizada"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "(sin web municipal en el Excel)",
+   "tipo": "web municipal",
+   "leida": false
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Bezares",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia Parroquial de San Martín",
+   "accion": "existe",
+   "id": "Q43114789",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/bezares-iglesia-de-san-martin.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de San Roque",
+   "accion": "existe",
+   "id": "osm-w-1442925015",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/bezares-ermita-de-san-roque.html"
+   ],
+   "nota": "rehecha en 1969, sin fecha de origen"
+  },
+  {
+   "nombre": "Frontón",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/03/bezares_27.html"
+   ],
+   "nota": "tipo fuera de alcance; «se piensa» del s. XVI"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

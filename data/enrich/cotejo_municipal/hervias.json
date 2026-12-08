@@ -1,0 +1,67 @@
+{
+ "municipio": "Hervías",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://hervias.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/groups/1519972168233518",
+   "youtube": "https://www.youtube.com/@ayuntamientodehervias"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://hervias.es/"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://hervias.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/groups/1519972168233518",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.youtube.com/@ayuntamientodehervias",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://hervias.es/lugares-de-interes/",
+   "tipo": "web municipal: lugares de interés",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Hervías",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Asunción",
+   "accion": "existe",
+   "id": "Q106612182",
+   "fuentes": [
+    "https://hervias.es/lugares-de-interes/"
+   ],
+   "nota": "ss. XVI-XIX: coincide"
+  },
+  {
+   "nombre": "Palacio de los Condes de Hervías",
+   "accion": "existe",
+   "id": "Q106612221",
+   "fuentes": [
+    "https://hervias.es/lugares-de-interes/"
+   ],
+   "nota": "s. XVIII: coincide"
+  }
+ ],
+ "altas": [],
+ "correcciones": []
+}

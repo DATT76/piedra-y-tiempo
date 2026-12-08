@@ -1,0 +1,99 @@
+{
+ "municipio": "Santurdejo",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.santurdejo.es/",
+  "redes": {
+   "otras": "Sede electrónica: https://santurdejo.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.santurdejo.org"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://www.santurdejo.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.santurdejo.es/turismo/patrimonio/",
+   "tipo": "web municipal: patrimonio",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Santurdejo",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Jorge (Santurdejo)",
+   "accion": "alta",
+   "id": "iglesia-san-jorge-santurdejo",
+   "fuentes": [
+    "https://www.santurdejo.es/turismo/patrimonio/",
+    "https://porlarioja.blogspot.com/2025/07/santurdejo-iglesia-de-san-jorge.html"
+   ],
+   "nota": "Iglesia parroquial de tres naves, de mampostería con esquinazos de sillería y torre de dos cuerpos; obra de 1780 (blog Por La Rioja), muy reformada en el último cuarto del s. XIX (web municipal). Coordenadas: punto del blog, 42.377776,-2.954489, sobre el templo OSM way/100219141 (a 13 m de su centro"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-jorge-santurdejo",
+   "nombre": "Iglesia de San Jorge (Santurdejo)",
+   "tipo": "iglesia",
+   "lat": 42.377776,
+   "lon": -2.954489,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://www.santurdejo.es/turismo/patrimonio/",
+    "https://porlarioja.blogspot.com/2025/07/santurdejo-iglesia-de-san-jorge.html"
+   ],
+   "nota": "Iglesia parroquial de tres naves, de mampostería con esquinazos de sillería y torre de dos cuerpos; obra de 1780 (blog Por La Rioja), muy reformada en el último cuarto del s. XIX (web municipal). Coordenadas: punto del blog, 42.377776,-2.954489, sobre el templo OSM way/100219141 (a 13 m de su centroide) y en la parcela catastral 3819609WM0931N (calle La Iglesia, 1).",
+   "fuentes": [
+    {
+     "fuente": "santurdejo.es",
+     "id": null,
+     "url": "https://www.santurdejo.es/turismo/patrimonio/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/santurdejo-iglesia-de-san-jorge.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/100219141",
+     "url": "https://www.openstreetmap.org/way/100219141",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "Catastro (CL LA IGLESIA 1)",
+     "id": "3819609WM0931N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3819609WM0931N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/100219141"
+   ],
+   "ruinas": false,
+   "segun": {
+    "es": "Según algunas fuentes, barroca; según otras, neoclásica.",
+    "en": "According to some sources, Baroque; according to others, Neoclassical.",
+    "fr": "Selon certaines sources, baroque ; selon d’autres, néoclassique."
+   }
+  }
+ ],
+ "correcciones": []
+}

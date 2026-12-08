@@ -1,0 +1,70 @@
+{
+ "municipio": "Hormilla",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytohormilla.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.hormilla.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://aytohormilla.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytohormilla.larioja.org/municipio/arte",
+   "tipo": "web municipal: arte",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/2021/02/hormilla.html",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia Parroquial de San Martín",
+   "accion": "correccion",
+   "id": "osm-w-98049030",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/hormilla.html",
+    "https://aytohormilla.larioja.org/municipio/arte"
+   ],
+   "nota": "se añaden la torre, capillas, sacristía y último tramo de los ss. XVII y XVIII"
+  }
+ ],
+ "altas": [],
+ "correcciones": [
+  {
+   "id": "osm-w-98049030",
+   "motivo": "se añaden la torre, capillas, sacristía y último tramo de los ss. XVII y XVIII",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/02/hormilla.html",
+    "https://aytohormilla.larioja.org/municipio/arte"
+   ],
+   "set": {
+    "nombre": "Iglesia Parroquial de San Martín"
+   },
+   "datacion": {
+    "siglos": [
+     16,
+     17,
+     18
+    ],
+    "estilos": [],
+    "conf": "alta",
+    "src": [
+     "https://porlarioja.blogspot.com/2021/02/hormilla.html",
+     "https://aytohormilla.larioja.org/municipio/arte"
+    ],
+    "nota": "Proyecto de Juan Pérez de Solarte, del s. XVI; torre, capilla de la cabecera, capilla sur, sacristía y último tramo de la nave de los ss. XVII y XVIII (blog Por La Rioja); retablo mayor clasicista de mediados del XVII (web municipal)."
+   }
+  }
+ ]
+}

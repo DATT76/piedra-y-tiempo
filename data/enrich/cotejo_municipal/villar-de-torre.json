@@ -1,0 +1,93 @@
+{
+ "municipio": "Villar de Torre",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://villardetorre.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://villardetorre.sedelectronica.es/info.0; Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "(sin web municipal en el Excel)",
+   "tipo": "web municipal",
+   "leida": false
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/2021/05/villar-de-torre.html",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Nuestra Señora de la Asunción (Villar de Torre)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-villar-de-torre",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/05/villar-de-torre.html"
+   ],
+   "nota": "Iglesia del s. XVI de mampostería con esquinazos de sillería; retablo mayor de la época de la construcción (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 1212001WM1911S (plaza del Ayuntamiento, 18), 42.37062,-2.8665. Una sola fuente."
+  },
+  {
+   "nombre": "casa consistorial de Villar de Torre",
+   "accion": "correccion",
+   "id": "Q126831112",
+   "fuentes": [
+    "https://www.wikidata.org/wiki/Q126831112"
+   ],
+   "nota": "estaba clasificada como «torre» solo por el nombre del pueblo; es una casa consistorial (se pone tipo palacio, como las demás). Sigue sin fecha"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-asuncion-villar-de-torre",
+   "nombre": "Iglesia de Nuestra Señora de la Asunción (Villar de Torre)",
+   "tipo": "iglesia",
+   "lat": 42.37062,
+   "lon": -2.8665,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/05/villar-de-torre.html"
+   ],
+   "nota": "Iglesia del s. XVI de mampostería con esquinazos de sillería; retablo mayor de la época de la construcción (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 1212001WM1911S (plaza del Ayuntamiento, 18), 42.37062,-2.8665. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/05/villar-de-torre.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ AYUNTAMIENTO 18, uso religioso)",
+     "id": "1212001WM1911S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=1212001WM1911S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q126831112",
+   "motivo": "estaba clasificada como «torre» solo por el nombre del pueblo; es una casa consistorial (se pone tipo palacio, como las demás). Sigue sin fecha",
+   "src": [
+    "https://www.wikidata.org/wiki/Q126831112"
+   ],
+   "set": {
+    "tipo": "palacio"
+   }
+  }
+ ]
+}

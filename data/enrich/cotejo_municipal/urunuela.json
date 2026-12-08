@@ -1,0 +1,163 @@
+{
+ "municipio": "Uruñuela",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytourunuela.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/groups/ayuntamientourunuela (sin confirmar: grupo de Facebook «Ayuntamiento de Uruñuela»)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.urunuela.org/; el dominio antiguo no responde; web actual en subdominio larioja.org; otra web: https://www.aytourunuela.com/"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytourunuela.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/groups/ayuntamientourunuela",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://aytourunuela.larioja.org/urunuela/patrimonio/iglesia-de-san-servando-y-san-german",
+   "tipo": "web municipal: iglesia",
+   "leida": true
+  },
+  {
+   "url": "https://aytourunuela.larioja.org/urunuela/patrimonio/ermita-de-nuestra-senora-del-patrocinio",
+   "tipo": "web municipal: ermita",
+   "leida": true
+  },
+  {
+   "url": "https://aytourunuela.larioja.org/urunuela/patrimonio/rollo-jurisdiccional",
+   "tipo": "web municipal: rollo",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Uruñuela",
+   "tipo": "blog Por La Rioja (incluye Somalo)",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Servando y San Germán",
+   "accion": "correccion",
+   "id": "osm-w-285569749",
+   "fuentes": [
+    "https://aytourunuela.larioja.org/urunuela/patrimonio/iglesia-de-san-servando-y-san-german",
+    "https://porlarioja.blogspot.com/2025/10/urunuela-iglesia-de-san-servando-y-san.html"
+   ],
+   "nota": "la web municipal la da de los ss. XVI y XVII, renacentista y clasicista, con torre hacia 1650 reconstruida en 1714"
+  },
+  {
+   "nombre": "Rollo de Uruñuela",
+   "accion": "existe",
+   "id": "Q56190682",
+   "fuentes": [
+    "https://aytourunuela.larioja.org/urunuela/patrimonio/rollo-jurisdiccional"
+   ],
+   "nota": "segunda mitad del s. XVI: coincide"
+  },
+  {
+   "nombre": "Ermita de Nuestra Señora del Patrocinio",
+   "accion": "alta",
+   "id": "ermita-patrocinio-urunuela",
+   "fuentes": [
+    "https://aytourunuela.larioja.org/urunuela/patrimonio/ermita-de-nuestra-senora-del-patrocinio",
+    "https://porlarioja.blogspot.com/2025/10/urunuela-ermita-del-patrocinio.html"
+   ],
+   "nota": "Ermita a las afueras, junto a la carretera de Nájera, de principios del s. XVIII (web municipal), de cruz latina y una nave, de mampostería y sillería; retablo mayor de 1760 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3986205WM2938F (paseo de la Ermita, 1 A),"
+  },
+  {
+   "nombre": "Palacio de Somalo",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/04/somalo-urunuela.html"
+   ],
+   "nota": "«origen en la Edad Media», sin fecha precisa; punto en parcela agraria"
+  }
+ ],
+ "altas": [
+  {
+   "id": "ermita-patrocinio-urunuela",
+   "nombre": "Ermita de Nuestra Señora del Patrocinio",
+   "tipo": "ermita",
+   "lat": 42.43855,
+   "lon": -2.71007,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://aytourunuela.larioja.org/urunuela/patrimonio/ermita-de-nuestra-senora-del-patrocinio",
+    "https://porlarioja.blogspot.com/2025/10/urunuela-ermita-del-patrocinio.html"
+   ],
+   "nota": "Ermita a las afueras, junto a la carretera de Nájera, de principios del s. XVIII (web municipal), de cruz latina y una nave, de mampostería y sillería; retablo mayor de 1760 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3986205WM2938F (paseo de la Ermita, 1 A), 42.43855,-2.71007; templo OSM way/285569747 a 15 m.",
+   "fuentes": [
+    {
+     "fuente": "aytourunuela.larioja.org",
+     "id": null,
+     "url": "https://aytourunuela.larioja.org/urunuela/patrimonio/ermita-de-nuestra-senora-del-patrocinio",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/urunuela-ermita-del-patrocinio.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PS DE LA ERMITA 1(A), uso religioso)",
+     "id": "3986205WM2938F",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3986205WM2938F",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/285569747",
+     "url": "https://www.openstreetmap.org/way/285569747",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/285569747"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-w-285569749",
+   "motivo": "la web municipal la da de los ss. XVI y XVII, renacentista y clasicista, con torre hacia 1650 reconstruida en 1714",
+   "src": [
+    "https://aytourunuela.larioja.org/urunuela/patrimonio/iglesia-de-san-servando-y-san-german",
+    "https://porlarioja.blogspot.com/2025/10/urunuela-iglesia-de-san-servando-y-san.html"
+   ],
+   "datacion": {
+    "siglos": [
+     16,
+     17,
+     18
+    ],
+    "estilos": [
+     "renacentista",
+     "clasicista"
+    ],
+    "conf": "alta",
+    "src": [
+     "https://aytourunuela.larioja.org/urunuela/patrimonio/iglesia-de-san-servando-y-san-german",
+     "https://porlarioja.blogspot.com/2025/10/urunuela-iglesia-de-san-servando-y-san.html"
+    ],
+    "nota": "Edificada sobre la primitiva iglesia de San Sebastián entre los ss. XVI y XVII, renacentista y clasicista; coro hacia 1620; torre hacia 1650, reconstruida en 1714, con remate de 1937; retablo churrigueresco de Francisco de la Cueva, de 1718 (web municipal y blog Por La Rioja)."
+   }
+  }
+ ]
+}

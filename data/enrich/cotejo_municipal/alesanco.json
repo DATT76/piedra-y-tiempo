@@ -1,0 +1,173 @@
+{
+ "municipio": "Alesanco",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoalesanco.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/1711233012483421 (sin confirmar: agregador)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.alesanco.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytoalesanco.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/1711233012483421",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://aytoalesanco.larioja.org/alesanco/arte/parroquia-de-nuestra-senora-santa-maria-de-la-asuncion",
+   "tipo": "web municipal: parroquia",
+   "leida": true
+  },
+  {
+   "url": "https://aytoalesanco.larioja.org/alesanco/arte/ermita-de-nuestra-senora-del-prado",
+   "tipo": "web municipal: ermita",
+   "leida": true
+  },
+  {
+   "url": "https://aytoalesanco.larioja.org/alesanco/cultura-y-ocio/cofradia-de-san-esteban-martir",
+   "tipo": "web municipal: cofradía",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Alesanco",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de Santa María de la Asunción",
+   "accion": "correccion",
+   "id": "Q106595844",
+   "fuentes": [
+    "https://aytoalesanco.larioja.org/alesanco/arte/parroquia-de-nuestra-senora-santa-maria-de-la-asuncion",
+    "https://porlarioja.blogspot.com/2025/02/alesanco.html"
+   ],
+   "nota": "la web municipal la da de la primera mitad del s. XVI, de tradición gótica, ampliada un siglo después; el blog, terminada a finales del XVII"
+  },
+  {
+   "nombre": "Ermita de la Virgen del Prado",
+   "accion": "correccion",
+   "id": "Q106595873",
+   "fuentes": [
+    "https://aytoalesanco.larioja.org/alesanco/cultura-y-ocio/cofradia-de-san-esteban-martir",
+    "https://aytoalesanco.larioja.org/alesanco/arte/ermita-de-nuestra-senora-del-prado"
+   ],
+   "nota": "la web municipal (cofradía de San Esteban) la da del s. XV; la ficha no tenía fecha"
+  },
+  {
+   "nombre": "Casa consistorial de Alesanco",
+   "accion": "alta",
+   "id": "casa-consistorial-alesanco",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alesanco-ayuntamiento.html"
+   ],
+   "nota": "Edificio de ladrillo del s. XVIII en la plaza de la Constitución, 6 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5059401WM1955N (plaza de la Constitución, 6), 42.414,-2.81731. Una sola fuente."
+  },
+  {
+   "nombre": "Hospedería (calle Mayor, 18; ss. XVI-XVIII, rehecha en 1852)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alesanco-hospederia.html"
+   ],
+   "nota": "el punto cae en la parcela de calle Mayor, 20, y fue rehecha en el XIX"
+  },
+  {
+   "nombre": "Fuente de la Plaza",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/alesanco-fuente-de-la-plaza.html"
+   ],
+   "nota": "sin fecha antigua (restaurada en 2022)"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-consistorial-alesanco",
+   "nombre": "Casa consistorial de Alesanco",
+   "tipo": "palacio",
+   "lat": 42.414,
+   "lon": -2.81731,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/07/alesanco-ayuntamiento.html"
+   ],
+   "nota": "Edificio de ladrillo del s. XVIII en la plaza de la Constitución, 6 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5059401WM1955N (plaza de la Constitución, 6), 42.414,-2.81731. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/alesanco-ayuntamiento.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ CONSTITUCION 6)",
+     "id": "5059401WM1955N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5059401WM1955N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q106595844",
+   "motivo": "la web municipal la da de la primera mitad del s. XVI, de tradición gótica, ampliada un siglo después; el blog, terminada a finales del XVII",
+   "src": [
+    "https://aytoalesanco.larioja.org/alesanco/arte/parroquia-de-nuestra-senora-santa-maria-de-la-asuncion",
+    "https://porlarioja.blogspot.com/2025/02/alesanco.html"
+   ],
+   "datacion": {
+    "siglos": [
+     16,
+     17
+    ],
+    "estilos": [
+     "gótico"
+    ],
+    "conf": "alta",
+    "src": [
+     "https://aytoalesanco.larioja.org/alesanco/arte/parroquia-de-nuestra-senora-santa-maria-de-la-asuncion",
+     "https://porlarioja.blogspot.com/2025/02/alesanco.html"
+    ],
+    "nota": "Iglesia de la primera mitad del s. XVI, de tradición gótica; un siglo más tarde se amplió la nave y se construyeron nuevas dependencias (web municipal); terminada a finales del XVII; retablo mayor barroco de 1769 (blog Por La Rioja)."
+   }
+  },
+  {
+   "id": "Q106595873",
+   "motivo": "la web municipal (cofradía de San Esteban) la da del s. XV; la ficha no tenía fecha",
+   "src": [
+    "https://aytoalesanco.larioja.org/alesanco/cultura-y-ocio/cofradia-de-san-esteban-martir",
+    "https://aytoalesanco.larioja.org/alesanco/arte/ermita-de-nuestra-senora-del-prado"
+   ],
+   "datacion": {
+    "siglos": [
+     15
+    ],
+    "estilos": [],
+    "conf": "media",
+    "src": [
+     "https://aytoalesanco.larioja.org/alesanco/cultura-y-ocio/cofradia-de-san-esteban-martir"
+    ],
+    "nota": "«Tenemos otra [ermita] del siglo XV dedicada a Nuestra Señora la Virgen del Prado» (web municipal); levantada sobre las ruinas de una iglesia románica de San Pelayo y ampliada después."
+   }
+  }
+ ]
+}

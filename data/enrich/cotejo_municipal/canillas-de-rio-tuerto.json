@@ -1,0 +1,161 @@
+{
+ "municipio": "Canillas de Río Tuerto",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytocanillasderiotuerto.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.canillasderiotuerto.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytocanillasderiotuerto.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytocanillasderiotuerto.larioja.org/canillas-de-rio-tuerto/monumentos",
+   "tipo": "web municipal: monumentos",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Canillas_de_Río_Tuerto",
+   "tipo": "Wikipedia",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Canillas+de+Río+Tuerto",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Martín (Canillas de Río Tuerto)",
+   "accion": "alta",
+   "id": "iglesia-san-martin-canillas",
+   "fuentes": [
+    "https://aytocanillasderiotuerto.larioja.org/canillas-de-rio-tuerto/monumentos",
+    "https://porlarioja.blogspot.com/2025/07/canillas-de-rio-tuerto-iglesia-de-san.html"
+   ],
+   "nota": "Iglesia de los ss. XIII-XVIII, convertida en mausoleo de los Manso de Zúñiga (web municipal); nave de tres tramos de sillería y mampostería; retablo mayor de Santiago del Amo, de 1713 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3143901WM1934S (plaza Mayor, 10"
+  },
+  {
+   "nombre": "Palacio de los Manso de Zúñiga",
+   "accion": "alta",
+   "id": "palacio-manso-zuniga-canillas",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/04/canillas-de-rio-tuerto.html",
+    "https://es.wikipedia.org/wiki/Canillas_de_Río_Tuerto",
+    "https://aytocanillasderiotuerto.larioja.org/canillas-de-rio-tuerto/monumentos"
+   ],
+   "nota": "Palacete de los Manso de Zúñiga, condes de Hervías, junto a la iglesia, con planta baja de sillería y alta de ladrillo, del s. XVII (blog Por La Rioja); expediente de BIC incoado el 18 de febrero de 1985 (Wikipedia). Coordenadas: punto del blog, 42.399753,-2.84096, dentro de la parcela catastral 334"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-martin-canillas",
+   "nombre": "Iglesia de San Martín (Canillas de Río Tuerto)",
+   "tipo": "iglesia",
+   "lat": 42.39957,
+   "lon": -2.84155,
+   "siglos": [
+    13,
+    16,
+    17,
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://aytocanillasderiotuerto.larioja.org/canillas-de-rio-tuerto/monumentos",
+    "https://porlarioja.blogspot.com/2025/07/canillas-de-rio-tuerto-iglesia-de-san.html"
+   ],
+   "nota": "Iglesia de los ss. XIII-XVIII, convertida en mausoleo de los Manso de Zúñiga (web municipal); nave de tres tramos de sillería y mampostería; retablo mayor de Santiago del Amo, de 1713 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 3143901WM1934S (plaza Mayor, 10), 42.39957,-2.84155, donde cae el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "aytocanillasderiotuerto.larioja.org",
+     "id": null,
+     "url": "https://aytocanillasderiotuerto.larioja.org/canillas-de-rio-tuerto/monumentos",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/canillas-de-rio-tuerto-iglesia-de-san.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ MAYOR 10, uso religioso)",
+     "id": "3143901WM1934S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3143901WM1934S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.399626,-2.841343)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/canillas-de-rio-tuerto-iglesia-de-san.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "palacio-manso-zuniga-canillas",
+   "nombre": "Palacio de los Manso de Zúñiga",
+   "tipo": "palacio",
+   "lat": 42.399753,
+   "lon": -2.84096,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/04/canillas-de-rio-tuerto.html",
+    "https://es.wikipedia.org/wiki/Canillas_de_Río_Tuerto",
+    "https://aytocanillasderiotuerto.larioja.org/canillas-de-rio-tuerto/monumentos"
+   ],
+   "nota": "Palacete de los Manso de Zúñiga, condes de Hervías, junto a la iglesia, con planta baja de sillería y alta de ladrillo, del s. XVII (blog Por La Rioja); expediente de BIC incoado el 18 de febrero de 1985 (Wikipedia). Coordenadas: punto del blog, 42.399753,-2.84096, dentro de la parcela catastral 3344002WM1934S (calle Valvanera, 1 A), que coincide con la calle que da el blog.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/04/canillas-de-rio-tuerto.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Wikipedia (es)",
+     "id": null,
+     "url": "https://es.wikipedia.org/wiki/Canillas_de_Río_Tuerto",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "aytocanillasderiotuerto.larioja.org",
+     "id": null,
+     "url": "https://aytocanillasderiotuerto.larioja.org/canillas-de-rio-tuerto/monumentos",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.399753,-2.840960)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/04/canillas-de-rio-tuerto.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "Catastro (CL VALVANERA 1(A))",
+     "id": "3344002WM1934S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3344002WM1934S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

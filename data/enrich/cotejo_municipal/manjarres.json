@@ -1,0 +1,97 @@
+{
+ "municipio": "Manjarrés",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://manjarres.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://manjarres.sedelectronica.es/info.0; Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "(sin web municipal en el Excel)",
+   "tipo": "web municipal",
+   "leida": false
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Manjarrés",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Asunción (Manjarrés)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-manjarres",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/manjarres.html"
+   ],
+   "nota": "Iglesia de sillería de la primera mitad del s. XVI, con retablo mayor romanista de 1575 atribuido a Pedro de Arbulo (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6836815WM2963N (calle de la Iglesia, 4), 42.39217,-2.67546. Una sola fuente."
+  },
+  {
+   "nombre": "Palacio de los Ramírez de Arellano (calle de la Iglesia, 12; s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/manjarres-palacio-de-los-ramirez-de.html"
+   ],
+   "nota": "el punto del blog cae en la iglesia; la parcela del n.º 12 es una nave de 108 m²"
+  },
+  {
+   "nombre": "Ermita de San Mamés",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/manjarres.html"
+   ],
+   "nota": "edificio del s. XIX"
+  },
+  {
+   "nombre": "Ermita de la Virgen de la Almedaña",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/manjarres-ermita-de-la-virgen-de-la.html"
+   ],
+   "nota": "2008"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-asuncion-manjarres",
+   "nombre": "Iglesia de la Asunción (Manjarrés)",
+   "tipo": "iglesia",
+   "lat": 42.39217,
+   "lon": -2.67546,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/02/manjarres.html"
+   ],
+   "nota": "Iglesia de sillería de la primera mitad del s. XVI, con retablo mayor romanista de 1575 atribuido a Pedro de Arbulo (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6836815WM2963N (calle de la Iglesia, 4), 42.39217,-2.67546. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/02/manjarres.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL DE LA IGLESIA 4, uso religioso)",
+     "id": "6836815WM2963N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6836815WM2963N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

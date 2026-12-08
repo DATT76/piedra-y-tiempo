@@ -1,0 +1,229 @@
+{
+ "municipio": "Leiva",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytoleiva.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/leivaderiotiron (sin confirmar: página «Leiva de Río Tirón», no institucional)"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.aytoleiva.org/; el dominio antiguo no responde; web actual en subdominio larioja.org; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 2,
+ "fuentes": [
+  {
+   "url": "https://aytoleiva.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/leivaderiotiron",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Leiva",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Castillo_de_Leiva",
+   "tipo": "Wikipedia: castillo",
+   "leida": true
+  },
+  {
+   "url": "https://aytoleiva.larioja.org/",
+   "tipo": "web municipal",
+   "leida": false,
+   "nota": "sin páginas de patrimonio legibles en el rastreo"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Purificación (Leiva)",
+   "accion": "alta",
+   "id": "iglesia-purificacion-leiva",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/leiva-iglesia-de-la-purificacion.html"
+   ],
+   "nota": "Iglesia de sillería en estilo Reyes Católicos, comenzada hacia 1529 por Martín de Arteaga y terminada por Juan de Arteaga en 1573; portada de Hernando de Elorriaga de 1611; retablo mayor romanista (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6258501VN9065N (ca"
+  },
+  {
+   "nombre": "Castillo de Leiva",
+   "accion": "alta",
+   "id": "Q5757402",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Castillo_de_Leiva",
+    "https://porlarioja.blogspot.com/2025/09/leiva-castillo.html"
+   ],
+   "nota": "Palacio fuerte de planta rectangular con cuatro torres en las esquinas, comenzado en 1478 por Ladrón de Leiva sobre una torre fuerte de hacia 1335, y terminado por su hijo Juan de Leiva; muy transformado desde el s. XVII y en el XX; en restauración desde 2000 (Wikipedia y blog Por La Rioja). Estaba "
+  },
+  {
+   "nombre": "Puente de Leiva",
+   "accion": "alta",
+   "id": "puente-leiva",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/leiva.html"
+   ],
+   "nota": "Puente de sillería arenisca trazado en 1758; de sus tres ojos solo queda uno a la vista; restaurado en 1991 (blog Por La Rioja). Coordenadas: puente OSM way/176692999, a 4 m del punto del blog (42.505322,-3.042493). Una sola fuente."
+  },
+  {
+   "nombre": "Ermita de la Virgen Peregrina",
+   "accion": "existe",
+   "id": "osm-w-187816565",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/leiva-ermita-de-la-virgen-peregrina.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Crucero de Leiva",
+   "accion": "existe",
+   "id": "Q56190332",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/09/leiva-crucero.html"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Embalse de Leiva",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/leiva-embalse.html"
+   ],
+   "nota": "1992"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-purificacion-leiva",
+   "nombre": "Iglesia de la Purificación (Leiva)",
+   "tipo": "iglesia",
+   "lat": 42.50359,
+   "lon": -3.04644,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [
+    "gótico"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/09/leiva-iglesia-de-la-purificacion.html"
+   ],
+   "nota": "Iglesia de sillería en estilo Reyes Católicos, comenzada hacia 1529 por Martín de Arteaga y terminada por Juan de Arteaga en 1573; portada de Hernando de Elorriaga de 1611; retablo mayor romanista (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 6258501VN9065N (calle Iglesia, 39), 42.50359,-3.04644; templo OSM way/98654980 a 22 m. Una sola fuente de datación.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/leiva-iglesia-de-la-purificacion.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL IGLESIA 39, uso religioso)",
+     "id": "6258501VN9065N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=6258501VN9065N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/98654980",
+     "url": "https://www.openstreetmap.org/way/98654980",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/98654980"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "Q5757402",
+   "nombre": "Castillo de Leiva",
+   "tipo": "castillo",
+   "lat": 42.501515,
+   "lon": -3.047794,
+   "siglos": [
+    15,
+    17
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://es.wikipedia.org/wiki/Castillo_de_Leiva",
+    "https://porlarioja.blogspot.com/2025/09/leiva-castillo.html"
+   ],
+   "nota": "Palacio fuerte de planta rectangular con cuatro torres en las esquinas, comenzado en 1478 por Ladrón de Leiva sobre una torre fuerte de hacia 1335, y terminado por su hijo Juan de Leiva; muy transformado desde el s. XVII y en el XX; en restauración desde 2000 (Wikipedia y blog Por La Rioja). Estaba excluido por error como «fecha posterior al s. XVIII». Coordenadas: centroide del castillo OSM way/180534988, 42.501515,-3.047794 (el punto del blog repite el del crucero y no vale).",
+   "fuentes": [
+    {
+     "fuente": "Wikipedia (es)",
+     "id": null,
+     "url": "https://es.wikipedia.org/wiki/Castillo_de_Leiva",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/09/leiva-castillo.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/180534988",
+     "url": "https://www.openstreetmap.org/way/180534988",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/180534988"
+   ],
+   "ruinas": false,
+   "wikidata": "Q5757402"
+  },
+  {
+   "id": "puente-leiva",
+   "nombre": "Puente de Leiva",
+   "tipo": "puente",
+   "lat": 42.50492,
+   "lon": -3.04221,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/02/leiva.html"
+   ],
+   "nota": "Puente de sillería arenisca trazado en 1758; de sus tres ojos solo queda uno a la vista; restaurado en 1991 (blog Por La Rioja). Coordenadas: puente OSM way/176692999, a 4 m del punto del blog (42.505322,-3.042493). Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/02/leiva.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/176692999",
+     "url": "https://www.openstreetmap.org/way/176692999",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.505322,-3.042493)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/02/leiva.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/176692999"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

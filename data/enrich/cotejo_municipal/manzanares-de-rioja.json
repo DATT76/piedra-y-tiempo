@@ -1,0 +1,89 @@
+{
+ "municipio": "Manzanares de Rioja",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://manzanaresderioja.sedelectronica.es/info.0"
+  },
+  "notas": "Sin enlace en Portal de Ayuntamientos (larioja.org); Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "(sin web municipal en el Excel)",
+   "tipo": "web municipal",
+   "leida": false
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Manzanares+de+Rioja",
+   "tipo": "blog Por La Rioja (incluye Gallinero)",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Asunción (Manzanares de Rioja)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-manzanares",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/manzanares-de-rioja.html"
+   ],
+   "nota": "Iglesia del s. XVI de mampostería y sillarejo, reedificada en el s. XIX, con torre de dos cuerpos (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 8839001WM0983N (plaza de la Iglesia, 9), 42.39517,-2.89484; templo OSM way/99076702 a 9 m. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de San Juan (Gallinero de Rioja)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/05/gallinero-de-rioja-manzanares-de-rioja.html"
+   ],
+   "nota": "neoclásica del s. XIX"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-asuncion-manzanares",
+   "nombre": "Iglesia de la Asunción (Manzanares de Rioja)",
+   "tipo": "iglesia",
+   "lat": 42.39517,
+   "lon": -2.89484,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2021/02/manzanares-de-rioja.html"
+   ],
+   "nota": "Iglesia del s. XVI de mampostería y sillarejo, reedificada en el s. XIX, con torre de dos cuerpos (blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 8839001WM0983N (plaza de la Iglesia, 9), 42.39517,-2.89484; templo OSM way/99076702 a 9 m. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2021/02/manzanares-de-rioja.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ LA IGLESIA 9, uso religioso)",
+     "id": "8839001WM0983N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8839001WM0983N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/99076702",
+     "url": "https://www.openstreetmap.org/way/99076702",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/99076702"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

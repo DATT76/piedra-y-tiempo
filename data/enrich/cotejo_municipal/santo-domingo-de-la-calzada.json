@@ -1,0 +1,638 @@
+{
+ "municipio": "Santo Domingo de la Calzada",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.santodomingodelacalzada.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/santodomingocalzada",
+   "instagram": "https://www.instagram.com/ayuntamiento_santodomingo_dlc",
+   "otras": "https://www.whatsapp.com/channel/0029Va9JAUQFsn0YQkgaCJ0d"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.santodomingodelacalzada.org"
+ },
+ "fichas_previas": 15,
+ "fuentes": [
+  {
+   "url": "https://www.santodomingodelacalzada.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/santodomingocalzada",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/ayuntamiento_santodomingo_dlc",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+   "tipo": "Wikipedia: patrimonio",
+   "leida": true
+  },
+  {
+   "url": "https://www.santodomingodelacalzada.org/cultura/espacios-para-la-cultura/",
+   "tipo": "web municipal: espacios culturales",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Santo+Domingo+de+la+Calzada",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/4090452512",
+   "tipo": "OSM: placas del recorrido monumental con su siglo (nodos 4090452510-4090452517, 4097105026)",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Catedral de Santo Domingo de la Calzada",
+   "accion": "existe",
+   "id": "Q2942804",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Torre exenta",
+   "accion": "existe",
+   "id": "Q126976021",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Hospital de Peregrinos",
+   "accion": "existe",
+   "id": "Q106587787",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Convento de San Francisco",
+   "accion": "existe",
+   "id": "Q43116068",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Abadía de Nuestra Señora de la Anunciación",
+   "accion": "existe",
+   "id": "Q106587235",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Palacio del Secretario de Carlos V",
+   "accion": "existe",
+   "id": "Q106586947",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Casa de los Trastámara",
+   "accion": "existe",
+   "id": "ide-337075",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de las Abejas",
+   "accion": "existe",
+   "id": "osm-w-224659439",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Rollo o picota",
+   "accion": "existe",
+   "id": "Q56190546",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Muralla",
+   "accion": "existe",
+   "id": "Q56190543",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Torreón de Sor María de Leiva",
+   "accion": "existe",
+   "id": "Q131153062",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Palacio del Corregidor",
+   "accion": "existe",
+   "id": "osm-n-5498740996",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Ermita de Nuestra Señora de la Plaza",
+   "accion": "correccion",
+   "id": "Q106576692",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-ermita-de_1.html",
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "el blog la da comenzada en 1487 y terminada en 1710"
+  },
+  {
+   "nombre": "Puente de Santo Domingo de la Calzada",
+   "accion": "correccion",
+   "id": "Q106576711",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-puente.html"
+   ],
+   "nota": "el puente actual, de 148 m y dieciséis arcos, es del s. XIX sobre los restos del primitivo"
+  },
+  {
+   "nombre": "Casa del alcalde Martínez de Pisón",
+   "accion": "alta",
+   "id": "casa-martinez-de-pison-santo-domingo",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-del.html"
+   ],
+   "nota": "Mandada edificar por el alcalde Juan Martínez de Pisón hacia 1633, con su escudo en la fachada (Wikipedia; el blog Por La Rioja la fecha en 1633). Coordenadas: centroide de la parcela catastral 3790015WM0939S (calle Mayor, 89), 42.440901,-2.955998; la placa del recorrido monumental (OSM node/4090452"
+  },
+  {
+   "nombre": "Casa de los Ocio",
+   "accion": "alta",
+   "id": "casa-de-los-ocio-santo-domingo",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-los.html"
+   ],
+   "nota": "Edificio barroco construido hacia 1652 por Juan José Esteban de Ocio y Mendoza, con el escudo de los Ocio en la primera planta (Wikipedia; el texto del blog Por La Rioja mezcla el de otra entrada pero da la misma fecha). Coordenadas: centroide de la parcela catastral 3889002WM0938N (calle Mayor, 83)"
+  },
+  {
+   "nombre": "Casa de los Salcedo",
+   "accion": "alta",
+   "id": "casa-de-los-salcedo-santo-domingo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-los_36.html",
+    "https://www.openstreetmap.org/node/4090452516"
+   ],
+   "nota": "Casa barroca de mediados del s. XVIII (blog Por La Rioja; placa del recorrido monumental, «s. XVIII»). Coordenadas: centroide de la parcela catastral 4089118WM0948N (calle Mayor, 28), 42.44079,-2.95175; placa OSM node/4090452516 a 5 m."
+  },
+  {
+   "nombre": "Casa de la Cofradía del Santo",
+   "accion": "alta",
+   "id": "casa-cofradia-del-santo",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-la.html"
+   ],
+   "nota": "Mandada edificar hacia 1556 por el corregidor Diego de Ocio y Vallejo y su esposa, cuyos escudos lleva en la fachada; desde 1968 es albergue de peregrinos y sede de la cofradía, y en ella se crían el gallo y la gallina de la catedral (Wikipedia y blog Por La Rioja). Coordenadas: centroide de la parc"
+  },
+  {
+   "nombre": "Casa de las Antiguas Carnicerías",
+   "accion": "alta",
+   "id": "casa-antiguas-carnicerias-santo-domingo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-la_2.html",
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "Edificio de dos plantas de 1759, de sillería abajo y mampostería revocada arriba (blog Por La Rioja); las inscripciones de la puerta recuerdan la canalización del río Molinar en tiempos de Felipe II (Wikipedia). Coordenadas: centroide de la parcela catastral 3889012WM0938N (calle Mayor, 63), 42.4409"
+  },
+  {
+   "nombre": "Cárcel Real",
+   "accion": "alta",
+   "id": "carcel-real-santo-domingo",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-carcel-real.html"
+   ],
+   "nota": "Edificio de dos plantas de sillería del s. XVIII en la plaza de España (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4089104WM0948N (plaza de España, 5; año de construcción 1700), 42.441542,-2.952498, donde cae el punto del blog. Una sola fuente."
+  },
+  {
+   "nombre": "Casa consistorial de Santo Domingo de la Calzada",
+   "accion": "alta",
+   "id": "casa-consistorial-santo-domingo",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-ayuntamiento.html"
+   ],
+   "nota": "Edificio barroco de planta rectangular y dos alturas que cierra la plaza de España por el norte, levantado sobre la muralla del s. XIV; su eje central es la única puerta de la ciudad conservada (Wikipedia); de sillería, del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral"
+  },
+  {
+   "nombre": "Alhóndiga (s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-alhondiga.html",
+    "https://www.openstreetmap.org/node/4090452517"
+   ],
+   "nota": "el blog le da la misma dirección que el Ayuntamiento (plaza de España, 4) y la placa OSM «Alhóndiga. Corregimiento de Rioja (s. XVI)» está en la parcela de la Cárcel Real"
+  },
+  {
+   "nombre": "Casa de Lorenzo de Tejada",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de.html",
+    "https://www.openstreetmap.org/node/4097105026"
+   ],
+   "nota": "la ficha «Casa de la calle Mayor, 56» (Q106576406) se identificó con ella, pero el blog la sitúa en el n.º 45, al otro lado de la calle; la placa OSM queda entre ambas"
+  },
+  {
+   "nombre": "Centro de Interpretación del Camino de Santiago (calle Mayor, 33; s. XVI)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-centro-de.html",
+    "https://www.santodomingodelacalzada.org/cultura/espacios-para-la-cultura/"
+   ],
+   "nota": "la parcela es un edificio de 2009 levantado sobre otro gótico: falta saber qué se conserva"
+  },
+  {
+   "nombre": "Casa del marqués de la Ensenada (mediados del s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "citada en Wikipedia, sin dirección"
+  },
+  {
+   "nombre": "Ermita del Puente",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-ermita-del.html"
+   ],
+   "nota": "1917"
+  },
+  {
+   "nombre": "Ermita de la Mesa del Santo",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-ermita-de.html"
+   ],
+   "nota": "1890"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-martinez-de-pison-santo-domingo",
+   "nombre": "Casa del alcalde Martínez de Pisón",
+   "tipo": "casa_senorial",
+   "lat": 42.440901,
+   "lon": -2.955998,
+   "siglos": [
+    17
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-del.html"
+   ],
+   "nota": "Mandada edificar por el alcalde Juan Martínez de Pisón hacia 1633, con su escudo en la fachada (Wikipedia; el blog Por La Rioja la fecha en 1633). Coordenadas: centroide de la parcela catastral 3790015WM0939S (calle Mayor, 89), 42.440901,-2.955998; la placa del recorrido monumental (OSM node/4090452512, «s. XVII») está a 15 m.",
+   "fuentes": [
+    {
+     "fuente": "Wikipedia (es)",
+     "id": null,
+     "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-del.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 89)",
+     "id": "3790015WM0939S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3790015WM0939S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "node/4090452512",
+     "url": "https://www.openstreetmap.org/node/4090452512",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-de-los-ocio-santo-domingo",
+   "nombre": "Casa de los Ocio",
+   "tipo": "casa_senorial",
+   "lat": 42.440709,
+   "lon": -2.955482,
+   "siglos": [
+    17
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-los.html"
+   ],
+   "nota": "Edificio barroco construido hacia 1652 por Juan José Esteban de Ocio y Mendoza, con el escudo de los Ocio en la primera planta (Wikipedia; el texto del blog Por La Rioja mezcla el de otra entrada pero da la misma fecha). Coordenadas: centroide de la parcela catastral 3889002WM0938N (calle Mayor, 83), 42.440709,-2.955482; la placa del recorrido monumental (OSM node/4090452513, «s. XVII») está sobre la fachada.",
+   "fuentes": [
+    {
+     "fuente": "Wikipedia (es)",
+     "id": null,
+     "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-los.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 83)",
+     "id": "3889002WM0938N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3889002WM0938N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "node/4090452513",
+     "url": "https://www.openstreetmap.org/node/4090452513",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-de-los-salcedo-santo-domingo",
+   "nombre": "Casa de los Salcedo",
+   "tipo": "casa_senorial",
+   "lat": 42.44079,
+   "lon": -2.95175,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-los_36.html",
+    "https://www.openstreetmap.org/node/4090452516"
+   ],
+   "nota": "Casa barroca de mediados del s. XVIII (blog Por La Rioja; placa del recorrido monumental, «s. XVIII»). Coordenadas: centroide de la parcela catastral 4089118WM0948N (calle Mayor, 28), 42.44079,-2.95175; placa OSM node/4090452516 a 5 m.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-los_36.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "openstreetmap.org",
+     "id": null,
+     "url": "https://www.openstreetmap.org/node/4090452516",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 28)",
+     "id": "4089118WM0948N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4089118WM0948N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "node/4090452516",
+     "url": "https://www.openstreetmap.org/node/4090452516",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-cofradia-del-santo",
+   "nombre": "Casa de la Cofradía del Santo",
+   "tipo": "casa_senorial",
+   "lat": 42.44106,
+   "lon": -2.95256,
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-la.html"
+   ],
+   "nota": "Mandada edificar hacia 1556 por el corregidor Diego de Ocio y Vallejo y su esposa, cuyos escudos lleva en la fachada; desde 1968 es albergue de peregrinos y sede de la cofradía, y en ella se crían el gallo y la gallina de la catedral (Wikipedia y blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4089125WM0948N (calle Mayor, 42), 42.44106,-2.95256.",
+   "fuentes": [
+    {
+     "fuente": "Wikipedia (es)",
+     "id": null,
+     "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-la.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 42)",
+     "id": "4089125WM0948N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4089125WM0948N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-antiguas-carnicerias-santo-domingo",
+   "nombre": "Casa de las Antiguas Carnicerías",
+   "tipo": "casa_senorial",
+   "lat": 42.440901,
+   "lon": -2.954446,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-la_2.html",
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "nota": "Edificio de dos plantas de 1759, de sillería abajo y mampostería revocada arriba (blog Por La Rioja); las inscripciones de la puerta recuerdan la canalización del río Molinar en tiempos de Felipe II (Wikipedia). Coordenadas: centroide de la parcela catastral 3889012WM0938N (calle Mayor, 63), 42.440901,-2.954446.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-casa-de-la_2.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Wikipedia (es)",
+     "id": null,
+     "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL MAYOR 63)",
+     "id": "3889012WM0938N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=3889012WM0938N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "carcel-real-santo-domingo",
+   "nombre": "Cárcel Real",
+   "tipo": "palacio",
+   "lat": 42.441542,
+   "lon": -2.952498,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-carcel-real.html"
+   ],
+   "nota": "Edificio de dos plantas de sillería del s. XVIII en la plaza de España (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4089104WM0948N (plaza de España, 5; año de construcción 1700), 42.441542,-2.952498, donde cae el punto del blog. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-carcel-real.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ ESPAÑA 5)",
+     "id": "4089104WM0948N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4089104WM0948N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  },
+  {
+   "id": "casa-consistorial-santo-domingo",
+   "nombre": "Casa consistorial de Santo Domingo de la Calzada",
+   "tipo": "palacio",
+   "lat": 42.441777,
+   "lon": -2.952351,
+   "siglos": [
+    18
+   ],
+   "estilos": [
+    "barroco"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-ayuntamiento.html"
+   ],
+   "nota": "Edificio barroco de planta rectangular y dos alturas que cierra la plaza de España por el norte, levantado sobre la muralla del s. XIV; su eje central es la única puerta de la ciudad conservada (Wikipedia); de sillería, del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 4089103WM0948N (plaza de España, 4), 42.441777,-2.952351.",
+   "fuentes": [
+    {
+     "fuente": "Wikipedia (es)",
+     "id": null,
+     "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-ayuntamiento.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (PZ ESPAÑA 4)",
+     "id": "4089103WM0948N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=4089103WM0948N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "Q106576692",
+   "motivo": "el blog la da comenzada en 1487 y terminada en 1710",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-ermita-de_1.html",
+    "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+   ],
+   "datacion": {
+    "siglos": [
+     15,
+     16,
+     17,
+     18
+    ],
+    "estilos": [
+     "gótico"
+    ],
+    "conf": "alta",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-ermita-de_1.html",
+     "https://es.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada"
+    ],
+    "nota": "Comenzada en 1487 y no terminada hasta 1710 (blog Por La Rioja); edificio gótico con fachada barroca."
+   }
+  },
+  {
+   "id": "Q106576711",
+   "motivo": "el puente actual, de 148 m y dieciséis arcos, es del s. XIX sobre los restos del primitivo",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/11/santo-domingo-de-la-calzada-puente.html"
+   ],
+   "set": {
+    "segun": {
+     "es": "Según algunas fuentes, fundado por Santo Domingo en el s. XI; según otras, el puente actual es del s. XIX, levantado sobre los restos del primitivo.",
+     "en": "According to some sources, founded by Saint Dominic in the 11th century; according to others, the present bridge dates from the 19th century, built on the remains of the original one.",
+     "fr": "Selon certaines sources, fondé par saint Dominique au XIe siècle ; selon d’autres, le pont actuel date du XIXe siècle, bâti sur les restes du premier."
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "municipio": "Herramélluri",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://www.herramelluri.es/",
+  "redes": {
+   "facebook": "https://www.facebook.com/HerramelluriVelasco"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://www.herramelluri.es/"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://www.herramelluri.es/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/HerramelluriVelasco",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.herramelluri.es/iglesia-parroquial-de-san-esteban/",
+   "tipo": "web municipal: San Esteban",
+   "leida": true
+  },
+  {
+   "url": "https://www.herramelluri.es/iglesia-parroquial-de-la-natividad/",
+   "tipo": "web municipal: Velasco",
+   "leida": true
+  },
+  {
+   "url": "https://www.herramelluri.es/puente-sobre-el-rio-tiron/",
+   "tipo": "web municipal: puente",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Herramélluri",
+   "tipo": "blog Por La Rioja (incluye Velasco)",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Esteban (Herramélluri)",
+   "accion": "alta",
+   "id": "iglesia-san-esteban-herramelluri",
+   "fuentes": [
+    "https://www.herramelluri.es/iglesia-parroquial-de-san-esteban/",
+    "https://porlarioja.blogspot.com/2025/06/herramelluri-iglesia-de-san-esteban.html"
+   ],
+   "nota": "Iglesia parroquial de San Esteban protomártir, de sillería, levantada en el s. XVI, de una nave de tres tramos; altar mayor del XVIII (blog Por La Rioja); la web municipal describe sus capillas y altares. Coordenadas: centroide de la parcela catastral de uso religioso 8557201VN9085N (calle del Río, "
+  },
+  {
+   "nombre": "Casa Grande (Herramélluri)",
+   "accion": "alta",
+   "id": "casa-grande-herramelluri",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/herramelluri-casa-grande.html"
+   ],
+   "nota": "Palacio de sillería del s. XVIII en la calle del Río, 18 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 8556413VN9085N (calle del Río, 18), 42.50213,-3.01928. Una sola fuente."
+  },
+  {
+   "nombre": "Iglesia de la Natividad (Velasco)",
+   "accion": "existe",
+   "id": "osm-w-1074850340",
+   "fuentes": [
+    "https://www.herramelluri.es/iglesia-parroquial-de-la-natividad/"
+   ],
+   "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Puente sobre el Tirón",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2021/02/herramelluri.html",
+    "https://www.herramelluri.es/puente-sobre-el-rio-tiron/"
+   ],
+   "nota": "el actual es de 1882, reformado en 1915 (hubo puentes anteriores en 1649 y 1658)"
+  },
+  {
+   "nombre": "Ermita de San Isidro (Atamauri)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/herramelluri-ermita-de-san-isidro.html"
+   ],
+   "nota": "de 1910 (ya excluida)"
+  },
+  {
+   "nombre": "Ayuntamiento",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/06/herramelluri-ayuntamiento.html"
+   ],
+   "nota": "principios del s. XX"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-esteban-herramelluri",
+   "nombre": "Iglesia de San Esteban (Herramélluri)",
+   "tipo": "iglesia",
+   "lat": 42.5024,
+   "lon": -3.01935,
+   "siglos": [
+    16,
+    18
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://www.herramelluri.es/iglesia-parroquial-de-san-esteban/",
+    "https://porlarioja.blogspot.com/2025/06/herramelluri-iglesia-de-san-esteban.html"
+   ],
+   "nota": "Iglesia parroquial de San Esteban protomártir, de sillería, levantada en el s. XVI, de una nave de tres tramos; altar mayor del XVIII (blog Por La Rioja); la web municipal describe sus capillas y altares. Coordenadas: centroide de la parcela catastral de uso religioso 8557201VN9085N (calle del Río, 7), 42.5024,-3.01935; templo OSM way/97504404 a 17 m.",
+   "fuentes": [
+    {
+     "fuente": "herramelluri.es",
+     "id": null,
+     "url": "https://www.herramelluri.es/iglesia-parroquial-de-san-esteban/",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/herramelluri-iglesia-de-san-esteban.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL RIO 7, uso religioso)",
+     "id": "8557201VN9085N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8557201VN9085N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/97504404",
+     "url": "https://www.openstreetmap.org/way/97504404",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/97504404"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "casa-grande-herramelluri",
+   "nombre": "Casa Grande (Herramélluri)",
+   "tipo": "palacio",
+   "lat": 42.50213,
+   "lon": -3.01928,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/06/herramelluri-casa-grande.html"
+   ],
+   "nota": "Palacio de sillería del s. XVIII en la calle del Río, 18 (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 8556413VN9085N (calle del Río, 18), 42.50213,-3.01928. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/06/herramelluri-casa-grande.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL RIO 18)",
+     "id": "8556413VN9085N",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=8556413VN9085N",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

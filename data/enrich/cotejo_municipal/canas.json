@@ -1,0 +1,173 @@
+{
+ "municipio": "Cañas",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytocanias.larioja.org/",
+  "redes": {},
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.aytocanias.org; el dominio antiguo no responde; web actual en subdominio larioja.org"
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "https://aytocanias.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://aytocanias.larioja.org/canas/arte/monasterio-e-iglesia-de-santa-maria-del-salvador-de-canas",
+   "tipo": "web municipal: monasterio",
+   "leida": true
+  },
+  {
+   "url": "https://aytocanias.larioja.org/canas/arte/ermita-de-santa-maria",
+   "tipo": "web municipal: ermita",
+   "leida": true
+  },
+  {
+   "url": "https://aytocanias.larioja.org/canas/arte/iglesia-parroquial-de-la-asuncion",
+   "tipo": "web municipal: iglesia",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Cañas",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Monasterio de Cañas",
+   "accion": "existe",
+   "id": "Q2718385",
+   "fuentes": [
+    "https://aytocanias.larioja.org/canas/arte/monasterio-e-iglesia-de-santa-maria-del-salvador-de-canas"
+   ],
+   "nota": "ss. XII-XVIII: coincide"
+  },
+  {
+   "nombre": "Iglesia de la Asunción (Cañas)",
+   "accion": "alta",
+   "id": "iglesia-asuncion-canas",
+   "fuentes": [
+    "https://aytocanias.larioja.org/canas/arte/iglesia-parroquial-de-la-asuncion",
+    "https://porlarioja.blogspot.com/2025/04/canas.html"
+   ],
+   "nota": "Iglesia de sillería de una nave de tres tramos: muros de la nave del s. XII, cabecera, sacristía y torre del XVI y cubierta barroca del XVIII; retablo mayor con un primer cuerpo de 1540 (web municipal y blog Por La Rioja). Coordenadas: centroide del templo OSM way/248390515, 42.392066,-2.849267; el "
+  },
+  {
+   "nombre": "Ermita de Santa María (Cañas)",
+   "accion": "alta",
+   "id": "ermita-santa-maria-canas",
+   "fuentes": [
+    "https://aytocanias.larioja.org/canas/arte/ermita-de-santa-maria",
+    "https://porlarioja.blogspot.com/2025/07/canas-ermita-de-santa-maria.html"
+   ],
+   "nota": "Ermita de mampostería del s. XVI, rehecha y abovedada hacia 1627 por Pedro de la Cuesta, de una nave de tres tramos y cabecera rectangular; retablo del XVII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 001700200WM19C (diseminado de Cañas, 33), "
+  },
+  {
+   "nombre": "Busto de Fray Domingo de Silos",
+   "accion": "descartado",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/canas-busto-de-fray-domingo-de-silos.html"
+   ],
+   "nota": "escultura moderna"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-asuncion-canas",
+   "nombre": "Iglesia de la Asunción (Cañas)",
+   "tipo": "iglesia",
+   "lat": 42.392066,
+   "lon": -2.849267,
+   "siglos": [
+    12,
+    16,
+    18
+   ],
+   "estilos": [
+    "románico"
+   ],
+   "conf": "alta",
+   "src": [
+    "https://aytocanias.larioja.org/canas/arte/iglesia-parroquial-de-la-asuncion",
+    "https://porlarioja.blogspot.com/2025/04/canas.html"
+   ],
+   "nota": "Iglesia de sillería de una nave de tres tramos: muros de la nave del s. XII, cabecera, sacristía y torre del XVI y cubierta barroca del XVIII; retablo mayor con un primer cuerpo de 1540 (web municipal y blog Por La Rioja). Coordenadas: centroide del templo OSM way/248390515, 42.392066,-2.849267; el blog da 42.392051,-2.848963 (a 25 m).",
+   "fuentes": [
+    {
+     "fuente": "aytocanias.larioja.org",
+     "id": null,
+     "url": "https://aytocanias.larioja.org/canas/arte/iglesia-parroquial-de-la-asuncion",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/04/canas.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/248390515",
+     "url": "https://www.openstreetmap.org/way/248390515",
+     "licencia": "ODbL"
+    },
+    {
+     "fuente": "blog Por La Rioja (coordenadas 42.392051,-2.848963)",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/04/canas.html",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [
+    "way/248390515"
+   ],
+   "ruinas": false
+  },
+  {
+   "id": "ermita-santa-maria-canas",
+   "nombre": "Ermita de Santa María (Cañas)",
+   "tipo": "ermita",
+   "lat": 42.38774,
+   "lon": -2.85949,
+   "siglos": [
+    16,
+    17
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://aytocanias.larioja.org/canas/arte/ermita-de-santa-maria",
+    "https://porlarioja.blogspot.com/2025/07/canas-ermita-de-santa-maria.html"
+   ],
+   "nota": "Ermita de mampostería del s. XVI, rehecha y abovedada hacia 1627 por Pedro de la Cuesta, de una nave de tres tramos y cabecera rectangular; retablo del XVII (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 001700200WM19C (diseminado de Cañas, 33), 42.38774,-2.85949, donde cae el punto del blog.",
+   "fuentes": [
+    {
+     "fuente": "aytocanias.larioja.org",
+     "id": null,
+     "url": "https://aytocanias.larioja.org/canas/arte/ermita-de-santa-maria",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/07/canas-ermita-de-santa-maria.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (DS CAÑAS 33, uso religioso)",
+     "id": "001700200WM19C",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001700200WM19C",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}

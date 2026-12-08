@@ -1,0 +1,116 @@
+{
+ "municipio": "Villalobar de Rioja",
+ "comarca": "Santo Domingo de la Calzada",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "",
+  "redes": {
+   "otras": "Sede electrónica: https://villalobarderioja.sedelectronica.es/info.0"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): http://www.villalobarderioja.org/; Solo sede electrónica (Gestiona) localizada; Email tomado de la Guía de la Comunicación."
+ },
+ "fichas_previas": 1,
+ "fuentes": [
+  {
+   "url": "(sin web municipal en el Excel)",
+   "tipo": "web municipal",
+   "leida": false
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Villalobar+de+Rioja",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de la Asunción",
+   "accion": "correccion",
+   "id": "osm-n-7279696275",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villalobar-de-rioja-iglesia-de-la.html"
+   ],
+   "nota": "nombre en minúsculas; el blog añade el torreón-campanario del s. XII"
+  },
+  {
+   "nombre": "Casa solariega de la Avenida Villa Alfovare",
+   "accion": "alta",
+   "id": "casa-solariega-villalobar",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villalobar-de-rioja-casa-solariega.html"
+   ],
+   "nota": "Obra de sillería del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2944619WN0024S (avenida Villa Alfovare, 20), 42.4906,-2.96449, donde cae el punto del blog; el blog no da número. Una sola fuente."
+  },
+  {
+   "nombre": "Casa de los Bustamante (1742, plaza de España)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/10/villalobar-de-rioja-casa-de-los.html"
+   ],
+   "nota": "el punto cae en una parcela con año de construcción 1995 y el blog no da número"
+  }
+ ],
+ "altas": [
+  {
+   "id": "casa-solariega-villalobar",
+   "nombre": "Casa solariega de la Avenida Villa Alfovare",
+   "tipo": "casa_senorial",
+   "lat": 42.4906,
+   "lon": -2.96449,
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "conf": "media",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/villalobar-de-rioja-casa-solariega.html"
+   ],
+   "nota": "Obra de sillería del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 2944619WN0024S (avenida Villa Alfovare, 20), 42.4906,-2.96449, donde cae el punto del blog; el blog no da número. Una sola fuente.",
+   "fuentes": [
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/10/villalobar-de-rioja-casa-solariega.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (AV VILLA ALFOVARE 20)",
+     "id": "2944619WN0024S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=2944619WN0024S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    }
+   ],
+   "osm": [],
+   "ruinas": false
+  }
+ ],
+ "correcciones": [
+  {
+   "id": "osm-n-7279696275",
+   "motivo": "nombre en minúsculas; el blog añade el torreón-campanario del s. XII",
+   "src": [
+    "https://porlarioja.blogspot.com/2025/10/villalobar-de-rioja-iglesia-de-la.html"
+   ],
+   "set": {
+    "nombre": "Iglesia de la Asunción"
+   },
+   "datacion": {
+    "siglos": [
+     12,
+     13,
+     16
+    ],
+    "estilos": [
+     "románico"
+    ],
+    "conf": "media",
+    "src": [
+     "https://porlarioja.blogspot.com/2025/10/villalobar-de-rioja-iglesia-de-la.html"
+    ],
+    "nota": "Levantada a finales del s. XII y principios del XIII, de lo que solo queda la portada; el resto es del XVI; el torreón que hace de campanario es del s. XII (blog Por La Rioja)."
+   }
+  }
+ ]
+}

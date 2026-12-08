@@ -1,0 +1,131 @@
+{
+ "municipio": "Bobadilla",
+ "comarca": "Nájera",
+ "tanda": "2",
+ "fecha": "2026-12-08",
+ "estado": "revisado",
+ "excel": {
+  "web": "https://aytobobadilla.larioja.org/",
+  "redes": {
+   "facebook": "https://www.facebook.com/Bobadillaesmipueblorioja",
+   "instagram": "https://www.instagram.com/bobadillaesmipueblo"
+  },
+  "notas": "Enlace en Portal de Ayuntamientos (larioja.org): https://aytobobadilla.larioja.org/"
+ },
+ "fichas_previas": 0,
+ "fuentes": [
+  {
+   "url": "https://aytobobadilla.larioja.org/",
+   "tipo": "web municipal (Excel)",
+   "leida": true
+  },
+  {
+   "url": "https://www.facebook.com/Bobadillaesmipueblorioja",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://www.instagram.com/bobadillaesmipueblo",
+   "tipo": "red social (Excel)",
+   "leida": false,
+   "nota": "publicaciones no legibles sin sesión; solo metadatos públicos"
+  },
+  {
+   "url": "https://aytobobadilla.larioja.org/bobadilla/arte",
+   "tipo": "web municipal: arte",
+   "leida": true
+  },
+  {
+   "url": "https://aytobobadilla.larioja.org/bobadilla/historia/escudo",
+   "tipo": "web municipal: escudo",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/search?q=Bobadilla",
+   "tipo": "blog Por La Rioja",
+   "leida": true
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Iglesia de San Juan Bautista (Bobadilla)",
+   "accion": "alta",
+   "id": "iglesia-san-juan-bautista-bobadilla",
+   "fuentes": [
+    "https://aytobobadilla.larioja.org/bobadilla/arte",
+    "https://porlarioja.blogspot.com/2025/03/bobadilla_67.html"
+   ],
+   "nota": "Construcción iniciada a finales del s. XIV y terminada en el primer tercio del XVI, de sillería y mampostería, con escudo de los Zúñiga en la cabecera; retablo mayor manierista; torre y fachada restauradas en 2006 (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de"
+  },
+  {
+   "nombre": "Arco de Avellanosa (entrada de un palacio del s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/bobadilla-arco-de-avellanosa.html",
+    "https://aytobobadilla.larioja.org/bobadilla/historia/escudo"
+   ],
+   "nota": "la web municipal cita los vestigios de la Casa Palacio del XVIII; solo hay el punto del blog"
+  },
+  {
+   "nombre": "Casa solariega (s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://porlarioja.blogspot.com/2025/07/bobadilla-casa-solariega.html"
+   ],
+   "nota": "el punto del blog cae dentro de la iglesia"
+  }
+ ],
+ "altas": [
+  {
+   "id": "iglesia-san-juan-bautista-bobadilla",
+   "nombre": "Iglesia de San Juan Bautista (Bobadilla)",
+   "tipo": "iglesia",
+   "lat": 42.31721,
+   "lon": -2.75997,
+   "siglos": [
+    14,
+    15,
+    16
+   ],
+   "estilos": [],
+   "conf": "alta",
+   "src": [
+    "https://aytobobadilla.larioja.org/bobadilla/arte",
+    "https://porlarioja.blogspot.com/2025/03/bobadilla_67.html"
+   ],
+   "nota": "Construcción iniciada a finales del s. XIV y terminada en el primer tercio del XVI, de sillería y mampostería, con escudo de los Zúñiga en la cabecera; retablo mayor manierista; torre y fachada restauradas en 2006 (web municipal y blog Por La Rioja). Coordenadas: centroide de la parcela catastral de uso religioso 9852601WM1895S (calle Iglesia, 2), 42.31721,-2.75997; templo OSM way/96075166.",
+   "fuentes": [
+    {
+     "fuente": "aytobobadilla.larioja.org",
+     "id": null,
+     "url": "https://aytobobadilla.larioja.org/bobadilla/arte",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "blog Por La Rioja",
+     "id": null,
+     "url": "https://porlarioja.blogspot.com/2025/03/bobadilla_67.html",
+     "licencia": "fuente consultada (solo dato factual)"
+    },
+    {
+     "fuente": "Catastro (CL IGLESIA 2, uso religioso)",
+     "id": "9852601WM1895S",
+     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=9852601WM1895S",
+     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+    },
+    {
+     "fuente": "OpenStreetMap",
+     "id": "way/96075166",
+     "url": "https://www.openstreetmap.org/way/96075166",
+     "licencia": "ODbL"
+    }
+   ],
+   "osm": [
+    "way/96075166"
+   ],
+   "ruinas": false
+  }
+ ],
+ "correcciones": []
+}
