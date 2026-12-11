@@ -300,6 +300,7 @@ h2, h3 { color: var(--vino); }
   font-family: "Bitter", Georgia, serif; font-weight: 700; letter-spacing: 0.01em;
   font-size: 1.12rem; line-height: 1.15; color: var(--lime); text-decoration: none;
 }
+.brand-site .site-pre { display: block; font-family: inherit; font-weight: 400; font-size: 0.72rem; letter-spacing: 0; line-height: 1.2; opacity: 0.8; white-space: nowrap; }
 .brand-site:hover, .brand-site:focus-visible { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--oro-c); }
 .brand-site:focus-visible { outline: 2px solid var(--oro); outline-offset: 3px; border-radius: 3px; }
 .topbar .row { flex: 0 0 auto; }
@@ -314,6 +315,7 @@ h2, h3 { color: var(--vino); }
   .brand b > span, .brand-site > span { display: block; }
   .brand small { display: none; }
   .brand-sep { margin: 4px 0 0; }
+  .brand-site .site-pre { font-size: 0.6rem; }
 }
 /* Pantallas estrechas (≤ 413 px): el enlace pasa a tres líneas («Caminos / y Ecos / de La Rioja»)
    y el logotipo se reduce, para no tapar el selector de idioma ni los botones. */
@@ -325,6 +327,7 @@ h2, h3 { color: var(--vino); }
   .langs button { padding: 5px 5px; }
   .topbar .btn.ghost { padding: 4px 4px; }
   .brand-site .site-l1 > span { display: block; }
+  .brand-site .site-pre { font-size: 0.55rem; white-space: normal; }
 }
 
 /* ---- Marca de agua «DATT» ---- */

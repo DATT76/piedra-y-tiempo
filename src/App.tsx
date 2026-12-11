@@ -269,6 +269,7 @@ export function App() {
             rel="noopener noreferrer"
             onClick={(e) => { e.preventDefault(); openExternal("https://caminosyecosdelarioja.com/"); }}
           >
+            <small className="site-pre">{tr(lang, "projectBy")}</small>
             <span className="site-l1"><span>Caminos</span> <span>y Ecos</span></span> <span className="site-l2">de La Rioja</span>
           </a>
         </div>
@@ -390,7 +391,7 @@ export function App() {
         </button>
       )}
 
-      <div className="watermark" aria-hidden="true">DATT</div>
+      <div className="watermark" aria-hidden="true">{tr(lang, "createdBy")} DATT</div>
     </div>
   );
 }

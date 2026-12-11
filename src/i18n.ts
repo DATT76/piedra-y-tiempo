@@ -4,6 +4,8 @@ export const LANGS: Lang[] = ["es", "en", "fr"];
 type Dict = Record<string, string>;
 const es: Dict = {
   tagline: "Patrimonio de La Rioja · siglos V–XVIII",
+  projectBy: "Un proyecto creado por",
+  createdBy: "Creado por",
   search: "Buscar por nombre o municipio",
   filters: "Filtros",
   list: "Lista",
@@ -83,6 +85,8 @@ const es: Dict = {
 };
 const en: Dict = {
   tagline: "Heritage of La Rioja · 5th–18th centuries",
+  projectBy: "A project created by",
+  createdBy: "Created by",
   search: "Search by name or town",
   filters: "Filters",
   list: "List",
@@ -162,6 +166,8 @@ const en: Dict = {
 };
 const fr: Dict = {
   tagline: "Patrimoine de La Rioja · Ve–XVIIIe siècles",
+  projectBy: "Un projet créé par",
+  createdBy: "Créé par",
   search: "Rechercher par nom ou commune",
   filters: "Filtres",
   list: "Liste",
