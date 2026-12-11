@@ -330,8 +330,8 @@ h2, h3 { color: var(--vino); }
 /* ---- Marca de agua «DATT» ---- */
 .watermark {
   position: fixed; z-index: 21;
-  left: calc(10px + env(safe-area-inset-left));
-  bottom: calc(6px + env(safe-area-inset-bottom));
+  right: calc(10px + env(safe-area-inset-right));
+  bottom: calc(26px + env(safe-area-inset-bottom));
   pointer-events: none; user-select: none;
   font-family: "Bitter", Georgia, serif; font-weight: 700; font-size: 15px; letter-spacing: 0.22em;
   color: var(--oro); opacity: 0.22;
