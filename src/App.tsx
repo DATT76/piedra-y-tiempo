@@ -7,7 +7,7 @@ import { Guide } from "./Guide";
 import { RotateHint } from "./RotateHint";
 import { inRioja } from "./geo";
 import {
-  applyFilters, BY_ID, COMARCAS, datingText, distanceKm, EMPTY, ESTILOS_PRESENT, isEmpty, MUNICIPIOS, name, PIECES, styleText, TIPOS_PRESENT,
+  applyFilters, BY_ID, COMARCAS, datingText, distanceKm, EMPTY, ESTILOS_PRESENT, isEmpty, MUNICIPIOS, name, openExternal, PIECES, styleText, TIPOS_PRESENT,
   type Filters, type Piece,
 } from "./data";
 import { centuryLabel, ESTILO_ORDER, ESTILOS, GROUP_COLORS, LANGS, TIPOS, tr, detectLang, type Lang } from "./i18n";
@@ -253,13 +253,25 @@ export function App() {
   return (
     <div className={`app ${panelOpen ? "panel-open" : ""} ${wide ? "wide" : "narrow"}`}>
       <header className="topbar">
-        <a className="brand" href="#/" onClick={() => { if (!wide) setPanel(false); }}>
-          <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" width={34} height={34} />
-          <span>
-            <b>Piedra y Tiempo</b>
-            <small>{tr(lang, "tagline")}</small>
-          </span>
-        </a>
+        <div className="brand-lockup">
+          <a className="brand" href="#/" onClick={() => { if (!wide) setPanel(false); }}>
+            <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" width={34} height={34} />
+            <span>
+              <b><span>Piedra y</span> <span>Tiempo</span></b>
+              <small>{tr(lang, "tagline")}</small>
+            </span>
+          </a>
+          <span className="brand-sep" aria-hidden="true" />
+          <a
+            className="brand-site"
+            href="https://caminosyecosdelarioja.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={(e) => { e.preventDefault(); openExternal("https://caminosyecosdelarioja.com/"); }}
+          >
+            <span className="site-l1"><span>Caminos</span> <span>y Ecos</span></span> <span className="site-l2">de La Rioja</span>
+          </a>
+        </div>
         <div className="row gap">
           <div className="langs" role="group" aria-label="Idioma / Language / Langue">
             {LANGS.map((l) => (
@@ -377,6 +389,8 @@ export function App() {
           {panelOpen ? tr(lang, "map") : `${tr(lang, "list")} · ${filtered.length}`}
         </button>
       )}
+
+      <div className="watermark" aria-hidden="true">DATT</div>
     </div>
   );
 }

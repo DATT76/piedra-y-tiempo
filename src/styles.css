@@ -47,7 +47,7 @@ button { font: inherit; color: inherit; }
   background-image: linear-gradient(transparent calc(100% - 4px), var(--oro) calc(100% - 4px));
 }
 .brand { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; min-width: 0; }
-.brand span { display: flex; flex-direction: column; min-width: 0; }
+.brand > span { display: flex; flex-direction: column; min-width: 0; }
 .brand b { font-size: 1.12rem; font-weight: 700; }
 .brand small { font-size: 0.72rem; opacity: 0.8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .langs { display: flex; border: 1px solid #6a4a5c; border-radius: 999px; overflow: hidden; }
@@ -288,4 +288,58 @@ h2, h3 { color: var(--vino); }
 .panel-fold:focus-visible { outline: 2px solid var(--oro); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) {
   .wide .panel, .wide .map-wrap { transition: none; }
+}
+
+/* ---- Cabecera: título | Caminos y Ecos de La Rioja ---- */
+.brand-lockup { display: flex; align-items: center; gap: 14px; min-width: 0; flex: 0 1 auto; }
+.brand { flex: 0 0 auto; }
+.brand b > span, .brand-site span { white-space: nowrap; }
+.brand-sep { flex: 0 0 auto; align-self: stretch; width: 1px; margin: 13px 0 9px; background: var(--oro); opacity: 0.8; }
+.brand-site {
+  flex: 0 0 auto;
+  font-family: "Bitter", Georgia, serif; font-weight: 700; letter-spacing: 0.01em;
+  font-size: 1.12rem; line-height: 1.15; color: var(--lime); text-decoration: none;
+}
+.brand-site:hover, .brand-site:focus-visible { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--oro-c); }
+.brand-site:focus-visible { outline: 2px solid var(--oro); outline-offset: 3px; border-radius: 3px; }
+.topbar .row { flex: 0 0 auto; }
+
+/* Móviles y tabletas (≤ 759 px): título y enlace uno al lado del otro, cada uno en dos
+   líneas («Piedra y / Tiempo» | «Caminos y Ecos / de La Rioja»), con la barra vertical entre ambos. */
+@media (max-width: 759px) {
+  .brand-lockup { gap: 9px; }
+  .brand { gap: 8px; }
+  .brand img { width: 28px; height: 28px; }
+  .brand b, .brand-site { font-size: 0.875rem; line-height: 1.12; }
+  .brand b > span, .brand-site > span { display: block; }
+  .brand small { display: none; }
+  .brand-sep { margin: 4px 0 0; }
+}
+/* Pantallas estrechas (≤ 413 px): el enlace pasa a tres líneas («Caminos / y Ecos / de La Rioja»)
+   y el logotipo se reduce, para no tapar el selector de idioma ni los botones. */
+@media (max-width: 413px) {
+  .brand-lockup { gap: 7px; }
+  .brand { gap: 6px; }
+  .brand img { width: 22px; height: 22px; }
+  .brand b, .brand-site { font-size: 0.75rem; line-height: 1.15; }
+  .langs button { padding: 5px 5px; }
+  .topbar .btn.ghost { padding: 4px 4px; }
+  .brand-site .site-l1 > span { display: block; }
+}
+
+/* ---- Marca de agua «DATT» ---- */
+.watermark {
+  position: fixed; z-index: 21;
+  left: calc(10px + env(safe-area-inset-left));
+  bottom: calc(6px + env(safe-area-inset-bottom));
+  pointer-events: none; user-select: none;
+  font-family: "Bitter", Georgia, serif; font-weight: 700; font-size: 15px; letter-spacing: 0.22em;
+  color: var(--oro); opacity: 0.22;
+}
+/* Móvil: la atribución del mapa ocupa la franja inferior; la marca sube por encima de ella. */
+@media (max-width: 899px) {
+  .watermark { bottom: calc(50px + env(safe-area-inset-bottom)); }
+}
+@media (max-width: 340px) {
+  .watermark { bottom: calc(70px + env(safe-area-inset-bottom)); }
 }
