@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { MapView } from "./MapView";
 import { Ficha } from "./Ficha";
+import { NavOverlay } from "./Directions";
+import { useDirections } from "./nav";
 import { Credits } from "./Credits";
 import { Cover } from "./Cover";
 import { Guide } from "./Guide";
@@ -117,6 +119,18 @@ export function App() {
   }, [filtered, userPos, lang]);
 
   const selected: Piece | null = route.kind === "piece" ? BY_ID.get(route.id)! : null;
+  const dir = useDirections(lang);
+  const dirClear = dir.clear;
+  const dirDest = dir.dest?.id;
+  const dirNav = dir.navigating;
+  useEffect(() => {
+    // La ruta calculada pertenece a la ficha que se está viendo; durante la navegación se conserva.
+    if (!dirNav && dirDest && dirDest !== selected?.id) dirClear();
+  }, [selected?.id, dirDest, dirNav, dirClear]);
+  const startNav = () => {
+    setPanel(false);
+    void dir.startNav();
+  };
   const set = <K extends keyof Filters>(k: K, v: Filters[K]) => setFilters((f) => ({ ...f, [k]: v }));
   const toggle = (k: "tipos" | "estilos", v: string) =>
     setFilters((f) => ({ ...f, [k]: f[k].includes(v) ? f[k].filter((x) => x !== v) : [...f[k], v] }));
@@ -292,10 +306,14 @@ export function App() {
           go(`/p/${encodeURIComponent(id)}`);
         }}
         userPos={userPos}
+        dirRoute={dir.route && dir.dest ? dir.route.coords : null}
+        navFix={dir.navigating ? dir.fix : null}
         lang={lang}
         padding={{ left: wide && panelOpen ? 420 : 0, bottom: wide || !panelOpen ? 0 : Math.round(window.innerHeight * 0.7) }}
         panelOpen={panelOpen}
       />
+
+      <NavOverlay lang={lang} dir={dir} />
 
       <aside className="panel" id="pyt-panel" data-testid="panel">
         {route.kind === "piece" && selected ? (
@@ -306,6 +324,8 @@ export function App() {
             onFav={() => toggleFav(selected.id)}
             onClose={() => go("/")}
             dist={userPos ? distanceKm(userPos, [selected.la, selected.lo]) : null}
+            dir={dir}
+            onStart={startNav}
           />
         ) : route.kind === "credits" ? (
           <Credits lang={lang} onClose={() => go("/")} />

@@ -346,3 +346,22 @@ h2, h3 { color: var(--vino); }
 @media (max-width: 340px) {
   .watermark { bottom: calc(70px + env(safe-area-inset-bottom)); }
 }
+
+/* Cómo llegar y navegación dentro de la app */
+.user-dot.nav { background: #1a73e8; }
+.route-card { margin: 4px 0 12px; padding: 10px 12px; border: 1px solid var(--oro); border-radius: var(--radius); background: rgba(255, 255, 255, 0.6); }
+.route-card .seg { display: inline-flex; gap: 6px; }
+.route-card .actions { margin: 8px 0 0; }
+.route-msg { margin: 8px 0 0; font-size: 0.92rem; }
+.route-msg.err { color: #8a1c1c; }
+.route-sum { margin: 8px 0 0; font-size: 1.05rem; }
+.nav-overlay {
+  position: fixed; z-index: 30; left: 8px; right: 8px; top: calc(var(--top) + 8px); bottom: calc(10px + env(safe-area-inset-bottom));
+  display: flex; flex-direction: column; justify-content: space-between; pointer-events: none;
+}
+.nav-top, .nav-bottom { pointer-events: auto; background: var(--noche); color: var(--oro-c); border: 1px solid var(--oro); border-radius: var(--radius); padding: 10px 14px; box-shadow: 0 6px 22px rgba(0, 0, 0, 0.35); }
+.nav-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; font-size: 1.15rem; font-weight: 700; max-width: 640px; }
+.nav-dist { font-size: 1.5rem; color: #fff; }
+.nav-sub { flex-basis: 100%; font-size: 0.85rem; font-weight: 500; opacity: 0.85; }
+.nav-bottom { display: flex; align-items: center; justify-content: space-between; gap: 12px; align-self: flex-start; min-width: min(100%, 320px); font-weight: 700; }
+.nav-bottom .btn.primary { background: var(--oro); color: var(--noche); border-color: var(--oro); }

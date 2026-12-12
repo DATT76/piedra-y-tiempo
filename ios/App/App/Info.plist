@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>Para mostrar los lugares cercanos a ti («Cerca de mí»). La ubicación no sale del dispositivo.</string>
+	<string>Para mostrar los lugares cercanos a ti («Cerca de mí») y para trazar y seguir la ruta hasta un lugar («Cómo llegar»). La ubicación no sale del dispositivo.</string>
   <key>CAPACITOR_DEBUG</key>
 	<string>$(CAPACITOR_DEBUG)</string>
 	<key>CFBundleDevelopmentRegion</key>

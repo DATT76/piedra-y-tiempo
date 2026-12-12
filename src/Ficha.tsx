@@ -1,5 +1,7 @@
 import type { Piece } from "./data";
-import { datingText, describe, directionsUrl, name, openExternal, styleText } from "./data";
+import { datingText, describe, name, openExternal, styleText } from "./data";
+import { RouteCard } from "./Directions";
+import type { Directions } from "./nav";
 import { tr, TIPOS, type Lang } from "./i18n";
 
 const ext = (url: string) => (e: React.MouseEvent) => {
@@ -11,7 +13,7 @@ function Study({ lang }: { lang: Lang }) {
   return <span className="study">{tr(lang, "study")}</span>;
 }
 
-export function Ficha({ p, lang, fav, onFav, onClose, dist }: { p: Piece; lang: Lang; fav: boolean; onFav: () => void; onClose: () => void; dist: number | null }) {
+export function Ficha({ p, lang, fav, onFav, onClose, dist, dir, onStart }: { dir: Directions; onStart: () => void; p: Piece; lang: Lang; fav: boolean; onFav: () => void; onClose: () => void; dist: number | null }) {
   const T = TIPOS[p.t];
   const tipo = T ? (lang === "es" ? T.es : lang === "en" ? T.en : T.fr) : p.t;
   const share = async () => {
@@ -83,10 +85,11 @@ export function Ficha({ p, lang, fav, onFav, onClose, dist }: { p: Piece; lang: 
         <p className="nota"><strong>{tr(lang, "datingNote")}:</strong> {p.nota}</p>
       )}
       <div className="actions">
-        <a className="btn primary" href={directionsUrl(p)} onClick={ext(directionsUrl(p))}>{tr(lang, "directions")}</a>
+        <button className="btn primary" onClick={() => dir.request(p)} data-testid="directions">{tr(lang, "directions")}</button>
         {p.wp && <a className="btn" href={p.wp} onClick={ext(p.wp)}>Wikipedia</a>}
         {p.wd && <a className="btn" href={`https://www.wikidata.org/wiki/${p.wd}`} onClick={ext(`https://www.wikidata.org/wiki/${p.wd}`)}>Wikidata</a>}
       </div>
+      <RouteCard p={p} lang={lang} dir={dir} onStart={onStart} />
       <details className="sources">
         <summary>{tr(lang, "links")}</summary>
         <ul>

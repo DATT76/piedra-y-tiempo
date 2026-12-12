@@ -44,6 +44,8 @@ export function MapView(props: {
   selected: Piece | null;
   onSelect: (id: string) => void;
   userPos: [number, number] | null;
+  dirRoute: [number, number][] | null;
+  navFix: { la: number; lo: number } | null;
   lang: Lang;
   padding: { left: number; bottom: number };
   panelOpen?: boolean;
@@ -242,6 +244,59 @@ export function MapView(props: {
       m.easeTo({ center: [props.userPos[1], props.userPos[0]], zoom: Math.max(m.getZoom(), 10.5) });
     }
   }, [props.userPos?.[0], props.userPos?.[1]]);
+
+  // Ruta dibujada dentro del mapa (línea bajo los puntos) y encuadre.
+  useEffect(() => {
+    const m = map.current;
+    if (!m) return;
+    const run = () => {
+      if (!m.getSource("route")) {
+        m.addSource("route", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+        const before = m.getLayer("clusters") ? "clusters" : undefined;
+        m.addLayer({ id: "route-casing", type: "line", source: "route", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": "#ffffff", "line-width": 9, "line-opacity": 0.9 } }, before);
+        m.addLayer({ id: "route-line", type: "line", source: "route", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": "#356699", "line-width": 5.5 } }, before);
+      }
+      const c = props.dirRoute;
+      (m.getSource("route") as GeoJSONSource).setData(
+        c ? { type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: c } } : { type: "FeatureCollection", features: [] },
+      );
+      if (c && c.length > 1 && !navRef.current) {
+        const b = new maplibregl.LngLatBounds(c[0], c[0]);
+        for (const q of c) b.extend(q);
+        const h = m.getContainer().clientHeight;
+        m.fitBounds(b, {
+          padding: { top: 70, left: props.padding.left + 40, right: 40, bottom: Math.min(props.padding.bottom + 40, Math.round(h * 0.55)) },
+          duration: 700,
+        });
+      }
+    };
+    if (ready.current) run();
+    else m.once("load", run);
+  }, [props.dirRoute]);
+
+  // Navegación: marcador de posición y mapa centrado en el usuario.
+  const navRef = useRef(false);
+  navRef.current = !!props.navFix;
+  const navMarker = useRef<maplibregl.Marker | null>(null);
+  useEffect(() => {
+    const m = map.current;
+    if (!m) return;
+    if (!props.navFix) {
+      navMarker.current?.remove();
+      navMarker.current = null;
+      return;
+    }
+    const ll: [number, number] = [props.navFix.lo, props.navFix.la];
+    if (!navMarker.current) {
+      const dot = document.createElement("div");
+      dot.className = "user-dot nav";
+      navMarker.current = new maplibregl.Marker({ element: dot }).setLngLat(ll).addTo(m);
+    } else navMarker.current.setLngLat(ll);
+    m.easeTo({ center: ll, zoom: Math.max(m.getZoom(), 16), padding: { top: 90, bottom: 0, left: 0, right: 0 }, duration: 600 });
+  }, [props.navFix?.la, props.navFix?.lo]);
+  useEffect(() => {
+    if (!props.navFix) map.current?.easeTo({ padding: { top: 0, bottom: props.padding.bottom, left: props.padding.left, right: 0 }, duration: 0 });
+  }, [!!props.navFix]);
 
   return (
     <div className="map-wrap">
