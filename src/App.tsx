@@ -301,6 +301,7 @@ export function App() {
       <MapView
         pieces={filtered}
         selected={selected}
+        areaKey={[filters.q.trim(), filters.comarca, filters.municipio].filter(Boolean).join("|")}
         onSelect={(id) => {
           setPanel(true);
           go(`/p/${encodeURIComponent(id)}`);

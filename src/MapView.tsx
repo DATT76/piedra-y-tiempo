@@ -42,6 +42,8 @@ function toGeoJSON(pieces: Piece[]) {
 export function MapView(props: {
   pieces: Piece[];
   selected: Piece | null;
+  /** Búsqueda de sitio o área (texto, comarca, municipio); vacío = sin área. */
+  areaKey?: string;
   onSelect: (id: string) => void;
   userPos: [number, number] | null;
   dirRoute: [number, number][] | null;
@@ -273,6 +275,40 @@ export function MapView(props: {
     if (ready.current) run();
     else m.once("load", run);
   }, [props.dirRoute]);
+
+  // Al salir de una selección o búsqueda: volver a la vista inicial de La Rioja,
+  // salvo que se esté buscando un sitio o área, en cuyo caso se encuadra esa área.
+  const areaRef = useRef(props.areaKey ?? "");
+  areaRef.current = props.areaKey ?? "";
+  const resetView = () => {
+    const m = map.current;
+    if (!m || !ready.current || selectedRef.current || navRef.current) return;
+    const pad = { top: 40, left: props.padding.left + 40, right: 40, bottom: props.padding.bottom + 40 };
+    const ps = latest.current;
+    if (areaRef.current && ps.length) {
+      if (ps.length === 1) {
+        m.easeTo({ center: [ps[0].lo, ps[0].la], zoom: 13, padding: { ...pad, top: 0, right: 0 }, duration: 600 });
+      } else {
+        const b = new maplibregl.LngLatBounds([ps[0].lo, ps[0].la], [ps[0].lo, ps[0].la]);
+        for (const p of ps) b.extend([p.lo, p.la]);
+        m.fitBounds(b, { padding: pad, maxZoom: 14, duration: 600 });
+      }
+    } else if (!areaRef.current) {
+      m.fitBounds(RIOJA_VIEW, { padding: mapPadding(m.getContainer().clientWidth), duration: 600 });
+    }
+  };
+  const prevSel = useRef<string | null>(props.selected?.id ?? null);
+  useEffect(() => {
+    const was = prevSel.current;
+    prevSel.current = props.selected?.id ?? null;
+    if (was && !props.selected) resetView();
+  }, [props.selected?.id]);
+  const firstArea = useRef(true);
+  useEffect(() => {
+    if (firstArea.current) { firstArea.current = false; return; }
+    const t = setTimeout(resetView, 450);
+    return () => clearTimeout(t);
+  }, [props.areaKey]);
 
   // Navegación: marcador de posición y mapa centrado en el usuario.
   const navRef = useRef(false);
