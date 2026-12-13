@@ -1,4 +1,5 @@
 import raw from "./data/pieces.json";
+import { regionOf } from "./regions";
 import { centuriesText, ESTILOS, TIPOS, tr, type Lang } from "./i18n";
 
 export type Piece = {
@@ -59,9 +60,9 @@ export function describe(p: Piece, lang: Lang) {
 
 export type Filters = {
   q: string; tipos: string[]; estilos: string[]; from: number; to: number; study: boolean;
-  comarca: string; municipio: string; bic: "" | "bic" | "no"; foto: "" | "con" | "sin"; fav: boolean;
+  comarca: string; municipio: string; region: string; bic: "" | "bic" | "no"; foto: "" | "con" | "sin"; fav: boolean;
 };
-export const EMPTY: Filters = { q: "", tipos: [], estilos: [], from: 5, to: 18, study: true, comarca: "", municipio: "", bic: "", foto: "", fav: false };
+export const EMPTY: Filters = { q: "", tipos: [], estilos: [], from: 5, to: 18, study: true, comarca: "", municipio: "", region: "", bic: "", foto: "", fav: false };
 export const isEmpty = (f: Filters) => JSON.stringify(f) === JSON.stringify(EMPTY);
 
 export function applyFilters(f: Filters, favs: Set<string>) {
@@ -81,6 +82,7 @@ export function applyFilters(f: Filters, favs: Set<string>) {
     }
     if (f.comarca && p.c !== f.comarca) return false;
     if (f.municipio && p.m !== f.municipio) return false;
+    if (f.region && regionOf(p.m) !== f.region) return false;
     if (f.bic === "bic" && !p.bic) return false;
     if (f.bic === "no" && p.bic) return false;
     if (f.foto === "con" && !p.ph) return false;

@@ -2,6 +2,7 @@ import type { Piece } from "./data";
 import { datingText, describe, name, openExternal, styleText } from "./data";
 import { RouteCard } from "./Directions";
 import type { Directions } from "./nav";
+import { regionColor, regionName, regionOf } from "./regions";
 import { tr, TIPOS, type Lang } from "./i18n";
 
 const ext = (url: string) => (e: React.MouseEvent) => {
@@ -58,6 +59,12 @@ export function Ficha({ p, lang, fav, onFav, onClose, dist, dir, onStart }: { di
       <p className="place">{p.m}{p.c ? ` · ${tr(lang, "comarca")}: ${p.c}` : ""}</p>
 
       <dl className="facts">
+        {regionOf(p.m) && (
+          <>
+            <dt>{tr(lang, "regionLabel")}</dt>
+            <dd><i className="reg-dot" style={{ background: regionColor(regionOf(p.m)) }} />{regionName(lang, regionOf(p.m))}</dd>
+          </>
+        )}
         <dt>{tr(lang, "dating")}</dt>
         <dd>{p.sc && p.s.length ? datingText(p, lang) : <Study lang={lang} />}</dd>
         <dt>{tr(lang, "style")}</dt>

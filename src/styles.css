@@ -365,3 +365,13 @@ h2, h3 { color: var(--vino); }
 .nav-sub { flex-basis: 100%; font-size: 0.85rem; font-weight: 500; opacity: 0.85; }
 .nav-bottom { display: flex; align-items: center; justify-content: space-between; gap: 12px; align-self: flex-start; min-width: min(100%, 320px); font-weight: 700; }
 .nav-bottom .btn.primary { background: var(--oro); color: var(--noche); border-color: var(--oro); }
+
+.reg-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; border: 1px solid rgba(0,0,0,.25); vertical-align: baseline; }
+.region-legend { position: absolute; top: 10px; left: 10px; z-index: 5; background: rgba(255,255,255,.94); border: 1px solid var(--lime-3); border-radius: 12px; padding: 4px 8px; font-size: 0.78rem; max-width: 230px; color: var(--ink); box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+.region-legend ul { list-style: none; margin: 4px 0 2px; padding: 0; }
+.region-legend button { font: inherit; background: none; border: 0; color: inherit; cursor: pointer; }
+.rl-head { display: flex; width: 100%; justify-content: space-between; gap: 8px; font-weight: 700; padding: 3px 0; }
+.rl-toggle { display: flex; gap: 6px; align-items: center; margin: 2px 0 4px; }
+.rl-item { display: flex; align-items: center; gap: 7px; width: 100%; text-align: left; padding: 3px 4px; border-radius: 8px; }
+.rl-item.on { background: var(--noche); color: var(--lime); }
+.rl-item i { width: 14px; height: 14px; border-radius: 4px; border: 1px solid rgba(0,0,0,.3); flex: none; }

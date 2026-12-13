@@ -5,6 +5,8 @@ import type { Piece } from "./data";
 import { GROUP_COLORS, TIPOS, tr, type Lang } from "./i18n";
 import { boundsEqual, mapPadding, maxBoundsForViewport, RIOJA_FEATURE, RIOJA_RING, RIOJA_VIEW, type LngBounds } from "./geo";
 import { attachTrackpadNav } from "./trackpad";
+import { REGION_GEOJSON, REGION_MATCH } from "./regions";
+import { RegionLegend } from "./RegionLegend";
 
 const STYLE = "https://tiles.openfreemap.org/styles/positron";
 /** Fuera del contorno de La Rioja el mapa se atenúa con el tono «noche» de la paleta. */
@@ -51,7 +53,16 @@ export function MapView(props: {
   lang: Lang;
   padding: { left: number; bottom: number };
   panelOpen?: boolean;
+  regionsOn: boolean;
+  onToggleRegions: (v: boolean) => void;
+  activeRegion: string;
+  regionFit: LngBounds | null;
+  onPickRegion: (id: string) => void;
 }) {
+  const regionsOnRef = useRef(props.regionsOn);
+  regionsOnRef.current = props.regionsOn;
+  const regionFitRef = useRef(props.regionFit);
+  regionFitRef.current = props.regionFit;
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<MLMap | null>(null);
   const ready = useRef(false);
@@ -119,6 +130,10 @@ export function MapView(props: {
       m.addSource("rioja-mask", { type: "geojson", data: MASK });
       m.addSource("rioja", { type: "geojson", data: RIOJA_FEATURE });
       m.addLayer({ id: "rioja-mask", type: "fill", source: "rioja-mask", paint: { "fill-color": "#2e1625", "fill-opacity": 0.78 } });
+      m.addSource("regiones", { type: "geojson", data: REGION_GEOJSON as never });
+      const vis = regionsOnRef.current ? "visible" : "none";
+      m.addLayer({ id: "regiones-fill", type: "fill", source: "regiones", layout: { visibility: vis }, paint: { "fill-color": REGION_MATCH as unknown as string, "fill-opacity": 0.18 } }, "rioja-halo");
+      m.addLayer({ id: "regiones-line", type: "line", source: "regiones", layout: { visibility: vis }, paint: { "line-color": REGION_MATCH as unknown as string, "line-width": 1, "line-opacity": 0.75 } }, "rioja-halo");
       m.addLayer({ id: "rioja-halo", type: "line", source: "rioja", paint: { "line-color": "#2e1625", "line-width": 8, "line-opacity": 0.7, "line-blur": 1.2 } });
       m.addLayer({ id: "rioja-line", type: "line", source: "rioja", paint: { "line-color": "#ca9652", "line-width": 3.4, "line-opacity": 1 } });
       m.addSource("pieces", { type: "geojson", data: toGeoJSON(latest.current), cluster: true, clusterRadius: 44, clusterMaxZoom: 13 });
@@ -188,6 +203,12 @@ export function MapView(props: {
       ready.current = false;
     };
   }, []);
+
+  useEffect(() => {
+    const m = map.current;
+    if (!m || !ready.current) return;
+    for (const l of ["regiones-fill", "regiones-line"]) if (m.getLayer(l)) m.setLayoutProperty(l, "visibility", props.regionsOn ? "visible" : "none");
+  }, [props.regionsOn]);
 
   useEffect(() => {
     if (map.current && ready.current) localizeLabels(map.current, props.lang);
@@ -285,7 +306,9 @@ export function MapView(props: {
     if (!m || !ready.current || selectedRef.current || navRef.current) return;
     const pad = { top: 40, left: props.padding.left + 40, right: 40, bottom: props.padding.bottom + 40 };
     const ps = latest.current;
-    if (areaRef.current && ps.length) {
+    if (areaRef.current && regionFitRef.current) {
+      m.fitBounds(regionFitRef.current, { padding: pad, maxZoom: 14, duration: 600 });
+    } else if (areaRef.current && ps.length) {
       if (ps.length === 1) {
         m.easeTo({ center: [ps[0].lo, ps[0].la], zoom: 13, padding: { ...pad, top: 0, right: 0 }, duration: 600 });
       } else {
@@ -337,6 +360,7 @@ export function MapView(props: {
   return (
     <div className="map-wrap">
       <div ref={el} className="map" data-testid="map" />
+      <RegionLegend lang={props.lang} on={props.regionsOn} onToggle={props.onToggleRegions} active={props.activeRegion} onPick={props.onPickRegion} />
       {failed && <div className="map-error">{tr(props.lang, "mapError")}</div>}
     </div>
   );

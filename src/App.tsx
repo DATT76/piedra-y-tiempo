@@ -8,6 +8,7 @@ import { Cover } from "./Cover";
 import { Guide } from "./Guide";
 import { RotateHint } from "./RotateHint";
 import { inRioja } from "./geo";
+import { REGIONS, regionBounds, regionName } from "./regions";
 import {
   applyFilters, BY_ID, COMARCAS, datingText, distanceKm, EMPTY, ESTILOS_PRESENT, isEmpty, MUNICIPIOS, name, openExternal, PIECES, styleText, TIPOS_PRESENT,
   type Filters, type Piece,
@@ -63,6 +64,7 @@ export function App() {
     if (saved === "1") return true;
     return matchMedia("(min-width: 900px)").matches;
   });
+  const [regionsOn, setRegionsOn] = useState(() => store.get("pyt-regions") !== "0");
   const [favs, setFavs] = useState<Set<string>>(loadFavs);
   const [userPos, setUserPos] = useState<[number, number] | null>(null);
   const [geoMsg, setGeoMsg] = useState<string | null>(null);
@@ -91,6 +93,9 @@ export function App() {
   useEffect(() => {
     localStorage.setItem("pyt-favs", JSON.stringify([...favs]));
   }, [favs]);
+  useEffect(() => {
+    store.set("pyt-regions", regionsOn ? "1" : "0");
+  }, [regionsOn]);
   useEffect(() => {
     store.set("pyt-panel", panel ? "1" : "0");
   }, [panel]);
@@ -239,6 +244,13 @@ export function App() {
           </select>
         </label>
         <label>
+          {tr(lang, "regionLabel")}
+          <select value={filters.region} onChange={(e) => set("region", e.target.value)}>
+            <option value="">{tr(lang, "allf")}</option>
+            {REGIONS.map((r) => <option key={r.id} value={r.id}>{regionName(lang, r.id)}</option>)}
+          </select>
+        </label>
+        <label>
           {tr(lang, "protection")}
           <select value={filters.bic} onChange={(e) => set("bic", e.target.value as Filters["bic"])}>
             <option value="">{tr(lang, "all")}</option>
@@ -301,7 +313,12 @@ export function App() {
       <MapView
         pieces={filtered}
         selected={selected}
-        areaKey={[filters.q.trim(), filters.comarca, filters.municipio].filter(Boolean).join("|")}
+        areaKey={[filters.q.trim(), filters.comarca, filters.municipio, filters.region].filter(Boolean).join("|")}
+        regionsOn={regionsOn}
+        onToggleRegions={setRegionsOn}
+        activeRegion={filters.region}
+        regionFit={filters.region && !filters.q.trim() && !filters.comarca && !filters.municipio ? regionBounds(filters.region) : null}
+        onPickRegion={(id) => { setFilters((f) => ({ ...f, region: f.region === id ? "" : id })); if (route.kind !== "home") go("/"); }}
         onSelect={(id) => {
           setPanel(true);
           go(`/p/${encodeURIComponent(id)}`);
