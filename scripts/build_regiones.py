@@ -28,6 +28,12 @@ AJUSTES = {
  "Herce": "sierra-baja", "Muro de Aguas": "sierra-baja", "Villarroya": "sierra-baja",
  # valle de Rioja Baja: sureste (Grávalos, Aguilar del Río Alhama), al este de la banda de sierra
  "Grávalos": "valle-baja", "Aguilar del Río Alhama": "valle-baja",
+ # Corrección tras comparar con el mapa de referencia del usuario (2026-12-13)
+ "Sotés": "valle-media", "Hornos de Moncalvillo": "valle-media",
+ "Alcanadre": "valle-media", "Ausejo": "valle-media", "El Redal": "valle-media", "Corera": "valle-media", "Galilea": "valle-media",
+ "Ocón": "valle-media", "Santa Engracia del Jubera": "valle-media", "Robres del Castillo": "valle-media",
+ "Tudelilla": "valle-baja", "Bergasa": "valle-baja", "Bergasillas Bajera": "valle-baja", "Herce": "valle-baja", "Santa Eulalia Bajera": "valle-baja",
+ "Igea": "valle-baja", "Cervera del Río Alhama": "valle-baja", "Cornago": "sierra-baja", "Valdemadera": "sierra-baja", "Navajún": "sierra-baja",
 }
 DUDOSOS = ["Cenicero","Hornos de Moncalvillo","Sotés","Ventosa","Galilea","Ocón","Santa Engracia del Jubera","Herce","Bergasa","Bergasillas Bajera","Santa Eulalia Bajera","Muro de Aguas","Villarroya","Grávalos","Aguilar del Río Alhama","Igea","Valdemadera","Navajún","Berceo","Villarejo","Cordovín","Lagunilla del Jubera"]
 
