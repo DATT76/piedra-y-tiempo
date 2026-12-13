@@ -61,6 +61,19 @@ export function MapView(props: {
 }) {
   const regionsOnRef = useRef(props.regionsOn);
   regionsOnRef.current = props.regionsOn;
+  const activeRegionRef = useRef(props.activeRegion);
+  activeRegionRef.current = props.activeRegion;
+  /** Visibilidad y resalte de las regiones: la activa más intensa, las demás atenuadas. */
+  const applyRegions = (m: MLMap) => {
+    if (!m.getLayer("regiones-fill")) return;
+    const a = activeRegionRef.current;
+    const vis = regionsOnRef.current || a ? "visible" : "none";
+    for (const l of ["regiones-fill", "regiones-line"]) m.setLayoutProperty(l, "visibility", vis);
+    const isA = ["==", ["get", "id"], a];
+    m.setPaintProperty("regiones-fill", "fill-opacity", a ? ["case", isA, 0.42, 0.07] : 0.2);
+    m.setPaintProperty("regiones-line", "line-width", a ? ["case", isA, 3, 1] : 1);
+    m.setPaintProperty("regiones-line", "line-opacity", a ? ["case", isA, 1, 0.35] : 0.75);
+  };
   const regionFitRef = useRef(props.regionFit);
   regionFitRef.current = props.regionFit;
   const el = useRef<HTMLDivElement>(null);
@@ -130,11 +143,12 @@ export function MapView(props: {
       m.addSource("rioja-mask", { type: "geojson", data: MASK });
       m.addSource("rioja", { type: "geojson", data: RIOJA_FEATURE });
       m.addLayer({ id: "rioja-mask", type: "fill", source: "rioja-mask", paint: { "fill-color": "#2e1625", "fill-opacity": 0.78 } });
-      m.addSource("regiones", { type: "geojson", data: REGION_GEOJSON as never });
-      const vis = regionsOnRef.current ? "visible" : "none";
-      m.addLayer({ id: "regiones-fill", type: "fill", source: "regiones", layout: { visibility: vis }, paint: { "fill-color": REGION_MATCH as unknown as string, "fill-opacity": 0.18 } }, "rioja-halo");
-      m.addLayer({ id: "regiones-line", type: "line", source: "regiones", layout: { visibility: vis }, paint: { "line-color": REGION_MATCH as unknown as string, "line-width": 1, "line-opacity": 0.75 } }, "rioja-halo");
       m.addLayer({ id: "rioja-halo", type: "line", source: "rioja", paint: { "line-color": "#2e1625", "line-width": 8, "line-opacity": 0.7, "line-blur": 1.2 } });
+      m.addSource("regiones", { type: "geojson", data: REGION_GEOJSON as never });
+      // Las regiones van bajo el contorno de La Rioja (y sobre la máscara exterior).
+      m.addLayer({ id: "regiones-fill", type: "fill", source: "regiones", paint: { "fill-color": REGION_MATCH as unknown as string } }, "rioja-halo");
+      m.addLayer({ id: "regiones-line", type: "line", source: "regiones", paint: { "line-color": REGION_MATCH as unknown as string } }, "rioja-halo");
+      applyRegions(m);
       m.addLayer({ id: "rioja-line", type: "line", source: "rioja", paint: { "line-color": "#ca9652", "line-width": 3.4, "line-opacity": 1 } });
       m.addSource("pieces", { type: "geojson", data: toGeoJSON(latest.current), cluster: true, clusterRadius: 44, clusterMaxZoom: 13 });
       m.addLayer({
@@ -207,8 +221,8 @@ export function MapView(props: {
   useEffect(() => {
     const m = map.current;
     if (!m || !ready.current) return;
-    for (const l of ["regiones-fill", "regiones-line"]) if (m.getLayer(l)) m.setLayoutProperty(l, "visibility", props.regionsOn ? "visible" : "none");
-  }, [props.regionsOn]);
+    applyRegions(m);
+  }, [props.regionsOn, props.activeRegion]);
 
   useEffect(() => {
     if (map.current && ready.current) localizeLabels(map.current, props.lang);
@@ -246,7 +260,7 @@ export function MapView(props: {
         m.easeTo({
           center: [props.selected.lo, props.selected.la],
           zoom: Math.max(m.getZoom(), 13.5),
-          padding: { left: props.padding.left, bottom: props.padding.bottom, top: 0, right: 0 },
+          padding: { left: 0, bottom: props.padding.bottom, top: 0, right: 0 },
           duration: 700,
         });
       }
@@ -288,7 +302,7 @@ export function MapView(props: {
         for (const q of c) b.extend(q);
         const h = m.getContainer().clientHeight;
         m.fitBounds(b, {
-          padding: { top: 70, left: props.padding.left + 40, right: 40, bottom: Math.min(props.padding.bottom + 40, Math.round(h * 0.55)) },
+          padding: { top: 70, left: 40, right: 40, bottom: Math.min(props.padding.bottom + 40, Math.round(h * 0.55)) },
           duration: 700,
         });
       }
@@ -304,7 +318,7 @@ export function MapView(props: {
   const resetView = () => {
     const m = map.current;
     if (!m || !ready.current || selectedRef.current || navRef.current) return;
-    const pad = { top: 40, left: props.padding.left + 40, right: 40, bottom: props.padding.bottom + 40 };
+    const pad = { top: 40, left: 40, right: 40, bottom: props.padding.bottom + 40 };
     const ps = latest.current;
     if (areaRef.current && regionFitRef.current) {
       m.fitBounds(regionFitRef.current, { padding: pad, maxZoom: 14, duration: 600 });
@@ -354,7 +368,8 @@ export function MapView(props: {
     m.easeTo({ center: ll, zoom: Math.max(m.getZoom(), 16), padding: { top: 90, bottom: 0, left: 0, right: 0 }, duration: 600 });
   }, [props.navFix?.la, props.navFix?.lo]);
   useEffect(() => {
-    if (!props.navFix) map.current?.easeTo({ padding: { top: 0, bottom: props.padding.bottom, left: props.padding.left, right: 0 }, duration: 0 });
+    // El panel lateral de escritorio ya desplaza el lienzo del mapa (left: 420px), así que no se añade padding izquierdo.
+    if (!props.navFix) map.current?.easeTo({ padding: { top: 0, bottom: props.padding.bottom, left: 0, right: 0 }, duration: 0 });
   }, [!!props.navFix]);
 
   return (
