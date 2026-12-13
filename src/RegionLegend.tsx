@@ -3,7 +3,7 @@ import { REGIONS, regionName } from "./regions";
 import { tr, type Lang } from "./i18n";
 
 export function RegionLegend({ lang, on, onToggle, active, onPick }: { lang: Lang; on: boolean; onToggle: (v: boolean) => void; active: string; onPick: (id: string) => void }) {
-  const [open, setOpen] = useState(() => typeof window === "undefined" || window.innerWidth >= 700);
+  const [open, setOpen] = useState(false); // plegada al inicio para no tapar el territorio
   return (
     <div className="region-legend" data-testid="region-legend">
       <button type="button" className="rl-head" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
