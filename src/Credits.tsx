@@ -75,7 +75,7 @@ export function Credits({ lang, onClose }: { lang: Lang; onClose: () => void }) 
       <ul className="photo-credits">
         {photos.map((p) => (
           <li key={p.id}>
-            <strong>{name(p, lang)}</strong> — {p.ph!.a || "—"} · {p.ph!.licu ? L(p.ph!.licu, p.ph!.lic) : p.ph!.lic}{p.ph!.page ? <> · {L(p.ph!.page, p.ph!.file ?? undefined)}</> : null}
+            <strong>{name(p, lang)}</strong> — {p.ph!.loc ? tr(lang, "photoCourtesy") : <>{p.ph!.a || "—"} · {p.ph!.licu ? L(p.ph!.licu, p.ph!.lic) : p.ph!.lic}</>}{p.ph!.page ? <> · {L(p.ph!.page, p.ph!.file ?? undefined)}</> : null}
           </li>
         ))}
       </ul>

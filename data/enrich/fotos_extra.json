@@ -1624,33 +1624,57 @@
   "url_imagen": "fotos/capilla-santa-catalina-la-panera-albelda-1.jpg",
   "url_miniatura_1000": "fotos/capilla-santa-catalina-la-panera-albelda-1.jpg",
   "url_ficha": null,
-  "autor": "Daniel Torres Tear",
-  "licencia": "© Daniel Torres Tear, cedida para Piedra y Tiempo",
+  "autor": "",
+  "licencia": "Foto cedida por el autor",
   "url_licencia": "",
   "commons_archivo": null,
-  "fuente": "Foto del autor, cedida para Piedra y Tiempo",
+  "fuente": "Foto cedida por el autor",
   "galeria": [
    {
     "local": true,
     "url_imagen": "fotos/capilla-santa-catalina-la-panera-albelda-2.jpg",
     "url_miniatura_1000": "fotos/capilla-santa-catalina-la-panera-albelda-2.jpg",
     "url_ficha": null,
-    "autor": "Daniel Torres Tear",
-    "licencia": "© Daniel Torres Tear, cedida para Piedra y Tiempo",
+    "autor": "",
+    "licencia": "Foto cedida por el autor",
     "url_licencia": "",
     "commons_archivo": null,
-    "fuente": "Foto del autor, cedida para Piedra y Tiempo"
+    "fuente": "Foto cedida por el autor"
    },
    {
     "local": true,
     "url_imagen": "fotos/capilla-santa-catalina-la-panera-albelda-3.jpg",
     "url_miniatura_1000": "fotos/capilla-santa-catalina-la-panera-albelda-3.jpg",
     "url_ficha": null,
-    "autor": "Daniel Torres Tear",
-    "licencia": "© Daniel Torres Tear, cedida para Piedra y Tiempo",
+    "autor": "",
+    "licencia": "Foto cedida por el autor",
     "url_licencia": "",
     "commons_archivo": null,
-    "fuente": "Foto del autor, cedida para Piedra y Tiempo"
+    "fuente": "Foto cedida por el autor"
+   }
+  ]
+ },
+ "scriptorium-albelda-de-iregua": {
+  "local": true,
+  "url_imagen": "fotos/scriptorium-albelda-de-iregua-1.jpg",
+  "url_miniatura_1000": "fotos/scriptorium-albelda-de-iregua-1.jpg",
+  "url_ficha": null,
+  "autor": "",
+  "licencia": "Foto cedida por el autor",
+  "url_licencia": "",
+  "commons_archivo": null,
+  "fuente": "Foto cedida por el autor",
+  "galeria": [
+   {
+    "local": true,
+    "url_imagen": "fotos/scriptorium-albelda-de-iregua-2.jpg",
+    "url_miniatura_1000": "fotos/scriptorium-albelda-de-iregua-2.jpg",
+    "url_ficha": null,
+    "autor": "",
+    "licencia": "Foto cedida por el autor",
+    "url_licencia": "",
+    "commons_archivo": null,
+    "fuente": "Foto cedida por el autor"
    }
   ]
  }

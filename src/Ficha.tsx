@@ -14,8 +14,8 @@ const ext = (url: string) => (e: React.MouseEvent) => {
 function PhotoCredit({ ph, lang }: { ph: Photo; lang: Lang }) {
   return (
     <>
-      {tr(lang, "photoBy")}: {ph.a || "—"} ·{" "}
-      {ph.licu ? <a href={ph.licu} onClick={ext(ph.licu)}>{ph.lic}</a> : ph.lic}
+      {ph.loc ? tr(lang, "photoCourtesy") : <>{tr(lang, "photoBy")}: {ph.a || "—"} ·{" "}</>}
+      {!ph.loc && (ph.licu ? <a href={ph.licu} onClick={ext(ph.licu)}>{ph.lic}</a> : ph.lic)}
       {ph.page && (
         <>
           {" · "}

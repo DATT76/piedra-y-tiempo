@@ -148,7 +148,7 @@ for (const p of PIECES) {
     const alt = t.photoAlt(p, p.m);
     const psrc = (ph) => (ph.loc ? BASE + ph.th.replace(/^\//, "") : thumbAt(ph.th, 960));
     const pimg = (ph) => (ph.loc ? SITE + ph.th.replace(/^\//, "") : ph.th);
-    const credit = (ph) => `${tr(lang, "photoBy")}: ${esc(ph.a || "—")} · ${ph.licu ? `<a href="${esc(ph.licu)}" rel="noopener">${esc(ph.lic)}</a>` : esc(ph.lic)}${ph.page ? ` · <a href="${esc(ph.page)}" rel="noopener">Wikimedia Commons</a>` : ""}`;
+    const credit = (ph) => ph.loc ? esc(tr(lang, "photoCourtesy")) : `${tr(lang, "photoBy")}: ${esc(ph.a || "—")} · ${ph.licu ? `<a href="${esc(ph.licu)}" rel="noopener">${esc(ph.lic)}</a>` : esc(ph.lic)}${ph.page ? ` · <a href="${esc(ph.page)}" rel="noopener">Wikimedia Commons</a>` : ""}`;
     const fig = (ph) => `<figure><img src="${esc(psrc(ph))}" alt="${esc(alt)}" width="960" height="720" style="max-width:100%;height:auto" referrerpolicy="no-referrer" /><figcaption>${credit(ph)}</figcaption></figure>`;
     const phCredit = p.ph ? [p.ph, ...(p.gal || [])].map(fig).join("\n") : "";
     const image = p.ph ? pimg(p.ph) : OG_IMAGE;
@@ -160,7 +160,7 @@ for (const p of PIECES) {
       geo: { "@type": "GeoCoordinates", latitude: p.la, longitude: p.lo },
       address: { "@type": "PostalAddress", addressLocality: p.m, addressRegion: "La Rioja", addressCountry: "ES" },
       isAccessibleForFree: true,
-      ...(p.ph ? { image: { "@type": "ImageObject", contentUrl: pimg(p.ph), creditText: p.ph.a || undefined, creator: p.ph.a ? { "@type": "Person", name: p.ph.a } : undefined, license: p.ph.licu || undefined, acquireLicensePage: p.ph.page || undefined } } : {}),
+      ...(p.ph ? { image: { "@type": "ImageObject", contentUrl: pimg(p.ph), creditText: p.ph.loc ? tr(lang, "photoCourtesy") : (p.ph.a || undefined), creator: !p.ph.loc && p.ph.a ? { "@type": "Person", name: p.ph.a } : undefined, license: p.ph.licu || undefined, acquireLicensePage: p.ph.page || undefined } } : {}),
       sameAs: [p.wp, p.wd ? `https://www.wikidata.org/wiki/${p.wd}` : null].filter(Boolean),
       ...(p.bic ? { additionalProperty: { "@type": "PropertyValue", name: "BIC", value: p.code.length ? p.code.join(", ") : "Bien de Interés Cultural" } } : {}),
       ...(p.sc && p.s.length ? { temporalCoverage: `${Math.min(...p.s)}th–${Math.max(...p.s)}th century` } : {}),
