@@ -14,9 +14,13 @@ def est(t):
     if s and s in ESRC: return {'es':f'{es_} ({s})','en':f'{en_} ({ESRC[s][0]})','fr':f'{fr_} ({ESRC[s][1]})'}
     return {'es':es_,'en':en_,'fr':fr_}
 def clean(u): return re.sub(r'\?utm_.*$','',u) if u else u
+# Fotos adicionales (Wikimedia Commons, solo licencias libres) que no vienen de Wikidata P18: data/enrich/fotos_extra.json {id: foto}
+_fx=os.path.join(D,'enrich','fotos_extra.json')
+FX=json.load(open(_fx)) if os.path.exists(_fx) else {}
 out=[]
 for p in P:
     f=p.get('foto')
+    if not (f and f.get('url_imagen')) and p['id'] in FX: f=FX[p['id']]
     ph=None
     if f and f.get('url_imagen'):
         ph={'th':clean(f.get('url_miniatura_1000') or f['url_imagen']),'page':f.get('url_ficha'),'a':f.get('autor') or '','lic':f.get('licencia') or '','licu':f.get('url_licencia') or '','file':f.get('commons_archivo')}
