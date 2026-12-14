@@ -409,8 +409,6 @@ export function App() {
 
       {guide && <Guide lang={lang} onClose={closeGuide} />}
       {cover && <Cover lang={lang} setLang={setLang} brief={cover === "brief"} onDone={endCover} />}
-      {!cover && !guide && (
-      )}
 
       {wide && (
         <button
