@@ -108,6 +108,8 @@ export default defineConfig(({ mode }) => {
             globPatterns: ["**/*.{js,css,html,svg,png,woff2,json}"],
             maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
             navigateFallback: "index.html",
+            // Las páginas índice y el sitemap son archivos estáticos propios: el service worker no debe sustituirlos por la app.
+            navigateFallbackDenylist: [/\/(lugares|places|lieux)\//, /\.(xml|txt)$/],
             runtimeCaching: [
               {
                 // Vector tiles, style, fonts and sprites (OpenFreeMap): kept for offline use.
