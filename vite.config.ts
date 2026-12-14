@@ -2,6 +2,21 @@ import type { IncomingMessage, ServerResponse } from "node:http";
 import { defineConfig, type Connect, type ViteDevServer, type PreviewServer } from "vite";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
+import { readFileSync } from "node:fs";
+import { homeBody, homeHead } from "./scripts/seo-lib.mjs";
+
+/** Portada: <head> SEO (título, descripción, canonical, hreflang, OG, JSON-LD) y enlaces rastreables. Solo en la build web; nativa y escritorio llevan un título simple. */
+function seoHtml(web: boolean, base: string) {
+  const total = (JSON.parse(readFileSync("src/data/pieces.json", "utf8")).pieces as unknown[]).length;
+  return {
+    name: "seo-html",
+    transformIndexHtml(html: string) {
+      return html
+        .replace("<!--SEO_HEAD-->", () => (web ? homeHead("es", total) : '<title>Piedra y Tiempo – La Rioja</title>\n    <meta name="description" content="Mapa del patrimonio de La Rioja de los siglos V al XVIII." />'))
+        .replace("<!--SEO_BODY-->", () => (web ? homeBody("es", total, base) : ""));
+    },
+  };
+}
 
 /** /piedra-y-tiempo (sin barra) → /piedra-y-tiempo/ para que iconos y rutas no resuelvan en la raíz. */
 function redirectBareBase(base: string) {
@@ -53,6 +68,7 @@ export default defineConfig(({ mode }) => {
     },
     plugins: [
       web && redirectBareBase(base),
+      seoHtml(web, base),
       react(),
       web &&
         VitePWA({

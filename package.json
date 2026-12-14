@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "data": "python3 data/export_app.py",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && node scripts/seo.mjs",
     "preview": "vite preview",
     "build:native": "vite build --mode native",
     "native:sync": "npm run build:native && cap sync",

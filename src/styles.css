@@ -131,7 +131,7 @@ button { font: inherit; color: inherit; }
 
 .ficha-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
 .photo { margin: 0 0 10px; border-radius: var(--radius); overflow: hidden; background: var(--lime-2); }
-.photo img { display: block; width: 100%; max-height: 300px; object-fit: cover; }
+.photo img { display: block; width: 100%; aspect-ratio: 4 / 3; max-height: 300px; object-fit: cover; }
 .photo figcaption { font-size: 0.74rem; color: var(--ink-2); padding: 6px 10px; background: #fff; }
 .photo.none { padding: 28px 12px; text-align: center; color: var(--ink-2); font-size: 0.9rem;
   background: repeating-linear-gradient(0deg, var(--lime-2) 0 22px, var(--lime-3) 22px 24px); }

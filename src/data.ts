@@ -20,6 +20,8 @@ export const DATA = raw as unknown as { meta: { generado: string; total: number 
 export const PIECES = DATA.pieces;
 export const BY_ID = new Map(PIECES.map((p) => [p.id, p]));
 
+/** Miniatura de Wikimedia Commons a un ancho estándar (500, 960, 1280…): evita descargar 1280 px para una foto de ~400 px. */
+export const thumbAt = (url: string, w: number) => url.replace(/\/1280px-(?=[^\/]*$)/, `/${w}px-`);
 export const name = (p: Piece, _lang?: Lang) => p.n;
 
 export const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();

@@ -9,22 +9,14 @@ import { Guide } from "./Guide";
 import { RotateHint } from "./RotateHint";
 import { inRioja } from "./geo";
 import { REGIONS, regionBounds, regionName } from "./regions";
+import { navigate, parseLocation, urlFor, type Route } from "./urls";
 import {
-  applyFilters, BY_ID, COMARCAS, datingText, distanceKm, EMPTY, ESTILOS_PRESENT, isEmpty, MUNICIPIOS, name, openExternal, PIECES, styleText, TIPOS_PRESENT,
+  applyFilters, BY_ID, COMARCAS, TARGET, datingText, distanceKm, EMPTY, ESTILOS_PRESENT, isEmpty, MUNICIPIOS, name, openExternal, PIECES, styleText, TIPOS_PRESENT,
   type Filters, type Piece,
 } from "./data";
 import { centuryLabel, ESTILO_ORDER, ESTILOS, GROUP_COLORS, LANGS, TIPOS, tr, detectLang, type Lang } from "./i18n";
 
-type Route = { kind: "home" } | { kind: "piece"; id: string } | { kind: "credits" };
-function parseHash(): Route {
-  const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
-  if (h.startsWith("p/") && BY_ID.has(h.slice(2))) return { kind: "piece", id: h.slice(2) };
-  if (h === "creditos") return { kind: "credits" };
-  return { kind: "home" };
-}
-const go = (h: string) => {
-  location.hash = h;
-};
+const INITIAL_TITLE = document.title;
 
 const store = {
   get: (k: string) => {
@@ -54,8 +46,8 @@ function loadFavs(): Set<string> {
 const CENTURIES = Array.from({ length: 14 }, (_, i) => i + 5);
 
 export function App() {
-  const [lang, setLang] = useState<Lang>(detectLang);
-  const [route, setRoute] = useState<Route>(parseHash);
+  const [lang, setLang] = useState<Lang>(() => parseLocation().lang ?? detectLang());
+  const [route, setRoute] = useState<Route>(() => parseLocation().route);
   const [filters, setFilters] = useState<Filters>(EMPTY);
   const [showFilters, setShowFilters] = useState(false);
   const [panel, setPanel] = useState(() => {
@@ -70,22 +62,39 @@ export function App() {
   const [geoMsg, setGeoMsg] = useState<string | null>(null);
   // Portada: completa la primera vez, destello breve después; nada si se abre un enlace directo a una ficha.
   const [cover, setCover] = useState<null | "full" | "brief">(() =>
-    parseHash().kind !== "home" ? null : store.get("pyt-cover") ? "brief" : "full",
+    parseLocation().route.kind !== "home" ? null : store.get("pyt-cover") ? "brief" : "full",
   );
   const [guide, setGuide] = useState(false);
   const [wide, setWide] = useState(() => matchMedia("(min-width: 900px)").matches);
 
   useEffect(() => {
-    const on = () => setRoute(parseHash());
+    const on = () => {
+      const loc = parseLocation();
+      setRoute(loc.route);
+      if (loc.lang) setLang(loc.lang);
+    };
     window.addEventListener("hashchange", on);
+    window.addEventListener("popstate", on);
     const mq = matchMedia("(min-width: 900px)");
     const onMq = () => setWide(mq.matches);
     mq.addEventListener("change", onMq);
     return () => {
       window.removeEventListener("hashchange", on);
+      window.removeEventListener("popstate", on);
       mq.removeEventListener("change", onMq);
     };
   }, []);
+  // Web: la barra de direcciones refleja la ficha abierta (/lugar/<slug>/, /en/place/<slug>/, /fr/lieu/<slug>/) y su idioma; también
+  // convierte los enlaces antiguos #/p/<id>. En apps nativas y de escritorio se mantiene el hash.
+  useEffect(() => {
+    if (TARGET !== "web") return;
+    if (route.kind === "piece") {
+      const want = urlFor(route, lang);
+      if (location.pathname + location.search + location.hash !== want) history.replaceState(history.state, "", want);
+      const p = BY_ID.get(route.id);
+      document.title = p ? `${p.n} – ${p.m} | Piedra y Tiempo` : INITIAL_TITLE;
+    } else document.title = INITIAL_TITLE;
+  }, [route, lang]);
   useEffect(() => {
     localStorage.setItem("pyt-lang", lang);
     document.documentElement.lang = lang;
@@ -123,6 +132,10 @@ export function App() {
     return arr;
   }, [filtered, userPos, lang]);
 
+  const go = (r: Route) => {
+    navigate(r, lang);
+    if (TARGET === "web") setRoute(r);
+  };
   const selected: Piece | null = route.kind === "piece" ? BY_ID.get(route.id)! : null;
   const dir = useDirections(lang);
   const dirClear = dir.clear;
@@ -306,7 +319,7 @@ export function App() {
             ))}
           </div>
           <button className="btn ghost info" onClick={() => setGuide(true)} title={tr(lang, "guide")} data-testid="help">?<span className="sr">{tr(lang, "help")}</span></button>
-          <a className="btn ghost info" href="#/creditos" title={tr(lang, "credits")}>ⓘ<span className="sr">{tr(lang, "credits")}</span></a>
+          <a className="btn ghost info" href="#/creditos" onClick={(e) => { e.preventDefault(); go({ kind: "credits" }); }} title={tr(lang, "credits")}>ⓘ<span className="sr">{tr(lang, "credits")}</span></a>
         </div>
       </header>
 
@@ -318,10 +331,10 @@ export function App() {
         onToggleRegions={setRegionsOn}
         activeRegion={filters.region}
         regionFit={filters.region && !filters.q.trim() && !filters.comarca && !filters.municipio ? regionBounds(filters.region) : null}
-        onPickRegion={(id) => { setFilters((f) => ({ ...f, region: f.region === id ? "" : id })); if (route.kind !== "home") go("/"); }}
+        onPickRegion={(id) => { setFilters((f) => ({ ...f, region: f.region === id ? "" : id })); if (route.kind !== "home") go({ kind: "home" }); }}
         onSelect={(id) => {
           setPanel(true);
-          go(`/p/${encodeURIComponent(id)}`);
+          go({ kind: "piece", id });
         }}
         userPos={userPos}
         dirRoute={dir.route && dir.dest ? dir.route.coords : null}
@@ -340,13 +353,13 @@ export function App() {
             lang={lang}
             fav={favs.has(selected.id)}
             onFav={() => toggleFav(selected.id)}
-            onClose={() => go("/")}
+            onClose={() => go({ kind: "home" })}
             dist={userPos ? distanceKm(userPos, [selected.la, selected.lo]) : null}
             dir={dir}
             onStart={startNav}
           />
         ) : route.kind === "credits" ? (
-          <Credits lang={lang} onClose={() => go("/")} />
+          <Credits lang={lang} onClose={() => go({ kind: "home" })} />
         ) : (
           <>
             <div className="searchbar">

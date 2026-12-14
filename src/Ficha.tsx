@@ -1,9 +1,10 @@
 import type { Piece } from "./data";
-import { datingText, describe, name, openExternal, styleText } from "./data";
+import { datingText, describe, name, openExternal, styleText, thumbAt } from "./data";
 import { RouteCard } from "./Directions";
 import type { Directions } from "./nav";
 import { regionColor, regionName, regionOf } from "./regions";
 import { tr, TIPOS, type Lang } from "./i18n";
+import { canonicalFor } from "./urls";
 
 const ext = (url: string) => (e: React.MouseEvent) => {
   e.preventDefault();
@@ -18,7 +19,7 @@ export function Ficha({ p, lang, fav, onFav, onClose, dist, dir, onStart }: { di
   const T = TIPOS[p.t];
   const tipo = T ? (lang === "es" ? T.es : lang === "en" ? T.en : T.fr) : p.t;
   const share = async () => {
-    const url = location.href;
+    const url = canonicalFor({ kind: "piece", id: p.id }, lang);
     try {
       if (navigator.share) await navigator.share({ title: name(p, lang), url });
       else {
@@ -44,7 +45,7 @@ export function Ficha({ p, lang, fav, onFav, onClose, dist, dir, onStart }: { di
       </div>
       {p.ph ? (
         <figure className="photo">
-          <img src={p.ph.th} alt={name(p, lang)} loading="lazy" referrerPolicy="no-referrer" />
+          <img src={thumbAt(p.ph.th, 960)} alt={`${name(p, lang)} (${p.m}, La Rioja)`} width={960} height={720} fetchPriority="high" decoding="async" referrerPolicy="no-referrer" />
           <figcaption>
             {tr(lang, "photoBy")}: {p.ph.a || "—"} ·{" "}
             {p.ph.licu ? <a href={p.ph.licu} onClick={ext(p.ph.licu)}>{p.ph.lic}</a> : p.ph.lic} ·{" "}
