@@ -1,5 +1,5 @@
 import type { Piece } from "./data";
-import { datingText, describe, name, openExternal, styleText, thumbAt } from "./data";
+import { datingText, describe, name, openExternal, photoSrc, styleText, type Photo } from "./data";
 import { RouteCard } from "./Directions";
 import type { Directions } from "./nav";
 import { regionColor, regionName, regionOf } from "./regions";
@@ -10,6 +10,21 @@ const ext = (url: string) => (e: React.MouseEvent) => {
   e.preventDefault();
   openExternal(url);
 };
+
+function PhotoCredit({ ph, lang }: { ph: Photo; lang: Lang }) {
+  return (
+    <>
+      {tr(lang, "photoBy")}: {ph.a || "—"} ·{" "}
+      {ph.licu ? <a href={ph.licu} onClick={ext(ph.licu)}>{ph.lic}</a> : ph.lic}
+      {ph.page && (
+        <>
+          {" · "}
+          <a href={ph.page} onClick={ext(ph.page)}>Wikimedia Commons</a>
+        </>
+      )}
+    </>
+  );
+}
 
 function Study({ lang }: { lang: Lang }) {
   return <span className="study">{tr(lang, "study")}</span>;
@@ -43,13 +58,22 @@ export function Ficha({ p, lang, fav, onFav, onClose, dist, dir, onStart }: { di
           )}
         </div>
       </div>
-      {p.ph ? (
+      {p.ph && p.gal?.length ? (
+        <div className="gallery" data-testid="gallery">
+          {[p.ph, ...p.gal].map((ph, i) => (
+            <figure className="photo" key={ph.th}>
+              <img src={photoSrc(ph, 960)} alt={`${name(p, lang)} (${p.m}, La Rioja) – ${i + 1}/${p.gal!.length + 1}`} width={960} height={720} fetchPriority={i === 0 ? "high" : "auto"} loading={i === 0 ? undefined : "lazy"} decoding="async" referrerPolicy="no-referrer" />
+              <figcaption>
+                <PhotoCredit ph={ph} lang={lang} />
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      ) : p.ph ? (
         <figure className="photo">
-          <img src={thumbAt(p.ph.th, 960)} alt={`${name(p, lang)} (${p.m}, La Rioja)`} width={960} height={720} fetchPriority="high" decoding="async" referrerPolicy="no-referrer" />
+          <img src={photoSrc(p.ph, 960)} alt={`${name(p, lang)} (${p.m}, La Rioja)`} width={960} height={720} fetchPriority="high" decoding="async" referrerPolicy="no-referrer" />
           <figcaption>
-            {tr(lang, "photoBy")}: {p.ph.a || "—"} ·{" "}
-            {p.ph.licu ? <a href={p.ph.licu} onClick={ext(p.ph.licu)}>{p.ph.lic}</a> : p.ph.lic} ·{" "}
-            <a href={p.ph.page} onClick={ext(p.ph.page)}>Wikimedia Commons</a>
+            <PhotoCredit ph={p.ph} lang={lang} />
           </figcaption>
         </figure>
       ) : (

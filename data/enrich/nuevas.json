@@ -13069,5 +13069,56 @@
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
+  },
+  {
+    "nombre_en": null,
+    "nombre_fr": null,
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "osm": [],
+    "comarca": "Logroño",
+    "comarca_metodo": "municipio",
+    "motivo": "ficha añadida a petición del usuario (visita in situ)",
+    "municipio": "Albelda de Iregua",
+    "estilos": [],
+    "siglos": [],
+    "id": "capilla-santa-catalina-la-panera-albelda",
+    "nombre": "Capilla de Santa Catalina (\"La Panera\") – Monasterio de San Martín",
+    "tipo": "capilla",
+    "lat": 42.35846,
+    "lon": -2.47247,
+    "fuentes": [
+      {
+        "fuente": "Ayuntamiento de Albelda de Iregua – Peña Salagona y «La panera»",
+        "id": null,
+        "url": "https://www.albelda.org/index.php/turismo/puntos-de-interes/59-pena-salgona",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Ayuntamiento de Albelda de Iregua – Historia",
+        "id": null,
+        "url": "https://www.albelda.org/index.php/turismo/historia",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "albelda.info – Capilla de Santa Catalina «La Panera»",
+        "id": null,
+        "url": "http://www.albelda.info/monumentos/capillasantacatalina.htm",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Ubicación in situ del usuario (coordenadas)",
+        "id": null,
+        "url": "https://www.openstreetmap.org/?mlat=42.35846&mlon=-2.47247#map=19/42.35846/-2.47247",
+        "licencia": "fuente consultada (solo dato factual, coordenadas)"
+      }
+    ]
   }
 ]

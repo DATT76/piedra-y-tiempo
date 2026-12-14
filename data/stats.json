@@ -1,5 +1,5 @@
 {
- "total": 753,
+ "total": 754,
  "por_tipo": [
   [
    "iglesia",
@@ -42,12 +42,12 @@
    9
   ],
   [
-   "santuario",
+   "capilla",
    6
   ],
   [
-   "capilla",
-   5
+   "santuario",
+   6
   ],
   [
    "convento",
@@ -124,7 +124,7 @@
    1
   ]
  ],
- "sin_estilo": 513,
+ "sin_estilo": 514,
  "por_siglo": [
   [
    5,
@@ -144,11 +144,11 @@
   ],
   [
    10,
-   16
+   17
   ],
   [
    11,
-   10
+   11
   ],
   [
    12,
@@ -183,7 +183,7 @@
  "por_comarca": [
   [
    "Logroño",
-   149
+   150
   ],
   [
    "Haro",
@@ -233,7 +233,7 @@
  "proteccion": [
   [
    "ninguna",
-   612
+   613
   ],
   [
    "BIC",
@@ -241,7 +241,7 @@
   ]
  ],
  "con_foto": 173,
- "por_revisar": 516,
+ "por_revisar": 517,
  "municipios_con_piezas": 170,
  "con_en": 0,
  "con_fr": 0,
@@ -305,6 +305,10 @@
   [
    "Ayuntamiento de Ábalos (guía histórica y turística)",
    2
+  ],
+  [
+   "Ayuntamiento de Albelda de Iregua – Peña Salagona y «La panera»",
+   1
   ],
   [
    "Ayuntamiento de Albelda de Iregua",
@@ -430,7 +434,7 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 725,
+  "con_consulta_individual": 726,
   "confianza": [
    [
     "media",
@@ -438,7 +442,7 @@
    ],
    [
     "alta",
-    207
+    208
    ],
    [
     "baja",
@@ -446,7 +450,7 @@
    ]
   ],
   "siglo_y_estilo": 240,
-  "solo_siglo": 484,
+  "solo_siglo": 485,
   "sin_siglo": 29
  }
 }

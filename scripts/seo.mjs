@@ -145,9 +145,13 @@ for (const p of PIECES) {
     const title = pieceTitle(p, lang);
     const desc = finalDesc(p, lang);
     const canonical = alts[lang];
-    const image = p.ph ? p.ph.th : OG_IMAGE;
     const alt = t.photoAlt(p, p.m);
-    const phCredit = p.ph ? `<figure><img src="${esc(thumbAt(p.ph.th, 960))}" alt="${esc(alt)}" width="960" height="720" style="max-width:100%;height:auto" referrerpolicy="no-referrer" /><figcaption>${tr(lang, "photoBy")}: ${esc(p.ph.a || "—")} · ${p.ph.licu ? `<a href="${esc(p.ph.licu)}" rel="noopener">${esc(p.ph.lic)}</a>` : esc(p.ph.lic)} · <a href="${esc(p.ph.page)}" rel="noopener">Wikimedia Commons</a></figcaption></figure>` : "";
+    const psrc = (ph) => (ph.loc ? BASE + ph.th.replace(/^\//, "") : thumbAt(ph.th, 960));
+    const pimg = (ph) => (ph.loc ? SITE + ph.th.replace(/^\//, "") : ph.th);
+    const credit = (ph) => `${tr(lang, "photoBy")}: ${esc(ph.a || "—")} · ${ph.licu ? `<a href="${esc(ph.licu)}" rel="noopener">${esc(ph.lic)}</a>` : esc(ph.lic)}${ph.page ? ` · <a href="${esc(ph.page)}" rel="noopener">Wikimedia Commons</a>` : ""}`;
+    const fig = (ph) => `<figure><img src="${esc(psrc(ph))}" alt="${esc(alt)}" width="960" height="720" style="max-width:100%;height:auto" referrerpolicy="no-referrer" /><figcaption>${credit(ph)}</figcaption></figure>`;
+    const phCredit = p.ph ? [p.ph, ...(p.gal || [])].map(fig).join("\n") : "";
+    const image = p.ph ? pimg(p.ph) : OG_IMAGE;
     const extra = { iglesia: "Church", ermita: "Church", capilla: "Church", santuario: "Church", catedral: "Church", colegiata: "Church", monasterio: "PlaceOfWorship", convento: "PlaceOfWorship", castillo: "Castle", puente: "Bridge" }[p.t];
     const ld = {
       "@context": "https://schema.org",
@@ -156,7 +160,7 @@ for (const p of PIECES) {
       geo: { "@type": "GeoCoordinates", latitude: p.la, longitude: p.lo },
       address: { "@type": "PostalAddress", addressLocality: p.m, addressRegion: "La Rioja", addressCountry: "ES" },
       isAccessibleForFree: true,
-      ...(p.ph ? { image: { "@type": "ImageObject", contentUrl: p.ph.th, creditText: p.ph.a || undefined, creator: p.ph.a ? { "@type": "Person", name: p.ph.a } : undefined, license: p.ph.licu || undefined, acquireLicensePage: p.ph.page } } : {}),
+      ...(p.ph ? { image: { "@type": "ImageObject", contentUrl: pimg(p.ph), creditText: p.ph.a || undefined, creator: p.ph.a ? { "@type": "Person", name: p.ph.a } : undefined, license: p.ph.licu || undefined, acquireLicensePage: p.ph.page || undefined } } : {}),
       sameAs: [p.wp, p.wd ? `https://www.wikidata.org/wiki/${p.wd}` : null].filter(Boolean),
       ...(p.bic ? { additionalProperty: { "@type": "PropertyValue", name: "BIC", value: p.code.length ? p.code.join(", ") : "Bien de Interés Cultural" } } : {}),
       ...(p.sc && p.s.length ? { temporalCoverage: `${Math.min(...p.s)}th–${Math.max(...p.s)}th century` } : {}),

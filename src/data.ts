@@ -9,7 +9,9 @@ export type Piece = {
   bic: boolean; code: string[]; ru: boolean;
   wd: string | null; wp: string | null;
   src: { l: string; u: string; lic: string }[];
-  ph: { th: string; page: string; a: string; lic: string; licu: string; file: string } | null;
+  ph: Photo | null;
+  /** Fotos adicionales (galería); la primera foto de la ficha es \`ph\`. */
+  gal?: Photo[];
   conf: "alta" | "media" | "baja" | null; nota: string | null;
   /** «Según algunas fuentes…» (ES/EN/FR) when sources disagree on date or name. */
   sg: Record<Lang, string> | null;
@@ -21,6 +23,9 @@ export const PIECES = DATA.pieces;
 export const BY_ID = new Map(PIECES.map((p) => [p.id, p]));
 
 /** Miniatura de Wikimedia Commons a un ancho estándar (500, 960, 1280…): evita descargar 1280 px para una foto de ~400 px. */
+export type Photo = { th: string; page: string | null; a: string; lic: string; licu: string; file: string | null; loc?: boolean };
+/** URL de la foto: las de Commons se piden al tamaño w; las propias (public/fotos) se resuelven respecto a la base de la app. */
+export const photoSrc = (ph: { th: string; loc?: boolean }, w = 960) => (ph.loc ? import.meta.env.BASE_URL + ph.th.replace(/^\//, "") : thumbAt(ph.th, w));
 export const thumbAt = (url: string, w: number) => url.replace(/\/1280px-(?=[^\/]*$)/, `/${w}px-`);
 export const name = (p: Piece, _lang?: Lang) => p.n;
 
