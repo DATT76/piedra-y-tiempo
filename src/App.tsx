@@ -6,7 +6,6 @@ import { useDirections } from "./nav";
 import { Credits } from "./Credits";
 import { Cover } from "./Cover";
 import { Guide } from "./Guide";
-import { RotateHint } from "./RotateHint";
 import { inRioja } from "./geo";
 import { REGIONS, regionBounds, regionName } from "./regions";
 import { navigate, parseLocation, urlFor, type Route } from "./urls";
@@ -411,7 +410,6 @@ export function App() {
       {guide && <Guide lang={lang} onClose={closeGuide} />}
       {cover && <Cover lang={lang} setLang={setLang} brief={cover === "brief"} onDone={endCover} />}
       {!cover && !guide && (
-        <RotateHint lang={lang} blocked={!wide && (panel || route.kind !== "home")} />
       )}
 
       {wide && (
