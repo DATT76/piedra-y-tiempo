@@ -36,7 +36,7 @@ Total: 754
 - plateresco: 1
 - paleocristiano: 1
 
-## Siglo (29 sin siglo)
+## Siglo (30 sin siglo)
 - s. 5: 1
 - s. 6: 4
 - s. 7: 3
@@ -47,7 +47,7 @@ Total: 754
 - s. 13: 62
 - s. 14: 46
 - s. 15: 82
-- s. 16: 316
+- s. 16: 315
 - s. 17: 247
 - s. 18: 306
 
@@ -84,6 +84,6 @@ Con foto: 173 · por_revisar: 517 · municipios con piezas: 170/174 · nombre EN
 - CC BY 4.0: 1
 
 ## Enriquecimiento (consulta individual)
-- piezas con datación consultada una a una: 726 (confianza: media 479, alta 208, baja 39)
-- con siglo y estilo: 240 · solo siglo: 485 · sin siglo: 29
+- piezas con datación consultada una a una: 726 (confianza: media 480, alta 208, baja 38)
+- con siglo y estilo: 239 · solo siglo: 485 · sin siglo: 30
 - por_revisar queda activo si falta siglo o estilo documentado, o la confianza es baja

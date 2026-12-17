@@ -168,7 +168,7 @@
   ],
   [
    16,
-   316
+   315
   ],
   [
    17,
@@ -179,7 +179,7 @@
    306
   ]
  ],
- "sin_siglo": 29,
+ "sin_siglo": 30,
  "por_comarca": [
   [
    "Logroño",
@@ -438,7 +438,7 @@
   "confianza": [
    [
     "media",
-    479
+    480
    ],
    [
     "alta",
@@ -446,11 +446,11 @@
    ],
    [
     "baja",
-    39
+    38
    ]
   ],
-  "siglo_y_estilo": 240,
+  "siglo_y_estilo": 239,
   "solo_siglo": 485,
-  "sin_siglo": 29
+  "sin_siglo": 30
  }
 }

@@ -20510,17 +20510,15 @@
  },
  {
   "id": "osm-w-97899803",
-  "nombre": "Ermita de los Judios",
+  "nombre": "Ermita de los Judíos",
   "nombre_en": null,
   "nombre_fr": null,
   "tipo": "ermita",
   "estilos": [
    "plateresco"
   ],
-  "siglos": [
-   16
-  ],
-  "fecha_fuente": "consulta individual (baja): es.wikipedia.org",
+  "siglos": [],
+  "fecha_fuente": "consulta individual (media): es.wikipedia.org, granon.es",
   "municipio": "Grañón",
   "comarca": "Santo Domingo de la Calzada",
   "comarca_metodo": "wikipedia",
@@ -20547,30 +20545,42 @@
     "url": "https://es.wikipedia.org/wiki/Gra%C3%B1%C3%B3n",
     "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
     "uso": "datación/estilo",
-    "confianza": "baja"
+    "confianza": "media"
+   },
+   {
+    "fuente": "granon.es",
+    "id": null,
+    "url": "https://www.granon.es/ermita-de-los-judios/",
+    "licencia": "fuente consultada (solo dato factual)",
+    "uso": "datación/estilo",
+    "confianza": "media"
    }
   ],
   "foto": null,
   "por_revisar": true,
-  "motivo": "datación con confianza baja: verificar",
+  "motivo": "estilo documentado; siglo sin fuente",
   "ruinas": false,
+  "segun": {
+   "es": "Crucero plateresco cubierto situado al sur de la villa, en el cruce de las carreteras de Villarta-Quintana y de Morales-Corporales; antiguamente servía para guiar a los caminantes. En su interior acoge una cruz sobre una columna toscana con la inscripción «Hizole Bicente clerigo beneficiado en San Juan de Grañon». Hasta fechas recientes presidía su altar un retablo manierista de 1540, de la escuela de Damián Forment, que representa a Jesús vejado por los judíos, escena de la que deriva el nombre de la ermita. Tuvo intervenciones posteriores: según algunas fuentes, el retablo fue restaurado en 1989; según otras, entre 2009 y 2010. Hoy el retablo se puede contemplar en la capilla aledaña a la iglesia parroquial de San Juan. La ermita permanece cerrada al público todo el año, salvo el Viernes Santo, cuando el tradicional Vía Crucis la toma como primera estación.",
+   "en": "Covered Plateresque wayside shrine (crucero) located to the south of the town, at the crossing of the roads to Villarta-Quintana and to Morales-Corporales; it formerly served to guide travellers. Inside it houses a cross on a Tuscan column bearing the inscription «Hizole Bicente clerigo beneficiado en San Juan de Grañon». Until recently its altar was presided over by a Mannerist altarpiece dated 1540, from the school of Damián Forment, depicting Jesus mistreated by the Jews, the scene from which the hermitage takes its name. It has undergone later interventions: according to some sources, the altarpiece was restored in 1989; according to others, between 2009 and 2010. Today the altarpiece can be seen in the chapel adjoining the parish church of San Juan. The hermitage remains closed to the public all year round, except on Good Friday, when the traditional Via Crucis takes it as its first station.",
+   "fr": "Calvaire couvert (crucero) plateresque situé au sud du bourg, au croisement des routes de Villarta-Quintana et de Morales-Corporales ; il servait autrefois à guider les voyageurs. À l’intérieur se trouve une croix sur une colonne toscane portant l’inscription « Hizole Bicente clerigo beneficiado en San Juan de Grañon ». Jusqu’à une date récente, son autel était présidé par un retable maniériste daté de 1540, de l’école de Damián Forment, représentant Jésus maltraité par les Juifs, scène dont l’ermitage tire son nom. Il a connu des interventions postérieures : selon certaines sources, le retable a été restauré en 1989 ; selon d’autres, entre 2009 et 2010. Aujourd’hui, le retable peut être admiré dans la chapelle attenante à l’église paroissiale de San Juan. L’ermitage reste fermé au public toute l’année, sauf le Vendredi saint, jour où le traditionnel chemin de croix en fait sa première station."
+  },
   "datacion": {
-   "siglos": [
-    16
-   ],
+   "siglos": [],
    "estilos": [
     "plateresco"
    ],
-   "confianza": "baja",
+   "confianza": "media",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Gra%C3%B1%C3%B3n"
+    "https://es.wikipedia.org/wiki/Gra%C3%B1%C3%B3n",
+    "https://www.granon.es/ermita-de-los-judios/"
    ],
-   "nota": "Crucero plateresco cubierto; el retablo que presidía era de 1540 (no consta la fecha del edificio)"
+   "nota": "Crucero plateresco cubierto, al sur de la villa, en el cruce de las carreteras de Villarta-Quintana y de Morales-Corporales; retablo manierista de 1540 que le da nombre. La web municipal no da la fecha del edificio (web municipal de Grañón)"
   },
   "estilo_pendiente": false,
   "duda": null,
   "siglo_estado": "en_estudio",
-  "estilo_estado": "en_estudio"
+  "estilo_estado": "confirmado"
  },
  {
   "id": "Q99669069",
