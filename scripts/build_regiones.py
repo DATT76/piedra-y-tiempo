@@ -35,6 +35,10 @@ AJUSTES = {
  "Tudelilla": "valle-baja", "Bergasa": "valle-baja", "Bergasillas Bajera": "valle-baja", "Herce": "valle-baja", "Santa Eulalia Bajera": "valle-baja",
  "Igea": "valle-baja", "Cervera del Río Alhama": "valle-baja", "Cornago": "sierra-baja", "Valdemadera": "sierra-baja", "Navajún": "sierra-baja",
 }
+# Territorios que no son municipio y que los límites municipales dejan como hueco (relación OSM sin ref:ine).
+# La Mancomunidad de Nalda, Sorzano y Viguera (monte común entre sierra y valle de Rioja Media) quedaba en blanco;
+# el usuario pidió pintarla con el color de la sierra de La Rioja Media (2026-12-17).
+TERRITORIOS_EXTRA = {"Mancomunidad de Nalda, Sorzano y Viguera": "sierra-media"}
 DUDOSOS = ["Cenicero","Hornos de Moncalvillo","Sotés","Ventosa","Galilea","Ocón","Santa Engracia del Jubera","Herce","Bergasa","Bergasillas Bajera","Santa Eulalia Bajera","Muro de Aguas","Villarroya","Grávalos","Aguilar del Río Alhama","Igea","Valdemadera","Navajún","Berceo","Villarejo","Cordovín","Lagunilla del Jubera"]
 
 def main(osm, out_geo, out_map, pieces):
@@ -45,6 +49,13 @@ def main(osm, out_geo, out_map, pieces):
         if not ine.startswith("26"): continue
         ways = [LineString([(p["lon"], p["lat"]) for p in m["geometry"]]) for m in e["members"] if m["type"] == "way" and m["role"] == "outer" and "geometry" in m]
         geoms[ine] = unary_union(list(polygonize(unary_union(ways)))); names[ine] = t["name"]
+    extra = {}
+    for e in d["elements"]:
+        t = e["tags"]
+        if t.get("name") in TERRITORIOS_EXTRA and not (t.get("ref:ine") or t.get("ine:municipio")):
+            ways = [LineString([(p["lon"], p["lat"]) for p in m["geometry"]]) for m in e["members"] if m["type"] == "way" and m["role"] in ("outer", "") and "geometry" in m]
+            extra[t["name"]] = unary_union(list(polygonize(unary_union(ways))))
+    assert set(extra) == set(TERRITORIOS_EXTRA), set(extra)
     com = {p["m"]: p["c"] for p in json.load(open(pieces))["pieces"]}
     mapping_ = {}
     for ine, n in names.items():
@@ -52,7 +63,7 @@ def main(osm, out_geo, out_map, pieces):
         mapping_[n] = AJUSTES.get(n, r)
     assert len(mapping_) == 174, len(mapping_)
     order = ["valle-alta","sierra-alta","valle-media","sierra-media","valle-baja","sierra-baja"]
-    diss = [unary_union([geoms[i] for i in names if mapping_[names[i]] == r]) for r in order]
+    diss = [unary_union([geoms[i] for i in names if mapping_[names[i]] == r] + [extra[n] for n, x in TERRITORIOS_EXTRA.items() if x == r]) for r in order]
     simp = shapely.coverage_simplify(diss, 0.0007)
     feats = []
     for r, g in zip(order, simp):
