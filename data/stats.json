@@ -1,5 +1,5 @@
 {
- "total": 754,
+ "total": 755,
  "por_tipo": [
   [
    "iglesia",
@@ -27,7 +27,7 @@
   ],
   [
    "castillo",
-   28
+   29
   ],
   [
    "monasterio",
@@ -124,7 +124,7 @@
    1
   ]
  ],
- "sin_estilo": 514,
+ "sin_estilo": 515,
  "por_siglo": [
   [
    5,
@@ -140,19 +140,19 @@
   ],
   [
    9,
-   3
+   4
   ],
   [
    10,
-   17
+   18
   ],
   [
    11,
-   11
+   12
   ],
   [
    12,
-   52
+   53
   ],
   [
    13,
@@ -203,7 +203,7 @@
   ],
   [
    "Santo Domingo de la Calzada",
-   60
+   61
   ],
   [
    "Nájera",
@@ -233,7 +233,7 @@
  "proteccion": [
   [
    "ninguna",
-   613
+   614
   ],
   [
    "BIC",
@@ -241,14 +241,14 @@
   ]
  ],
  "con_foto": 173,
- "por_revisar": 517,
+ "por_revisar": 518,
  "municipios_con_piezas": 170,
  "con_en": 0,
  "con_fr": 0,
  "fuente_principal": [
   [
    "OpenStreetMap",
-   263
+   264
   ],
   [
    "blog Por La Rioja",
@@ -434,7 +434,7 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 726,
+  "con_consulta_individual": 728,
   "confianza": [
    [
     "media",
@@ -442,15 +442,15 @@
    ],
    [
     "alta",
-    208
+    209
    ],
    [
     "baja",
-    38
+    39
    ]
   ],
   "siglo_y_estilo": 239,
-  "solo_siglo": 485,
+  "solo_siglo": 486,
   "sin_siglo": 30
  }
 }

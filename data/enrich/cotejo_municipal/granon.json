@@ -95,6 +95,16 @@
    "id": "osm-n-7757619829",
    "fuentes": [],
    "nota": "sin fecha en las fuentes"
+  },
+  {
+   "nombre": "Lavadero antiguo de la calle de las Cercas (probable s. XVIII)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.granon.es/urbanismo-y-arquitectura-civil-y-religiosa/",
+    "https://es.wikipedia.org/wiki/Gra%C3%B1%C3%B3n",
+    "https://www.openstreetmap.org/way/1075145080"
+   ],
+   "nota": "Según un estudio inédito de María Amor García Antolín (2002), citado por la web municipal y por Wikipedia, el lavadero más antiguo data probablemente del s. XVIII y está al final de la calle de las Cercas, a la salida de la población; depósito rectangular protegido por una construcción remodelada recientemente. No se añade al mapa: la datación es solo probable, la segunda fuente (Wikipedia) reproduce el mismo estudio, y no se puede confirmar que el edificio «Antiguo lavadero» de OSM (way 1075145080, 42.449141,-3.027660, junto a la «Fuente del Lavadero o de las Cercas») sea este lavadero y no el conjunto del s. XIX (fuente de 1862–1864, abrevadero de 1885, lavadero de 1946) situado hacia la mitad de la calle, cerca del frontón."
   }
  ],
  "altas": [

@@ -13120,5 +13120,60 @@
         "licencia": "fuente consultada (solo dato factual, coordenadas)"
       }
     ]
+  },
+  {
+    "id": "castillo-de-granon",
+    "nombre": "Castillo de Grañón (Mirabel)",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "castillo",
+    "municipio": "Grañón",
+    "comarca": "Santo Domingo de la Calzada",
+    "comarca_metodo": "excel_directorio",
+    "lat": 42.459482,
+    "lon": -3.01785,
+    "siglos": [],
+    "estilos": [],
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [
+      "protección genérica por ley (Disp. Adic. 2ª Ley 16/1985: castillos); verificar"
+    ],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "osm": [
+      "node/2330824475"
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": true,
+    "motivo": "alta en la revisión del patrimonio de Grañón (2026-12-17)",
+    "fuentes": [
+      {
+        "fuente": "OpenStreetMap",
+        "id": "node/2330824475",
+        "url": "https://www.openstreetmap.org/node/2330824475",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "granon.es",
+        "id": null,
+        "url": "https://www.granon.es/historia/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "CastillosNet",
+        "id": "LO-CAS-066",
+        "url": "https://www.castillosnet.org/monumento.php?r=LO-CAS-066&seo=castillo-de-granon-granon-la-rioja",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Wikipedia (es)",
+        "id": null,
+        "url": "https://es.wikipedia.org/wiki/Gra%C3%B1%C3%B3n",
+        "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
+      }
+    ]
   }
 ]

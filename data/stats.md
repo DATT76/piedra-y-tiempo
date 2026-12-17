@@ -1,6 +1,6 @@
 # Estadísticas
 
-Total: 754
+Total: 755
 
 ## Tipo
 - iglesia: 242
@@ -9,7 +9,7 @@ Total: 754
 - palacio: 62
 - puente: 40
 - cruz_rollo: 33
-- castillo: 28
+- castillo: 29
 - monasterio: 17
 - torre: 11
 - muralla_puerta: 9
@@ -40,10 +40,10 @@ Total: 754
 - s. 5: 1
 - s. 6: 4
 - s. 7: 3
-- s. 9: 3
-- s. 10: 17
-- s. 11: 11
-- s. 12: 52
+- s. 9: 4
+- s. 10: 18
+- s. 11: 12
+- s. 12: 53
 - s. 13: 62
 - s. 14: 46
 - s. 15: 82
@@ -57,7 +57,7 @@ Total: 754
 - Arnedo: 74
 - Camero Nuevo: 68
 - Anguiano: 68
-- Santo Domingo de la Calzada: 60
+- Santo Domingo de la Calzada: 61
 - Nájera: 54
 - Camero Viejo: 48
 - Ezcaray: 36
@@ -66,10 +66,10 @@ Total: 754
 - Alfaro: 12
 
 ## Protección
-- ninguna: 613
+- ninguna: 614
 - BIC: 141
 
-Con foto: 173 · por_revisar: 517 · municipios con piezas: 170/174 · nombre EN: 0 · nombre FR: 0
+Con foto: 173 · por_revisar: 518 · municipios con piezas: 170/174 · nombre EN: 0 · nombre FR: 0
 
 ## Licencias de foto
 - CC BY-SA 4.0: 90
@@ -84,6 +84,6 @@ Con foto: 173 · por_revisar: 517 · municipios con piezas: 170/174 · nombre EN
 - CC BY 4.0: 1
 
 ## Enriquecimiento (consulta individual)
-- piezas con datación consultada una a una: 726 (confianza: media 480, alta 208, baja 38)
-- con siglo y estilo: 239 · solo siglo: 485 · sin siglo: 30
+- piezas con datación consultada una a una: 728 (confianza: media 480, alta 209, baja 39)
+- con siglo y estilo: 239 · solo siglo: 486 · sin siglo: 30
 - por_revisar queda activo si falta siglo o estilo documentado, o la confianza es baja
