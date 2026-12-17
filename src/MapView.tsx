@@ -3,7 +3,7 @@ import maplibregl, { type GeoJSONSource, type Map as MLMap } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { Piece } from "./data";
 import { GROUP_COLORS, TIPOS, tr, type Lang } from "./i18n";
-import { boundsEqual, mapPadding, maxBoundsForViewport, RIOJA_FEATURE, RIOJA_RING, RIOJA_VIEW, type LngBounds } from "./geo";
+import { boundsEqual, mapPadding, maxBoundsForViewport, RIOJA_FEATURE, RIOJA_HOLES, RIOJA_RING, RIOJA_VIEW, type LngBounds } from "./geo";
 import { attachTrackpadNav } from "./trackpad";
 import { REGION_GEOJSON, REGION_MATCH } from "./regions";
 import { RegionLegend } from "./RegionLegend";
@@ -14,8 +14,9 @@ const MASK = {
   type: "Feature" as const,
   properties: {},
   geometry: {
-    type: "Polygon" as const,
-    coordinates: [[[-180, -85], [180, -85], [180, 85], [-180, 85], [-180, -85]], RIOJA_RING],
+    // Mundo menos La Rioja; los huecos interiores (enclaves de Miranda de Ebro) se vuelven a atenuar.
+    type: "MultiPolygon" as const,
+    coordinates: [[[[-180, -85], [180, -85], [180, 85], [-180, 85], [-180, -85]], RIOJA_RING], ...RIOJA_HOLES.map((h) => [h])],
   },
 };
 

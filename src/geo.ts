@@ -1,8 +1,13 @@
 import rioja from "./data/rioja.json";
 
-/** Contorno de La Rioja (OpenStreetMap, ODbL; simplificado). Anillo exterior [lon, lat]. */
-export const RIOJA_RING = (rioja as { geometry: { coordinates: number[][][] } }).geometry.coordinates[0] as [number, number][];
-export const RIOJA_FEATURE = rioja as unknown as { type: "Feature"; properties: Record<string, unknown>; geometry: { type: "Polygon"; coordinates: number[][][] } };
+type Ring = [number, number][];
+/** Límite oficial de La Rioja (IGN, Unidades administrativas INSPIRE; sin simplificar). Un polígono con dos huecos: los enclaves de Miranda de Ebro (Burgos). */
+const RIOJA_POLYS = (rioja as unknown as { geometry: { type: "MultiPolygon"; coordinates: Ring[][] } }).geometry.coordinates;
+/** Anillo exterior [lon, lat]. */
+export const RIOJA_RING = RIOJA_POLYS[0][0];
+/** Huecos interiores (enclaves de otros territorios dentro de La Rioja). */
+export const RIOJA_HOLES: Ring[] = RIOJA_POLYS.flatMap((p) => p.slice(1));
+export const RIOJA_FEATURE = rioja as unknown as { type: "Feature"; properties: Record<string, unknown>; geometry: { type: "MultiPolygon"; coordinates: Ring[][] } };
 
 /** Caja del contorno: [oeste, sur, este, norte]. */
 export const RIOJA_BBOX = RIOJA_RING.reduce(
@@ -100,14 +105,18 @@ export function boundsEqual(a: LngBounds, b: LngBounds, eps = 1e-6): boolean {
   );
 }
 
-/** ¿Está el punto (lat, lon) dentro de La Rioja? Ray casting. */
-export function inRioja(lat: number, lon: number): boolean {
+function inRing(ring: Ring, lat: number, lon: number): boolean {
   let inside = false;
-  const ring = RIOJA_RING;
   for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
     const [xi, yi] = ring[i];
     const [xj, yj] = ring[j];
     if (yi > lat !== yj > lat && lon < ((xj - xi) * (lat - yi)) / (yj - yi) + xi) inside = !inside;
   }
   return inside;
+}
+
+/** ¿Está el punto (lat, lon) dentro de La Rioja? Ray casting (los huecos, como los enclaves de Miranda de Ebro, quedan fuera). */
+export function inRioja(lat: number, lon: number): boolean {
+  if (!inRing(RIOJA_RING, lat, lon)) return false;
+  return !RIOJA_HOLES.some((h) => inRing(h, lat, lon));
 }

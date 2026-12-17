@@ -66,7 +66,7 @@ export function Credits({ lang, onClose }: { lang: Lang; onClose: () => void }) 
       <p className="muted">{t.wiki}</p>
       <h3>{t.map}</h3>
       <ul>
-        <li>{tr(lang, "riojaBoundary")}: © OpenStreetMap contributors — ODbL 1.0 · {L("https://www.openstreetmap.org/relation/6426654", "osm.org/relation/6426654")}</li>
+        <li>{tr(lang, "riojaBoundary")}: © Instituto Geográfico Nacional de España (IGN) · {L("https://api-features.ign.es/collections/administrativeunit", "IGN – Unidades administrativas")}</li>
         <li>{tr(lang, "coverPhoto")} — CC BY 2.0 · {L("https://commons.wikimedia.org/wiki/File:Monasterio_de_Yuso_2.jpg", "File:Monasterio_de_Yuso_2.jpg")}</li>
         <li>MapLibre GL JS (BSD-3) · {L("https://maplibre.org/")}</li>
         <li>OpenFreeMap · {L("https://openfreemap.org/")} — © OpenMapTiles · {L("https://www.openmaptiles.org/")} — © OpenStreetMap contributors</li>
