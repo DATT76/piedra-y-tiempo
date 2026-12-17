@@ -81,6 +81,7 @@ export function MapView(props: {
   const ready = useRef(false);
   const userMarker = useRef<maplibregl.Marker | null>(null);
   const [failed, setFailed] = useState(false);
+  const [clusterList, setClusterList] = useState<string[] | null>(null);
   const onSelect = useRef(props.onSelect);
   onSelect.current = props.onSelect;
   const langRef = useRef(props.lang);
@@ -179,16 +180,11 @@ export function MapView(props: {
         id: "selected", type: "circle", source: "pieces", filter: ["==", ["get", "id"], ""],
         paint: { "circle-color": "rgba(0,0,0,0)", "circle-radius": 14, "circle-stroke-color": "#7b5b36", "circle-stroke-width": 3 },
       });
-      m.on("click", "clusters", async (e) => {
-        const f = e.features?.[0];
-        if (!f) return;
-        const src = m.getSource("pieces") as GeoJSONSource;
-        const zoom = await src.getClusterExpansionZoom(f.properties!.cluster_id as number);
-        m.easeTo({ center: (f.geometry as unknown as { coordinates: [number, number] }).coordinates, zoom });
-      });
-      m.on("click", "points", (e) => {
-        const id = e.features?.[0]?.properties?.id as string | undefined;
-        if (id) onSelect.current(id);
+      // Toque/clic sobre el mapa: se busca el número (agrupación) o punto más cercano dentro de un
+      // margen amplio, para que el dedo no tenga que acertar justo en el círculo.
+      m.on("click", (e) => {
+        const coarse = window.matchMedia("(pointer: coarse)").matches;
+        void pickAt(m, e.point, coarse ? 22 : 8);
       });
       for (const l of ["clusters", "points"]) {
         m.on("mouseenter", l, () => (m.getCanvas().style.cursor = "pointer"));
@@ -372,9 +368,64 @@ export function MapView(props: {
     if (!props.navFix) map.current?.easeTo({ padding: { top: 0, bottom: props.padding.bottom, left: 0, right: 0 }, duration: 0 });
   }, [!!props.navFix]);
 
+  const pickAt = async (m: MLMap, pt: maplibregl.Point, tol: number) => {
+    if (!ready.current || !m.getLayer("clusters")) return;
+    const box: [maplibregl.PointLike, maplibregl.PointLike] = [[pt.x - tol, pt.y - tol], [pt.x + tol, pt.y + tol]];
+    const feats = m.queryRenderedFeatures(box, { layers: ["clusters", "points"] });
+    let best: (typeof feats)[number] | null = null;
+    let bestD = Infinity;
+    const seen = new Set<string>();
+    for (const f of feats) {
+      const key = f.properties?.cluster_id != null ? "c" + f.properties.cluster_id : "p" + f.properties?.id;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      const q = m.project((f.geometry as unknown as { coordinates: [number, number] }).coordinates);
+      const d = Math.hypot(q.x - pt.x, q.y - pt.y);
+      // Radio real del círculo más el margen: fuera de eso no cuenta.
+      const n = f.properties?.point_count as number | undefined;
+      const r = n == null ? 9 : n < 10 ? 15 : n < 40 ? 19 : n < 100 ? 25 : 31;
+      if (d > r + tol || d >= bestD) continue;
+      bestD = d;
+      best = f;
+    }
+    if (!best) { setClusterList(null); return; }
+    const center = (best.geometry as unknown as { coordinates: [number, number] }).coordinates;
+    if (best.properties?.cluster_id == null) {
+      setClusterList(null);
+      const id = best.properties?.id as string | undefined;
+      if (id) onSelect.current(id);
+      return;
+    }
+    const src = m.getSource("pieces") as GeoJSONSource;
+    const cid = best.properties.cluster_id as number;
+    const zoom = await src.getClusterExpansionZoom(cid);
+    // Si la agrupación no puede abrirse más (zoom de expansión no mayor que el actual o más allá del máximo), se muestra su lista.
+    if (!(zoom > m.getZoom() + 0.01) || zoom > m.getMaxZoom()) {
+      const leaves = await src.getClusterLeaves(cid, 200, 0);
+      setClusterList(leaves.map((l) => l.properties!.id as string));
+      return;
+    }
+    setClusterList(null);
+    m.easeTo({ center, zoom });
+  };
+
   return (
     <div className="map-wrap">
       <div ref={el} className="map" data-testid="map" />
+      {clusterList && (
+        <div className="cluster-list" data-testid="cluster-list" role="dialog">
+          <div className="cluster-list-head">
+            <strong>{tr(props.lang, "results", { n: clusterList.length })}</strong>
+            <button type="button" onClick={() => setClusterList(null)} aria-label={tr(props.lang, "close")}>×</button>
+          </div>
+          <ul>
+            {clusterList.map((id) => {
+              const pc = latest.current.find((x) => x.id === id);
+              return pc ? <li key={id}><button type="button" onClick={() => { setClusterList(null); onSelect.current(id); }}>{pc.n}</button></li> : null;
+            })}
+          </ul>
+        </div>
+      )}
       <RegionLegend lang={props.lang} on={props.regionsOn} onToggle={props.onToggleRegions} active={props.activeRegion} onPick={props.onPickRegion} />
       {failed && <div className="map-error">{tr(props.lang, "mapError")}</div>}
     </div>
