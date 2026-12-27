@@ -1267,7 +1267,19 @@
   "autor": "Zarateman",
   "licencia": "Public domain",
   "url_licencia": "",
-  "fuente": "Wikimedia Commons"
+  "fuente": "Wikimedia Commons",
+  "galeria": [
+   {
+    "commons_archivo": "San Asensio-Mº de la Estrella 11.JPG",
+    "url_ficha": "https://commons.wikimedia.org/wiki/File:San_Asensio-M%C2%BA_de_la_Estrella_11.JPG",
+    "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/9/92/San_Asensio-M%C2%BA_de_la_Estrella_11.JPG",
+    "url_miniatura_1000": "https://upload.wikimedia.org/wikipedia/commons/9/92/San_Asensio-M%C2%BA_de_la_Estrella_11.JPG",
+    "autor": "Zarateman",
+    "licencia": "Public domain",
+    "url_licencia": "",
+    "atribucion_requerida": "false"
+   }
+  ]
  },
  "iglesia-san-juan-vadillos": {
   "commons_archivo": "Vadillos - Iglesia de San Juan Bautista - 1526338.jpg",
@@ -1675,6 +1687,158 @@
     "url_licencia": "",
     "commons_archivo": null,
     "fuente": "Foto cedida por el autor"
+   }
+  ]
+ },
+ "Q5117089": {
+  "commons_archivo": "Abalos - San Esteban Protomartir 24.JPG",
+  "url_ficha": "https://commons.wikimedia.org/wiki/File:Abalos_-_San_Esteban_Protomartir_24.JPG",
+  "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Abalos_-_San_Esteban_Protomartir_24.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "url_miniatura_1000": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Abalos_-_San_Esteban_Protomartir_24.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "autor": "Zarateman",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "atribucion_requerida": "false",
+  "galeria": [
+   {
+    "commons_archivo": "Iglesia de San Esteban (Ábalos-Logroño) - Portada.jpg",
+    "url_ficha": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Esteban_(%C3%81balos-Logro%C3%B1o)_-_Portada.jpg",
+    "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Iglesia_de_San_Esteban_%28%C3%81balos-Logro%C3%B1o%29_-_Portada.jpg",
+    "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Iglesia_de_San_Esteban_%28%C3%81balos-Logro%C3%B1o%29_-_Portada.jpg/1280px-Iglesia_de_San_Esteban_%28%C3%81balos-Logro%C3%B1o%29_-_Portada.jpg",
+    "autor": "JnCrlsMG",
+    "licencia": "CC BY-SA 4.0",
+    "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "atribucion_requerida": "true"
+   },
+   {
+    "commons_archivo": "Iglesia de San Esteban (Ábalos-Logroño) - Torre del Campanario.jpg",
+    "url_ficha": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Esteban_(%C3%81balos-Logro%C3%B1o)_-_Torre_del_Campanario.jpg",
+    "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Iglesia_de_San_Esteban_%28%C3%81balos-Logro%C3%B1o%29_-_Torre_del_Campanario.jpg",
+    "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Iglesia_de_San_Esteban_%28%C3%81balos-Logro%C3%B1o%29_-_Torre_del_Campanario.jpg/1280px-Iglesia_de_San_Esteban_%28%C3%81balos-Logro%C3%B1o%29_-_Torre_del_Campanario.jpg",
+    "autor": "JnCrlsMG",
+    "licencia": "CC BY-SA 4.0",
+    "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "atribucion_requerida": "true"
+   },
+   {
+    "commons_archivo": "Abalos - San Esteban Protomartir 12.JPG",
+    "url_ficha": "https://commons.wikimedia.org/wiki/File:Abalos_-_San_Esteban_Protomartir_12.JPG",
+    "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/8/81/Abalos_-_San_Esteban_Protomartir_12.JPG",
+    "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Abalos_-_San_Esteban_Protomartir_12.JPG/1280px-Abalos_-_San_Esteban_Protomartir_12.JPG",
+    "autor": "Zarateman",
+    "licencia": "CC0",
+    "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "atribucion_requerida": "false"
+   }
+  ]
+ },
+ "Q124694953": {
+  "commons_archivo": "Abalos - Palacio de los Marqueses de Legarda 1.jpg",
+  "url_ficha": "https://commons.wikimedia.org/wiki/File:Abalos_-_Palacio_de_los_Marqueses_de_Legarda_1.jpg",
+  "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/7/79/Abalos_-_Palacio_de_los_Marqueses_de_Legarda_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "url_miniatura_1000": "https://upload.wikimedia.org/wikipedia/commons/7/79/Abalos_-_Palacio_de_los_Marqueses_de_Legarda_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "autor": "Zarateman",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "atribucion_requerida": "false",
+  "galeria": [
+   {
+    "commons_archivo": "Abalos - Palacio de los Marqueses de Legarda 2.jpg",
+    "url_ficha": "https://commons.wikimedia.org/wiki/File:Abalos_-_Palacio_de_los_Marqueses_de_Legarda_2.jpg",
+    "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/0/05/Abalos_-_Palacio_de_los_Marqueses_de_Legarda_2.jpg",
+    "url_miniatura_1000": "https://upload.wikimedia.org/wikipedia/commons/0/05/Abalos_-_Palacio_de_los_Marqueses_de_Legarda_2.jpg",
+    "autor": "Zarateman",
+    "licencia": "CC0",
+    "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "atribucion_requerida": "false"
+   }
+  ]
+ },
+ "casa-de-guardia-abalos": {
+  "commons_archivo": "Abalos - Casa de las Verjas 2.jpg",
+  "url_ficha": "https://commons.wikimedia.org/wiki/File:Abalos_-_Casa_de_las_Verjas_2.jpg",
+  "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Abalos_-_Casa_de_las_Verjas_2.jpg",
+  "url_miniatura_1000": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Abalos_-_Casa_de_las_Verjas_2.jpg",
+  "autor": "Zarateman",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "atribucion_requerida": "false",
+  "galeria": [
+   {
+    "commons_archivo": "Abalos - Casa de las Verjas 1.jpg",
+    "url_ficha": "https://commons.wikimedia.org/wiki/File:Abalos_-_Casa_de_las_Verjas_1.jpg",
+    "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Abalos_-_Casa_de_las_Verjas_1.jpg",
+    "url_miniatura_1000": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Abalos_-_Casa_de_las_Verjas_1.jpg",
+    "autor": "Zarateman",
+    "licencia": "CC0",
+    "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "atribucion_requerida": "false"
+   }
+  ]
+ },
+ "osm-w-96958183": {
+  "commons_archivo": "Fachada de la Iglesia de la Asunción.jpg",
+  "url_ficha": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Iglesia_de_la_Asunci%C3%B3n.jpg",
+  "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/2/20/Fachada_de_la_Iglesia_de_la_Asunci%C3%B3n.jpg",
+  "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Fachada_de_la_Iglesia_de_la_Asunci%C3%B3n.jpg/1280px-Fachada_de_la_Iglesia_de_la_Asunci%C3%B3n.jpg",
+  "autor": "Azahara00",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "atribucion_requerida": "true",
+  "galeria": [
+   {
+    "commons_archivo": "Nave principal de la Iglesia de la Asuncion de Clavijo.jpg",
+    "url_ficha": "https://commons.wikimedia.org/wiki/File:Nave_principal_de_la_Iglesia_de_la_Asuncion_de_Clavijo.jpg",
+    "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Nave_principal_de_la_Iglesia_de_la_Asuncion_de_Clavijo.jpg",
+    "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Nave_principal_de_la_Iglesia_de_la_Asuncion_de_Clavijo.jpg/1280px-Nave_principal_de_la_Iglesia_de_la_Asuncion_de_Clavijo.jpg",
+    "autor": "Azahara00",
+    "licencia": "CC BY-SA 4.0",
+    "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "atribucion_requerida": "true"
+   }
+  ]
+ },
+ "Q5050375": {
+  "commons_archivo": "Castillo de clavijo.jpg",
+  "url_ficha": "https://commons.wikimedia.org/wiki/File:Castillo_de_clavijo.jpg",
+  "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Castillo_de_clavijo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Castillo_de_clavijo.jpg/1280px-Castillo_de_clavijo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "autor": "Bea.miau",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "atribucion_requerida": "false",
+  "galeria": [
+   {
+    "commons_archivo": "Torre del Homenaje del Castillo de Clavijo.jpg",
+    "url_ficha": "https://commons.wikimedia.org/wiki/File:Torre_del_Homenaje_del_Castillo_de_Clavijo.jpg",
+    "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Torre_del_Homenaje_del_Castillo_de_Clavijo.jpg",
+    "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Torre_del_Homenaje_del_Castillo_de_Clavijo.jpg/1280px-Torre_del_Homenaje_del_Castillo_de_Clavijo.jpg",
+    "autor": "Azahara00",
+    "licencia": "CC BY-SA 4.0",
+    "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "atribucion_requerida": "true"
+   }
+  ]
+ },
+ "Q1775919": {
+  "commons_archivo": "Monasterio de San Prudencio.jpg",
+  "url_ficha": "https://commons.wikimedia.org/wiki/File:Monasterio_de_San_Prudencio.jpg",
+  "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Monasterio_de_San_Prudencio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Monasterio_de_San_Prudencio.jpg/1280px-Monasterio_de_San_Prudencio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "autor": "Juanje 2712",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "atribucion_requerida": "true",
+  "galeria": [
+   {
+    "commons_archivo": "Monasterio de San Prudencio (Clavijo) 01.jpg",
+    "url_ficha": "https://commons.wikimedia.org/wiki/File:Monasterio_de_San_Prudencio_(Clavijo)_01.jpg",
+    "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Monasterio_de_San_Prudencio_%28Clavijo%29_01.jpg",
+    "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Monasterio_de_San_Prudencio_%28Clavijo%29_01.jpg/1280px-Monasterio_de_San_Prudencio_%28Clavijo%29_01.jpg",
+    "autor": "Jialxv",
+    "licencia": "CC BY-SA 4.0",
+    "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "atribucion_requerida": "true"
    }
   ]
  }

@@ -28,6 +28,111 @@
    "url": "https://porlarioja.blogspot.com/search?q=Ábalos",
    "tipo": "blog Por La Rioja",
    "leida": true
+  },
+  {
+   "url": "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.boe.es/boe/dias/1973/10/17/pdfs/A20061-20061.pdf",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://aytoabalos.larioja.org/iglesia-san-esteban/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://turismorioja.com/rutas_y_patrimonio/iglesia-de-san-esteban-protomartir/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/%C3%81balos",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://aytoabalos.larioja.org/ermita-de-san-felix-felices/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.monumentalnet.org/monumento.php?r=LO-001000100-ABA-ERM-STO-FEL&seo=ermita-de-san-felices-abalos-la-rioja",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/patrimonio-religioso/58-ermitas/80-ermita-de-la-virgen-de-la-rosa",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://adriojaalta.org/portfolio-item/recuperacion-nevera-abalos/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://aytoabalos.larioja.org/ermita-de-san-bartolome/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/2025/06/abalos-ermita-de-san-roque.html",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-la-familia-hornillos.html",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/98-casa-del-virrey-abalos",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-guardia-o-de-las-verjas.html",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/2025/06/abalos-casa-del-canton-o-ramirez-de-la.html",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/61-palacios/97-palacio-de-los-marqueses-de-legarda-abalos",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://aytoabalos.larioja.org/wp-content/uploads/2024/12/Abalos-GUIA-Bodegas-para-la-WEB.pdf",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/12506768193",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.larioja.com/degusta/puelles-molino-elabora-vino-20250215112002-nt.html",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/338149931",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/1243149078",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
   }
  ],
  "lugares": [
@@ -116,6 +221,256 @@
     "https://porlarioja.blogspot.com/2025/06/abalos-ermita-de-san-bartolome.html"
    ],
    "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Iglesia parroquial de San Esteban",
+   "accion": "correccion",
+   "id": "Q5117089",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://www.boe.es/boe/dias/1973/10/17/pdfs/A20061-20061.pdf",
+    "https://aytoabalos.larioja.org/iglesia-san-esteban/",
+    "https://turismorioja.com/rutas_y_patrimonio/iglesia-de-san-esteban-protomartir/",
+    "https://es.wikipedia.org/wiki/%C3%81balos"
+   ],
+   "nota": "Coincide en estilo y cronología. Se amplía con la declaración de 1973 (BOE), la portada, la torre, la capilla de San Antonio, el retablo y la sillería. Se corrige la minúscula inicial del nombre."
+  },
+  {
+   "nombre": "Ermita de San Felices",
+   "accion": "correccion",
+   "id": "osm-w-624383958",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://aytoabalos.larioja.org/ermita-de-san-felix-felices/",
+    "https://www.monumentalnet.org/monumento.php?r=LO-001000100-ABA-ERM-STO-FEL&seo=ermita-de-san-felices-abalos-la-rioja",
+    "https://es.wikipedia.org/wiki/%C3%81balos"
+   ],
+   "nota": "Coincide en el estilo románico y la datación discutida. Se amplía con la arquitectura, las tumbas y la restauración. La web municipal la sitúa al noroeste; el libro, MonumentalNet, Wikipedia y las coordenadas de OSM indican el noreste."
+  },
+  {
+   "nombre": "Ermita de la Virgen de la Rosa",
+   "accion": "correccion",
+   "id": "osm-w-338152740",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/patrimonio-religioso/58-ermitas/80-ermita-de-la-virgen-de-la-rosa",
+    "https://adriojaalta.org/portfolio-item/recuperacion-nevera-abalos/"
+   ],
+   "nota": "Coincide en el barroco del s. XVIII y el estado de ruina. Se añaden el incendio carlista, la planta y los restos conservados."
+  },
+  {
+   "nombre": "Ermita de San Roque (Ábalos)",
+   "accion": "correccion",
+   "id": "ermita-san-roque-abalos",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://aytoabalos.larioja.org/ermita-de-san-bartolome/",
+    "https://porlarioja.blogspot.com/2025/06/abalos-ermita-de-san-roque.html"
+   ],
+   "nota": "Coincide en la ruina y la datación probable del s. XVIII. Se añade la tradición del Calvario del Viernes Santo y la segunda fuente municipal."
+  },
+  {
+   "nombre": "Ermita San Bartolomé",
+   "accion": "correccion",
+   "id": "osm-w-399247130",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://aytoabalos.larioja.org/ermita-de-san-bartolome/"
+   ],
+   "nota": "Coincide en todos los datos previos. Se amplía con la planta, las bóvedas y el paradero de la imagen titular."
+  },
+  {
+   "nombre": "Casa de la Familia Hornillos",
+   "accion": "correccion",
+   "id": "casa-familia-hornillos-abalos",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-la-familia-hornillos.html",
+    "https://es.wikipedia.org/wiki/%C3%81balos"
+   ],
+   "nota": "Coincide en el s. XVII, con el matiz de probabilidad del libro. Se añaden los escudos, los canecillos y las vigas talladas."
+  },
+  {
+   "nombre": "Casa del Virrey de Nápoles",
+   "accion": "correccion",
+   "id": "casa-del-virrey-de-napoles-abalos",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/98-casa-del-virrey-abalos",
+    "https://es.wikipedia.org/wiki/%C3%81balos"
+   ],
+   "nota": "Coincide en el s. XVIII y la descripción de la fachada. Se añaden el posible origen del solar y la restauración posterior."
+  },
+  {
+   "nombre": "Casa de Guardia o de las Verjas",
+   "accion": "correccion",
+   "id": "casa-de-guardia-abalos",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://porlarioja.blogspot.com/2025/06/abalos-casa-de-guardia-o-de-las-verjas.html",
+    "https://es.wikipedia.org/wiki/%C3%81balos"
+   ],
+   "nota": "Coincide en el s. XVIII y la ubicación. Se añaden los vanos adintelados entre pilastras y el balcón."
+  },
+  {
+   "nombre": "Casa del Cantón o de los Ramírez de la Piscina",
+   "accion": "correccion",
+   "id": "casa-del-canton-abalos",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://porlarioja.blogspot.com/2025/06/abalos-casa-del-canton-o-ramirez-de-la.html",
+    "https://es.wikipedia.org/wiki/%C3%81balos"
+   ],
+   "nota": "Coincide. Los dos escudos de 1748 pertenecen a una sola casa, la Casa del Cantón; no son tres edificios distintos."
+  },
+  {
+   "nombre": "Palacio de los Marqueses de Legarda",
+   "accion": "correccion",
+   "id": "Q124694953",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://es.wikipedia.org/wiki/%C3%81balos",
+    "https://www.enoturismoriojaalta.com/index.php/patrimonio-turismo/arquitectura-civil/61-palacios/97-palacio-de-los-marqueses-de-legarda-abalos"
+   ],
+   "nota": "Coincide en la evolución del edificio. Se amplía con la descripción de las fachadas, los torreones, las galerías y el jardín."
+  },
+  {
+   "nombre": "Bodega de la Real Divisa (Ábalos)",
+   "accion": "correccion",
+   "id": "bodega-real-divisa-abalos",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://es.wikipedia.org/wiki/%C3%81balos",
+    "https://aytoabalos.larioja.org/wp-content/uploads/2024/12/Abalos-GUIA-Bodegas-para-la-WEB.pdf"
+   ],
+   "nota": "Coincide en la fecha de 1367. Se añade el contexto de los calados del municipio sin crear puntos genéricos en el mapa."
+  },
+  {
+   "nombre": "Nevera de la Ermita de la Virgen de la Rosa (Ábalos)",
+   "accion": "alta",
+   "id": "nevera-ermita-virgen-rosa-abalos",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://adriojaalta.org/portfolio-item/recuperacion-nevera-abalos/",
+    "https://www.openstreetmap.org/node/12506768193"
+   ],
+   "nota": "Alta: nodo OSM «Nevera de la Ermita de la Rosa», a unos 185 m al este de la ermita, coincidente con la nevera restaurada que describe el libro. Fecha de construcción desconocida; en proceso de estudio."
+  },
+  {
+   "nombre": "Antiguo molino de la familia Puelles (Ábalos)",
+   "accion": "alta",
+   "id": "molino-puelles-abalos",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://www.larioja.com/degusta/puelles-molino-elabora-vino-20250215112002-nt.html",
+    "https://www.openstreetmap.org/way/338149931"
+   ],
+   "nota": "Alta: edificio OSM «Bodega Puelles», al norte del núcleo urbano, donde el libro sitúa el molino de la familia Puelles, hoy integrado en la bodega familiar. La Rioja (2025) confirma que la bodega ocupa un molino del s. XVII."
+  },
+  {
+   "nombre": "Ermita de San Antón (Ábalos)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+    "https://www.openstreetmap.org/node/1243149078"
+   ],
+   "nota": "Ruinas de las que solo quedan paredes, junto a la Venta de San Antón, en el camino de la Peña de la Rosa. OSM solo recoge el topónimo «San Antón» (node/1243149078, 42.590703,-2.702098), que no identifica la ermita. Sin datación ni segunda fuente."
+  },
+  {
+   "nombre": "Ermita de Santa Ana (Ábalos, desaparecida)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf"
+   ],
+   "nota": "Desaparecida ya en el siglo XIX; se situaba al parecer al este del pueblo, cerca de la villa. Sin ubicación precisa."
+  },
+  {
+   "nombre": "Ermita de San Andrés (Ábalos, desaparecida)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf"
+   ],
+   "nota": "Cercana a la de Santa Ana; pudo haber sido destruida por el fuego. Sin ubicación precisa."
+  },
+  {
+   "nombre": "Ermita de San Cristóbal (Ábalos, desaparecida)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf"
+   ],
+   "nota": "Al oeste del municipio; ya en el siglo XVII era solo un recuerdo. Sin ubicación precisa."
+  },
+  {
+   "nombre": "Ermita de San Juan (Ábalos, desaparecida)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf"
+   ],
+   "nota": "Al norte del municipio, debajo de la Venta de San Antón. Sin ubicación precisa."
+  },
+  {
+   "nombre": "Ermita del Salvador (Ábalos, desaparecida)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf"
+   ],
+   "nota": "Desaparecida; existió hasta el siglo XVIII. Sin ubicación precisa."
+  },
+  {
+   "nombre": "Frontón junto a la iglesia de San Esteban (Ábalos)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf"
+   ],
+   "nota": "Frontón antiguo junto a la iglesia, usado para festejos taurinos y otros usos. Sin fecha concreta ni coordenadas identificadas."
+  },
+  {
+   "nombre": "Calados y bodegas de Ábalos (42 urbanos y 11 del camino de Utreras)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf"
+   ],
+   "nota": "Conjunto genérico de bodegas sin un punto concreto; su contexto se recoge en la ficha de la Bodega de la Real Divisa. No todas tienen datación individual."
+  },
+  {
+   "nombre": "Guardaviñas o chozos (Ábalos)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf"
+   ],
+   "nota": "Conjunto disperso de construcciones vitícolas sin punto concreto ni datación individual."
+  },
+  {
+   "nombre": "Lagares rupestres de Las Arenas (Ábalos)",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf"
+   ],
+   "nota": "El libro cita los lagares de Las Arenas y los relaciona con miniaturas medievales. No se ha localizado un punto preciso para Las Arenas; los «Lagares y prensa de Zabala» de OSM (node/9275690883) tienen otro nombre y no se han identificado con ellos."
+  },
+  {
+   "nombre": "Fuentes de Ábalos",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf"
+   ],
+   "nota": "El libro menciona varias fuentes, entre ellas una recuperada en el jardín tras la iglesia de San Esteban, sin fecha ni ubicación precisa."
+  },
+  {
+   "nombre": "Otros molinos de Ábalos",
+   "accion": "duda",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf"
+   ],
+   "nota": "El pueblo llegó a contar con tres molinos; solo se ha localizado el de la familia Puelles, añadido al mapa."
+  },
+  {
+   "nombre": "Central hidroeléctrica y presa (Ábalos)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf"
+   ],
+   "nota": "Central construida a comienzos del siglo XX: fuera del periodo de la app (siglos V–XVIII)."
   }
  ],
  "altas": [

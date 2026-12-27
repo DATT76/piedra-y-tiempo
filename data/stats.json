@@ -1,5 +1,5 @@
 {
- "total": 755,
+ "total": 757,
  "por_tipo": [
   [
    "iglesia",
@@ -50,15 +50,15 @@
    6
   ],
   [
+   "edificio_civil",
+   6
+  ],
+  [
    "convento",
    5
   ],
   [
    "hospital",
-   4
-  ],
-  [
-   "edificio_civil",
    4
   ],
   [
@@ -124,7 +124,7 @@
    1
   ]
  ],
- "sin_estilo": 515,
+ "sin_estilo": 517,
  "por_siglo": [
   [
    5,
@@ -156,7 +156,7 @@
   ],
   [
    13,
-   62
+   63
   ],
   [
    14,
@@ -168,18 +168,18 @@
   ],
   [
    16,
-   315
+   316
   ],
   [
    17,
-   247
+   248
   ],
   [
    18,
-   306
+   308
   ]
  ],
- "sin_siglo": 30,
+ "sin_siglo": 31,
  "por_comarca": [
   [
    "Logroño",
@@ -187,7 +187,7 @@
   ],
   [
    "Haro",
-   132
+   134
   ],
   [
    "Arnedo",
@@ -233,22 +233,22 @@
  "proteccion": [
   [
    "ninguna",
-   614
+   616
   ],
   [
    "BIC",
    141
   ]
  ],
- "con_foto": 173,
- "por_revisar": 518,
+ "con_foto": 177,
+ "por_revisar": 520,
  "municipios_con_piezas": 170,
  "con_en": 0,
  "con_fr": 0,
  "fuente_principal": [
   [
    "OpenStreetMap",
-   264
+   266
   ],
   [
    "blog Por La Rioja",
@@ -394,11 +394,11 @@
  "licencias_foto": [
   [
    "CC BY-SA 4.0",
-   90
+   93
   ],
   [
    "CC0",
-   29
+   30
   ],
   [
    "CC BY-SA 3.0",
@@ -434,11 +434,11 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 728,
+  "con_consulta_individual": 730,
   "confianza": [
    [
     "media",
-    480
+    481
    ],
    [
     "alta",
@@ -446,11 +446,11 @@
    ],
    [
     "baja",
-    39
+    40
    ]
   ],
   "siglo_y_estilo": 239,
-  "solo_siglo": 486,
-  "sin_siglo": 30
+  "solo_siglo": 487,
+  "sin_siglo": 31
  }
 }

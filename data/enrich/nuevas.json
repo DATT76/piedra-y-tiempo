@@ -13175,5 +13175,102 @@
         "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
       }
     ]
+  },
+  {
+    "id": "nevera-ermita-virgen-rosa-abalos",
+    "nombre": "Nevera de la Ermita de la Virgen de la Rosa (Ábalos)",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "edificio_civil",
+    "municipio": "Ábalos",
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "lat": 42.594851,
+    "lon": -2.700655,
+    "siglos": [],
+    "estilos": [],
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "osm": [
+      "node/12506768193"
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "motivo": "alta en el cotejo del patrimonio de Ábalos (2026-12-27)",
+    "fuentes": [
+      {
+        "fuente": "OpenStreetMap",
+        "id": "node/12506768193",
+        "url": "https://www.openstreetmap.org/node/12506768193",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Daniel Peña Latorre, Ábalos. Guía histórica y turística (Ayuntamiento de Ábalos)",
+        "id": null,
+        "url": "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "adriojaalta.org",
+        "id": null,
+        "url": "https://adriojaalta.org/portfolio-item/recuperacion-nevera-abalos/",
+        "licencia": "fuente consultada (solo dato factual)"
+      }
+    ]
+  },
+  {
+    "id": "molino-puelles-abalos",
+    "nombre": "Antiguo molino de la familia Puelles (Ábalos)",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "edificio_civil",
+    "municipio": "Ábalos",
+    "comarca": "Haro",
+    "comarca_metodo": "excel_directorio",
+    "lat": 42.579844,
+    "lon": -2.706524,
+    "siglos": [
+      17,
+      18
+    ],
+    "estilos": [],
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "osm": [
+      "way/338149931"
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "motivo": "alta en el cotejo del patrimonio de Ábalos (2026-12-27)",
+    "fuentes": [
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/338149931",
+        "url": "https://www.openstreetmap.org/way/338149931",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Daniel Peña Latorre, Ábalos. Guía histórica y turística (Ayuntamiento de Ábalos)",
+        "id": null,
+        "url": "https://aytoabalos.larioja.org/wp-content/uploads/2023/04/ABALOS-GUIA-HISTORICA-Y-TURISTICA.-OK.-Para-la-Web.pdf",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "larioja.com",
+        "id": null,
+        "url": "https://www.larioja.com/degusta/puelles-molino-elabora-vino-20250215112002-nt.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      }
+    ]
   }
 ]

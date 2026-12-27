@@ -41,6 +41,21 @@
    "url": "https://porlarioja.blogspot.com/search?q=Anguiano",
    "tipo": "blog Por La Rioja",
    "leida": true
+  },
+  {
+   "url": "https://www.vallenajerilla.com/berceo/garciaturza/formacionyexpansiondevalvanera.htm",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://dialnet.unirioja.es/servlet/tesis?codigo=113944",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Monasterio_de_Valvanera",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
   }
  ],
  "lugares": [
@@ -145,6 +160,17 @@
     "https://porlarioja.blogspot.com/2025/07/anguiano-fuente-intermitente-de-santa.html"
    ],
    "nota": "fuente (fuera de tipología)"
+  },
+  {
+   "nombre": "Monasterio de Valvanera",
+   "accion": "correccion",
+   "id": "Q11693418",
+   "fuentes": [
+    "https://www.vallenajerilla.com/berceo/garciaturza/formacionyexpansiondevalvanera.htm",
+    "https://dialnet.unirioja.es/servlet/tesis?codigo=113944",
+    "https://es.wikipedia.org/wiki/Monasterio_de_Valvanera"
+   ],
+   "nota": "Se añade el contexto de la repoblación y del origen del monasterio según García Turza. Se mantienen los siglos del edificio conservado."
   }
  ],
  "altas": [

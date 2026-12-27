@@ -65,6 +65,21 @@
    "tipo": "web municipal",
    "leida": true,
    "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "http://www.patrimonioriojano.info/p/ermitas.html",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://encisonet.com/historia/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/2025/08/enciso-ermita-de-san-esteban.html",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
   }
  ],
  "lugares": [
@@ -273,6 +288,17 @@
     "https://aytoenciso.larioja.org/enciso/arte-y-patrimonio"
    ],
    "nota": "nevero: tipo fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de San Esteban",
+   "accion": "correccion",
+   "id": "osm-w-452090763",
+   "fuentes": [
+    "http://www.patrimonioriojano.info/p/ermitas.html",
+    "https://encisonet.com/historia/",
+    "https://porlarioja.blogspot.com/2025/08/enciso-ermita-de-san-esteban.html"
+   ],
+   "nota": "Coincide en el siglo XVI y el estado de ruina. Se amplía con la espadaña y el acceso sur, este último atribuido a Patrimonio Riojano."
   }
  ],
  "altas": [

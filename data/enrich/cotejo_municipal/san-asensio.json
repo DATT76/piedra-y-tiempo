@@ -29,6 +29,26 @@
    "url": "https://porlarioja.blogspot.com/search?q=San+Asensio",
    "tipo": "blog Por La Rioja",
    "leida": true
+  },
+  {
+   "url": "http://www.patrimonioriojano.info/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.larioja.com/culturas/201504/19/santuario-20150419005202-v.html",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://wikirioja.com/edificios/monasterios/monasterio-de-santa-maria-de-la-estrella/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Santuario_de_Santa_Mar%C3%ADa_de_la_Estrella",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
   }
  ],
  "lugares": [
@@ -66,6 +86,28 @@
     "https://porlarioja.blogspot.com/2025/10/san-asensio-ermita-de-davalillo.html"
    ],
    "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Monasterio de La Estrella (San Asensio)",
+   "accion": "correccion",
+   "id": "Q6121558",
+   "fuentes": [
+    "http://www.patrimonioriojano.info/",
+    "https://www.larioja.com/culturas/201504/19/santuario-20150419005202-v.html",
+    "https://wikirioja.com/edificios/monasterios/monasterio-de-santa-maria-de-la-estrella/",
+    "https://es.wikipedia.org/wiki/Santuario_de_Santa_Mar%C3%ADa_de_la_Estrella"
+   ],
+   "nota": "Se integra la Fuente de Felipe II (s. XVI) en la ficha del monasterio, sin crear un punto independiente por falta de coordenadas precisas de la fuente."
+  },
+  {
+   "nombre": "Fuente de Felipe II o Fuente Santa (Monasterio de La Estrella)",
+   "accion": "duda",
+   "fuentes": [
+    "http://www.patrimonioriojano.info/",
+    "https://es.wikipedia.org/wiki/Santuario_de_Santa_Mar%C3%ADa_de_la_Estrella",
+    "https://wikirioja.com/edificios/monasterios/monasterio-de-santa-maria-de-la-estrella/"
+   ],
+   "nota": "No se crea ficha independiente: no hay coordenadas precisas de la fuente. La fuente sin nombre de OSM (way/1575184197) está al sureste del monasterio y no puede identificarse con esta, situada en el muro norte. Se describe dentro de la ficha del Monasterio de La Estrella (Q6121558)."
   }
  ],
  "altas": [

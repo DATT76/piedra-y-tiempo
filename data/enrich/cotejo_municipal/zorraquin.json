@@ -27,6 +27,26 @@
    "url": "https://porlarioja.blogspot.com/search?q=Zorraquín",
    "tipo": "blog Por La Rioja",
    "leida": true
+  },
+  {
+   "url": "https://turismorioja.com/rutas_y_patrimonio/iglesia-de-san-esteban/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.arteguias.com/monumentos/zorraquin.htm",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.riojaromanica.com/poblacion/zorraquin",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://x.com/PatrimonioRioja/status/2136894643564343618",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
   }
  ],
  "lugares": [
@@ -54,6 +74,19 @@
     "https://porlarioja.blogspot.com/2025/08/zorraquin-ermita-de-san-vitores.html"
    ],
    "nota": "origen desconocido y sin coordenadas (blog)"
+  },
+  {
+   "nombre": "Iglesia de San Esteban, Zorraquín",
+   "accion": "correccion",
+   "id": "Q142340910",
+   "fuentes": [
+    "https://www.zorraquin.es/arte/",
+    "https://turismorioja.com/rutas_y_patrimonio/iglesia-de-san-esteban/",
+    "https://www.arteguias.com/monumentos/zorraquin.htm",
+    "https://www.riojaromanica.com/poblacion/zorraquin",
+    "https://x.com/PatrimonioRioja/status/2136894643564343618"
+   ],
+   "nota": "Se matiza la antigua afirmación categórica sobre la celosía mozárabe del s. X: la atribución queda en proceso de estudio. Discrepancia sobre la fecha de los herrajes (s. XIII / ss. XIV–XV)."
   }
  ],
  "altas": [],

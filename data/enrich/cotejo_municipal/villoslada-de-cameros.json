@@ -40,6 +40,21 @@
    "url": "https://villosladadecameros.org/historia-arte-villoslada",
    "tipo": "web municipal",
    "leida": true
+  },
+  {
+   "url": "http://www.patrimonioriojano.info/p/ermitas.html",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-san_29.html",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://sites.google.com/site/iglesiayermitasvilloslada/ermita-de-san-pedro-y-san-miguel",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
   }
  ],
  "lugares": [
@@ -173,6 +188,18 @@
     "https://porlarioja.blogspot.com/2025/12/villoslada-de-cameros-fuente-chilena.html"
    ],
    "nota": "fuente de 1912: fuera de alcance"
+  },
+  {
+   "nombre": "Ermita de San Pedro",
+   "accion": "correccion",
+   "id": "osm-w-551680010",
+   "fuentes": [
+    "http://www.patrimonioriojano.info/p/ermitas.html",
+    "https://porlarioja.blogspot.com/2025/08/villoslada-de-cameros-ermita-de-san_29.html",
+    "https://sites.google.com/site/iglesiayermitasvilloslada/ermita-de-san-pedro-y-san-miguel",
+    "https://villosladadecameros.org/historia-arte-villoslada"
+   ],
+   "nota": "Coincide en la cronología (s. XVIII, reedificada a finales del XIX). Se amplía con la descripción arquitectónica de Patrimonio Riojano, la ubicación y el uso actual."
   }
  ],
  "altas": [

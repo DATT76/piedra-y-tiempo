@@ -56,6 +56,101 @@
    "tipo": "web municipal: monumentos",
    "leida": true,
    "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://www.clavijo.es/el-castillo/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.clavijo.es/intervencion-arqueologica-en-el-castillo-2001/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Castillo_de_Clavijo",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Clavijo",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.clavijo.es/iglesia-parroquial-de-la-asuncion/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.artehistoria.com/monumentos/iglesia-de-la-asuncion-en-clavijo-la-rioja",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.clavijo.es/ruinas-de-san-prudencio/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Monasterio_de_San_Prudencio_de_Monte_Laturce",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.clavijo.es/real-basilica-de-santiago/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.artehistoria.com/monumentos/real-basilica-de-santiago-en-clavijo-la-rioja",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.clavijo.es/ermita-de-nuestra-senora-de-san-roman/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://porlarioja.blogspot.com/2025/08/clavijo-ermita-de-san-roman.html",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.albelda.org/index.php/turismo/puntos-de-interes/56-ermita-palazuelos",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.clavijo.es/principales-vestigios/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.clavijo.es/ermitas-desaparecidas/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.clavijo.es/necropolis-medieval-de-san-pelayo/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.clavijo.es/los-pozos-de-nieve-neveras/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.clavijo.es/historia/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
+  },
+  {
+   "url": "https://www.clavijo.es/dolmen-de-unon/",
+   "tipo": "cotejo 2026-12-27",
+   "leida": true
   }
  ],
  "lugares": [
@@ -126,6 +221,118 @@
    "id": "osm-n-2316928841",
    "fuentes": [],
    "nota": "coincide con la ficha"
+  },
+  {
+   "nombre": "Castillo de Clavijo",
+   "accion": "correccion",
+   "id": "Q5050375",
+   "fuentes": [
+    "https://www.clavijo.es/el-castillo/",
+    "https://www.clavijo.es/intervencion-arqueologica-en-el-castillo-2001/",
+    "https://es.wikipedia.org/wiki/Castillo_de_Clavijo",
+    "https://es.wikipedia.org/wiki/Clavijo"
+   ],
+   "nota": "Coincide en el origen discutido. Se amplía con la hipótesis municipal del s. IX, la historia documental, los restos y las restauraciones de 1970 y 2001."
+  },
+  {
+   "nombre": "Iglesia de la Asunción",
+   "accion": "correccion",
+   "id": "osm-w-96958183",
+   "fuentes": [
+    "https://www.clavijo.es/iglesia-parroquial-de-la-asuncion/",
+    "https://www.artehistoria.com/monumentos/iglesia-de-la-asuncion-en-clavijo-la-rioja"
+   ],
+   "nota": "Coincide en los ss. XVI–XVII y el estilo renacentista. Se añaden la advocación anterior, la arquitectura, el salón del s. XVIII, el retablo y las imágenes."
+  },
+  {
+   "nombre": "Monasterio de San Prudencio de Monte Laturce",
+   "accion": "correccion",
+   "id": "Q1775919",
+   "fuentes": [
+    "https://www.clavijo.es/ruinas-de-san-prudencio/",
+    "https://es.wikipedia.org/wiki/Monasterio_de_San_Prudencio_de_Monte_Laturce"
+   ],
+   "nota": "Coincide en el origen hacia 925 y las iglesias de los ss. XII–XIII y XVII. Se añaden la dependencia de Albelda, el paso al Císter en 1181 y el abandono del s. XIX."
+  },
+  {
+   "nombre": "Real Capilla de Santiago",
+   "accion": "correccion",
+   "id": "osm-n-2316928841",
+   "fuentes": [
+    "https://www.clavijo.es/real-basilica-de-santiago/",
+    "https://www.artehistoria.com/monumentos/real-basilica-de-santiago-en-clavijo-la-rioja"
+   ],
+   "nota": "Coincide en el barroco del s. XVIII. Se añaden los materiales, el proyecto de 1627, la reconstrucción de 1944 y el retablo."
+  },
+  {
+   "nombre": "Ermita de Nuestra Señora de San Román (Clavijo)",
+   "accion": "correccion",
+   "id": "osm-w-1290484364",
+   "fuentes": [
+    "https://www.clavijo.es/ermita-de-nuestra-senora-de-san-roman/",
+    "https://porlarioja.blogspot.com/2025/08/clavijo-ermita-de-san-roman.html"
+   ],
+   "nota": "Coincide en todos los datos. Se añaden los asientos del pórtico y las dimensiones interiores."
+  },
+  {
+   "nombre": "Ermita Santa Fe de Palazuelos",
+   "accion": "correccion",
+   "id": "osm-w-629467279",
+   "fuentes": [
+    "https://www.albelda.org/index.php/turismo/puntos-de-interes/56-ermita-palazuelos",
+    "https://es.wikipedia.org/wiki/Clavijo",
+    "https://www.clavijo.es/principales-vestigios/"
+   ],
+   "nota": "La web de Clavijo solo la menciona de pasada. Se amplía con la web del Ayuntamiento de Albelda de Iregua, propietaria de la ermita: arquitectura y restauración de 1986."
+  },
+  {
+   "nombre": "Ermita de San Juan (Clavijo, desaparecida)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.clavijo.es/ermitas-desaparecidas/"
+   ],
+   "nota": "Desaparecida. Estaba en Uñón (actual barrio de La Unión), según Madoz (1850). Sin ubicación precisa."
+  },
+  {
+   "nombre": "Ermita de la Santa Cruz (Clavijo)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.clavijo.es/ermitas-desaparecidas/"
+   ],
+   "nota": "Ruinas en la cumbre del Monte Laturce: un muro y cimientos. Sin coordenadas precisas identificadas ni datación concreta."
+  },
+  {
+   "nombre": "Necrópolis y ermita de San Pelayo (Clavijo)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.clavijo.es/necropolis-medieval-de-san-pelayo/"
+   ],
+   "nota": "Necrópolis medieval excavada parcialmente en 1995, junto a la desaparecida ermita de San Pelayo, cuya ubicación es solo hipotética. Yacimiento arqueológico, tipología excluida del conjunto de datos."
+  },
+  {
+   "nombre": "Neveras de La Planilla, Pozas y San Pelayo (Clavijo)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.clavijo.es/los-pozos-de-nieve-neveras/"
+   ],
+   "nota": "Restos de tres pozos de nieve, dos en La Planilla y uno en Pozas; el texto municipal menciona además una fotografía de una nevera en San Pelayo. Sin coordenadas precisas ni datación individual."
+  },
+  {
+   "nombre": "Despoblado de San Clemente (Clavijo)",
+   "accion": "duda",
+   "fuentes": [
+    "https://www.clavijo.es/historia/"
+   ],
+   "nota": "Poblado tradicionalmente situado en un cerro al norte de Clavijo; solo quedan cimientos. Sin ubicación precisa."
+  },
+  {
+   "nombre": "Dolmen de Uñón y yacimientos prehistóricos y romanos (Clavijo)",
+   "accion": "descartado",
+   "fuentes": [
+    "https://www.clavijo.es/dolmen-de-unon/",
+    "https://www.clavijo.es/principales-vestigios/"
+   ],
+   "nota": "Anteriores al siglo V y de carácter arqueológico: fuera del periodo y de la tipología de la app."
   }
  ],
  "altas": [
