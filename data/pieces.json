@@ -4385,7 +4385,7 @@
   "siglos": [
    10
   ],
-  "fecha_fuente": "consulta individual (alta): arnedillo.org",
+  "fecha_fuente": "consulta individual (alta): arnedillo.org, patrimonioriojano.info, es.wikipedia.org",
   "municipio": "Arnedillo",
   "comarca": "Arnedo",
   "comarca_metodo": "wikipedia",
@@ -4413,6 +4413,18 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "alta"
+   },
+   {
+    "fuente": "Patrimonio Riojano — ERMITAS Y BASÍLICAS",
+    "id": null,
+    "url": "http://www.patrimonioriojano.info/p/ermitas.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Arnedillo",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
    }
   ],
   "foto": null,
@@ -4421,6 +4433,11 @@
   "ruinas": false,
   "proteccion_nota": "BIC incoado (Ermita de Santa María de Peñalba) — Anexo VIII, Gobierno de La Rioja",
   "proteccion_fuente": "https://www.larioja.org/larioja-client/cm/territorio/images?idMmedia=1528313",
+  "segun": {
+   "es": "Ermita mozárabe del siglo X, de dos naves con cabecera de herradura y pilar central. De esta ermita procede una talla románica de la Virgen del siglo XIII, a la que se cortó la cabeza; la cabeza fue repuesta en el siglo XVIII.",
+   "en": "A 10th-century Mozarabic hermitage with two naves, a horseshoe-shaped chancel and a central pillar. A 13th-century Romanesque carving of the Virgin comes from this hermitage; its head was cut off and was replaced in the 18th century.",
+   "fr": "Ermitage mozarabe du Xe siècle, à deux nefs, avec un chevet en fer à cheval et un pilier central. Une sculpture romane de la Vierge du XIIIe siècle provient de cet ermitage ; sa tête fut coupée, puis remplacée au XVIIIe siècle."
+  },
   "datacion": {
    "siglos": [
     10
@@ -4430,9 +4447,11 @@
    ],
    "confianza": "alta",
    "fuentes": [
-    "https://www.arnedillo.org/patrimonio-cultural/ermitas/"
+    "https://www.arnedillo.org/patrimonio-cultural/ermitas/",
+    "http://www.patrimonioriojano.info/p/ermitas.html",
+    "https://es.wikipedia.org/wiki/Arnedillo"
    ],
-   "nota": "Mozárabe del s. X, dos naves con cabecera de herradura y pilar central (web municipal)"
+   "nota": "Mozárabe del s. X, dos naves con cabecera de herradura y pilar central (web municipal) Cotejo 2026-12-28: Se añade la procedencia de la talla románica de la Virgen y su reparación en el siglo XVIII."
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -5219,6 +5238,84 @@
     "https://porlarioja.blogspot.com/2025/07/arnedo-castillo.html"
    ],
    "nota": "Origen musulmán: el blog Por La Rioja lo fecha en el s. IX y el folleto municipal lo atribuye a los Banu Qasi (ss. IX-X); reforma del s. XV. Se quita el s. VIII (solo «tras 714»)"
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "id": "cuevas-cien-pilares-arnedo",
+  "nombre": "Cuevas de los Cien Pilares (Arnedo)",
+  "nombre_en": null,
+  "nombre_fr": null,
+  "tipo": "edificio_civil",
+  "municipio": "Arnedo",
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "lat": 42.227055,
+  "lon": -2.104028,
+  "siglos": [
+   11
+  ],
+  "estilos": [],
+  "fecha_fuente": "consulta individual (media): patrimonioriojano.info, es.wikipedia.org, wikidata.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": "Q58484211",
+  "wikipedia_es": null,
+  "osm": [
+   "node/8614487815"
+  ],
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "fuentes": [
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/8614487815",
+    "url": "https://www.openstreetmap.org/node/8614487815",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Patrimonio Riojano — CUEVAS, CAVIDADES, EREMITORIOS Y OTROS RECINTOS DE CARÁCTER RUPESTRE",
+    "id": null,
+    "url": "http://www.patrimonioriojano.info/p/cuevas-cavidades-eremitorios-y-otros.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Arnedo",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
+   },
+   {
+    "fuente": "Wikidata",
+    "id": null,
+    "url": "https://www.wikidata.org/wiki/Q58484211",
+    "licencia": "fuente consultada (solo dato factual)"
+   }
+  ],
+  "segun": {
+   "es": "Complejo rupestre excavado bajo el cerro de San Miguel, en Arnedo. Wikipedia lo relaciona, de forma probable, con el antiguo monasterio de San Miguel, documentado en 1063 en el testamento de Sancho Fortún. En proceso de estudio: la fecha exacta de excavación del conjunto. Otras cuevas del entorno se utilizaron como viviendas y para actividades económicas hasta mediados del siglo XX.",
+   "en": "Rock-cut complex excavated beneath the cerro de San Miguel in Arnedo. Wikipedia tentatively associates it with the former monastery of San Miguel, documented in 1063 in the will of Sancho Fortún. Under study: the exact date when the complex was excavated. Other caves in the surrounding area were used as homes and for economic activities until the mid-20th century.",
+   "fr": "Ensemble rupestre creusé sous le cerro de San Miguel, à Arnedo. Wikipédia le rapproche, à titre d’hypothèse, de l’ancien monastère de San Miguel, attesté en 1063 dans le testament de Sancho Fortún. En cours d’étude : la date exacte du creusement de l’ensemble. D’autres grottes des environs ont servi d’habitations et à des activités économiques jusqu’au milieu du XXe siècle."
+  },
+  "datacion": {
+   "siglos": [
+    11
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "http://www.patrimonioriojano.info/p/cuevas-cavidades-eremitorios-y-otros.html",
+    "https://es.wikipedia.org/wiki/Arnedo",
+    "https://www.wikidata.org/wiki/Q58484211",
+    "https://www.openstreetmap.org/node/8614487815"
+   ],
+   "nota": "Cotejo 2026-12-28: Alta: Complejo rupestre relacionado probablemente con el monasterio de San Miguel, documentado en 1063. Coordenadas: OSM node/8614487815."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -21410,7 +21507,7 @@
   "siglos": [
    18
   ],
-  "fecha_fuente": "consulta individual (alta): haroturismo.org",
+  "fecha_fuente": "consulta individual (alta): haroturismo.org, patrimonioriojano.info, es.wikipedia.org",
   "municipio": "Haro",
   "comarca": "Haro",
   "comarca_metodo": "wikipedia",
@@ -21438,12 +21535,29 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "alta"
+   },
+   {
+    "fuente": "Patrimonio Riojano — ERMITAS Y BASÍLICAS",
+    "id": null,
+    "url": "http://www.patrimonioriojano.info/p/ermitas.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Riscos_de_Bilibio",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
    }
   ],
   "foto": null,
   "por_revisar": true,
   "motivo": "siglo documentado (alta); estilo sin fuente",
   "ruinas": false,
+  "segun": {
+   "es": "Ermita situada en los Riscos de Bilibio, a unos 4,5 km de Haro. Su construcción comenzó en 1710 en honor del ermitaño San Felices, en el lugar donde antiguamente se levantaba el castillo de Bilibio. Fue reconstruida en 1862 y de nuevo en 1942. En 1964 se inauguró junto a ella una estatua del santo.",
+   "en": "Hermitage in the Riscos de Bilibio, about 4.5 km from Haro. Construction began in 1710 in honour of the hermit San Felices, where the castle of Bilibio once stood. It was rebuilt in 1862 and again in 1942. A statue of the saint was inaugurated beside it in 1964.",
+   "fr": "Ermitage situé dans les Riscos de Bilibio, à environ 4,5 km de Haro. Sa construction commença en 1710 en l’honneur de l’ermite San Felices, à l’emplacement de l’ancien château de Bilibio. Il fut reconstruit en 1862, puis de nouveau en 1942. Une statue du saint fut inaugurée à proximité en 1964."
+  },
   "datacion": {
    "siglos": [
     18
@@ -21451,9 +21565,11 @@
    "estilos": [],
    "confianza": "alta",
    "fuentes": [
-    "https://www.haroturismo.org/es/haro-y-su-entorno/punto-interes/ermita-de-san-felices"
+    "https://www.haroturismo.org/es/haro-y-su-entorno/punto-interes/ermita-de-san-felices",
+    "http://www.patrimonioriojano.info/p/ermitas.html",
+    "https://es.wikipedia.org/wiki/Riscos_de_Bilibio"
    ],
-   "nota": "La ermita actual se construyó en 1710"
+   "nota": "La ermita actual se construyó en 1710 Cotejo 2026-12-28: Coincide en el inicio de la construcción en 1710. Se añaden el emplazamiento y las reconstrucciones de 1862, 1942 y la estatua de 1964."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -29005,7 +29121,7 @@
  {
   "nombre_en": null,
   "nombre_fr": null,
-  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com, patrimonioriojano.info, es.wikipedia.org",
   "proteccion": "ninguna",
   "proteccion_extra": [],
   "codigo_bic": [],
@@ -29049,8 +29165,25 @@
     "id": "001400100WM57C",
     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=001400100WM57C",
     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "Patrimonio Riojano — LA SANTA",
+    "id": null,
+    "url": "http://www.patrimonioriojano.info/2024/01/la-santa.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/La_Santa",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
    }
   ],
+  "segun": {
+   "es": "Iglesia parroquial de La Santa, edificada en mampostería y sillarejo en el siglo XIV y ampliada en el XVI. Tiene planta de cruz latina cubierta con bóvedas de crucería y acceso por un porche abierto en el lado sur. En la cabecera quedan restos de una antigua espadaña y a los pies se alza una torre cuadrangular con dos vanos en cada fachada. Fue restaurada en 2013 a iniciativa de la Asociación Sociocultural de la Ermita de Santa Ana, con financiación de la Agrupación de Desarrollo Rural (ADR) La Rioja Suroriental.",
+   "en": "Parish church of La Santa, built of rubble and rough ashlar in the 14th century and enlarged in the 16th. It has a Latin-cross plan covered by rib vaults and is entered through an open porch on the south side. Remains of an old bell gable survive at the east end, while a square tower with two openings on each side stands at the west end. It was restored in 2013 at the initiative of the Asociación Sociocultural de la Ermita de Santa Ana, with funding from the rural development group (ADR) La Rioja Suroriental.",
+   "fr": "Église paroissiale de La Santa, construite en moellons et en pierre de taille irrégulière au XIVe siècle et agrandie au XVIe. Son plan en croix latine est couvert de voûtes d’ogives ; on y entre par un porche ouvert au sud. Des vestiges d’un ancien clocher-mur subsistent au chevet, tandis qu’une tour carrée percée de deux baies sur chaque face s’élève à l’ouest. Elle a été restaurée en 2013 à l’initiative de l’Asociación Sociocultural de la Ermita de Santa Ana, avec le financement du groupe de développement rural (ADR) La Rioja Suroriental."
+  },
   "datacion": {
    "siglos": [
     14,
@@ -29059,9 +29192,11 @@
    "estilos": [],
    "confianza": "media",
    "fuentes": [
-    "https://porlarioja.blogspot.com/2021/02/la-santa-munilla.html"
+    "https://porlarioja.blogspot.com/2021/02/la-santa-munilla.html",
+    "http://www.patrimonioriojano.info/2024/01/la-santa.html",
+    "https://es.wikipedia.org/wiki/La_Santa"
    ],
-   "nota": "Edificada en mampostería y sillarejo en el s. XIV y ampliada en el XVI (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329226373 (building=church), a 9 m del punto del blog, sobre la parcela catastral de uso religioso 001400100WM57C. Una sola fuente."
+   "nota": "Edificada en mampostería y sillarejo en el s. XIV y ampliada en el XVI (blog Por La Rioja). Coordenadas: centroide del edificio OSM way/1329226373 (building=church), a 9 m del punto del blog, sobre la parcela catastral de uso religioso 001400100WM57C. Una sola fuente. Cotejo 2026-12-28: Se amplía con la planta, las cubiertas, la torre y la restauración de 2013."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -29567,6 +29702,77 @@
   "estilo_pendiente": true,
   "duda": null,
   "siglo_estado": "en_estudio",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "id": "fuente-muro-de-aguas",
+  "nombre": "Fuente de Muro de Aguas",
+  "nombre_en": null,
+  "nombre_fr": null,
+  "tipo": "edificio_civil",
+  "municipio": "Muro de Aguas",
+  "comarca": "Arnedo",
+  "comarca_metodo": "excel_directorio",
+  "lat": 42.133475,
+  "lon": -2.110375,
+  "siglos": [
+   18
+  ],
+  "estilos": [],
+  "fecha_fuente": "consulta individual (media): patrimonioriojano.info, es.wikipedia.org, openstreetmap.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "osm": [
+   "node/430813949"
+  ],
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "fuentes": [
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/430813949",
+    "url": "https://www.openstreetmap.org/node/430813949",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Patrimonio Riojano — FUENTES, ABREVADEROS, PILONES Y MANANTIALES.",
+    "id": null,
+    "url": "http://www.patrimonioriojano.info/p/fuentes.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Muro_de_Aguas",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
+   }
+  ],
+  "segun": {
+   "es": "Fuente construida en el siglo XVIII y reconstruida en 1902, cuando era alcalde Daniel Palacios, según la inscripción de su parte superior. Tiene dieciséis caños y se alimenta de un acuífero.",
+   "en": "Fountain built in the 18th century and rebuilt in 1902, when Daniel Palacios was mayor, according to the inscription on its upper part. It has sixteen spouts and is fed by an aquifer.",
+   "fr": "Fontaine construite au XVIIIe siècle et reconstruite en 1902, lorsque Daniel Palacios était maire, selon l’inscription de sa partie supérieure. Elle possède seize canons et est alimentée par une nappe souterraine."
+  },
+  "datacion": {
+   "siglos": [
+    18
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "http://www.patrimonioriojano.info/p/fuentes.html",
+    "https://es.wikipedia.org/wiki/Muro_de_Aguas",
+    "https://www.openstreetmap.org/node/430813949"
+   ],
+   "nota": "Cotejo 2026-12-28: Alta: Fuente del s. XVIII, reconstruida en 1902. Coordenadas: OSM node/430813949."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
   "estilo_estado": "en_estudio"
  },
  {
@@ -39322,7 +39528,7 @@
   "siglos": [
    12
   ],
-  "fecha_fuente": "consulta individual (alta): es.wikipedia.org",
+  "fecha_fuente": "consulta individual (alta): es.wikipedia.org, patrimonioriojano.info, es.wikipedia.org",
   "municipio": "San Vicente de la Sonsierra",
   "comarca": "Haro",
   "comarca_metodo": "wikipedia",
@@ -39371,6 +39577,18 @@
     "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
     "uso": "datación/estilo",
     "confianza": "alta"
+   },
+   {
+    "fuente": "Patrimonio Riojano — NECRÓPOLIS Y LUGARES DE ENTERRAMIENTO DE CARÁCTER RUPESTRE",
+    "id": null,
+    "url": "http://www.patrimonioriojano.info/p/necropolis-y-lugares-de-enterramiento.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/San_Vicente_de_la_Sonsierra",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
    }
   ],
   "foto": {
@@ -39386,6 +39604,11 @@
   "por_revisar": false,
   "motivo": null,
   "ruinas": false,
+  "segun": {
+   "es": "Ermita románica mandada construir hacia 1136–1137. Junto a ella se encuentra una necrópolis de carácter rupestre. Las tumbas halladas al restaurar la ermita testimonian un poblado anterior al siglo X, que debió de quedar despoblado durante el siglo XIV.",
+   "en": "Romanesque hermitage commissioned around 1136–1137. A rock-cut necropolis lies beside it. The tombs found during restoration of the hermitage attest to a settlement earlier than the 10th century, which was probably abandoned during the 14th century.",
+   "fr": "Ermitage roman dont la construction fut commandée vers 1136–1137. Une nécropole rupestre se trouve à proximité. Les tombes découvertes lors de la restauration de l’ermitage témoignent d’un habitat antérieur au Xe siècle, probablement abandonné au cours du XIVe siècle."
+  },
   "datacion": {
    "siglos": [
     12
@@ -39395,9 +39618,11 @@
    ],
    "confianza": "alta",
    "fuentes": [
-    "https://es.wikipedia.org/wiki/Ermita_de_Santa_Mar%C3%ADa_de_La_Piscina"
+    "https://es.wikipedia.org/wiki/Ermita_de_Santa_Mar%C3%ADa_de_La_Piscina",
+    "http://www.patrimonioriojano.info/p/necropolis-y-lugares-de-enterramiento.html",
+    "https://es.wikipedia.org/wiki/San_Vicente_de_la_Sonsierra"
    ],
-   "nota": "Románica; mandada construir hacia 1136-1137"
+   "nota": "Románica; mandada construir hacia 1136-1137 Cotejo 2026-12-28: Se añade la necrópolis rupestre contigua y su contexto medieval."
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -43007,7 +43232,7 @@
   "siglos": [
    17
   ],
-  "fecha_fuente": "consulta individual (alta): aytosotoencameros.larioja.org",
+  "fecha_fuente": "consulta individual (alta): aytosotoencameros.larioja.org, patrimonioriojano.info, es.wikipedia.org",
   "municipio": "Soto en Cameros",
   "comarca": "Camero Viejo",
   "comarca_metodo": "wikipedia",
@@ -43035,12 +43260,29 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "alta"
+   },
+   {
+    "fuente": "Patrimonio Riojano — TREGUAJANTES DE CAMEROS",
+    "id": null,
+    "url": "http://www.patrimonioriojano.info/2024/02/treguajantes-de-cameros.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Treguajantes",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
    }
   ],
   "foto": null,
   "por_revisar": true,
   "motivo": "siglo documentado (alta); estilo sin fuente",
   "ruinas": false,
+  "segun": {
+   "es": "Ermita del siglo XVII restaurada por los vecinos. Se encuentra junto a Treguajantes, en el camino que asciende junto al barranco de San Blas.",
+   "en": "A 17th-century hermitage restored by local residents. It stands next to Treguajantes, on the path that climbs alongside the barranco de San Blas.",
+   "fr": "Ermitage du XVIIe siècle restauré par les habitants. Il se trouve près de Treguajantes, sur le chemin qui monte le long du barranco de San Blas."
+  },
   "datacion": {
    "siglos": [
     17
@@ -43048,9 +43290,11 @@
    "estilos": [],
    "confianza": "alta",
    "fuentes": [
-    "https://aytosotoencameros.larioja.org/images/2022/pdf/arte.pdf"
+    "https://aytosotoencameros.larioja.org/images/2022/pdf/arte.pdf",
+    "http://www.patrimonioriojano.info/2024/02/treguajantes-de-cameros.html",
+    "https://es.wikipedia.org/wiki/Treguajantes"
    ],
-   "nota": "Ermita de San Blas (Treguajantes), edificio del s. XVII restaurado por los vecinos"
+   "nota": "Ermita de San Blas (Treguajantes), edificio del s. XVII restaurado por los vecinos Cotejo 2026-12-28: Se añade la ubicación junto al barranco de San Blas."
   },
   "estilo_pendiente": true,
   "duda": null,
@@ -43125,9 +43369,10 @@
    "barroco"
   ],
   "siglos": [
-   17
+   17,
+   18
   ],
-  "fecha_fuente": "consulta individual (media): patrimonioriojano.info",
+  "fecha_fuente": "consulta individual (media): patrimonioriojano.info, es.wikipedia.org",
   "municipio": "Soto en Cameros",
   "comarca": "Camero Viejo",
   "comarca_metodo": "wikipedia",
@@ -43157,24 +43402,37 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "media"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Treguajantes",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
    }
   ],
   "foto": null,
   "por_revisar": false,
   "motivo": null,
   "ruinas": true,
+  "segun": {
+   "es": "Ermita barroca de Treguajantes, situada sobre un promontorio en la margen derecha del río Leza. Según algunas fuentes, el edificio es del siglo XVII; según otras, la ermita existía ya en 1536 en el monte Serrias y, tras derrumbarse, se trasladó a su emplazamiento actual en el siglo XVIII. Es de ladrillo y sillarejo, con esquinas de sillería, cuatro tramos, cabecera cuadrada y sacristía detrás del altar; se accede por un amplio pórtico de medio punto. Al norte estaba el edificio de dos plantas de la cofradía. Fue abandonada con la despoblación de los años sesenta y setenta del siglo XX y perdió las cubiertas y parte de los muros. Entre 2021 y 2026 los vecinos realizaron trabajos de recuperación y consolidación.",
+   "en": "Baroque hermitage of Treguajantes, standing on a rise on the right bank of the río Leza. According to some sources, the building dates from the 17th century; according to others, the hermitage already existed in 1536 on the monte Serrias and, after collapsing, was moved to its present site in the 18th century. It is built of brick and rough ashlar with dressed-stone corners, and has four bays, a square chancel and a sacristy behind the altar; it is entered through a wide semicircular-arched porch. The confraternity’s two-storey building stood to the north. It was abandoned as the village depopulated in the 1960s and 1970s and lost its roofs and part of its walls. Between 2021 and 2026, local residents carried out recovery and consolidation work.",
+   "fr": "Ermitage baroque de Treguajantes, situé sur un promontoire de la rive droite du río Leza. Selon certaines sources, l’édifice date du XVIIe siècle ; selon d’autres, l’ermitage existait déjà en 1536 sur le monte Serrias et, après son effondrement, fut transféré à son emplacement actuel au XVIIIe siècle. Construit en brique et en pierre de taille irrégulière, avec des angles en pierre de taille, il compte quatre travées, un chevet carré et une sacristie derrière l’autel ; on y accède par un large porche en plein cintre. Le bâtiment à deux niveaux de la confrérie se trouvait au nord. Abandonné lors du dépeuplement des années 1960 et 1970, il a perdu ses toitures et une partie de ses murs. Entre 2021 et 2026, les habitants ont réalisé des travaux de récupération et de consolidation."
+  },
   "datacion": {
    "siglos": [
-    17
+    17,
+    18
    ],
    "estilos": [
     "barroco"
    ],
    "confianza": "media",
    "fuentes": [
-    "http://www.patrimonioriojano.info/2024/02/treguajantes-de-cameros.html"
+    "http://www.patrimonioriojano.info/2024/02/treguajantes-de-cameros.html",
+    "https://es.wikipedia.org/wiki/Treguajantes"
    ],
-   "nota": "Ermita barroca del s. XVII (dato leído en resumen de búsqueda)"
+   "nota": "Ermita barroca del s. XVII (dato leído en resumen de búsqueda) Cotejo 2026-12-28: Discrepancia marcada: Patrimonio Riojano fecha el edificio en el s. XVII; Wikipedia recoge referencias desde 1536 y un traslado en el s. XVIII. Se añaden la arquitectura y la consolidación de 2021–2026."
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -43573,6 +43831,11 @@
   "por_revisar": false,
   "motivo": null,
   "ruinas": false,
+  "segun": {
+   "es": "Iglesia de San Martín de Treguajantes, barroca de trazas madrileñas. La primera piedra se colocó el 22 de abril de 1675, la primera misa se celebró el 3 de marzo de 1760 y se terminó el 22 de abril de 1767, con el patrocinio de Francisco Javier Sánchez Cabezón, obispo de Astorga. Es de mampostería, con una nave, crucero y cabecera rectangular; el crucero se cubría con cúpula y linterna, y el resto con bóvedas de lunetos. Tiene puertas al norte y al sur con pórticos de medio punto y una torre a los pies, rematada por un chapitel de madera y pizarra. Ha sido restaurada parcialmente, con la colocación de dos cúpulas, y hoy se utiliza con fines culturales, festivos y asociativos; el coro alto está hundido.",
+   "en": "The church of San Martín in Treguajantes is Baroque, following Madrid models. Its first stone was laid on 22 April 1675, the first Mass was held on 3 March 1760 and it was completed on 22 April 1767, under the patronage of Francisco Javier Sánchez Cabezón, bishop of Astorga. Built of rubble masonry, it has a single nave, a transept and a rectangular chancel; the crossing was covered by a dome with a lantern, and the rest by lunette vaults. It has north and south doors with semicircular-arched porches and a tower at the west end topped by a wooden and slate spire. It has been partially restored with the installation of two domes and is now used for cultural, festive and community activities; the upper choir has collapsed.",
+   "fr": "L’église San Martín de Treguajantes est baroque, d’après des modèles madrilènes. La première pierre fut posée le 22 avril 1675, la première messe célébrée le 3 mars 1760 et l’édifice achevé le 22 avril 1767, grâce au patronage de Francisco Javier Sánchez Cabezón, évêque d’Astorga. Construite en moellons, elle possède une nef unique, un transept et un chevet rectangulaire ; la croisée était couverte d’une coupole à lanterne et le reste de voûtes à lunettes. Elle possède des portes au nord et au sud sous des porches en plein cintre, ainsi qu’une tour en façade occidentale coiffée d’une flèche de bois et d’ardoise. Partiellement restaurée par la pose de deux coupoles, elle sert aujourd’hui à des activités culturelles, festives et associatives ; la tribune s’est effondrée."
+  },
   "datacion": {
    "siglos": [
     17,
@@ -43586,7 +43849,7 @@
     "https://es.wikipedia.org/wiki/Treguajantes",
     "http://www.patrimonioriojano.info/2024/02/treguajantes-de-cameros.html"
    ],
-   "nota": "Iglesia de San Martín de Treguajantes, barroca de trazas madrileñas; primera piedra 1675, terminada en 1767"
+   "nota": "Iglesia de San Martín de Treguajantes, barroca de trazas madrileñas; primera piedra 1675, terminada en 1767 Cotejo 2026-12-28: Coincide en la cronología (1675–1767) y el estilo barroco. Se amplía con el patrocinio, la arquitectura y la restauración parcial."
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -46772,6 +47035,18 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "alta"
+   },
+   {
+    "fuente": "Patrimonio Riojano — PILAS BAUTISMALES, BAPTISTERIOS, SACRISTÍAS Y AGUAMANILES",
+    "id": null,
+    "url": "http://www.patrimonioriojano.info/p/pilas-bautismales-y-aguamaniles.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Valga%C3%B1%C3%B3n",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
    }
   ],
   "foto": {
@@ -46787,6 +47062,11 @@
   "por_revisar": false,
   "motivo": null,
   "ruinas": false,
+  "segun": {
+   "es": "Iglesia tardorrománica, consagrada en 1224: el ábside es de finales del siglo XII y la nave y la portada, del XIII. El edificio primitivo era de una sola nave, cubierta con bóveda gótica de crucería. Tuvo añadidos posteriores, entre ellos una sacristía del siglo XVII que ocultó el ábside; esta se derrumbó tras unas obras de 1995 y dejó el ábside al descubierto.",
+   "en": "Late Romanesque church consecrated in 1224: the apse dates from the late 12th century, and the nave and portal from the 13th. The original building had a single nave covered by a Gothic rib vault. Later additions included a 17th-century sacristy that concealed the apse; it collapsed following works in 1995, exposing the apse again.",
+   "fr": "Église romane tardive consacrée en 1224 : l’abside date de la fin du XIIe siècle, la nef et le portail du XIIIe. L’édifice primitif comportait une seule nef couverte d’une voûte d’ogives gothique. Il reçut des ajouts postérieurs, dont une sacristie du XVIIe siècle qui masquait l’abside ; celle-ci s’effondra à la suite de travaux en 1995, découvrant à nouveau l’abside."
+  },
   "datacion": {
    "siglos": [
     12,
@@ -46799,9 +47079,11 @@
    "fuentes": [
     "https://www.arteguias.com/monumentos/iglesianuestrasenoratresfuentesvalganon.htm",
     "https://dialnet.unirioja.es/descarga/articulo/8373645.pdf",
-    "https://www.valganon.es/portfolio/iglesia-ntra-sra-de-tres-fuentes/"
+    "https://www.valganon.es/portfolio/iglesia-ntra-sra-de-tres-fuentes/",
+    "http://www.patrimonioriojano.info/p/pilas-bautismales-y-aguamaniles.html",
+    "https://es.wikipedia.org/wiki/Valga%C3%B1%C3%B3n"
    ],
-   "nota": "Tardorrománica: ábside de finales del s. XII, nave y portada del XIII; consagrada el 7-11-1224"
+   "nota": "Tardorrománica: ábside de finales del s. XII, nave y portada del XIII; consagrada el 7-11-1224 Cotejo 2026-12-28: Se añaden las características de la nave y las intervenciones posteriores en la sacristía y el ábside."
   },
   "estilo_pendiente": false,
   "duda": null,

@@ -1,5 +1,5 @@
 {
- "total": 757,
+ "total": 759,
  "por_tipo": [
   [
    "iglesia",
@@ -42,15 +42,15 @@
    9
   ],
   [
+   "edificio_civil",
+   8
+  ],
+  [
    "capilla",
    6
   ],
   [
    "santuario",
-   6
-  ],
-  [
-   "edificio_civil",
    6
   ],
   [
@@ -124,7 +124,7 @@
    1
   ]
  ],
- "sin_estilo": 517,
+ "sin_estilo": 519,
  "por_siglo": [
   [
    5,
@@ -148,7 +148,7 @@
   ],
   [
    11,
-   12
+   13
   ],
   [
    12,
@@ -176,7 +176,7 @@
   ],
   [
    18,
-   308
+   310
   ]
  ],
  "sin_siglo": 31,
@@ -191,7 +191,7 @@
   ],
   [
    "Arnedo",
-   74
+   76
   ],
   [
    "Camero Nuevo",
@@ -233,7 +233,7 @@
  "proteccion": [
   [
    "ninguna",
-   616
+   618
   ],
   [
    "BIC",
@@ -241,14 +241,14 @@
   ]
  ],
  "con_foto": 177,
- "por_revisar": 520,
+ "por_revisar": 522,
  "municipios_con_piezas": 170,
  "con_en": 0,
  "con_fr": 0,
  "fuente_principal": [
   [
    "OpenStreetMap",
-   266
+   268
   ],
   [
    "blog Por La Rioja",
@@ -434,11 +434,11 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 730,
+  "con_consulta_individual": 732,
   "confianza": [
    [
     "media",
-    481
+    483
    ],
    [
     "alta",
@@ -450,7 +450,7 @@
    ]
   ],
   "siglo_y_estilo": 239,
-  "solo_siglo": 487,
+  "solo_siglo": 489,
   "sin_siglo": 31
  }
 }

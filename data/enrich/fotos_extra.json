@@ -1841,5 +1841,27 @@
     "atribucion_requerida": "true"
    }
   ]
+ },
+ "casa-grande-ortigosa": {
+  "commons_archivo": "Ortigosa de Cameros - Casa Grande.jpg",
+  "url_ficha": "https://commons.wikimedia.org/wiki/File:Ortigosa_de_Cameros_-_Casa_Grande.jpg",
+  "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ortigosa_de_Cameros_-_Casa_Grande.jpg/1280px-Ortigosa_de_Cameros_-_Casa_Grande.jpg",
+  "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ortigosa_de_Cameros_-_Casa_Grande.jpg/1280px-Ortigosa_de_Cameros_-_Casa_Grande.jpg",
+  "autor": "PePeEfe",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "Wikimedia Commons",
+  "atribucion_requerida": "true"
+ },
+ "palacio-pobes-casalarreina": {
+  "commons_archivo": "Palacio de los Pobes - Casalarreina.jpg",
+  "url_ficha": "https://commons.wikimedia.org/wiki/File:Palacio_de_los_Pobes_-_Casalarreina.jpg",
+  "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Palacio_de_los_Pobes_-_Casalarreina.jpg/1280px-Palacio_de_los_Pobes_-_Casalarreina.jpg",
+  "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Palacio_de_los_Pobes_-_Casalarreina.jpg/1280px-Palacio_de_los_Pobes_-_Casalarreina.jpg",
+  "autor": "Josi",
+  "licencia": "CC BY-SA 4.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+  "fuente": "Wikimedia Commons",
+  "atribucion_requerida": "true"
  }
 }

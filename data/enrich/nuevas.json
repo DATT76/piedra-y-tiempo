@@ -13272,5 +13272,109 @@
         "licencia": "fuente consultada (solo dato factual)"
       }
     ]
+  },
+  {
+    "id": "cuevas-cien-pilares-arnedo",
+    "nombre": "Cuevas de los Cien Pilares (Arnedo)",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "edificio_civil",
+    "municipio": "Arnedo",
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "lat": 42.227055,
+    "lon": -2.104028,
+    "siglos": [
+      11
+    ],
+    "estilos": [],
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": "Q58484211",
+    "wikipedia_es": null,
+    "osm": [
+      "node/8614487815"
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "motivo": "alta en el cotejo de Patrimonio Riojano (2026-12-28)",
+    "fuentes": [
+      {
+        "fuente": "OpenStreetMap",
+        "id": "node/8614487815",
+        "url": "https://www.openstreetmap.org/node/8614487815",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Patrimonio Riojano — CUEVAS, CAVIDADES, EREMITORIOS Y OTROS RECINTOS DE CARÁCTER RUPESTRE",
+        "id": null,
+        "url": "http://www.patrimonioriojano.info/p/cuevas-cavidades-eremitorios-y-otros.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Wikipedia (es)",
+        "id": null,
+        "url": "https://es.wikipedia.org/wiki/Arnedo",
+        "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
+      },
+      {
+        "fuente": "Wikidata",
+        "id": null,
+        "url": "https://www.wikidata.org/wiki/Q58484211",
+        "licencia": "fuente consultada (solo dato factual)"
+      }
+    ]
+  },
+  {
+    "id": "fuente-muro-de-aguas",
+    "nombre": "Fuente de Muro de Aguas",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "edificio_civil",
+    "municipio": "Muro de Aguas",
+    "comarca": "Arnedo",
+    "comarca_metodo": "excel_directorio",
+    "lat": 42.133475,
+    "lon": -2.110375,
+    "siglos": [
+      18
+    ],
+    "estilos": [],
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "osm": [
+      "node/430813949"
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "motivo": "alta en el cotejo de Patrimonio Riojano (2026-12-28)",
+    "fuentes": [
+      {
+        "fuente": "OpenStreetMap",
+        "id": "node/430813949",
+        "url": "https://www.openstreetmap.org/node/430813949",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Patrimonio Riojano — FUENTES, ABREVADEROS, PILONES Y MANANTIALES.",
+        "id": null,
+        "url": "http://www.patrimonioriojano.info/p/fuentes.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Wikipedia (es)",
+        "id": null,
+        "url": "https://es.wikipedia.org/wiki/Muro_de_Aguas",
+        "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
+      }
+    ]
   }
 ]
