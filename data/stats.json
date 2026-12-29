@@ -1,5 +1,5 @@
 {
- "total": 759,
+ "total": 760,
  "por_tipo": [
   [
    "iglesia",
@@ -38,12 +38,12 @@
    11
   ],
   [
-   "muralla_puerta",
+   "edificio_civil",
    9
   ],
   [
-   "edificio_civil",
-   8
+   "muralla_puerta",
+   9
   ],
   [
    "capilla",
@@ -124,7 +124,7 @@
    1
   ]
  ],
- "sin_estilo": 519,
+ "sin_estilo": 520,
  "por_siglo": [
   [
    5,
@@ -164,7 +164,7 @@
   ],
   [
    15,
-   82
+   83
   ],
   [
    16,
@@ -187,7 +187,7 @@
   ],
   [
    "Haro",
-   134
+   135
   ],
   [
    "Arnedo",
@@ -233,22 +233,22 @@
  "proteccion": [
   [
    "ninguna",
-   618
+   619
   ],
   [
    "BIC",
    141
   ]
  ],
- "con_foto": 177,
- "por_revisar": 522,
+ "con_foto": 178,
+ "por_revisar": 523,
  "municipios_con_piezas": 170,
  "con_en": 0,
  "con_fr": 0,
  "fuente_principal": [
   [
    "OpenStreetMap",
-   268
+   269
   ],
   [
    "blog Por La Rioja",
@@ -394,7 +394,7 @@
  "licencias_foto": [
   [
    "CC BY-SA 4.0",
-   93
+   94
   ],
   [
    "CC0",
@@ -434,11 +434,11 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 732,
+  "con_consulta_individual": 733,
   "confianza": [
    [
     "media",
-    483
+    484
    ],
    [
     "alta",
@@ -450,7 +450,7 @@
    ]
   ],
   "siglo_y_estilo": 239,
-  "solo_siglo": 489,
+  "solo_siglo": 490,
   "sin_siglo": 31
  }
 }

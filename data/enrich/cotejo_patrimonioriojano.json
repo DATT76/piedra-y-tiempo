@@ -8670,6 +8670,16 @@
       ],
       "nota": "Coincide con una ficha existente.",
       "id": "iglesia-santa-maria-villar-zarzosa"
+    },
+    {
+      "municipio": "Rodezno",
+      "nombre": "Barrio de Bodegas de Rodezno",
+      "accion": "alta",
+      "fuentes": [
+        "http://www.patrimonioriojano.info/p/bodegas-barrios-de-bodegas.html"
+      ],
+      "nota": "Alta 2026-12-29 con ubicación precisa de OpenStreetMap y fuentes del Ayuntamiento de Rodezno, Wikipedia y La Rioja.",
+      "id": "barrio-bodegas-rodezno"
     }
   ],
   "altas": [
@@ -8761,6 +8771,69 @@
       ],
       "osm": [
         "node/430813949"
+      ],
+      "ruinas": false
+    },
+    {
+      "id": "barrio-bodegas-rodezno",
+      "nombre": "Barrio de Bodegas de Rodezno",
+      "tipo": "edificio_civil",
+      "lat": 42.524132,
+      "lon": -2.841052,
+      "siglos": [
+        15
+      ],
+      "estilos": [],
+      "conf": "media",
+      "src": [
+        "https://www.rodezno.es/bodegas/",
+        "https://aytorodezno.larioja.org/barrio-tradicional-de-bodegas-calaos",
+        "https://es.wikipedia.org/wiki/Rodezno",
+        "https://www.larioja.com/comarcas/201511/24/pueblo-calaos-centenarios-20151124005131-v.html",
+        "http://www.patrimonioriojano.info/p/bodegas-barrios-de-bodegas.html",
+        "https://www.openstreetmap.org/way/285244287"
+      ],
+      "nota": "Cotejo 2026-12-29: Según el Ayuntamiento de Rodezno, la mayoría de las bodegas datan del s. XV; según La Rioja (2015), algunos calaos se remontan al s. XV. Instalaciones posteriores mencionadas por el Ayuntamiento. Coordenadas: centro del área OSM way/285244287, dentro de Rodezno.",
+      "fuentes": [
+        {
+          "fuente": "OpenStreetMap",
+          "id": "way/285244287",
+          "url": "https://www.openstreetmap.org/way/285244287",
+          "licencia": "ODbL"
+        },
+        {
+          "fuente": "Patrimonio Riojano",
+          "id": null,
+          "url": "http://www.patrimonioriojano.info/p/bodegas-barrios-de-bodegas.html",
+          "licencia": "fuente consultada (solo dato factual)"
+        },
+        {
+          "fuente": "Ayuntamiento de Rodezno — Bodegas",
+          "id": null,
+          "url": "https://www.rodezno.es/bodegas/",
+          "licencia": "fuente consultada (solo dato factual)"
+        },
+        {
+          "fuente": "Ayuntamiento de Rodezno — Barrio de Bodegas - Calaos",
+          "id": null,
+          "url": "https://aytorodezno.larioja.org/barrio-tradicional-de-bodegas-calaos",
+          "licencia": "fuente consultada (solo dato factual)"
+        },
+        {
+          "fuente": "Wikipedia (es)",
+          "id": null,
+          "url": "https://es.wikipedia.org/wiki/Rodezno",
+          "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
+        },
+        {
+          "fuente": "La Rioja — Un pueblo de calaos centenarios",
+          "id": null,
+          "url": "https://www.larioja.com/comarcas/201511/24/pueblo-calaos-centenarios-20151124005131-v.html",
+          "licencia": "fuente consultada (solo dato factual)"
+        }
+      ],
+      "osm": [
+        "way/285244287"
       ],
       "ruinas": false
     }

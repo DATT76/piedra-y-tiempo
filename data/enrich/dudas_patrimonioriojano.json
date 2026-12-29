@@ -4286,15 +4286,6 @@
     },
     {
       "municipio": "Rodezno",
-      "nombre": "Barrio de Bodegas de Rodezno",
-      "accion": "duda",
-      "fuentes": [
-        "http://www.patrimonioriojano.info/p/bodegas-barrios-de-bodegas.html"
-      ],
-      "nota": "En proceso de estudio. No se añade: falta coordenadas precisas verificadas y confirmación suficiente de la segunda fuente."
-    },
-    {
-      "municipio": "Rodezno",
       "nombre": "Chozo de Castrejón",
       "accion": "duda",
       "fuentes": [

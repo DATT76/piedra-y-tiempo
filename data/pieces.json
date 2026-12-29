@@ -36583,6 +36583,108 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "id": "barrio-bodegas-rodezno",
+  "nombre": "Barrio de Bodegas de Rodezno",
+  "nombre_en": null,
+  "nombre_fr": null,
+  "tipo": "edificio_civil",
+  "municipio": "Rodezno",
+  "comarca": "Haro",
+  "comarca_metodo": "excel_directorio",
+  "lat": 42.524132,
+  "lon": -2.841052,
+  "siglos": [
+   15
+  ],
+  "estilos": [],
+  "fecha_fuente": "consulta individual (media): rodezno.es, aytorodezno.larioja.org, es.wikipedia.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": "https://es.wikipedia.org/wiki/Rodezno",
+  "osm": [
+   "way/285244287"
+  ],
+  "foto": {
+   "commons_archivo": "Algunas bodegas del Barrio de las Bodegas en Rodezno.jpg",
+   "url_ficha": "https://commons.wikimedia.org/wiki/File:Algunas_bodegas_del_Barrio_de_las_Bodegas_en_Rodezno.jpg",
+   "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Algunas_bodegas_del_Barrio_de_las_Bodegas_en_Rodezno.jpg/1280px-Algunas_bodegas_del_Barrio_de_las_Bodegas_en_Rodezno.jpg",
+   "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Algunas_bodegas_del_Barrio_de_las_Bodegas_en_Rodezno.jpg/1280px-Algunas_bodegas_del_Barrio_de_las_Bodegas_en_Rodezno.jpg",
+   "autor": "Nicondarreta",
+   "licencia": "CC BY-SA 4.0",
+   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "Wikimedia Commons",
+   "atribucion_requerida": "true"
+  },
+  "por_revisar": true,
+  "ruinas": false,
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "fuentes": [
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/285244287",
+    "url": "https://www.openstreetmap.org/way/285244287",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Patrimonio Riojano",
+    "id": null,
+    "url": "http://www.patrimonioriojano.info/p/bodegas-barrios-de-bodegas.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Ayuntamiento de Rodezno — Bodegas",
+    "id": null,
+    "url": "https://www.rodezno.es/bodegas/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Ayuntamiento de Rodezno — Barrio de Bodegas - Calaos",
+    "id": null,
+    "url": "https://aytorodezno.larioja.org/barrio-tradicional-de-bodegas-calaos",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Rodezno",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
+   },
+   {
+    "fuente": "La Rioja — Un pueblo de calaos centenarios",
+    "id": null,
+    "url": "https://www.larioja.com/comarcas/201511/24/pueblo-calaos-centenarios-20151124005131-v.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   }
+  ],
+  "segun": {
+   "es": "Según el Ayuntamiento de Rodezno, la mayoría de sus bodegas datan del siglo XV y muchas ya existían antes; según La Rioja (2015), algunos de sus calaos se remontan al siglo XV. Este barrio se encuentra en el cerro de la Encina, separado del centro del pueblo, y reúne alrededor de un centenar de bodegas tradicionales. Sus calaos están excavados a mano en la roca, lo que mantiene una temperatura y una humedad estables para conservar el vino. El conjunto conserva chimeneas de ventilación, lagares y prensas, y también tiene instalaciones posteriores, como depósitos de hormigón, además de merenderos.",
+   "en": "According to the Rodezno town council, most of its wine cellars date from the 15th century and many already existed before then; according to La Rioja (2015), some of its rock-cut cellars go back to the 15th century. This district lies on the cerro de la Encina, separate from the village centre, and contains around a hundred traditional wine cellars. Its cellars, known as calaos, were dug by hand into the rock, keeping temperature and humidity stable for storing wine. The district retains ventilation chimneys, treading tanks and presses, and also contains later installations, such as concrete tanks, as well as places for communal meals.",
+   "fr": "Selon la mairie de Rodezno, la plupart de ses caves datent du XVe siècle et beaucoup existaient déjà auparavant ; selon La Rioja (2015), certaines de ses caves rupestres remontent au XVe siècle. Ce quartier se trouve sur le cerro de la Encina, à l’écart du centre du village, et réunit une centaine de caves traditionnelles. Ses caves, appelées calaos, ont été creusées à la main dans la roche, ce qui maintient une température et une humidité stables pour conserver le vin. L’ensemble conserve des cheminées d’aération, des fouloirs et des pressoirs, et comprend également des installations plus récentes, comme des cuves en béton, ainsi que des espaces de repas."
+  },
+  "datacion": {
+   "siglos": [
+    15
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://www.rodezno.es/bodegas/",
+    "https://aytorodezno.larioja.org/barrio-tradicional-de-bodegas-calaos",
+    "https://es.wikipedia.org/wiki/Rodezno",
+    "https://www.larioja.com/comarcas/201511/24/pueblo-calaos-centenarios-20151124005131-v.html",
+    "http://www.patrimonioriojano.info/p/bodegas-barrios-de-bodegas.html",
+    "https://www.openstreetmap.org/way/285244287"
+   ],
+   "nota": "Cotejo 2026-12-29: Según el Ayuntamiento de Rodezno, la mayoría de las bodegas datan del s. XV; según La Rioja (2015), algunos calaos se remontan al s. XV. Instalaciones posteriores mencionadas por el Ayuntamiento. Coordenadas: centro del área OSM way/285244287, dentro de Rodezno."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "nombre_en": null,
   "nombre_fr": null,
   "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
