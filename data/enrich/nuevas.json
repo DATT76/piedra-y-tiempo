@@ -13352,7 +13352,17 @@
     "osm": [
       "node/430813949"
     ],
-    "foto": null,
+    "foto": {
+      "commons_archivo": "Muro de Aguas - Fuente de frente.jpg",
+      "url_ficha": "https://commons.wikimedia.org/wiki/File:Muro_de_Aguas_-_Fuente_de_frente.jpg",
+      "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Muro_de_Aguas_-_Fuente_de_frente.jpg/1280px-Muro_de_Aguas_-_Fuente_de_frente.jpg",
+      "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Muro_de_Aguas_-_Fuente_de_frente.jpg/1280px-Muro_de_Aguas_-_Fuente_de_frente.jpg",
+      "autor": "Muro de Aguas",
+      "licencia": "CC BY-SA 3.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "fuente": "Wikimedia Commons",
+      "atribucion_requerida": "true"
+    },
     "por_revisar": true,
     "ruinas": false,
     "motivo": "alta en el cotejo de Patrimonio Riojano (2026-12-28)",

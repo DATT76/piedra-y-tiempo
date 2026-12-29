@@ -29728,7 +29728,17 @@
   "osm": [
    "node/430813949"
   ],
-  "foto": null,
+  "foto": {
+   "commons_archivo": "Muro de Aguas - Fuente de frente.jpg",
+   "url_ficha": "https://commons.wikimedia.org/wiki/File:Muro_de_Aguas_-_Fuente_de_frente.jpg",
+   "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Muro_de_Aguas_-_Fuente_de_frente.jpg/1280px-Muro_de_Aguas_-_Fuente_de_frente.jpg",
+   "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Muro_de_Aguas_-_Fuente_de_frente.jpg/1280px-Muro_de_Aguas_-_Fuente_de_frente.jpg",
+   "autor": "Muro de Aguas",
+   "licencia": "CC BY-SA 3.0",
+   "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "Wikimedia Commons",
+   "atribucion_requerida": "true"
+  },
   "por_revisar": true,
   "ruinas": false,
   "motivo": "siglo documentado (media); estilo sin fuente",
@@ -29755,7 +29765,7 @@
   "segun": {
    "es": "Fuente construida en el siglo XVIII y reconstruida en 1902, cuando era alcalde Daniel Palacios, según la inscripción de su parte superior. Tiene dieciséis caños y se alimenta de un acuífero.",
    "en": "Fountain built in the 18th century and rebuilt in 1902, when Daniel Palacios was mayor, according to the inscription on its upper part. It has sixteen spouts and is fed by an aquifer.",
-   "fr": "Fontaine construite au XVIIIe siècle et reconstruite en 1902, lorsque Daniel Palacios était maire, selon l’inscription de sa partie supérieure. Elle possède seize canons et est alimentée par une nappe souterraine."
+   "fr": "Fontaine construite au XVIIIe siècle et reconstruite en 1902, lorsque Daniel Palacios était maire, selon l’inscription de sa partie supérieure. Elle compte seize jets d’eau et est alimentée par une nappe souterraine."
   },
   "datacion": {
    "siglos": [

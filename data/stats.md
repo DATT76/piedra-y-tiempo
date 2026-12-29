@@ -69,12 +69,12 @@ Total: 760
 - ninguna: 619
 - BIC: 141
 
-Con foto: 178 · por_revisar: 523 · municipios con piezas: 170/174 · nombre EN: 0 · nombre FR: 0
+Con foto: 179 · por_revisar: 523 · municipios con piezas: 170/174 · nombre EN: 0 · nombre FR: 0
 
 ## Licencias de foto
 - CC BY-SA 4.0: 94
 - CC0: 30
-- CC BY-SA 3.0: 18
+- CC BY-SA 3.0: 19
 - CC BY 2.5: 14
 - CC BY 2.0: 6
 - Public domain: 6
