@@ -176,10 +176,10 @@
   ],
   [
    18,
-   310
+   309
   ]
  ],
- "sin_siglo": 31,
+ "sin_siglo": 32,
  "por_comarca": [
   [
    "Logroño",
@@ -240,7 +240,7 @@
    141
   ]
  ],
- "con_foto": 180,
+ "con_foto": 181,
  "por_revisar": 523,
  "municipios_con_piezas": 170,
  "con_en": 0,
@@ -398,7 +398,7 @@
   ],
   [
    "CC0",
-   30
+   31
   ],
   [
    "CC BY-SA 3.0",
@@ -438,7 +438,7 @@
   "confianza": [
    [
     "media",
-    484
+    483
    ],
    [
     "alta",
@@ -446,11 +446,11 @@
    ],
    [
     "baja",
-    40
+    41
    ]
   ],
   "siglo_y_estilo": 239,
-  "solo_siglo": 490,
-  "sin_siglo": 31
+  "solo_siglo": 489,
+  "sin_siglo": 32
  }
 }

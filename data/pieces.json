@@ -9923,7 +9923,7 @@
  {
   "nombre_en": null,
   "nombre_fr": null,
-  "fecha_fuente": "consulta individual (media): porlarioja.blogspot.com",
+  "fecha_fuente": "consulta individual (baja): porlarioja.blogspot.com, calahorra.es, larioja.com",
   "proteccion": "ninguna",
   "proteccion_extra": [],
   "codigo_bic": [],
@@ -9935,12 +9935,10 @@
   "osm": [],
   "comarca": "Calahorra",
   "comarca_metodo": "excel_directorio",
-  "motivo": "siglo documentado (media); estilo sin fuente",
+  "motivo": "duda abierta: el blog Por La Rioja data el edificio en el s. XVIII; La Rioja (2021), en el s. XIX; el Ayuntamiento de Calahorra, a principios del s. XX",
   "municipio": "Calahorra",
   "estilos": [],
-  "siglos": [
-   18
-  ],
+  "siglos": [],
   "id": "casa-curas-calahorra",
   "nombre": "Casa de los Curas (Calahorra)",
   "tipo": "casa_senorial",
@@ -9958,22 +9956,46 @@
     "id": "5839711WM8853N",
     "url": "https://www1.sedecatastro.gob.es/Cartografia/mapa.aspx?refcat=5839711WM8853N",
     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "Ayuntamiento de Calahorra",
+    "id": null,
+    "url": "https://calahorra.es/lugar/sala-de-exposiciones-casa-de-los-curas/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "La Rioja — reforma de la Casa de los Curas (2021)",
+    "id": null,
+    "url": "https://www.larioja.com/comarcas/calahorra/casa-curas-cinco-20210221235450-ntvo.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "La Rioja — origen del nombre de la Casa de los Curas (2024)",
+    "id": null,
+    "url": "https://www.larioja.com/comarcas/calahorra/edificios-calahorra-20240729202840-nt.html",
+    "licencia": "fuente consultada (solo dato factual)"
    }
   ],
+  "segun": {
+   "es": "Edificio de ladrillo situado en la calle Mayor de Calahorra, actualmente de titularidad municipal, con destacadas barandillas de hierro forjado en sus balcones. Las fuentes discrepan sobre su fecha: el blog Por La Rioja lo sitúa en el siglo XVIII, el diario La Rioja en el siglo XIX y el Ayuntamiento de Calahorra a principios del siglo XX. La datación queda en proceso de estudio. Según La Rioja, perteneció a la familia Otañez y fue donado a la iglesia de Santiago, que lo utilizó como centro parroquial, de donde procede su nombre. En su planta baja hay una sala de exposiciones temporales.",
+   "en": "Brick building on Calle Mayor in Calahorra, now owned by the municipality, notable for the wrought-iron railings on its balconies. Sources disagree on its date: the Por La Rioja blog places it in the 18th century, the newspaper La Rioja in the 19th century and Calahorra Town Council in the early 20th century. Its dating is under study. According to La Rioja, it belonged to the Otañez family and was donated to the church of Santiago, which used it as a parish centre, hence its name. The ground floor contains a space for temporary exhibitions.",
+   "fr": "Bâtiment en brique situé rue Mayor à Calahorra, aujourd’hui propriété municipale, remarquable par les garde-corps en fer forgé de ses balcons. Les sources divergent sur sa datation : le blog Por La Rioja le situe au XVIIIe siècle, le journal La Rioja au XIXe siècle et la mairie de Calahorra au début du XXe siècle. Sa datation est en cours d’étude. Selon La Rioja, il appartenait à la famille Otañez et fut donné à l’église Santiago, qui l’utilisa comme centre paroissial, d’où son nom. Le rez-de-chaussée abrite une salle d’expositions temporaires."
+  },
+  "duda": "el blog Por La Rioja data el edificio en el s. XVIII; La Rioja (2021), en el s. XIX; el Ayuntamiento de Calahorra, a principios del s. XX",
   "datacion": {
-   "siglos": [
-    18
-   ],
+   "siglos": [],
    "estilos": [],
-   "confianza": "media",
+   "confianza": "baja",
    "fuentes": [
-    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-los-curas.html"
+    "https://porlarioja.blogspot.com/2025/07/calahorra-casa-de-los-curas.html",
+    "https://calahorra.es/lugar/sala-de-exposiciones-casa-de-los-curas/",
+    "https://www.larioja.com/comarcas/calahorra/casa-curas-cinco-20210221235450-ntvo.html",
+    "https://www.larioja.com/comarcas/calahorra/edificios-calahorra-20240729202840-nt.html"
    ],
-   "nota": "Edificio de ladrillo del s. XVIII (blog Por La Rioja). Coordenadas: centroide de la parcela catastral 5839711WM8853N (calle Mayor, 26), la dirección que da el blog, a 9 m de su punto. Una sola fuente."
+   "nota": "En proceso de estudio: el blog Por La Rioja data el edificio en el s. XVIII; La Rioja (2021), en el s. XIX; el Ayuntamiento de Calahorra, a principios del s. XX"
   },
   "estilo_pendiente": true,
-  "duda": null,
-  "siglo_estado": "confirmado",
+  "siglo_estado": "en_estudio",
   "estilo_estado": "en_estudio"
  },
  {
@@ -19089,8 +19111,19 @@
     "id": null,
     "url": "https://porlarioja.blogspot.com/2025/08/ezcaray-puente-del-canto.html",
     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "Gobierno de La Rioja — defensas del río Oja en Puente Canto (2014)",
+    "id": null,
+    "url": "https://larioja.org/noticias-infraestruc/es/detalle-noticia/obras-hidraulicas-mejora-defensas-rio-oja-puente-canto-ezca",
+    "licencia": "fuente consultada (solo dato factual)"
    }
   ],
+  "segun": {
+   "es": "Puente sobre el río Oja situado en la parte alta de Ezcaray, que une el casco urbano con la carretera LR-415. El Ayuntamiento de Ezcaray y el Gobierno de La Rioja lo datan en el siglo XVI. Según el blog Por La Rioja, fue modificado en el siglo XVIII; tiene cuatro ojos de medio punto. En 2014, el Gobierno de La Rioja reforzó su cimentación, afectada por la erosión de las crecidas del río, y recondujo el cauce para que el agua pasara por sus cuatro ojos.",
+   "en": "Bridge over the river Oja in the upper part of Ezcaray, connecting the town centre with the LR-415 road. Ezcaray Town Council and the Government of La Rioja date it to the 16th century. According to the Por La Rioja blog, it was modified in the 18th century; it has four semicircular arches. In 2014, the Government of La Rioja reinforced its foundations, which had been affected by erosion caused by river flooding, and redirected the river to flow through its four arches.",
+   "fr": "Pont sur l’Oja situé dans la partie haute d’Ezcaray, reliant le centre de la ville à la route LR-415. La mairie d’Ezcaray et le gouvernement de La Rioja le datent du XVIe siècle. Selon le blog Por La Rioja, il fut modifié au XVIIIe siècle ; il compte quatre arches en plein cintre. En 2014, le gouvernement de La Rioja renforça ses fondations, fragilisées par l’érosion due aux crues, et réorienta le cours de la rivière afin que l’eau passe sous ses quatre arches."
+  },
   "datacion": {
    "siglos": [
     16,
@@ -22016,6 +22049,11 @@
     "licencia": "fuente consultada (solo dato factual, coordenadas)"
    }
   ],
+  "segun": {
+   "es": "Palacio de tres plantas situado en la plaza de la Iglesia, junto a la parroquia de Santo Tomás de Haro. Según Haro Turismo, data de finales del siglo XVI y principios del XVII y muestra la transición entre la sobriedad del Renacimiento y la mayor ornamentación del Barroco. En su fachada destacan la portada con molduras mixtilíneas, dobles columnas salomónicas y frontón roto, así como las gárgolas, los escudos y los medallones. Fue reconstruido en 1959 y rehabilitado en 2006.",
+   "en": "Three-storey palace on Plaza de la Iglesia, next to the parish church of Santo Tomás in Haro. According to Haro Turismo, it dates from the late 16th and early 17th centuries and shows the transition from the restrained Renaissance to the more ornate Baroque. Notable features of its façade include the portal with mixed curved and straight mouldings, paired Solomonic columns and a broken pediment, as well as gargoyles, coats of arms and medallions. It was rebuilt in 1959 and restored in 2006.",
+   "fr": "Palais de trois niveaux situé sur la place de la Iglesia, à côté de l’église paroissiale Santo Tomás de Haro. Selon Haro Turismo, il date de la fin du XVIe siècle et du début du XVIIe siècle et témoigne du passage de la sobriété de la Renaissance à l’ornementation plus riche du baroque. Sa façade se distingue par un portail aux moulures mixtilignes, à doubles colonnes torses et à fronton brisé, ainsi que par ses gargouilles, ses blasons et ses médaillons. Il fut reconstruit en 1959 et restauré en 2006."
+  },
   "datacion": {
    "siglos": [
     16,
@@ -26013,12 +26051,33 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "media"
+   },
+   {
+    "fuente": "Wikimedia Commons",
+    "id": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Logro%C3%B1o_-_Parlamento_de_La_Rioja_1.jpg",
+    "licencia": "CC0"
    }
   ],
-  "foto": null,
+  "foto": {
+   "commons_archivo": "Logroño - Parlamento de La Rioja 1.jpg",
+   "url_ficha": "https://commons.wikimedia.org/wiki/File:Logro%C3%B1o_-_Parlamento_de_La_Rioja_1.jpg",
+   "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Logro%C3%B1o_-_Parlamento_de_La_Rioja_1.jpg/1280px-Logro%C3%B1o_-_Parlamento_de_La_Rioja_1.jpg",
+   "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Logro%C3%B1o_-_Parlamento_de_La_Rioja_1.jpg/1280px-Logro%C3%B1o_-_Parlamento_de_La_Rioja_1.jpg",
+   "autor": "Zarateman",
+   "licencia": "CC0",
+   "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "fuente": "Wikimedia Commons",
+   "atribucion_requerida": "false"
+  },
   "por_revisar": true,
   "motivo": "siglo documentado (media); estilo sin fuente",
   "ruinas": false,
+  "segun": {
+   "es": "La actual sede del Parlamento de La Rioja ocupa parte del antiguo convento de la Merced, junto a la Puerta del Revellín, en Logroño. El convento ya se encontraba en este lugar en el siglo XVI y se conserva una traza de su claustro de 1573. Tras diversos usos militares y de otro tipo durante el siglo XIX, el edificio se transformó en fábrica de tabacos, inaugurada en 1890 y en funcionamiento allí hasta 1978. En 1944, un incendio destruyó la antigua nave de la iglesia. Fue declarado bien de interés cultural en 1983.",
+   "en": "The present seat of the Parliament of La Rioja occupies part of the former convent of La Merced, next to the Puerta del Revellín in Logroño. The convent already stood on this site in the 16th century, and a plan of its cloister from 1573 survives. After serving various military and other purposes during the 19th century, the building was converted into a tobacco factory, which opened in 1890 and operated there until 1978. In 1944, a fire destroyed the former church nave. It was declared an Asset of Cultural Interest in 1983.",
+   "fr": "Le siège actuel du Parlement de La Rioja occupe une partie de l’ancien couvent de la Merced, à côté de la Puerta del Revellín à Logroño. Le couvent se trouvait déjà à cet endroit au XVIe siècle et un plan de son cloître datant de 1573 est conservé. Après divers usages militaires et autres au cours du XIXe siècle, le bâtiment fut transformé en fabrique de tabac, inaugurée en 1890 et active sur ce site jusqu’en 1978. En 1944, un incendie détruisit l’ancienne nef de l’église. Il fut classé bien d’intérêt culturel en 1983."
+  },
   "datacion": {
    "siglos": [
     16

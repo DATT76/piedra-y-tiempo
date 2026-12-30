@@ -36,7 +36,7 @@ Total: 760
 - plateresco: 1
 - paleocristiano: 1
 
-## Siglo (31 sin siglo)
+## Siglo (32 sin siglo)
 - s. 5: 1
 - s. 6: 4
 - s. 7: 3
@@ -49,7 +49,7 @@ Total: 760
 - s. 15: 83
 - s. 16: 316
 - s. 17: 248
-- s. 18: 310
+- s. 18: 309
 
 ## Comarca (aprox.)
 - Logroño: 150
@@ -69,11 +69,11 @@ Total: 760
 - ninguna: 619
 - BIC: 141
 
-Con foto: 180 · por_revisar: 523 · municipios con piezas: 170/174 · nombre EN: 0 · nombre FR: 0
+Con foto: 181 · por_revisar: 523 · municipios con piezas: 170/174 · nombre EN: 0 · nombre FR: 0
 
 ## Licencias de foto
 - CC BY-SA 4.0: 95
-- CC0: 30
+- CC0: 31
 - CC BY-SA 3.0: 19
 - CC BY 2.5: 14
 - CC BY 2.0: 6
@@ -84,6 +84,6 @@ Con foto: 180 · por_revisar: 523 · municipios con piezas: 170/174 · nombre EN
 - CC BY 4.0: 1
 
 ## Enriquecimiento (consulta individual)
-- piezas con datación consultada una a una: 733 (confianza: media 484, alta 209, baja 40)
-- con siglo y estilo: 239 · solo siglo: 490 · sin siglo: 31
+- piezas con datación consultada una a una: 733 (confianza: media 483, alta 209, baja 41)
+- con siglo y estilo: 239 · solo siglo: 489 · sin siglo: 32
 - por_revisar queda activo si falta siglo o estilo documentado, o la confianza es baja
