@@ -5268,7 +5268,17 @@
   "osm": [
    "node/8614487815"
   ],
-  "foto": null,
+  "foto": {
+   "commons_archivo": "Cueva Cien Pilares.jpg",
+   "url_ficha": "https://commons.wikimedia.org/wiki/File:Cueva_Cien_Pilares.jpg",
+   "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Cueva_Cien_Pilares.jpg/1280px-Cueva_Cien_Pilares.jpg",
+   "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Cueva_Cien_Pilares.jpg/1280px-Cueva_Cien_Pilares.jpg",
+   "autor": "Barramaji",
+   "licencia": "CC BY-SA 4.0",
+   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "fuente": "Wikimedia Commons",
+   "atribucion_requerida": "true"
+  },
   "por_revisar": true,
   "ruinas": false,
   "motivo": "siglo documentado (media); estilo sin fuente",
