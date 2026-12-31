@@ -35,6 +35,86 @@
    "url": "https://porlarioja.blogspot.com/search?q=Nalda",
    "tipo": "blog Por La Rioja",
    "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/turismo/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/nalda-e-islallana/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/turismo/castillo-de-nalda-senorio-de-cameros/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/turismo/conjunto-rupestre-de-los-palomares/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/turismo/iglesia-parroquial-de-nuestra-senora-de-la-asuncion/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/turismo/ermita-de-santa-maria-de-villavieja/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/turismo/arco-de-la-villa-y-restos-de-la-antigua-muralla/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/turismo/otros-intereses-turisticos/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/turismo/via-romana-del-iregua/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/turismo/mirador-puerta-de-cameros-en-islallana/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/turismo/visitas-guiadas/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/nalda-e-islallana/fiestas-y-tradiciones/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/nalda-e-islallana/informacion-cartografica/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/nalda-e-islallana/localizacion-y-comunicaciones/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://ayto-nalda.es/turismo/nalda-bike-park/",
+   "tipo": "web municipal",
+   "leida": true
   }
  ],
  "lugares": [
@@ -162,5 +242,32 @@
  ],
  "altas": [],
  "correcciones": [],
- "nota": "Repaso ligero."
+ "nota": "Repaso ligero.",
+ "revision_2026_12_31": {
+  "fecha": "2026-12-31",
+  "ampliadas": [
+   "osm-w-99087591",
+   "arco-de-la-villa-nalda",
+   "ermita-del-cristo-nalda",
+   "osm-n-3077167722",
+   "osm-n-3077167723",
+   "osm-w-690064505",
+   "osm-w-99086036",
+   "Q24568131"
+  ],
+  "altas": [
+   "conjunto-rupestre-los-palomares-nalda"
+  ],
+  "dudas": "data/enrich/dudas_nalda.json",
+  "descartados": [
+   "Dólmenes de Peña Guerra (prehistoria)",
+   "Vía Romana del Iregua y puente romano (época romana)",
+   "Palacio de la Casa Grande (hacia 1880)",
+   "Puente de Hierro",
+   "Nalda Bike Park",
+   "Mirador Puerta de Cameros",
+   "biblioteca municipal"
+  ],
+  "nota": "Cotejo completo de las páginas de historia, patrimonio y turismo de ayto-nalda.es."
+ }
 }

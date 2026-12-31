@@ -1863,5 +1863,60 @@
   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0",
   "fuente": "Wikimedia Commons",
   "atribucion_requerida": "true"
+ },
+ "osm-w-99087591": {
+  "commons_archivo": "Nalda - Iglesia de Nuestra Señora de la Asunción 05.jpg",
+  "url_ficha": "https://commons.wikimedia.org/wiki/File:Nalda_-_Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_05.jpg",
+  "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Nalda_-_Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_05.jpg/1280px-Nalda_-_Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_05.jpg",
+  "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Nalda_-_Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_05.jpg/1280px-Nalda_-_Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_05.jpg",
+  "autor": "Zarateman",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "Wikimedia Commons",
+  "atribucion_requerida": "false"
+ },
+ "arco-de-la-villa-nalda": {
+  "commons_archivo": "Nalda - Arco de la Villa 3.jpg",
+  "url_ficha": "https://commons.wikimedia.org/wiki/File:Nalda_-_Arco_de_la_Villa_3.jpg",
+  "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Nalda_-_Arco_de_la_Villa_3.jpg/1280px-Nalda_-_Arco_de_la_Villa_3.jpg",
+  "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Nalda_-_Arco_de_la_Villa_3.jpg/1280px-Nalda_-_Arco_de_la_Villa_3.jpg",
+  "autor": "Zarateman",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "Wikimedia Commons",
+  "atribucion_requerida": "false"
+ },
+ "ermita-del-cristo-nalda": {
+  "commons_archivo": "Nalda - Ermita del Cristo 2.jpg",
+  "url_ficha": "https://commons.wikimedia.org/wiki/File:Nalda_-_Ermita_del_Cristo_2.jpg",
+  "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Nalda_-_Ermita_del_Cristo_2.jpg/1280px-Nalda_-_Ermita_del_Cristo_2.jpg",
+  "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Nalda_-_Ermita_del_Cristo_2.jpg/1280px-Nalda_-_Ermita_del_Cristo_2.jpg",
+  "autor": "Zarateman",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "Wikimedia Commons",
+  "atribucion_requerida": "false"
+ },
+ "osm-w-690064505": {
+  "commons_archivo": "Nalda - Antiguo Convento de San Antonio 12.jpg",
+  "url_ficha": "https://commons.wikimedia.org/wiki/File:Nalda_-_Antiguo_Convento_de_San_Antonio_12.jpg",
+  "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Nalda_-_Antiguo_Convento_de_San_Antonio_12.jpg/1280px-Nalda_-_Antiguo_Convento_de_San_Antonio_12.jpg",
+  "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Nalda_-_Antiguo_Convento_de_San_Antonio_12.jpg/1280px-Nalda_-_Antiguo_Convento_de_San_Antonio_12.jpg",
+  "autor": "Zarateman",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "Wikimedia Commons",
+  "atribucion_requerida": "false"
+ },
+ "conjunto-rupestre-los-palomares-nalda": {
+  "commons_archivo": "Panorámica de los palomares de Nalda.jpg",
+  "url_ficha": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg",
+  "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg/1280px-Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg",
+  "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg/1280px-Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg",
+  "autor": "Bea.miau",
+  "licencia": "CC0",
+  "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "fuente": "Wikimedia Commons",
+  "atribucion_requerida": "false"
  }
 }

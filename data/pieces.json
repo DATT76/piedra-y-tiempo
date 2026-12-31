@@ -30440,7 +30440,17 @@
   "codigo_bic": [],
   "wikidata": null,
   "wikipedia_es": null,
-  "foto": null,
+  "foto": {
+   "commons_archivo": "Nalda - Arco de la Villa 3.jpg",
+   "url_ficha": "https://commons.wikimedia.org/wiki/File:Nalda_-_Arco_de_la_Villa_3.jpg",
+   "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Nalda_-_Arco_de_la_Villa_3.jpg/1280px-Nalda_-_Arco_de_la_Villa_3.jpg",
+   "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Nalda_-_Arco_de_la_Villa_3.jpg/1280px-Nalda_-_Arco_de_la_Villa_3.jpg",
+   "autor": "Zarateman",
+   "licencia": "CC0",
+   "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "fuente": "Wikimedia Commons",
+   "atribucion_requerida": "false"
+  },
   "por_revisar": true,
   "motivo": "siglo documentado (alta); estilo sin fuente",
   "ruinas": false,
@@ -30479,8 +30489,25 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "alta"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Nalda",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
+   },
+   {
+    "fuente": "Wikimedia Commons",
+    "id": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Nalda_-_Arco_de_la_Villa_3.jpg",
+    "licencia": "CC0"
    }
   ],
+  "segun": {
+   "es": "Antigua puerta fortificada de la muralla medieval de Nalda, aparentemente de los siglos XIII o XIV. Es un arco apuntado de sillería bajo un torreón cuadrado, que conserva un garitón cilíndrico volado. Actualmente comunica la Plaza de la Fuente con la Iglesia de la Asunción. El trazado de la muralla, del siglo XII según el Ayuntamiento de Nalda e Islallana, todavía se distingue en varias calles y en las traseras de algunas casas. Frente a la Ermita del Cristo queda un grueso cubo redondo de sillería, muy reformado en época posterior.",
+   "en": "Former fortified gate of the medieval walls of Nalda, apparently dating from the 13th or 14th century. It is a pointed ashlar arch beneath a square tower, with a projecting cylindrical sentry box. It now connects the Plaza de la Fuente with the Iglesia de la Asunción. The line of the walls, which the Ayuntamiento de Nalda e Islallana dates to the 12th century, can still be traced in several streets and behind some houses. Opposite the Ermita del Cristo stands the remains of a thick round ashlar tower, heavily altered at a later date.",
+   "fr": "Ancienne porte fortifiée de la muraille médiévale de Nalda, apparemment du XIIIe ou du XIVe siècle. C’est un arc brisé en pierre de taille, surmonté d’une tour carrée qui conserve une échauguette cylindrique en encorbellement. Elle relie aujourd’hui la Plaza de la Fuente à l’Iglesia de la Asunción. Le tracé de la muraille, du XIIe siècle selon l’Ayuntamiento de Nalda e Islallana, se distingue encore dans plusieurs rues et à l’arrière de certaines maisons. Face à l’Ermita del Cristo subsiste une large tour ronde en pierre de taille, fortement remaniée par la suite."
+  },
   "datacion": {
    "siglos": [
     13,
@@ -30543,6 +30570,24 @@
     "id": "Castillo de Nalda",
     "url": "https://es.wikipedia.org/wiki/Castillo_de_Nalda",
     "licencia": "CC BY-SA (solo enlace)"
+   },
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/turismo/castillo-de-nalda-senorio-de-cameros/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Nalda",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
    }
   ],
   "foto": {
@@ -30558,6 +30603,11 @@
   "por_revisar": true,
   "motivo": "siglo documentado (media); estilo sin fuente",
   "ruinas": false,
+  "segun": {
+   "es": "Castillo situado en la cumbre del cerro de Nalda. En el siglo XII se levantó un primer castillo con muro perimetral y una torre cuadrangular, sobre estructuras anteriores; la primera noticia documental es de 1299. A partir del siglo XIV estuvo vinculado a los Ramírez de Arellano y al Señorío de Cameros. Se reformó entre los siglos XIII y XVII y tuvo obras de mantenimiento en los siglos XVII y XVIII. Se han hallado azulejos policromos del siglo XVI y estucos. Según algunas fuentes, el aljibe del interior es de origen musulmán (Ayuntamiento de Nalda e Islallana); según otras, data del siglo XII (Wikipedia). En los siglos XIX y XX se utilizó como cantera y como era de trilla. Las excavaciones arqueológicas comenzaron en 2012 y posteriormente se recuperó el conjunto.",
+   "en": "Castle on the summit of the hill of Nalda. A first castle with a perimeter wall and a quadrangular tower was built in the 12th century over earlier structures; the first documentary record dates from 1299. From the 14th century it was linked to the Ramírez de Arellano family and the Señorío de Cameros. It was remodelled between the 13th and 17th centuries and underwent maintenance works in the 17th and 18th centuries. Polychrome tiles from the 16th century and stucco have been found. According to some sources, the cistern inside is of Muslim origin (Ayuntamiento de Nalda e Islallana); according to others, it dates from the 12th century (Wikipedia). In the 19th and 20th centuries the castle was used as a quarry and as a threshing floor. Archaeological excavations began in 2012, and the site was subsequently restored.",
+   "fr": "Château situé au sommet de la colline de Nalda. Un premier château, doté d’un mur d’enceinte et d’une tour quadrangulaire, fut construit au XIIe siècle sur des structures antérieures ; la première mention documentaire date de 1299. À partir du XIVe siècle, il fut lié aux Ramírez de Arellano et au Señorío de Cameros. Il fut remanié entre les XIIIe et XVIIe siècles et fit l’objet de travaux d’entretien aux XVIIe et XVIIIe siècles. On y a découvert des carreaux polychromes du XVIe siècle et des stucs. Selon certaines sources, la citerne intérieure serait d’origine musulmane (Ayuntamiento de Nalda e Islallana) ; selon d’autres, elle date du XIIe siècle (Wikipédia). Aux XIXe et XXe siècles, le château servit de carrière et d’aire de battage. Les fouilles archéologiques ont commencé en 2012 et l’ensemble a ensuite été restauré."
+  },
   "datacion": {
    "siglos": [
     12,
@@ -30573,6 +30623,95 @@
   "estilo_pendiente": true,
   "duda": null,
   "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
+  "id": "conjunto-rupestre-los-palomares-nalda",
+  "nombre": "Conjunto rupestre de Los Palomares (Nalda)",
+  "nombre_en": null,
+  "nombre_fr": null,
+  "tipo": "edificio_civil",
+  "municipio": "Nalda",
+  "comarca": "Logroño",
+  "comarca_metodo": "wikipedia",
+  "lat": 42.337354,
+  "lon": -2.478777,
+  "siglos": [],
+  "estilos": [],
+  "fecha_fuente": "consulta individual (baja): ayto-nalda.es, es.wikipedia.org, openstreetmap.org",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": "https://es.wikipedia.org/wiki/Nalda",
+  "osm": [
+   "node/3077167717"
+  ],
+  "foto": {
+   "commons_archivo": "Panorámica de los palomares de Nalda.jpg",
+   "url_ficha": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg",
+   "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg/1280px-Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg",
+   "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg/1280px-Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg",
+   "autor": "Bea.miau",
+   "licencia": "CC0",
+   "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "fuente": "Wikimedia Commons",
+   "atribucion_requerida": "false"
+  },
+  "por_revisar": true,
+  "ruinas": false,
+  "motivo": "datación con confianza baja: verificar",
+  "fuentes": [
+   {
+    "fuente": "OpenStreetMap",
+    "id": "node/3077167717",
+    "url": "https://www.openstreetmap.org/node/3077167717",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/turismo/conjunto-rupestre-de-los-palomares/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Nalda",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
+   },
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikimedia Commons",
+    "id": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg",
+    "licencia": "CC0"
+   }
+  ],
+  "segun": {
+   "es": "Conjunto de cuevas excavadas en una ladera orientada al suroeste, cerca de Nalda, con un frente de 75 metros. Tiene varios niveles unidos por escaleras, pasillos y estancias con numerosas hornacinas. Según algunas fuentes, pudo tratarse de eremitorios medievales o tener un origen monástico (Ayuntamiento de Nalda e Islallana y Wikipedia); según otras interpretaciones recogidas por el Ayuntamiento, las cuevas sirvieron como viviendas. En una época posterior se utilizaron para criar palomas. La cronología exacta queda en proceso de estudio. Algunas partes se han derrumbado, y el conjunto fue restaurado en 2021.",
+   "en": "Group of caves cut into a southwest-facing hillside near Nalda, with a frontage of 75 metres. It has several levels connected by stairs, corridors and rooms with numerous niches. According to some sources, they may have been medieval hermitages or of monastic origin (Ayuntamiento de Nalda e Islallana and Wikipedia); according to other interpretations reported by the town council, the caves served as dwellings. They were later used to raise pigeons. Their exact chronology is under study. Some parts have collapsed, and the complex was restored in 2021.",
+   "fr": "Ensemble de grottes creusées dans un versant exposé au sud-ouest, près de Nalda, sur un front de 75 mètres. Il comporte plusieurs niveaux reliés par des escaliers, des couloirs et des salles aux nombreuses niches. Selon certaines sources, il pourrait s’agir d’ermitages médiévaux ou d’un ensemble d’origine monastique (Ayuntamiento de Nalda e Islallana et Wikipédia) ; selon d’autres interprétations rapportées par la municipalité, les grottes ont servi d’habitations. Elles furent ensuite utilisées pour l’élevage de pigeons. Leur chronologie exacte est en cours d’étude. Certaines parties se sont effondrées et l’ensemble a été restauré en 2021."
+  },
+  "datacion": {
+   "siglos": [],
+   "estilos": [],
+   "confianza": "baja",
+   "fuentes": [
+    "https://ayto-nalda.es/turismo/conjunto-rupestre-de-los-palomares/",
+    "https://es.wikipedia.org/wiki/Nalda",
+    "https://www.openstreetmap.org/node/3077167717"
+   ],
+   "nota": "En proceso de estudio: cronología exacta y uso original. El Ayuntamiento de Nalda e Islallana lo considera medieval. Coordenadas: OSM node/3077167717."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "en_estudio",
   "estilo_estado": "en_estudio"
  },
  {
@@ -30592,9 +30731,7 @@
   "lat": 42.312925,
   "lon": -2.475354,
   "proteccion": "ninguna",
-  "proteccion_extra": [
-   "ruinas"
-  ],
+  "proteccion_extra": [],
   "codigo_bic": [],
   "wikidata": null,
   "wikipedia_es": null,
@@ -30615,12 +30752,35 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "media"
+   },
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/turismo/otros-intereses-turisticos/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/nalda-e-islallana/fiestas-y-tradiciones/",
+    "licencia": "fuente consultada (solo dato factual)"
    }
   ],
   "foto": null,
   "por_revisar": true,
   "motivo": "siglo documentado (media); estilo sin fuente",
-  "ruinas": true,
+  "ruinas": false,
+  "segun": {
+   "es": "Ermita situada en el fondo del pequeño valle del arroyo de San Marcos, a unos 3 km al sureste de Nalda, junto al salto de agua del Chorrón de San Marcos. Su construcción está documentada desde 1664, en el siglo XVII. Según algunas fuentes, la ermita se encuentra restaurada (Ayuntamiento de Nalda e Islallana); según otras, se encuentra en ruinas (OpenStreetMap). El Ayuntamiento no precisa la fecha ni el alcance de la restauración.",
+   "en": "Hermitage at the bottom of the small valley of the arroyo de San Marcos, about 3 km southeast of Nalda, beside the Chorrón de San Marcos waterfall. Its construction is documented from 1664, in the 17th century. According to some sources, the hermitage has been restored (Ayuntamiento de Nalda e Islallana); according to others, it is in ruins (OpenStreetMap). The town council does not specify the date or extent of the restoration.",
+   "fr": "Ermitage situé au fond de la petite vallée du arroyo de San Marcos, à environ 3 km au sud-est de Nalda, près de la cascade du Chorrón de San Marcos. Sa construction est attestée depuis 1664, au XVIIe siècle. Selon certaines sources, l’ermitage a été restauré (Ayuntamiento de Nalda e Islallana) ; selon d’autres, il est en ruines (OpenStreetMap). La municipalité ne précise ni la date ni l’étendue de la restauration."
+  },
   "datacion": {
    "siglos": [
     17
@@ -30677,12 +30837,41 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "alta"
+   },
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/turismo/otros-intereses-turisticos/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/nalda-e-islallana/fiestas-y-tradiciones/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Nalda",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
    }
   ],
   "foto": null,
   "por_revisar": false,
   "motivo": null,
   "ruinas": false,
+  "segun": {
+   "es": "Ermita barroca del siglo XVII, también llamada ermita de Santa María de Villavieja, situada a menos de un kilómetro al sur de Nalda. Se levanta sobre los restos de un templo medieval y reutiliza elementos del siglo XVI. Construida en mampostería y ladrillo, tiene una nave, cabecera rectangular y una cúpula con linterna; la entrada principal, de medio punto, está al sur. Alberga una imagen de la Virgen del siglo XIV, que fue robada y recuperada gracias a los vecinos, y es el destino de una romería en septiembre. La antigua casa del ermitaño se rehabilitó en el siglo XXI y se inauguró en 2023 como Casa del Arte y la Cultura.",
+   "en": "Baroque hermitage from the 17th century, also known as the hermitage of Santa María de Villavieja, less than one kilometre south of Nalda. It stands on the remains of a medieval church and reuses 16th-century elements. Built of rubble masonry and brick, it has a single nave, a rectangular chancel and a dome with a lantern; the main semicircular-arched entrance is on the south side. It houses a 14th-century image of the Virgin, which was stolen and recovered thanks to local residents, and is the destination of a pilgrimage in September. The former hermit's house was rehabilitated in the 21st century and opened in 2023 as the Casa del Arte y la Cultura.",
+   "fr": "Ermitage baroque du XVIIe siècle, également appelé ermitage de Santa María de Villavieja, situé à moins d’un kilomètre au sud de Nalda. Il s’élève sur les vestiges d’une église médiévale et réutilise des éléments du XVIe siècle. Construit en moellons et en briques, il possède une nef, un chevet rectangulaire et une coupole à lanterne ; l’entrée principale, en plein cintre, se trouve au sud. Il abrite une statue de la Vierge du XIVe siècle, dérobée puis retrouvée grâce aux habitants, et accueille un pèlerinage en septembre. L’ancienne maison de l’ermite a été réhabilitée au XXIe siècle et inaugurée en 2023 sous le nom de Casa del Arte y la Cultura."
+  },
   "datacion": {
    "siglos": [
     17
@@ -30719,7 +30908,17 @@
   "codigo_bic": [],
   "wikidata": null,
   "wikipedia_es": null,
-  "foto": null,
+  "foto": {
+   "commons_archivo": "Nalda - Ermita del Cristo 2.jpg",
+   "url_ficha": "https://commons.wikimedia.org/wiki/File:Nalda_-_Ermita_del_Cristo_2.jpg",
+   "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Nalda_-_Ermita_del_Cristo_2.jpg/1280px-Nalda_-_Ermita_del_Cristo_2.jpg",
+   "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Nalda_-_Ermita_del_Cristo_2.jpg/1280px-Nalda_-_Ermita_del_Cristo_2.jpg",
+   "autor": "Zarateman",
+   "licencia": "CC0",
+   "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "fuente": "Wikimedia Commons",
+   "atribucion_requerida": "false"
+  },
   "por_revisar": false,
   "motivo": null,
   "ruinas": false,
@@ -30758,8 +30957,19 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "alta"
+   },
+   {
+    "fuente": "Wikimedia Commons",
+    "id": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Nalda_-_Ermita_del_Cristo_2.jpg",
+    "licencia": "CC0"
    }
   ],
+  "segun": {
+   "es": "Ermita románica de finales del siglo XII o principios del XIII, también conocida como antigua ermita del Cristo de San Pedro, situada en el casco medieval de Nalda frente a un cubo de la muralla. Está construida con sillarejo de toba y mampostería. Tiene una nave rectangular irregular y un presbiterio formado por un anteábside con bóveda de cañón y un ábside semicircular con bóveda de horno. En el siglo XVI parece que se remodeló la nave, se construyó la sacristía y se modificó el arco triunfal, desapareciendo el arco románico. Actualmente se utiliza como lugar de reuniones.",
+   "en": "Romanesque hermitage from the late 12th or early 13th century, also known as the former hermitage of Cristo de San Pedro, in the medieval centre of Nalda opposite a tower of the town walls. It is built of small tufa blocks and rubble masonry. It has an irregular rectangular nave and a chancel consisting of a barrel-vaulted fore-apse and a semicircular apse covered by a half-dome. In the 16th century the nave appears to have been remodelled, the sacristy was built and the triumphal arch was altered, removing the Romanesque arch. It is now used as a meeting place.",
+   "fr": "Ermitage roman de la fin du XIIe ou du début du XIIIe siècle, également connu comme l’ancien ermitage du Cristo de San Pedro, situé dans le centre médiéval de Nalda, face à une tour de la muraille. Il est construit en petits blocs de tuf et en moellons. Il possède une nef rectangulaire irrégulière et un sanctuaire composé d’une travée précédant l’abside, couverte d’une voûte en berceau, et d’une abside semi-circulaire voûtée en cul-de-four. Au XVIe siècle, la nef semble avoir été remaniée, la sacristie fut construite et l’arc triomphal modifié, ce qui fit disparaître l’arc roman. L’édifice sert aujourd’hui de lieu de réunion."
+  },
   "datacion": {
    "siglos": [
     12,
@@ -30790,9 +31000,10 @@
    "románico"
   ],
   "siglos": [
+   13,
    14
   ],
-  "fecha_fuente": "consulta individual (alta): dialnet.unirioja.es",
+  "fecha_fuente": "consulta individual (media): dialnet.unirioja.es, ayto-nalda.es, es.wikipedia.org",
   "municipio": "Nalda",
   "comarca": "Logroño",
   "comarca_metodo": "wikipedia",
@@ -30820,6 +31031,18 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "alta"
+   },
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Islallana",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
    }
   ],
   "foto": null,
@@ -30827,22 +31050,25 @@
   "motivo": null,
   "ruinas": false,
   "segun": {
-   "es": "Según algunas fuentes, tardorrománico del s. XIII; según otras, posiblemente del s. XIV.",
-   "en": "According to some sources, late Romanesque of the 13th century; according to others, possibly 14th century.",
-   "fr": "Selon certaines sources, roman tardif du XIIIe siècle ; selon d’autres, peut-être du XIVe siècle."
+   "es": "Iglesia parroquial de Islallana, construida en mampostería y sillarejo. Según algunas fuentes, es un edificio tardorrománico del siglo XIII (Ayuntamiento de Nalda e Islallana); según otras, es románica del siglo XIV (Wikipedia y Enciclopedia del Románico en La Rioja). Tiene una nave de cinco tramos y cabecera cubierta con bóveda de cañón apuntado. La portada sur, de medio punto, está cegada; a los pies hay otro acceso de medio punto bajo un pórtico cerrado, con una espadaña de dos huecos. La fachada norte conserva canecillos lisos. Fue muy reformada en el siglo XX.",
+   "en": "Parish church of Islallana, built of rubble masonry and small squared stones. According to some sources, it is a late Romanesque building of the 13th century (Ayuntamiento de Nalda e Islallana); according to others, it is Romanesque and dates from the 14th century (Wikipedia and Enciclopedia del Románico en La Rioja). It has a nave of five bays and a chancel covered by a pointed barrel vault. The south portal, with a semicircular arch, is blocked; at the west end there is another semicircular-arched entrance beneath an enclosed porch, with a bell gable of two openings. The north façade retains plain corbels. The church was extensively renovated in the 20th century.",
+   "fr": "Église paroissiale d’Islallana, construite en moellons et en petites pierres équarries. Selon certaines sources, c’est un édifice roman tardif du XIIIe siècle (Ayuntamiento de Nalda e Islallana) ; selon d’autres, elle est romane et date du XIVe siècle (Wikipédia et Enciclopedia del Románico en La Rioja). Elle possède une nef de cinq travées et un chevet couvert d’une voûte en berceau brisé. Le portail sud, en plein cintre, est muré ; à l’ouest se trouve une autre entrée en plein cintre sous un porche fermé, avec un clocher-mur à deux baies. La façade nord conserve des modillons lisses. L’église a été profondément remaniée au XXe siècle."
   },
   "datacion": {
    "siglos": [
+    13,
     14
    ],
    "estilos": [
     "románico"
    ],
-   "confianza": "alta",
+   "confianza": "media",
    "fuentes": [
-    "https://dialnet.unirioja.es/descarga/articulo/8373793.pdf"
+    "https://dialnet.unirioja.es/descarga/articulo/8373793.pdf",
+    "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/",
+    "https://es.wikipedia.org/wiki/Islallana"
    ],
-   "nota": "Iglesia de San Pedro Apóstol de Islallana: «románico tardío», posiblemente del s. XIV (Enciclopedia del Románico en La Rioja)"
+   "nota": "Según algunas fuentes, tardorrománica del s. XIII (Ayuntamiento de Nalda e Islallana); según otras, románica del s. XIV (Wikipedia y Enciclopedia del Románico en La Rioja). Muy reformada en el s. XX."
   },
   "estilo_pendiente": false,
   "duda": null,
@@ -30889,12 +31115,45 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "alta"
+   },
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Nalda",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
+   },
+   {
+    "fuente": "Wikimedia Commons",
+    "id": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Nalda_-_Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_05.jpg",
+    "licencia": "CC0"
    }
   ],
-  "foto": null,
+  "foto": {
+   "commons_archivo": "Nalda - Iglesia de Nuestra Señora de la Asunción 05.jpg",
+   "url_ficha": "https://commons.wikimedia.org/wiki/File:Nalda_-_Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_05.jpg",
+   "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Nalda_-_Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_05.jpg/1280px-Nalda_-_Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_05.jpg",
+   "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Nalda_-_Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_05.jpg/1280px-Nalda_-_Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_05.jpg",
+   "autor": "Zarateman",
+   "licencia": "CC0",
+   "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "fuente": "Wikimedia Commons",
+   "atribucion_requerida": "false"
+  },
   "por_revisar": false,
   "motivo": null,
   "ruinas": false,
+  "segun": {
+   "es": "Iglesia renacentista construida en la primera mitad del siglo XVI con sillares de la antigua muralla de Nalda. Tiene una nave de cuatro tramos, cabecera ochavada y bóvedas estrelladas. Según algunas fuentes, su portada es del siglo XVIII (Ayuntamiento de Nalda e Islallana); según otras, es una portada barroca del siglo XVII (Wikipedia). El retablo mayor es barroco; el Ayuntamiento relaciona su realización con Andrés de Araoz y Arnao de Bruselas. Hacia 1551 la parroquia estaba unida a las de San Pedro de Islallana y Sorzano. Tras un incendio, el retablo conserva elementos originales. La iglesia ha sido restaurada en varias ocasiones, la última de ellas, según el Ayuntamiento, en 2020.",
+   "en": "Renaissance church built in the first half of the 16th century with ashlar from the former walls of Nalda. It has one nave of four bays, a polygonal chancel and star vaults. According to some sources, its portal dates from the 18th century (Ayuntamiento de Nalda e Islallana); according to others, it is a Baroque portal of the 17th century (Wikipedia). The main altarpiece is Baroque; the town council associates it with Andrés de Araoz and Arnao de Bruselas. Around 1551 the parish was united with those of San Pedro de Islallana and Sorzano. After a fire, the altarpiece retains original elements. The church has been restored several times, most recently in 2020 according to the town council.",
+   "fr": "Église Renaissance construite dans la première moitié du XVIe siècle avec des pierres de taille provenant de l’ancienne muraille de Nalda. Elle possède une nef de quatre travées, un chevet polygonal et des voûtes en étoile. Selon certaines sources, son portail date du XVIIIe siècle (Ayuntamiento de Nalda e Islallana) ; selon d’autres, c’est un portail baroque du XVIIe siècle (Wikipédia). Le retable principal est baroque ; la municipalité le rattache à Andrés de Araoz et à Arnao de Bruselas. Vers 1551, la paroisse était unie à celles de San Pedro de Islallana et de Sorzano. Après un incendie, le retable conserve des éléments d’origine. L’église a été restaurée à plusieurs reprises, la dernière fois en 2020 selon la municipalité."
+  },
   "datacion": {
    "siglos": [
     16
@@ -30953,12 +31212,45 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "alta"
+   },
+   {
+    "fuente": "Ayuntamiento de Nalda e Islallana",
+    "id": null,
+    "url": "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Nalda",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
+   },
+   {
+    "fuente": "Wikimedia Commons",
+    "id": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Nalda_-_Antiguo_Convento_de_San_Antonio_12.jpg",
+    "licencia": "CC0"
    }
   ],
-  "foto": null,
+  "foto": {
+   "commons_archivo": "Nalda - Antiguo Convento de San Antonio 12.jpg",
+   "url_ficha": "https://commons.wikimedia.org/wiki/File:Nalda_-_Antiguo_Convento_de_San_Antonio_12.jpg",
+   "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Nalda_-_Antiguo_Convento_de_San_Antonio_12.jpg/1280px-Nalda_-_Antiguo_Convento_de_San_Antonio_12.jpg",
+   "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Nalda_-_Antiguo_Convento_de_San_Antonio_12.jpg/1280px-Nalda_-_Antiguo_Convento_de_San_Antonio_12.jpg",
+   "autor": "Zarateman",
+   "licencia": "CC0",
+   "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "fuente": "Wikimedia Commons",
+   "atribucion_requerida": "false"
+  },
   "por_revisar": true,
   "motivo": "siglo documentado (alta); estilo sin fuente",
   "ruinas": true,
+  "segun": {
+   "es": "Monasterio franciscano situado al suroeste de Nalda, cerca de la ermita de Villavieja, fundado por los Ramírez de Arellano. Su construcción comenzó en 1611 y terminó en 1617. Junto a la cabecera de la iglesia se encuentra el panteón octogonal de sus fundadores. En la ladera cercana se conserva una cavidad que parece haber sido una antigua bodega del monasterio. Fue abandonado con la exclaustración de 1836, y hoy se conservan en ruinas la iglesia, el claustro y otras dependencias. Su retablo se encuentra en la iglesia parroquial de Nalda, y un cuadro de El Greco procedente del monasterio se expone en el Museo de La Rioja.",
+   "en": "Franciscan monastery southwest of Nalda, near the hermitage of Villavieja, founded by the Ramírez de Arellano family. Construction began in 1611 and ended in 1617. Beside the chancel of the church is the octagonal burial chapel of its founders. A cavity on the nearby hillside appears to have been an old monastery cellar. It was abandoned when religious houses were closed in 1836, and the church, cloister and other buildings survive as ruins. Its altarpiece is in the parish church of Nalda, and a painting by El Greco from the monastery is displayed at the Museo de La Rioja.",
+   "fr": "Monastère franciscain situé au sud-ouest de Nalda, près de l’ermitage de Villavieja, fondé par les Ramírez de Arellano. Sa construction commença en 1611 et s’acheva en 1617. Près du chevet de l’église se trouve la chapelle funéraire octogonale de ses fondateurs. Une cavité sur le versant voisin semble avoir été une ancienne cave du monastère. Abandonné lors de l’exclusion des ordres religieux en 1836, il conserve en ruines l’église, le cloître et d’autres dépendances. Son retable se trouve dans l’église paroissiale de Nalda, et un tableau d’El Greco provenant du monastère est exposé au Museo de La Rioja."
+  },
   "datacion": {
    "siglos": [
     17

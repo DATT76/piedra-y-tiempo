@@ -13494,5 +13494,62 @@
       ],
       "nota": "Cotejo 2026-12-29: Según el Ayuntamiento de Rodezno, la mayoría de las bodegas datan del s. XV; según La Rioja (2015), algunos calaos se remontan al s. XV. Instalaciones posteriores mencionadas por el Ayuntamiento. Coordenadas: centro del área OSM way/285244287, dentro de Rodezno."
     }
+  },
+  {
+    "id": "conjunto-rupestre-los-palomares-nalda",
+    "nombre": "Conjunto rupestre de Los Palomares (Nalda)",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "edificio_civil",
+    "municipio": "Nalda",
+    "comarca": "Logroño",
+    "comarca_metodo": "wikipedia",
+    "lat": 42.337354,
+    "lon": -2.478777,
+    "siglos": [],
+    "estilos": [],
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": "https://es.wikipedia.org/wiki/Nalda",
+    "osm": [
+      "node/3077167717"
+    ],
+    "foto": {
+      "commons_archivo": "Panorámica de los palomares de Nalda.jpg",
+      "url_ficha": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg",
+      "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg/1280px-Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg",
+      "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg/1280px-Panor%C3%A1mica_de_los_palomares_de_Nalda.jpg",
+      "autor": "Bea.miau",
+      "licencia": "CC0",
+      "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fuente": "Wikimedia Commons",
+      "atribucion_requerida": "false"
+    },
+    "por_revisar": true,
+    "ruinas": false,
+    "motivo": "alta en el cotejo del Ayuntamiento de Nalda (2026-12-31)",
+    "fuentes": [
+      {
+        "fuente": "OpenStreetMap",
+        "id": "node/3077167717",
+        "url": "https://www.openstreetmap.org/node/3077167717",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Ayuntamiento de Nalda e Islallana",
+        "id": null,
+        "url": "https://ayto-nalda.es/turismo/conjunto-rupestre-de-los-palomares/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Wikipedia (es)",
+        "id": null,
+        "url": "https://es.wikipedia.org/wiki/Nalda",
+        "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
+      }
+    ]
   }
 ]

@@ -1,0 +1,107 @@
+{
+  "fecha": "2026-12-31",
+  "fuente": "https://ayto-nalda.es/",
+  "lugares": [
+    {
+      "municipio": "Nalda",
+      "nombre": "Fuente del Arca",
+      "accion": "duda",
+      "fuentes": [
+        "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/"
+      ],
+      "nota": "En proceso de estudio. OpenStreetMap registra la Fuente El Arca (node/3075010787, 42.32733, -2.469758). El Ayuntamiento solo indica que se cree que fue uno de los antiguos manantiales de la villa; falta cronología y segunda fuente."
+    },
+    {
+      "municipio": "Nalda",
+      "nombre": "Nevera del Cerro de la Campana",
+      "accion": "duda",
+      "fuentes": [
+        "https://ayto-nalda.es/turismo/otros-intereses-turisticos/",
+        "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/"
+      ],
+      "nota": "En proceso de estudio. OpenStreetMap registra la Nevera de Nalda (node/3077167725, 42.333477, -2.475001), sin confirmar que sea la misma. El Ayuntamiento desconoce su origen; falta segunda fuente."
+    },
+    {
+      "municipio": "Nalda",
+      "nombre": "Restos de la ermita de San Roque",
+      "accion": "duda",
+      "fuentes": [
+        "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/"
+      ],
+      "nota": "En proceso de estudio. Sin coordenadas precisas ni fecha."
+    },
+    {
+      "municipio": "Nalda",
+      "nombre": "Soportales de la Plaza de la Fuente",
+      "accion": "duda",
+      "fuentes": [
+        "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/"
+      ],
+      "nota": "En proceso de estudio. Datados entre los siglos XVI y XVIII por el Ayuntamiento; OpenStreetMap solo registra la vía Plaza de la Fuente (way/534093511), no los soportales. Falta segunda fuente."
+    },
+    {
+      "municipio": "Nalda",
+      "nombre": "Edificios civiles blasonados del casco antiguo",
+      "accion": "duda",
+      "fuentes": [
+        "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/"
+      ],
+      "nota": "En proceso de estudio. Conjunto de edificios del siglo XVI mencionados de forma genérica, sin identificar edificios concretos."
+    },
+    {
+      "municipio": "Nalda",
+      "nombre": "Puente de posible origen medieval de Islallana",
+      "accion": "duda",
+      "fuentes": [
+        "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/"
+      ],
+      "nota": "En proceso de estudio. Puente de un ojo apuntado sobre el barranco; no se ha localizado en OpenStreetMap y su fecha es solo una posibilidad."
+    },
+    {
+      "municipio": "Sorzano",
+      "nombre": "Hábitat rupestre de Islallana (término de Sorzano)",
+      "accion": "duda",
+      "fuentes": [
+        "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/"
+      ],
+      "nota": "En proceso de estudio. Según el Ayuntamiento pertenece administrativamente a Sorzano. Sin coordenadas precisas ni fecha."
+    },
+    {
+      "municipio": "Nalda",
+      "nombre": "Barrio de Bodegas de Nalda",
+      "accion": "duda",
+      "fuentes": [
+        "https://ayto-nalda.es/nalda-e-islallana/historia-y-patrimonio/",
+        "https://ayto-nalda.es/turismo/visitas-guiadas/"
+      ],
+      "nota": "En proceso de estudio. Sin coordenadas precisas identificadas ni fecha."
+    },
+    {
+      "municipio": "Nalda",
+      "nombre": "Bodega atribuida al Monasterio de San Antonio",
+      "accion": "duda",
+      "fuentes": [
+        "https://ayto-nalda.es/turismo/otros-intereses-turisticos/"
+      ],
+      "nota": "En proceso de estudio. Cavidad junto al monasterio; se menciona en la ficha del Monasterio de San Antonio."
+    },
+    {
+      "municipio": "Nalda",
+      "nombre": "Monasterio de San Agustín de Nalda",
+      "accion": "duda",
+      "fuentes": [
+        "https://es.wikipedia.org/wiki/Nalda"
+      ],
+      "nota": "En proceso de estudio. Monasterio mencionado por Wikipedia en 1064 y 1067; desaparecido y sin ubicación precisa."
+    },
+    {
+      "municipio": "Nalda",
+      "nombre": "Ermita de Santa María de Hermedaña",
+      "accion": "duda",
+      "fuentes": [
+        "https://es.wikipedia.org/wiki/Nalda"
+      ],
+      "nota": "En proceso de estudio. Romería documentada en 1701 según Wikipedia; sin ubicación precisa."
+    }
+  ]
+}

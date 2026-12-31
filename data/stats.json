@@ -1,5 +1,5 @@
 {
- "total": 760,
+ "total": 761,
  "por_tipo": [
   [
    "iglesia",
@@ -39,7 +39,7 @@
   ],
   [
    "edificio_civil",
-   9
+   10
   ],
   [
    "muralla_puerta",
@@ -124,7 +124,7 @@
    1
   ]
  ],
- "sin_estilo": 520,
+ "sin_estilo": 521,
  "por_siglo": [
   [
    5,
@@ -156,7 +156,7 @@
   ],
   [
    13,
-   63
+   64
   ],
   [
    14,
@@ -179,11 +179,11 @@
    309
   ]
  ],
- "sin_siglo": 32,
+ "sin_siglo": 33,
  "por_comarca": [
   [
    "Logroño",
-   150
+   151
   ],
   [
    "Haro",
@@ -233,22 +233,22 @@
  "proteccion": [
   [
    "ninguna",
-   619
+   620
   ],
   [
    "BIC",
    141
   ]
  ],
- "con_foto": 181,
- "por_revisar": 523,
+ "con_foto": 186,
+ "por_revisar": 524,
  "municipios_con_piezas": 170,
  "con_en": 0,
  "con_fr": 0,
  "fuente_principal": [
   [
    "OpenStreetMap",
-   269
+   270
   ],
   [
    "blog Por La Rioja",
@@ -398,7 +398,7 @@
   ],
   [
    "CC0",
-   31
+   36
   ],
   [
    "CC BY-SA 3.0",
@@ -434,23 +434,23 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 733,
+  "con_consulta_individual": 734,
   "confianza": [
    [
     "media",
-    483
+    484
    ],
    [
     "alta",
-    209
+    208
    ],
    [
     "baja",
-    41
+    42
    ]
   ],
   "siglo_y_estilo": 239,
   "solo_siglo": 489,
-  "sin_siglo": 32
+  "sin_siglo": 33
  }
 }
