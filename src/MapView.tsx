@@ -44,19 +44,33 @@ function toGeoJSON(pieces: Piece[]) {
 }
 
 function focusMunicipio(m: MLMap, frame: MunicipalityFrame, mobile: boolean, bottom: number, duration = 0) {
-  const h = m.getContainer().clientHeight;
-  const small = h < 500;
-  const padding = {
-    top: small ? Math.round(h * 0.28) : mobile ? 110 : 76,
-    left: mobile ? 32 : 48,
-    right: mobile ? 32 : 56,
-    bottom: Math.min(bottom > 0 ? bottom : mobile ? 90 : 56, Math.round(h * (small ? 0.28 : 0.72))),
-  };
+  const c = m.getContainer();
+  const w = c.clientWidth;
+  const h = c.clientHeight;
+  // El panel de escritorio desplaza el lienzo entero. En móvil solo tapa el mapa si la lista está abierta.
+  const covered = mobile && bottom > 0 ? Math.min(bottom, Math.round(h * 0.72)) : 0;
+  const padding = { top: 0, right: 0, bottom: covered, left: 0 };
+  let zoom: number;
   if (frame.kind === "point") {
-    m.easeTo({ center: frame.center, zoom: frame.zoom, padding, duration });
+    zoom = frame.zoom;
   } else {
-    m.fitBounds(frame.bounds, { padding, maxZoom: frame.maxZoom, duration, bearing: 0 });
+    const [lon, lat] = frame.center;
+    const [[west, south], [east, north]] = frame.core;
+    const merc = (v: number) => Math.log(Math.tan(Math.PI / 4 + (v * Math.PI) / 360));
+    const dx = Math.max(Math.abs(west - lon), Math.abs(east - lon)) / 360;
+    const dy = Math.max(Math.abs(merc(south) - merc(lat)), Math.abs(merc(north) - merc(lat))) / (2 * Math.PI);
+    // Margen simétrico para que el núcleo quede dentro y exactamente en el centro.
+    const verticalMargin = Math.min(mobile ? 110 : 76, Math.max(12, (h - covered) * 0.25));
+    const halfW = Math.max(20, w / 2 - Math.min(40, w * 0.1));
+    const halfH = Math.max(20, (h - covered) / 2 - verticalMargin);
+    zoom = Math.min(
+      frame.maxZoom,
+      dx > 0 ? Math.log2(halfW / (512 * dx)) : Infinity,
+      dy > 0 ? Math.log2(halfH / (512 * dy)) : Infinity,
+    );
   }
+  zoom = Math.max(m.getMinZoom(), Math.min(m.getMaxZoom(), zoom));
+  m.easeTo({ center: frame.center, zoom, padding, bearing: 0, duration });
 }
 
 export function MapView(props: {
@@ -67,6 +81,7 @@ export function MapView(props: {
   /** Municipio indicado en el enlace de apertura (?municipio=...). */
   initialMunicipio?: string;
   municipio?: string;
+  searchActive?: boolean;
   onSelect: (id: string) => void;
   userPos: [number, number] | null;
   dirRoute: [number, number][] | null;
@@ -112,8 +127,8 @@ export function MapView(props: {
   const selectedRef = useRef(props.selected);
   selectedRef.current = props.selected;
 
-  const townProps = useRef({ municipio: props.municipio ?? "", bottom: props.padding.bottom });
-  townProps.current = { municipio: props.municipio ?? "", bottom: props.padding.bottom };
+  const townProps = useRef({ municipio: props.municipio ?? "", bottom: props.padding.bottom, search: !!props.searchActive });
+  townProps.current = { municipio: props.municipio ?? "", bottom: props.padding.bottom, search: !!props.searchActive };
 
   const applyLimits = (m: MLMap, fit: boolean) => {
     const c = m.getContainer();
@@ -141,7 +156,7 @@ export function MapView(props: {
         ...(initialFrame
           ? initialFrame.kind === "point"
             ? { center: initialFrame.center, zoom: initialFrame.zoom }
-            : { bounds: initialFrame.bounds, fitBoundsOptions: { padding: 60, maxZoom: initialFrame.maxZoom } }
+            : { center: initialFrame.center, zoom: 14 }
           : { bounds: RIOJA_VIEW, fitBoundsOptions: { padding: mapPadding(el.current.clientWidth) } }),
         // Límites duros (MapLibre no tiene maxBoundsViscosity; equivale a 1):
         // en horizontal/escritorio, MAX_BOUNDS; en vertical, el mínimo para encajar La Rioja.
@@ -361,6 +376,12 @@ export function MapView(props: {
     if (areaRef.current && regionFitRef.current) {
       m.fitBounds(regionFitRef.current, { padding: pad, maxZoom: 14, duration: 600 });
     } else if (areaRef.current && ps.length) {
+      const town = municipalityFrame(townProps.current.municipio);
+      if (town && props.areaKey && ps.every((p) => p.m === townProps.current.municipio) && !townProps.current.search && !props.regionFit) {
+        m.resize();
+        focusMunicipio(m, town, !matchMedia("(min-width: 900px)").matches, props.padding.bottom, 600);
+        return;
+      }
       if (ps.length === 1) {
         m.easeTo({ center: [ps[0].lo, ps[0].la], zoom: 13, padding: { ...pad, top: 0, right: 0 }, duration: 600 });
       } else {

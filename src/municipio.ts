@@ -16,19 +16,52 @@ export function municipioFromSearch(search: string): string {
 
 export type MunicipalityFrame =
   | { kind: "point"; center: [number, number]; zoom: number }
-  | { kind: "bounds"; bounds: LngBounds; maxZoom: number };
+  | { kind: "bounds"; bounds: LngBounds; maxZoom: number; center: [number, number]; core: LngBounds };
+
+type Coord = { la: number; lo: number };
+function km(a: Coord, b: Coord): number {
+  const x = (a.lo - b.lo) * 111.32 * Math.cos((a.la * Math.PI) / 180);
+  const y = (a.la - b.la) * 111.32;
+  return Math.hypot(x, y);
+}
+function median(values: number[]): number {
+  const a = [...values].sort((x, y) => x - y);
+  const n = a.length;
+  return n % 2 ? a[(n - 1) / 2] : (a[n / 2 - 1] + a[n / 2]) / 2;
+}
+function boundsOf(ps: Coord[]): LngBounds {
+  return [
+    [Math.min(...ps.map((p) => p.lo)), Math.min(...ps.map((p) => p.la))],
+    [Math.max(...ps.map((p) => p.lo)), Math.max(...ps.map((p) => p.la))],
+  ];
+}
 
 export function municipalityFrame(municipio: string): MunicipalityFrame | null {
   if (!municipio) return null;
   const ps = PIECES.filter((p) => p.m === municipio && Number.isFinite(p.la) && Number.isFinite(p.lo));
   if (!ps.length) return null;
-  let west = ps[0].lo, east = ps[0].lo, south = ps[0].la, north = ps[0].la;
-  for (const p of ps) {
-    west = Math.min(west, p.lo);
-    east = Math.max(east, p.lo);
-    south = Math.min(south, p.la);
-    north = Math.max(north, p.la);
+  const bounds = boundsOf(ps);
+  if (bounds[0][0] === bounds[1][0] && bounds[0][1] === bounds[1][1]) {
+    return { kind: "point", center: [ps[0].lo, ps[0].la], zoom: 14 };
   }
-  if (west === east && south === north) return { kind: "point", center: [west, south], zoom: 14 };
-  return { kind: "bounds", bounds: [[west, south], [east, north]], maxZoom: 15 };
+
+  // Centrar en el núcleo del pueblo: los lugares alejados no deben desplazar la vista.
+  let anchor = ps[0];
+  let best = Infinity;
+  for (const p of ps) {
+    const sum = ps.reduce((total, q) => total + km(p, q), 0);
+    if (sum < best) { best = sum; anchor = p; }
+  }
+  const distances = ps.map((p) => km(anchor, p));
+  const limit = Math.max(0.8, Math.min(4, median(distances) * 3));
+  let corePieces = ps.filter((p) => km(anchor, p) <= limit);
+  const minimum = Math.ceil(ps.length * 0.6);
+  if (corePieces.length < minimum) {
+    corePieces = [...ps].sort((a, b) => km(anchor, a) - km(anchor, b)).slice(0, minimum);
+  }
+  const center: [number, number] = [
+    median(corePieces.map((p) => p.lo)),
+    median(corePieces.map((p) => p.la)),
+  ];
+  return { kind: "bounds", bounds, maxZoom: 15, center, core: boundsOf(corePieces) };
 }

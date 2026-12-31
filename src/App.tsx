@@ -359,6 +359,7 @@ export function App() {
         selected={selected}
         initialMunicipio={initialMunicipio}
         municipio={filters.municipio}
+        searchActive={!!filters.q.trim()}
         areaKey={[filters.q.trim(), filters.comarca, filters.municipio, filters.region].filter(Boolean).join("|")}
         regionsOn={regionsOn}
         onToggleRegions={setRegionsOn}

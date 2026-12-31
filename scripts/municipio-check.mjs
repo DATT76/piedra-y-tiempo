@@ -51,6 +51,7 @@ for (const bad of ["", "?municipio=", "?municipio=no-existe", "?municipio=%25mal
   assert.equal(mod.municipioFromSearch(bad), "");
 }
 assert.equal(mod.municipalityFrame("no-existe"), null);
+const expectedCenters = new Map(towns.map((m) => [m, mod.municipalityFrame(m).center]));
 await vite.close();
 console.log("ok: " + pages + " páginas y encuadres de " + towns.length + " municipios");
 
@@ -119,7 +120,12 @@ async function verify(page, m) {
   assert.equal(listed.length, Math.min(ps.length, 300));
   for (const t of listed) assert(t.startsWith(m + " ·"), t);
   assert(st.zoom >= 8 && st.zoom <= 15.01, JSON.stringify(st));
-  for (const [x, y] of st.points) assert(x >= 0 && x <= st.width && y >= 0 && y <= st.height, m + " fuera de vista: " + JSON.stringify(st));
+  const expected = expectedCenters.get(m);
+  assert(Math.abs(st.center[0] - expected[0]) < 0.00001 && Math.abs(st.center[1] - expected[1]) < 0.00001, JSON.stringify(st));
+  const visible = st.points.filter(([x, y]) => x >= 0 && x <= st.width && y >= 0 && y <= st.height);
+  assert(visible.length >= Math.ceil(ps.length * 0.6), m + " fuera de vista: " + JSON.stringify(st));
+  const projected = await page.evaluate((c) => { const p = window.__pytMap.project(c); return [p.x, p.y]; }, expected);
+  assert(Math.abs(projected[0] - st.width / 2) < 2 && Math.abs(projected[1] - st.height / 2) < 2, m + " descentrado: " + JSON.stringify(projected));
   if (ps.length === 1) {
     const [x, y] = st.points[0];
     assert(Math.abs(x - st.width / 2) < 80 && Math.abs(y - st.height / 2) < 100, JSON.stringify(st));
