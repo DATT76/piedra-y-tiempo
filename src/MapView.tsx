@@ -7,6 +7,7 @@ import { boundsEqual, mapPadding, maxBoundsForViewport, RIOJA_FEATURE, RIOJA_HOL
 import { attachTrackpadNav } from "./trackpad";
 import { REGION_GEOJSON, REGION_MATCH } from "./regions";
 import { RegionLegend } from "./RegionLegend";
+import { municipalityFrame, type MunicipalityFrame } from "./municipio";
 
 const STYLE = "https://tiles.openfreemap.org/styles/positron";
 /** Fuera del contorno de La Rioja el mapa se atenúa con el tono «noche» de la paleta. */
@@ -42,11 +43,30 @@ function toGeoJSON(pieces: Piece[]) {
   };
 }
 
+function focusMunicipio(m: MLMap, frame: MunicipalityFrame, mobile: boolean, bottom: number, duration = 0) {
+  const h = m.getContainer().clientHeight;
+  const small = h < 500;
+  const padding = {
+    top: small ? Math.round(h * 0.28) : mobile ? 110 : 76,
+    left: mobile ? 32 : 48,
+    right: mobile ? 32 : 56,
+    bottom: Math.min(bottom > 0 ? bottom : mobile ? 90 : 56, Math.round(h * (small ? 0.28 : 0.72))),
+  };
+  if (frame.kind === "point") {
+    m.easeTo({ center: frame.center, zoom: frame.zoom, padding, duration });
+  } else {
+    m.fitBounds(frame.bounds, { padding, maxZoom: frame.maxZoom, duration, bearing: 0 });
+  }
+}
+
 export function MapView(props: {
   pieces: Piece[];
   selected: Piece | null;
   /** Búsqueda de sitio o área (texto, comarca, municipio); vacío = sin área. */
   areaKey?: string;
+  /** Municipio indicado en el enlace de apertura (?municipio=...). */
+  initialMunicipio?: string;
+  municipio?: string;
   onSelect: (id: string) => void;
   userPos: [number, number] | null;
   dirRoute: [number, number][] | null;
@@ -92,6 +112,9 @@ export function MapView(props: {
   const selectedRef = useRef(props.selected);
   selectedRef.current = props.selected;
 
+  const townProps = useRef({ municipio: props.municipio ?? "", bottom: props.padding.bottom });
+  townProps.current = { municipio: props.municipio ?? "", bottom: props.padding.bottom };
+
   const applyLimits = (m: MLMap, fit: boolean) => {
     const c = m.getContainer();
     const pad = mapPadding(c.clientWidth);
@@ -101,19 +124,25 @@ export function MapView(props: {
     const floor = cam?.zoom != null ? Math.max(5, cam.zoom - 0.02) : 6;
     m.setMinZoom(floor);
     if (fit && !selectedRef.current) {
-      m.fitBounds(RIOJA_VIEW, { padding: pad, duration: ready.current ? 400 : 0 });
+      const town = props.initialMunicipio ? municipalityFrame(townProps.current.municipio) : null;
+      if (town) focusMunicipio(m, town, !matchMedia("(min-width: 900px)").matches, townProps.current.bottom);
+      else m.fitBounds(RIOJA_VIEW, { padding: pad, duration: ready.current ? 400 : 0 });
     }
   };
 
   useEffect(() => {
     if (!el.current) return;
     let m: MLMap;
+    const initialFrame = props.initialMunicipio && !props.selected ? municipalityFrame(props.initialMunicipio) : null;
     try {
       m = new maplibregl.Map({
         container: el.current,
         style: STYLE,
-        bounds: RIOJA_VIEW,
-        fitBoundsOptions: { padding: mapPadding(el.current.clientWidth) },
+        ...(initialFrame
+          ? initialFrame.kind === "point"
+            ? { center: initialFrame.center, zoom: initialFrame.zoom }
+            : { bounds: initialFrame.bounds, fitBoundsOptions: { padding: 60, maxZoom: initialFrame.maxZoom } }
+          : { bounds: RIOJA_VIEW, fitBoundsOptions: { padding: mapPadding(el.current.clientWidth) } }),
         // Límites duros (MapLibre no tiene maxBoundsViscosity; equivale a 1):
         // en horizontal/escritorio, MAX_BOUNDS; en vertical, el mínimo para encajar La Rioja.
         maxBounds: maxBoundsForViewport(el.current.clientWidth, el.current.clientHeight, mapPadding(el.current.clientWidth)),
@@ -194,6 +223,18 @@ export function MapView(props: {
       localizeLabels(m, langRef.current);
       document.body.dataset.mapReady = "1";
     });
+    if (initialFrame) {
+      let interacted = false;
+      const onUserMove = (e: { originalEvent?: unknown }) => { if (e.originalEvent) interacted = true; };
+      m.on("movestart", onUserMove);
+      m.once("load", () => {
+        if (interacted || selectedRef.current) return;
+        const current = municipalityFrame(townProps.current.municipio);
+        if (!current) return;
+        m.resize();
+        focusMunicipio(m, current, !matchMedia("(min-width: 900px)").matches, townProps.current.bottom);
+      });
+    }
     let last: LngBounds = maxBoundsForViewport(m.getContainer().clientWidth, m.getContainer().clientHeight);
     const onSize = () => {
       m.resize();

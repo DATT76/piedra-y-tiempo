@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { MapView } from "./MapView";
 import { Ficha } from "./Ficha";
 import { NavOverlay } from "./Directions";
@@ -7,6 +7,8 @@ import { Credits } from "./Credits";
 import { Cover } from "./Cover";
 import { Guide } from "./Guide";
 import { inRioja } from "./geo";
+import { municipioFromSearch, resolveMunicipio } from "./municipio";
+import { slugify } from "./slug";
 import { REGIONS, regionBounds, regionName } from "./regions";
 import { navigate, parseLocation, urlFor, type Route } from "./urls";
 import {
@@ -44,12 +46,22 @@ function loadFavs(): Set<string> {
 
 const CENTURIES = Array.from({ length: 14 }, (_, i) => i + 5);
 
+function linkedMunicipio(): string {
+  if (TARGET !== "web" || parseLocation().route.kind !== "home") return "";
+  return municipioFromSearch(location.search);
+}
+
 export function App() {
   const [lang, setLang] = useState<Lang>(() => parseLocation().lang ?? detectLang());
   const [route, setRoute] = useState<Route>(() => parseLocation().route);
-  const [filters, setFilters] = useState<Filters>(EMPTY);
+  const [initialMunicipio] = useState(linkedMunicipio);
+  const [filters, setFilters] = useState<Filters>(() => {
+    const municipio = linkedMunicipio();
+    return municipio ? { ...EMPTY, municipio } : EMPTY;
+  });
   const [showFilters, setShowFilters] = useState(false);
   const [panel, setPanel] = useState(() => {
+    if (linkedMunicipio() && !matchMedia("(min-width: 900px)").matches) return false;
     const saved = store.get("pyt-panel");
     if (saved === "0") return false;
     if (saved === "1") return true;
@@ -61,7 +73,7 @@ export function App() {
   const [geoMsg, setGeoMsg] = useState<string | null>(null);
   // Portada: completa la primera vez, destello breve después; nada si se abre un enlace directo a una ficha.
   const [cover, setCover] = useState<null | "full" | "brief">(() =>
-    parseLocation().route.kind !== "home" ? null : store.get("pyt-cover") ? "brief" : "full",
+    parseLocation().route.kind !== "home" || linkedMunicipio() ? null : store.get("pyt-cover") ? "brief" : "full",
   );
   const [guide, setGuide] = useState(false);
   const [wide, setWide] = useState(() => matchMedia("(min-width: 900px)").matches);
@@ -71,6 +83,13 @@ export function App() {
       const loc = parseLocation();
       setRoute(loc.route);
       if (loc.lang) setLang(loc.lang);
+      if (TARGET === "web") {
+        const params = new URLSearchParams(location.search);
+        if (params.has("municipio")) {
+          const municipio = resolveMunicipio(params.get("municipio"));
+          if (municipio) setFilters((f) => f.municipio === municipio ? f : { ...f, municipio });
+        }
+      }
     };
     window.addEventListener("hashchange", on);
     window.addEventListener("popstate", on);
@@ -94,6 +113,19 @@ export function App() {
       document.title = p ? `${p.n} – ${p.m} | Piedra y Tiempo` : INITIAL_TITLE;
     } else document.title = INITIAL_TITLE;
   }, [route, lang]);
+  // Mantener la URL del enlace municipal al día para que recargar o volver no restaure un filtro quitado.
+  const previousMunicipio = useRef(filters.municipio);
+  useEffect(() => {
+    if (TARGET !== "web" || !initialMunicipio) return;
+    if (previousMunicipio.current === filters.municipio) return;
+    previousMunicipio.current = filters.municipio;
+    const params = new URLSearchParams(location.search);
+    if (filters.municipio) params.set("municipio", slugify(filters.municipio));
+    else params.delete("municipio");
+    const search = params.toString();
+    history.replaceState(history.state, "", location.pathname + (search ? "?" + search : "") + location.hash);
+  }, [filters.municipio, initialMunicipio]);
+
   useEffect(() => {
     localStorage.setItem("pyt-lang", lang);
     document.documentElement.lang = lang;
@@ -325,6 +357,8 @@ export function App() {
       <MapView
         pieces={filtered}
         selected={selected}
+        initialMunicipio={initialMunicipio}
+        municipio={filters.municipio}
         areaKey={[filters.q.trim(), filters.comarca, filters.municipio, filters.region].filter(Boolean).join("|")}
         regionsOn={regionsOn}
         onToggleRegions={setRegionsOn}
@@ -342,6 +376,15 @@ export function App() {
         padding={{ left: wide && panelOpen ? 420 : 0, bottom: wide || !panelOpen ? 0 : Math.round(window.innerHeight * 0.7) }}
         panelOpen={panelOpen}
       />
+
+      {filters.municipio && route.kind === "home" && (wide || !panelOpen) && (
+        <div className="town-filter" data-testid="town-filter">
+          <b>{filters.municipio}</b>
+          <button type="button" onClick={() => set("municipio", "")}>
+            <span aria-hidden="true">×</span> {({ es: "Quitar filtro", en: "Remove filter", fr: "Retirer le filtre" })[lang]}
+          </button>
+        </div>
+      )}
 
       <NavOverlay lang={lang} dir={dir} />
 
@@ -378,12 +421,26 @@ export function App() {
               <span data-testid="count">{tr(lang, "results", { n: filtered.length })}</span>
               <button className={`btn ghost ${userPos ? "on" : ""}`} onClick={locate}>◎ {tr(lang, userPos ? "nearOff" : "near")}</button>
             </div>
+            {filters.municipio && !wide && (
+              <div className="town-filter-inline">
+                <b>{filters.municipio}</b>
+                <button type="button" className="btn ghost" onClick={() => set("municipio", "")}>
+                  × {({ es: "Quitar filtro", en: "Remove filter", fr: "Retirer le filtre" })[lang]}
+                </button>
+              </div>
+            )}
             {geoMsg && <p className="muted small">{geoMsg}</p>}
             {showFilters && filterPanel}
             <ul className="results">
               {sorted.slice(0, 300).map(({ p, d }) => (
                 <li key={p.id}>
-                  <a href={`#/p/${encodeURIComponent(p.id)}`}>
+                  <a href={`#/p/${encodeURIComponent(p.id)}`} onClick={(e) => {
+                    // La base de la página haría perder el parámetro municipal del enlace relativo.
+                    if (TARGET !== "web" || !filters.municipio || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+                    e.preventDefault();
+                    setPanel(true);
+                    go({ kind: "piece", id: p.id });
+                  }}>
                     <i className="dot" style={{ background: GROUP_COLORS[TIPOS[p.t]?.group ?? "civil"] }} />
                     <span className="r-main">
                       <b>{name(p, lang)}</b>

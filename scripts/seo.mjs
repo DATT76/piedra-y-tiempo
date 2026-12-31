@@ -209,7 +209,7 @@ const H = {
   type: { es: (pl) => `${pl} de La Rioja`, en: (pl) => `${pl} in La Rioja`, fr: (pl) => `${pl} de La Rioja` },
   town: { es: (m) => `Patrimonio en ${m}`, en: (m) => `Heritage in ${m}`, fr: (m) => `Patrimoine à ${m}` },
 };
-const mapBtn = (lang) => `<p><a class="btn" href="${href(lang === "es" ? "" : lang + "/")}">${T[lang].map}</a></p>`;
+const mapBtn = (lang, municipio = "") => `<p><a class="btn" href="${href(lang === "es" ? "" : lang + "/")}${municipio ? "?municipio=" + encodeURIComponent(slugify(municipio)) : ""}">${T[lang].map}</a></p>`;
 const crumbLd = (lang, items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) });
 
 // Hub
@@ -266,7 +266,7 @@ for (const m of towns) {
     }[lang], 158);
     const head = headBlock({ lang, title, desc, canonical: alts[lang], alts, jsonld: [crumbLd(lang, [["Piedra y Tiempo", abs(lang === "es" ? "" : lang + "/")], [t.hub, abs(relHub(lang))], [m, alts[lang]]])], css: CSS });
     const main = `<nav class="bc"><a href="${href(lang === "es" ? "" : lang + "/")}">Piedra y Tiempo</a> › <a href="${href(relHub(lang))}">${t.hub}</a> › ${esc(m)}</nav>
-<h1>${esc(h1)}</h1><p>${esc(desc)}</p>${mapBtn(lang)}
+<h1>${esc(h1)}</h1><p>${esc(desc)}</p>${mapBtn(lang, m)}
 <ul>${list.map((q) => li(relPlace(lang, q), q.n, ` <small>(${esc(tipoName(q, lang))})</small>`)).join("")}</ul>${langSwitch(alts, lang)}`;
     write(relTown(lang, m), staticPage({ lang, head, main })); nIndex++;
   }
