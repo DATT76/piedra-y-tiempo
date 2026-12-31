@@ -148,7 +148,7 @@ for (const p of PIECES) {
     const alt = t.photoAlt(p, p.m);
     const psrc = (ph) => (ph.loc ? BASE + ph.th.replace(/^\//, "") : thumbAt(ph.th, 960));
     const pimg = (ph) => (ph.loc ? SITE + ph.th.replace(/^\//, "") : ph.th);
-    const credit = (ph) => ph.loc ? esc(tr(lang, "photoCourtesy")) : `${tr(lang, "photoBy")}: ${esc(ph.a || "—")} · ${ph.licu ? `<a href="${esc(ph.licu)}" rel="noopener">${esc(ph.lic)}</a>` : esc(ph.lic)}${ph.page ? ` · <a href="${esc(ph.page)}" rel="noopener">Wikimedia Commons</a>` : ""}`;
+    const credit = (ph) => ph.loc ? esc(tr(lang, "photoCourtesy")) : `${tr(lang, "photoBy")}: ${esc(ph.a || "—")} · ${ph.licu ? `<a href="${esc(ph.licu)}" rel="noopener">${esc(ph.lic)}</a>` : esc(ph.lic)}${ph.page ? ` · <a href="${esc(ph.page)}" rel="noopener">${String(ph.page).startsWith("https://www.flickr.com/") ? "Flickr" : "Wikimedia Commons"}</a>` : ""}`;
     const fig = (ph) => `<figure><img src="${esc(psrc(ph))}" alt="${esc(alt)}" width="960" height="720" style="max-width:100%;height:auto" referrerpolicy="no-referrer" /><figcaption>${credit(ph)}</figcaption></figure>`;
     const phCredit = p.ph ? [p.ph, ...(p.gal || [])].map(fig).join("\n") : "";
     const image = p.ph ? pimg(p.ph) : OG_IMAGE;

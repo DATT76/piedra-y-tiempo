@@ -19,7 +19,7 @@ function PhotoCredit({ ph, lang }: { ph: Photo; lang: Lang }) {
       {ph.page && (
         <>
           {" · "}
-          <a href={ph.page} onClick={ext(ph.page)}>Wikimedia Commons</a>
+          <a href={ph.page} onClick={ext(ph.page)}>{ph.page.startsWith("https://www.flickr.com/") ? "Flickr" : "Wikimedia Commons"}</a>
         </>
       )}
     </>
