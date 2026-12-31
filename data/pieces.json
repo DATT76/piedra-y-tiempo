@@ -12598,6 +12598,12 @@
     "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
     "uso": "datación/estilo",
     "confianza": "alta"
+   },
+   {
+    "fuente": "Consejo Regulador DOCa Rioja",
+    "id": null,
+    "url": "https://riojawine.com/es/visita-rioja/municipios/canillas-de-rio-tuerto/",
+    "licencia": "fuente consultada (solo dato factual)"
    }
   ],
   "foto": {
@@ -12613,6 +12619,11 @@
   "por_revisar": false,
   "motivo": null,
   "ruinas": false,
+  "segun": {
+   "es": "Los orígenes del monasterio se remontan a 1170, cuando el conde y su esposa donaron tierras en Cañas y Canillas, junto con una viña de Troncillo, a las monjas del monasterio de Ayueles, lo que permitió establecer en Cañas una abadía cisterciense (Consejo Regulador DOCa Rioja). Según algunas fuentes, los donantes fueron Lope Díaz de Haro y Aldonza Rodríguez (Wikipedia); según otras, la esposa se llamaba Aldonza Ruiz de Castro (Consejo Regulador DOCa Rioja). Conserva vestigios románicos; la iglesia es del siglo XIII y su nave se amplió en el siglo XVI. El claustro data de los siglos XVII y XVIII y la portada, del siglo XVIII.",
+   "en": "The monastery’s origins go back to 1170, when the count and his wife donated land in Cañas and Canillas, together with a vineyard at Troncillo, to the nuns of the monastery of Ayueles, enabling a Cistercian abbey to be established in Cañas (Consejo Regulador DOCa Rioja). According to some sources, the donors were Lope Díaz de Haro and Aldonza Rodríguez (Wikipedia); according to others, the wife’s name was Aldonza Ruiz de Castro (Consejo Regulador DOCa Rioja). Romanesque remains survive; the church dates from the 13th century and its nave was extended in the 16th century. The cloister dates from the 17th and 18th centuries, and the doorway from the 18th century.",
+   "fr": "Les origines du monastère remontent à 1170, lorsque le comte et son épouse donnèrent des terres à Cañas et à Canillas, ainsi qu’une vigne à Troncillo, aux moniales du monastère de Ayueles, ce qui permit d’établir à Cañas une abbaye cistercienne (Consejo Regulador DOCa Rioja). Selon certaines sources, les donateurs étaient Lope Díaz de Haro et Aldonza Rodríguez (Wikipédia) ; selon d’autres, l’épouse s’appelait Aldonza Ruiz de Castro (Consejo Regulador DOCa Rioja). Il conserve des vestiges romans ; l’église date du XIIIe siècle et sa nef fut agrandie au XVIe siècle. Le cloître date des XVIIe et XVIIIe siècles et le portail du XVIIIe siècle."
+  },
   "datacion": {
    "siglos": [
     13,
@@ -25727,8 +25738,25 @@
     "id": null,
     "url": "https://porlarioja.blogspot.com/2021/02/leiva.html",
     "licencia": "fuente consultada (solo dato factual, coordenadas)"
+   },
+   {
+    "fuente": "Consejo Regulador DOCa Rioja",
+    "id": null,
+    "url": "https://riojawine.com/es/visita-rioja/municipios/leiva/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Leiva_(La_Rioja)",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
    }
   ],
+  "segun": {
+   "es": "Puente sobre el río Tirón en Leiva, del que solo queda a la vista uno de sus tres ojos. Según algunas fuentes, es un puente de sillería de arenisca trazado en 1758 (blog Por La Rioja); según otras, es un puente románico del siglo XIII, con influencia gótica, construido sobre una variante de una vía romana (Wikipedia; el Consejo Regulador DOCa Rioja también lo describe como románico). Fue restaurado en 1991. En proceso de estudio: la relación entre ambas cronologías.",
+   "en": "Bridge over the river Tirón in Leiva, of whose three arches only one remains visible. According to some sources, it is an ashlar sandstone bridge designed in 1758 (Por La Rioja blog); according to others, it is a 13th-century Romanesque bridge with Gothic influence, built on a branch of a Roman road (Wikipedia; the Consejo Regulador DOCa Rioja also describes it as Romanesque). It was restored in 1991. Under study: the relationship between these two chronologies.",
+   "fr": "Pont sur le Tirón à Leiva, dont une seule des trois arches reste visible. Selon certaines sources, il s’agit d’un pont en pierre de grès conçu en 1758 (blog Por La Rioja) ; selon d’autres, d’un pont roman du XIIIe siècle, d’influence gothique, construit sur une variante d’une voie romaine (Wikipédia ; le Consejo Regulador DOCa Rioja le décrit également comme roman). Il fut restauré en 1991. En cours d’étude : le lien entre ces deux chronologies."
+  },
   "datacion": {
    "siglos": [
     18
@@ -29477,12 +29505,23 @@
     "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)",
     "uso": "datación/estilo",
     "confianza": "media"
+   },
+   {
+    "fuente": "Consejo Regulador DOCa Rioja",
+    "id": null,
+    "url": "https://riojawine.com/es/visita-rioja/municipios/muro-de-aguas/",
+    "licencia": "fuente consultada (solo dato factual)"
    }
   ],
   "foto": null,
   "por_revisar": true,
   "motivo": "siglo documentado (media); estilo sin fuente",
-  "ruinas": false,
+  "ruinas": true,
+  "segun": {
+   "es": "Restos de la antigua iglesia de Santa María, construida en el siglo XVI en el lugar del castillo, cuya torre de planta pentagonal se reutilizó para el templo. Dejó de mantenerse tras la construcción de la iglesia de Nuestra Señora de la Asunción en el siglo XVIII y hoy está en ruinas. Los habitantes de Muro de Aguas la conocen como el «castillo». Posteriormente se realizaron labores de consolidación, y sus restos se conservan y se pueden visitar.",
+   "en": "Remains of the former church of Santa María, built in the 16th century on the site of the castle, whose pentagonal tower was reused for the church. Maintenance ceased after the construction of the church of Nuestra Señora de la Asunción in the 18th century, and it is now in ruins. The inhabitants of Muro de Aguas know it as the “castle”. Consolidation work was subsequently carried out, and its remains are preserved and can be visited.",
+   "fr": "Vestiges de l’ancienne église de Santa María, construite au XVIe siècle à l’emplacement du château, dont la tour de plan pentagonal fut réutilisée pour l’église. Elle cessa d’être entretenue après la construction de l’église de Nuestra Señora de la Asunción au XVIIIe siècle et se trouve aujourd’hui en ruine. Les habitants de Muro de Aguas la connaissent sous le nom de « château ». Des travaux de consolidation ont ensuite été réalisés ; ses vestiges sont conservés et peuvent être visités."
+  },
   "datacion": {
    "siglos": [
     16
@@ -29536,6 +29575,18 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "media"
+   },
+   {
+    "fuente": "Consejo Regulador DOCa Rioja",
+    "id": null,
+    "url": "https://riojawine.com/es/visita-rioja/municipios/muro-de-aguas/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Wikipedia (es)",
+    "id": null,
+    "url": "https://es.wikipedia.org/wiki/Muro_de_Aguas",
+    "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
    }
   ],
   "foto": {
@@ -29551,6 +29602,11 @@
   "por_revisar": true,
   "motivo": "siglo documentado (media); estilo sin fuente",
   "ruinas": false,
+  "segun": {
+   "es": "Crucero situado a la salida de Muro de Aguas hacia Ambas Aguas, dentro de un templete de cuatro arcos de medio punto cubierto por una bóveda de aristas. Una columna corintia de arenisca, sobre tres gradas, sostiene un crucifijo. En el zócalo sur figura la inscripción «P. Sáenz de Muro me hizo. Año 1572». Según algunas fuentes, el crucero es de 1572 y el templete que lo cubre se construyó en 1751-1752 (blog Por La Rioja); según otras, el crucero con su templete se construyó en 1571 y 1572 (Consejo Regulador DOCa Rioja).",
+   "en": "Wayside cross on the road out of Muro de Aguas towards Ambas Aguas, inside a shrine with four round arches covered by a groin vault. A Corinthian sandstone column on three steps supports a crucifix. The southern plinth bears the inscription “P. Sáenz de Muro me hizo. Año 1572”. According to some sources, the cross dates from 1572 and the shrine covering it was built in 1751–1752 (Por La Rioja blog); according to others, the cross and its shrine were built in 1571 and 1572 (Consejo Regulador DOCa Rioja).",
+   "fr": "Croix de chemin située à la sortie de Muro de Aguas en direction d’Ambas Aguas, dans un édicule à quatre arcs en plein cintre couvert d’une voûte d’arêtes. Une colonne corinthienne en grès, posée sur trois marches, soutient un crucifix. Le soubassement sud porte l’inscription « P. Sáenz de Muro me hizo. Año 1572 ». Selon certaines sources, la croix date de 1572 et l’édicule qui la couvre fut construit en 1751-1752 (blog Por La Rioja) ; selon d’autres, la croix et son édicule furent construits en 1571 et 1572 (Consejo Regulador DOCa Rioja)."
+  },
   "datacion": {
    "siglos": [
     16,
@@ -29676,12 +29732,23 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "alta"
+   },
+   {
+    "fuente": "Consejo Regulador DOCa Rioja",
+    "id": null,
+    "url": "https://riojawine.com/es/visita-rioja/municipios/muro-de-aguas/",
+    "licencia": "fuente consultada (solo dato factual)"
    }
   ],
   "foto": null,
   "por_revisar": false,
   "motivo": null,
   "ruinas": false,
+  "segun": {
+   "es": "Ermita barroca de Ambas Aguas, levantada en la década de 1640: las obras comenzaron en 1640 y terminaron en 1643. Está construida con sillería y mampostería encadenada y consta de una sola nave y una cabecera.",
+   "en": "Baroque hermitage in Ambas Aguas, built in the 1640s: work began in 1640 and ended in 1643. It is built of ashlar and rubble stone reinforced with ashlar quoins, and consists of a single nave and a chancel.",
+   "fr": "Ermitage baroque d’Ambas Aguas, élevé dans les années 1640 : les travaux commencèrent en 1640 et s’achevèrent en 1643. Il est construit en pierre de taille et en moellons avec des chaînages en pierre de taille, et comprend une seule nef et un chevet."
+  },
   "datacion": {
    "siglos": [
     17
@@ -29896,12 +29963,23 @@
     "licencia": "fuente consultada (solo dato factual)",
     "uso": "datación/estilo",
     "confianza": "media"
+   },
+   {
+    "fuente": "Consejo Regulador DOCa Rioja",
+    "id": null,
+    "url": "https://riojawine.com/es/visita-rioja/municipios/muro-de-aguas/",
+    "licencia": "fuente consultada (solo dato factual)"
    }
   ],
   "foto": null,
   "por_revisar": false,
   "motivo": null,
   "ruinas": false,
+  "segun": {
+   "es": "Iglesia de San Juan de Ambas Aguas, templo románico del siglo XIII o XIV, que parece ser una reconstrucción de otro anterior también románico. En el siglo XVI se amplió con una cabecera cubierta por una bóveda de cañón.",
+   "en": "Church of San Juan de Ambas Aguas, a Romanesque church of the 13th or 14th century, apparently rebuilt from an earlier Romanesque church. In the 16th century it was extended with a chancel covered by a barrel vault.",
+   "fr": "Église de San Juan de Ambas Aguas, édifice roman du XIIIe ou du XIVe siècle, qui semble être la reconstruction d’une église romane antérieure. Au XVIe siècle, elle fut agrandie par un chevet couvert d’une voûte en berceau."
+  },
   "datacion": {
    "siglos": [
     13,
@@ -30588,6 +30666,12 @@
     "id": null,
     "url": "https://es.wikipedia.org/wiki/Nalda",
     "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
+   },
+   {
+    "fuente": "Consejo Regulador DOCa Rioja",
+    "id": null,
+    "url": "https://riojawine.com/es/visita-rioja/municipios/nalda/",
+    "licencia": "fuente consultada (solo dato factual)"
    }
   ],
   "foto": {
@@ -30604,9 +30688,9 @@
   "motivo": "siglo documentado (media); estilo sin fuente",
   "ruinas": false,
   "segun": {
-   "es": "Castillo situado en la cumbre del cerro de Nalda. En el siglo XII se levantó un primer castillo con muro perimetral y una torre cuadrangular, sobre estructuras anteriores; la primera noticia documental es de 1299. A partir del siglo XIV estuvo vinculado a los Ramírez de Arellano y al Señorío de Cameros. Se reformó entre los siglos XIII y XVII y tuvo obras de mantenimiento en los siglos XVII y XVIII. Se han hallado azulejos policromos del siglo XVI y estucos. Según algunas fuentes, el aljibe del interior es de origen musulmán (Ayuntamiento de Nalda e Islallana); según otras, data del siglo XII (Wikipedia). En los siglos XIX y XX se utilizó como cantera y como era de trilla. Las excavaciones arqueológicas comenzaron en 2012 y posteriormente se recuperó el conjunto.",
-   "en": "Castle on the summit of the hill of Nalda. A first castle with a perimeter wall and a quadrangular tower was built in the 12th century over earlier structures; the first documentary record dates from 1299. From the 14th century it was linked to the Ramírez de Arellano family and the Señorío de Cameros. It was remodelled between the 13th and 17th centuries and underwent maintenance works in the 17th and 18th centuries. Polychrome tiles from the 16th century and stucco have been found. According to some sources, the cistern inside is of Muslim origin (Ayuntamiento de Nalda e Islallana); according to others, it dates from the 12th century (Wikipedia). In the 19th and 20th centuries the castle was used as a quarry and as a threshing floor. Archaeological excavations began in 2012, and the site was subsequently restored.",
-   "fr": "Château situé au sommet de la colline de Nalda. Un premier château, doté d’un mur d’enceinte et d’une tour quadrangulaire, fut construit au XIIe siècle sur des structures antérieures ; la première mention documentaire date de 1299. À partir du XIVe siècle, il fut lié aux Ramírez de Arellano et au Señorío de Cameros. Il fut remanié entre les XIIIe et XVIIe siècles et fit l’objet de travaux d’entretien aux XVIIe et XVIIIe siècles. On y a découvert des carreaux polychromes du XVIe siècle et des stucs. Selon certaines sources, la citerne intérieure serait d’origine musulmane (Ayuntamiento de Nalda e Islallana) ; selon d’autres, elle date du XIIe siècle (Wikipédia). Aux XIXe et XXe siècles, le château servit de carrière et d’aire de battage. Les fouilles archéologiques ont commencé en 2012 et l’ensemble a ensuite été restauré."
+   "es": "Castillo situado en la cumbre del cerro de Nalda. En el siglo XII se levantó un primer castillo con muro perimetral y una torre cuadrangular, sobre estructuras anteriores; la primera noticia documental es de 1299. A partir del siglo XIV estuvo vinculado a los Ramírez de Arellano y al Señorío de Cameros. Se reformó entre los siglos XIII y XVII y tuvo obras de mantenimiento en los siglos XVII y XVIII. Se han hallado azulejos policromos del siglo XVI y estucos. Según algunas fuentes, el aljibe del interior es de origen musulmán (Ayuntamiento de Nalda e Islallana); según otras, data del siglo XII (Wikipedia). Entre los siglos XIV y XVIII el castillo fue el centro administrativo del Señorío de Cameros y quedó abandonado después de que las Cortes de Cádiz abolieran los privilegios nobiliarios en 1811 (Consejo Regulador DOCa Rioja). En los siglos XIX y XX se utilizó como cantera y como era de trilla. Las excavaciones arqueológicas comenzaron en 2012 y posteriormente se recuperó el conjunto.",
+   "en": "Castle on the summit of the hill of Nalda. A first castle with a perimeter wall and a quadrangular tower was built in the 12th century over earlier structures; the first documentary record dates from 1299. From the 14th century it was linked to the Ramírez de Arellano family and the Señorío de Cameros. It was remodelled between the 13th and 17th centuries and underwent maintenance works in the 17th and 18th centuries. Polychrome tiles from the 16th century and stucco have been found. According to some sources, the cistern inside is of Muslim origin (Ayuntamiento de Nalda e Islallana); according to others, it dates from the 12th century (Wikipedia). Between the 14th and 18th centuries, the castle was the administrative centre of the Señorío de Cameros and was abandoned after the Cortes de Cádiz abolished noble privileges in 1811 (Consejo Regulador DOCa Rioja). In the 19th and 20th centuries the castle was used as a quarry and as a threshing floor. Archaeological excavations began in 2012, and the site was subsequently restored.",
+   "fr": "Château situé au sommet de la colline de Nalda. Un premier château, doté d’un mur d’enceinte et d’une tour quadrangulaire, fut construit au XIIe siècle sur des structures antérieures ; la première mention documentaire date de 1299. À partir du XIVe siècle, il fut lié aux Ramírez de Arellano et au Señorío de Cameros. Il fut remanié entre les XIIIe et XVIIe siècles et fit l’objet de travaux d’entretien aux XVIIe et XVIIIe siècles. On y a découvert des carreaux polychromes du XVIe siècle et des stucs. Selon certaines sources, la citerne intérieure serait d’origine musulmane (Ayuntamiento de Nalda e Islallana) ; selon d’autres, elle date du XIIe siècle (Wikipédia). Entre le XIVe et le XVIIIe siècle, le château fut le centre administratif du Señorío de Cameros ; il fut abandonné après l’abolition des privilèges nobiliaires par les Cortes de Cádiz en 1811 (Consejo Regulador DOCa Rioja). Aux XIXe et XXe siècles, le château servit de carrière et d’aire de battage. Les fouilles archéologiques ont commencé en 2012 et l’ensemble a ensuite été restauré."
   },
   "datacion": {
    "siglos": [

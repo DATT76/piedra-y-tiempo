@@ -1,0 +1,132 @@
+{
+  "fecha": "2026-12-31",
+  "fuente": "https://riojawine.com/es/zona-de-produccion/",
+  "lugares": [
+    {
+      "municipio": "Camprovín",
+      "nombre": "Bodegas con calados de Camprovín",
+      "accion": "duda",
+      "fuentes": [
+        "https://riojawine.com/es/visita-rioja/municipios/camprovin/"
+      ],
+      "nota": "En proceso de estudio. Bodegas pequeñas con calados subterráneos para almacenar vino. Sin ubicación precisa ni fecha."
+    },
+    {
+      "municipio": "Ollauri",
+      "nombre": "Barrio de bodegas tradicionales de Ollauri",
+      "accion": "duda",
+      "fuentes": [
+        "https://riojawine.com/es/visita-rioja/municipios/ollauri/"
+      ],
+      "nota": "En proceso de estudio. Situado en la parte alta de la localidad. La fuente indica que hay bodegas muy antiguas, pero que buena parte son del último tercio del siglo XIX. Sin ubicación precisa."
+    },
+    {
+      "municipio": "Quel",
+      "nombre": "Barrio de bodegas de Quel",
+      "accion": "duda",
+      "fuentes": [
+        "https://riojawine.com/es/visita-rioja/municipios/quel/"
+      ],
+      "nota": "En proceso de estudio. Solo se menciona la elaboración tradicional del vino. Sin ubicación precisa ni fecha."
+    },
+    {
+      "municipio": "San Asensio",
+      "nombre": "Barrio de las Bodegas de San Asensio",
+      "accion": "duda",
+      "fuentes": [
+        "https://riojawine.com/es/visita-rioja/municipios/san-asensio/"
+      ],
+      "nota": "En proceso de estudio. La fuente sitúa las primeras bodegas de la localidad entre los siglos XVI y XVIII sin atribuir esa fecha a bodegas concretas. El museo de La Vista ocupa un edificio rehabilitado en este barrio. Sin ubicación precisa."
+    },
+    {
+      "municipio": "Tudelilla",
+      "nombre": "Barrio de bodegas y calados de Tudelilla",
+      "accion": "duda",
+      "fuentes": [
+        "https://riojawine.com/es/visita-rioja/municipios/tudelilla/"
+      ],
+      "nota": "En proceso de estudio. Conjunto tradicional mencionado sin ubicación precisa ni fecha."
+    },
+    {
+      "municipio": "Anguciana",
+      "nombre": "Calle de bodegas de Anguciana",
+      "accion": "duda",
+      "fuentes": [
+        "https://riojawine.com/es/visita-rioja/municipios/anguciana/"
+      ],
+      "nota": "En proceso de estudio. Mención genérica, sin ubicación precisa ni fecha."
+    },
+    {
+      "municipio": "San Vicente de la Sonsierra",
+      "nombre": "Lagares, prensas rupestres y guardaviñas de San Vicente de la Sonsierra",
+      "accion": "duda",
+      "fuentes": [
+        "https://riojawine.com/es/visita-rioja/municipios/san-vicente-de-la-sonsierra/"
+      ],
+      "nota": "En proceso de estudio. Elementos distribuidos por la localidad, sin ubicación precisa ni fecha."
+    },
+    {
+      "municipio": "Grávalos",
+      "nombre": "Nevera de Grávalos",
+      "accion": "duda",
+      "fuentes": [
+        "https://riojawine.com/es/visita-rioja/municipios/gravalos/"
+      ],
+      "nota": "En proceso de estudio. La DOCa Rioja la califica de medieval. Sin ubicación precisa ni segunda fuente."
+    },
+    {
+      "municipio": "Grávalos",
+      "nombre": "Fuente sulfurosa de Grávalos",
+      "accion": "duda",
+      "fuentes": [
+        "https://riojawine.com/es/visita-rioja/municipios/gravalos/"
+      ],
+      "nota": "En proceso de estudio. La DOCa Rioja indica que funciona al menos desde el siglo XVI y como balneario al menos desde 1843. Sin ubicación precisa ni segunda fuente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Monasterio de Cenicero (siglo X)",
+      "accion": "duda",
+      "fuentes": [
+        "https://riojawine.com/es/visita-rioja/municipios/cenicero/"
+      ],
+      "nota": "En proceso de estudio. La DOCa Rioja indica que el obispo Teodomiro construyó un monasterio en 923. Sin ubicación precisa ni segunda fuente."
+    },
+    {
+      "municipio": "Sojuela",
+      "nombre": "Monasterio de San Julián de Sojuela",
+      "accion": "duda",
+      "fuentes": [
+        "https://riojawine.com/es/visita-rioja/municipios/sojuela/"
+      ],
+      "nota": "En proceso de estudio. La DOCa Rioja sitúa su restauración a finales del siglo X. Sin ubicación precisa ni segunda fuente."
+    },
+    {
+      "municipio": "Cuzcurrita de Río Tirón",
+      "nombre": "Muralla de Cuzcurrita de Río Tirón",
+      "accion": "duda",
+      "fuentes": [
+        "https://riojawine.com/es/visita-rioja/municipios/cuzcurrita-de-rio-tiron/"
+      ],
+      "nota": "En proceso de estudio. Muralla antigua mencionada sin ubicación precisa ni fecha."
+    },
+    {
+      "municipio": "Briones",
+      "nombre": "La Casona de Briones",
+      "accion": "duda",
+      "fuentes": [
+        "https://riojawine.com/es/visita-rioja/municipios/briones/"
+      ],
+      "nota": "En proceso de estudio. La DOCa Rioja le atribuye 500 años y la presenta como el edificio civil más antiguo de La Rioja. No se ha identificado con ninguna ficha existente; falta ubicación precisa."
+    },
+    {
+      "municipio": "Muro de Aguas",
+      "nombre": "Iglesia parroquial de San Baudilio",
+      "accion": "duda",
+      "fuentes": [
+        "https://riojawine.com/es/visita-rioja/municipios/muro-de-aguas/"
+      ],
+      "nota": "En proceso de estudio. La DOCa Rioja la describe como románica del siglo XII, con bóveda de cañón del siglo XIV. No coincide por nombre con las fichas actuales del municipio; falta confirmar identificación y ubicación."
+    }
+  ]
+}
