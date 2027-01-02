@@ -1,11 +1,11 @@
 # Estadísticas
 
-Total: 761
+Total: 762
 
 ## Tipo
 - iglesia: 242
 - ermita: 206
-- casa_senorial: 77
+- casa_senorial: 78
 - palacio: 62
 - puente: 40
 - cruz_rollo: 33
@@ -47,13 +47,13 @@ Total: 761
 - s. 13: 64
 - s. 14: 46
 - s. 15: 83
-- s. 16: 316
+- s. 16: 317
 - s. 17: 248
 - s. 18: 309
 
 ## Comarca (aprox.)
 - Logroño: 151
-- Haro: 135
+- Haro: 136
 - Arnedo: 76
 - Camero Nuevo: 68
 - Anguiano: 68
@@ -66,13 +66,13 @@ Total: 761
 - Alfaro: 12
 
 ## Protección
-- ninguna: 620
+- ninguna: 621
 - BIC: 141
 
-Con foto: 186 · por_revisar: 524 · municipios con piezas: 170/174 · nombre EN: 0 · nombre FR: 0
+Con foto: 187 · por_revisar: 525 · municipios con piezas: 170/174 · nombre EN: 0 · nombre FR: 0
 
 ## Licencias de foto
-- CC BY-SA 4.0: 95
+- CC BY-SA 4.0: 96
 - CC0: 36
 - CC BY-SA 3.0: 19
 - CC BY 2.5: 14
@@ -84,6 +84,6 @@ Con foto: 186 · por_revisar: 524 · municipios con piezas: 170/174 · nombre EN
 - CC BY 4.0: 1
 
 ## Enriquecimiento (consulta individual)
-- piezas con datación consultada una a una: 734 (confianza: media 484, alta 208, baja 42)
-- con siglo y estilo: 239 · solo siglo: 489 · sin siglo: 33
+- piezas con datación consultada una a una: 735 (confianza: media 485, alta 208, baja 42)
+- con siglo y estilo: 239 · solo siglo: 490 · sin siglo: 33
 - por_revisar queda activo si falta siglo o estilo documentado, o la confianza es baja

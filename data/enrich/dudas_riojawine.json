@@ -113,11 +113,14 @@
     {
       "municipio": "Briones",
       "nombre": "La Casona de Briones",
-      "accion": "duda",
+      "accion": "resuelta",
       "fuentes": [
-        "https://riojawine.com/es/visita-rioja/municipios/briones/"
+        "https://riojawine.com/es/visita-rioja/municipios/briones/",
+        "https://lospueblosmasbonitosdeespana.org/pueblos/briones/pois/casona-en-la-plaza",
+        "https://www.monumentalnet.org/monumento.php?r=LO-034000100-BRI-CSN-PZA&seo=la-casona-de-la-plaza-briones-la-rioja"
       ],
-      "nota": "En proceso de estudio. La DOCa Rioja le atribuye 500 años y la presenta como el edificio civil más antiguo de La Rioja. No se ha identificado con ninguna ficha existente; falta ubicación precisa."
+      "nota": "Resuelta el 2027-01-02: corresponde a la Casona de la Plaza, en la esquina de la Plaza de España con la calle Bergareche, del siglo XVI. Añadida como ficha nueva.",
+      "id": "casona-de-la-plaza-briones"
     },
     {
       "municipio": "Muro de Aguas",

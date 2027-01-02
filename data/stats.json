@@ -1,5 +1,5 @@
 {
- "total": 761,
+ "total": 762,
  "por_tipo": [
   [
    "iglesia",
@@ -11,7 +11,7 @@
   ],
   [
    "casa_senorial",
-   77
+   78
   ],
   [
    "palacio",
@@ -124,7 +124,7 @@
    1
   ]
  ],
- "sin_estilo": 521,
+ "sin_estilo": 522,
  "por_siglo": [
   [
    5,
@@ -168,7 +168,7 @@
   ],
   [
    16,
-   316
+   317
   ],
   [
    17,
@@ -187,7 +187,7 @@
   ],
   [
    "Haro",
-   135
+   136
   ],
   [
    "Arnedo",
@@ -233,15 +233,15 @@
  "proteccion": [
   [
    "ninguna",
-   620
+   621
   ],
   [
    "BIC",
    141
   ]
  ],
- "con_foto": 186,
- "por_revisar": 524,
+ "con_foto": 187,
+ "por_revisar": 525,
  "municipios_con_piezas": 170,
  "con_en": 0,
  "con_fr": 0,
@@ -327,6 +327,10 @@
    1
   ],
   [
+   "Los Pueblos Más Bonitos de España, Casona en la Plaza",
+   1
+  ],
+  [
    "camprovin.com",
    1
   ],
@@ -394,7 +398,7 @@
  "licencias_foto": [
   [
    "CC BY-SA 4.0",
-   95
+   96
   ],
   [
    "CC0",
@@ -434,11 +438,11 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 734,
+  "con_consulta_individual": 735,
   "confianza": [
    [
     "media",
-    484
+    485
    ],
    [
     "alta",
@@ -450,7 +454,7 @@
    ]
   ],
   "siglo_y_estilo": 239,
-  "solo_siglo": 489,
+  "solo_siglo": 490,
   "sin_siglo": 33
  }
 }

@@ -8651,6 +8651,99 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "id": "casona-de-la-plaza-briones",
+  "nombre": "Casona de la Plaza (Briones)",
+  "nombre_en": null,
+  "nombre_fr": null,
+  "tipo": "casa_senorial",
+  "municipio": "Briones",
+  "comarca": "Haro",
+  "comarca_metodo": "wikipedia",
+  "lat": 42.543639,
+  "lon": -2.785348,
+  "siglos": [
+   16
+  ],
+  "estilos": [],
+  "fecha_fuente": "consulta individual (media): lospueblosmasbonitosdeespana.org, monumentalnet.org, riojawine.com",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "osm": [
+   "way/1575043817"
+  ],
+  "foto": {
+   "commons_archivo": "La casona mas antigua de Briones.jpg",
+   "url_ficha": "https://commons.wikimedia.org/wiki/File:La_casona_mas_antigua_de_Briones.jpg",
+   "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/La_casona_mas_antigua_de_Briones.jpg/1280px-La_casona_mas_antigua_de_Briones.jpg",
+   "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/La_casona_mas_antigua_de_Briones.jpg/1280px-La_casona_mas_antigua_de_Briones.jpg",
+   "autor": "Jl FilpoC",
+   "licencia": "CC BY-SA 4.0",
+   "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "fuente": "Wikimedia Commons",
+   "atribucion_requerida": "true"
+  },
+  "por_revisar": true,
+  "ruinas": false,
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "fuentes": [
+   {
+    "fuente": "Los Pueblos Más Bonitos de España, Casona en la Plaza",
+    "id": null,
+    "url": "https://lospueblosmasbonitosdeespana.org/pueblos/briones/pois/casona-en-la-plaza",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "MonumentalNet, La Casona de la Plaza",
+    "id": null,
+    "url": "https://www.monumentalnet.org/monumento.php?r=LO-034000100-BRI-CSN-PZA&seo=la-casona-de-la-plaza-briones-la-rioja",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "DOCa Rioja, Briones",
+    "id": null,
+    "url": "https://riojawine.com/es/visita-rioja/municipios/briones/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1575043817",
+    "url": "https://www.openstreetmap.org/way/1575043817",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "Wikimedia Commons",
+    "id": null,
+    "url": "https://commons.wikimedia.org/wiki/File:La_casona_mas_antigua_de_Briones.jpg",
+    "licencia": "CC BY-SA 4.0"
+   }
+  ],
+  "segun": {
+   "es": "Casa situada en la esquina de la Plaza de España de Briones con la calle Bergareche. MonumentalNet la fecha en el siglo XVI y la presenta como la casa considerada más antigua de la localidad. La DOCa Rioja y Los Pueblos Más Bonitos de España recogen que se la considera el edificio civil más antiguo de La Rioja. Tiene dos plantas: la inferior es de sillería y la superior, de ladrillo, sobresale sobre vigas de madera con cabezas labradas y puntales de refuerzo. En la fachada principal se abre una puerta de medio punto con un pequeño escudo en la clave.",
+   "en": "House on the corner of Plaza de España and Calle Bergareche in Briones. MonumentalNet dates it to the 16th century and describes it as the house considered the oldest in the town. According to the DOCa Rioja and Los Pueblos Más Bonitos de España, it is considered the oldest civil building in La Rioja. It has two storeys: the lower one is of ashlar, and the upper brick storey projects over wooden beams with carved ends and supporting brackets. The main facade has a round-arched doorway with a small coat of arms on its keystone.",
+   "fr": "Maison située à l’angle de la Plaza de España et de la Calle Bergareche, à Briones. MonumentalNet la date du XVIe siècle et la présente comme la maison considérée comme la plus ancienne de la localité. Selon la DOCa Rioja et Los Pueblos Más Bonitos de España, elle est considérée comme le plus ancien édifice civil de La Rioja. Elle compte deux niveaux : le niveau inférieur est en pierre de taille, et l’étage en brique est en encorbellement sur des poutres en bois aux extrémités sculptées, soutenues par des contre-fiches. La façade principale présente une porte en plein cintre dont la clé porte un petit écu."
+  },
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://lospueblosmasbonitosdeespana.org/pueblos/briones/pois/casona-en-la-plaza",
+    "https://www.monumentalnet.org/monumento.php?r=LO-034000100-BRI-CSN-PZA&seo=la-casona-de-la-plaza-briones-la-rioja",
+    "https://riojawine.com/es/visita-rioja/municipios/briones/"
+   ],
+   "nota": "Cotejo 2027-01-02: MonumentalNet la fecha en el s. XVI. La afirmación de que es el edificio civil más antiguo de La Rioja se recoge como atribución de la DOCa Rioja y Los Pueblos Más Bonitos de España. Coordenadas del edificio según Los Pueblos Más Bonitos de España, coincidentes con OSM way/1575043817."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "Q126498311",
   "nombre": "Castillo de Briones",
   "nombre_en": null,

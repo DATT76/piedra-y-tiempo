@@ -13551,5 +13551,76 @@
         "licencia": "CC BY-SA 4.0 (solo se anota el dato; texto no copiado)"
       }
     ]
+  },
+  {
+    "id": "casona-de-la-plaza-briones",
+    "nombre": "Casona de la Plaza (Briones)",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "casa_senorial",
+    "municipio": "Briones",
+    "comarca": "Haro",
+    "comarca_metodo": "wikipedia",
+    "lat": 42.543639,
+    "lon": -2.785348,
+    "siglos": [
+      16
+    ],
+    "estilos": [],
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "osm": [
+      "way/1575043817"
+    ],
+    "foto": {
+      "commons_archivo": "La casona mas antigua de Briones.jpg",
+      "url_ficha": "https://commons.wikimedia.org/wiki/File:La_casona_mas_antigua_de_Briones.jpg",
+      "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/La_casona_mas_antigua_de_Briones.jpg/1280px-La_casona_mas_antigua_de_Briones.jpg",
+      "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/La_casona_mas_antigua_de_Briones.jpg/1280px-La_casona_mas_antigua_de_Briones.jpg",
+      "autor": "Jl FilpoC",
+      "licencia": "CC BY-SA 4.0",
+      "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "fuente": "Wikimedia Commons",
+      "atribucion_requerida": "true"
+    },
+    "por_revisar": true,
+    "ruinas": false,
+    "motivo": "alta tras revisar las dudas del cotejo con la DOCa Rioja (2027-01-02)",
+    "fuentes": [
+      {
+        "fuente": "Los Pueblos Más Bonitos de España, Casona en la Plaza",
+        "id": null,
+        "url": "https://lospueblosmasbonitosdeespana.org/pueblos/briones/pois/casona-en-la-plaza",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "MonumentalNet, La Casona de la Plaza",
+        "id": null,
+        "url": "https://www.monumentalnet.org/monumento.php?r=LO-034000100-BRI-CSN-PZA&seo=la-casona-de-la-plaza-briones-la-rioja",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "DOCa Rioja, Briones",
+        "id": null,
+        "url": "https://riojawine.com/es/visita-rioja/municipios/briones/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1575043817",
+        "url": "https://www.openstreetmap.org/way/1575043817",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "Wikimedia Commons",
+        "id": null,
+        "url": "https://commons.wikimedia.org/wiki/File:La_casona_mas_antigua_de_Briones.jpg",
+        "licencia": "CC BY-SA 4.0"
+      }
+    ]
   }
 ]
