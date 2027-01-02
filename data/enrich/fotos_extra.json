@@ -2831,5 +2831,16 @@
   "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
   "fuente": "Flickr",
   "atribucion_requerida": "true"
+ },
+ "palacio-ruiz-azcarraga-cenicero": {
+  "commons_archivo": "Cenicero - Palacio de la Calle Victoria.jpg",
+  "url_ficha": "https://commons.wikimedia.org/wiki/File:Cenicero_-_Palacio_de_la_Calle_Victoria.jpg",
+  "url_imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Cenicero_-_Palacio_de_la_Calle_Victoria.jpg/1280px-Cenicero_-_Palacio_de_la_Calle_Victoria.jpg",
+  "url_miniatura_1000": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Cenicero_-_Palacio_de_la_Calle_Victoria.jpg/1280px-Cenicero_-_Palacio_de_la_Calle_Victoria.jpg",
+  "autor": "Zarateman",
+  "licencia": "CC BY-SA 3.0",
+  "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+  "fuente": "Wikimedia Commons",
+  "atribucion_requerida": "true"
  }
 }

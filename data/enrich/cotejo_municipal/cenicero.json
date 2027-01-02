@@ -37,6 +37,81 @@
    "url": "https://porlarioja.blogspot.com/search?q=Cenicero",
    "tipo": "blog Por La Rioja",
    "leida": true
+  },
+  {
+   "url": "https://cenicero.org/historia/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://cenicero.org/historia/siglos-xii-al-xv/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://cenicero.org/historia/siglos-xvi-y-xvii/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://cenicero.org/historia/siglos-xviii-y-xix/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://cenicero.org/arte/arquitectura/arquitectura-gotica/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://cenicero.org/arte/arquitectura/arquitectura-del-s-xvi/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://cenicero.org/arte/arquitectura/arquitectura-de-los-s-xvii-y-xviii/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://cenicero.org/arte/arquitectura/arquitectura-s-xix-y-xx/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://cenicero.org/arte/arquitectura/ermitas/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://cenicero.org/arte/escultura-y-pintura/interior-de-la-iglesia-de-san-martin/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://cenicero.org/arte/escultura-y-pintura/crucero-del-siglo-xvi/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://cenicero.org/arte/escultura-y-pintura/nuestra-senora-del-valle/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://cenicero.org/bibioteca-publica-municipal-las-monjas/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://cenicero.org/rutas/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://cenicero.org/fiestas-tradiciones/",
+   "tipo": "web municipal",
+   "leida": true
   }
  ],
  "lugares": [
@@ -203,5 +278,31 @@
    "ruinas": false
   }
  ],
- "correcciones": []
+ "correcciones": [],
+ "revision_2027_01_02": {
+  "fecha": "2027-01-02",
+  "ampliadas": [
+   "osm-w-95693700",
+   "Q56190049",
+   "Q5836580",
+   "casa-de-las-monjas-cenicero",
+   "palacio-ruiz-azcarraga-cenicero",
+   "palacio-valdeosera-tejada-cenicero"
+  ],
+  "altas": [],
+  "dudas": "data/enrich/dudas_cenicero.json",
+  "descartados": [
+   "Yacimientos de San Justo, Sanchisnal y las Majadas (prehistoria y época prerromana y romana)",
+   "Ayuntamiento actual de 1975",
+   "Nuevo cementerio de 1869",
+   "Puentes del ferrocarril y puente actual del Barranco (siglo XIX)",
+   "Estación de ferrocarril (1863)",
+   "Estatua de la Libertad (1897)",
+   "Monumento a la Vendimia (1982), Monumento a los Héroes (1984), esculturas de 1968 y 1979",
+   "Colegio Público Gregoria Artacho y otras instalaciones contemporáneas",
+   "Rutas por Álava y lugares situados fuera de La Rioja",
+   "Fiestas, gastronomía y datos biográficos sin un monumento identificado de los siglos V–XVIII"
+  ],
+  "nota": "Cotejo completo de las páginas de historia, patrimonio y turismo de cenicero.org."
+ }
 }

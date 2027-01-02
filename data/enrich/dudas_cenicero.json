@@ -1,0 +1,191 @@
+{
+  "fecha": "2027-01-02",
+  "fuente": "https://cenicero.org",
+  "lugares": [
+    {
+      "municipio": "Cenicero",
+      "nombre": "Monasterio de la Virgen María de Cenicero",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/historia/"
+      ],
+      "nota": "En proceso de estudio. El obispo Teodomiro construyó en 923 un monasterio dedicado a la Virgen María. Sin ubicación precisa ni segunda fuente independiente. Ya figuraba como duda en el cotejo con la DOCa Rioja."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Necrópolis medieval de Los Paletones",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/arte/arquitectura/arquitectura-gotica/",
+        "https://cenicero.org/arte/escultura-y-pintura/nuestra-senora-del-valle/"
+      ],
+      "nota": "En proceso de estudio. Enterramientos de lajas de los siglos X y XII, confirmados por https://es.wikipedia.org/wiki/Cenicero_(La_Rioja). Las dos estelas halladas están en el Museo de Nájera. Sin coordenadas precisas verificadas."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Muralla y torreones de Cenicero",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/historia/siglos-xii-al-xv/"
+      ],
+      "nota": "En proceso de estudio. En 1375 Nájera y Cenicero acordaron cercar la localidad con una muralla de seis torreones. Sin ubicación precisa de restos ni segunda fuente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Antiguo hospital de Cenicero",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/historia/siglos-xvi-y-xvii/",
+        "https://cenicero.org/historia/siglos-xviii-y-xix/"
+      ],
+      "nota": "En proceso de estudio. Documentado en 1553 junto al camino de Valdemontán y trasladado después a la calle de El Molino; en 1696 se colocó un cristo sobre su puerta. Sin coordenadas precisas del edificio histórico ni segunda fuente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Ermita de San Cristóbal de Cenicero",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/historia/siglos-xvi-y-xvii/"
+      ],
+      "nota": "En proceso de estudio. Construida en el siglo XVI. La calle y la plaza homónimas de OpenStreetMap no permiten localizar el edificio. Sin segunda fuente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Ermitas de Santa Ana, San Justo y San Roque de Cenicero",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/arte/arquitectura/ermitas/"
+      ],
+      "nota": "En proceso de estudio. En 1601 existían al menos estas tres ermitas. Sin ubicación ni fecha de construcción precisas; no se confunde con la calle San Roque."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Casa Fuerte gótica de la calle Trinquete",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/arte/arquitectura/arquitectura-gotica/"
+      ],
+      "nota": "En proceso de estudio. Edificio gótico de sillería modificado posteriormente. Las fuentes discrepan sobre su dirección: https://castillosnet.org/monumento.php?r=LO-CAS-057&seo=casa-fuerte-de-cenicero-cenicero-la-rioja la sitúa en el n.º 6, mientras que https://www.reskyt.com/es/administracion/cenicero/patrimonio-y-arte/108075/ventana-gotica-y-casa-fuerte-s-xiv/193.html la sitúa en el n.º 3 y la fecha en el siglo XIV. Ubicación exacta pendiente de confirmar."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Casas renacentistas de la calle Trinquete, 12 y 13",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/arte/arquitectura/arquitectura-del-s-xvi/"
+      ],
+      "nota": "En proceso de estudio. OpenStreetMap registra las entradas de los n.º 12 (node/12627315778, 42.4820412, -2.6427277) y 13 (node/12627404712, 42.4820237, -2.6429313). La descripción adicional, https://www.reskyt.com/en/administration/cenicero/-/108075/casas-renacentistas-ss-xv-xvi/197.html, está redactada por la Oficina de Turismo de Cenicero y data las casas entre finales del siglo XV y principios del XVI; no se ha considerado una segunda fuente independiente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Otras casas renacentistas de las calles Victoria, Hortal y Virgen del Valle",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/arte/arquitectura/arquitectura-del-s-xvi/"
+      ],
+      "nota": "En proceso de estudio. Casas de sillería del siglo XVI, muy modificadas, entre ellas las de la calle Real, 15 y 28. No se identifican con precisión todos los edificios; falta segunda fuente independiente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Casa barroca de la calle Trinquete, 8",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/arte/arquitectura/arquitectura-de-los-s-xvii-y-xviii/"
+      ],
+      "nota": "En proceso de estudio. Casa barroca con escudo; OpenStreetMap registra la entrada node/12627509651 (42.4819359, -2.6424291). Sin siglo exacto ni segunda fuente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Balcón barroco de la calle Trinquete, 2",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/arte/arquitectura/arquitectura-de-los-s-xvii-y-xviii/"
+      ],
+      "nota": "En proceso de estudio. Balcón contemporáneo de los palacios del siglo XVIII. OpenStreetMap registra la entrada node/12627509487 (42.4819064, -2.6421901). Falta segunda fuente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Casa de la calle Castejón, 20",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/arte/arquitectura/arquitectura-de-los-s-xvii-y-xviii/"
+      ],
+      "nota": "En proceso de estudio. Casa fechada en 1751. OpenStreetMap registra su ubicación en node/12633754981 (42.4795986, -2.6430862). Falta segunda fuente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Casa de la calle de los Molinos",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/arte/arquitectura/arquitectura-de-los-s-xvii-y-xviii/"
+      ],
+      "nota": "En proceso de estudio. Casa relacionada con el palacio de la calle de la Victoria, 19, mencionada entre la arquitectura del siglo XVIII. Sin número ni segunda fuente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Casas del siglo XVIII de la Plaza de España",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/arte/arquitectura/arquitectura-de-los-s-xvii-y-xviii/"
+      ],
+      "nota": "En proceso de estudio. Dos casas frente al ayuntamiento actual, una de ellas con escudo. Sin números ni segunda fuente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Canal del Najerilla al Ebro",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/historia/siglos-xviii-y-xix/"
+      ],
+      "nota": "En proceso de estudio. Permiso para construirlo concedido en 1771. Sin trazado ni coordenadas precisas y sin segunda fuente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Fuente de la Plaza del Dr. San Martín",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/historia/siglos-xviii-y-xix/"
+      ],
+      "nota": "En proceso de estudio. Construida en 1797. Sin coordenadas precisas verificadas ni segunda fuente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Antiguo puente del Barranco",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/arte/arquitectura/arquitectura-s-xix-y-xx/",
+        "https://cenicero.org/historia/siglos-xviii-y-xix/"
+      ],
+      "nota": "En proceso de estudio. Hubo un puente modesto en los siglos XVII y XVIII, sustituido por el puente del siglo XIX. No consta que se conserven restos del anterior; falta segunda fuente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Puente de Torremontalbo",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/historia/siglos-xviii-y-xix/",
+        "https://cenicero.org/arte/arquitectura/arquitectura-s-xix-y-xx/"
+      ],
+      "nota": "En proceso de estudio. No se ha encontrado una ficha de este puente en la app. Según algunas fuentes, la Real Sociedad construyó el puente de piedra en 1794 (página de historia del Ayuntamiento); según otras, se encargó a Sebastián del Portu en 1717 por acuerdo de Navarrete, Fuenmayor y Cenicero y después lo construyó la Sociedad Económica (página de arquitectura del siglo XIX). En 1873 los carlistas lo quemaron. Sin coordenadas precisas verificadas y sin segunda fuente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Antiguo cementerio junto a la iglesia de San Martín",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/arte/arquitectura/arquitectura-s-xix-y-xx/",
+        "https://cenicero.org/historia/siglos-xviii-y-xix/"
+      ],
+      "nota": "En proceso de estudio. Existía desde el siglo XVI junto al lado norte de la iglesia; el nuevo cementerio se inauguró en 1869. Sin ubicación precisa delimitada ni segunda fuente."
+    },
+    {
+      "municipio": "Cenicero",
+      "nombre": "Bodegas y lagares tradicionales de Cenicero",
+      "accion": "duda",
+      "fuentes": [
+        "https://cenicero.org/arte/arquitectura/arquitectura-de-los-s-xvii-y-xviii/"
+      ],
+      "nota": "En proceso de estudio. Mención genérica a casas con bodega subterránea. Sin edificio, ubicación ni fecha precisos."
+    }
+  ]
+}
