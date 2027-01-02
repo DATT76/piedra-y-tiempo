@@ -13622,5 +13622,93 @@
         "licencia": "CC BY-SA 4.0"
       }
     ]
+  },
+  {
+    "id": "neveras-de-sojuela-moncalvillo",
+    "nombre": "Neveras de Sojuela (Sierra de Moncalvillo)",
+    "nombre_en": null,
+    "nombre_fr": null,
+    "tipo": "edificio_civil",
+    "municipio": "Sojuela",
+    "comarca": "Logroño",
+    "comarca_metodo": "excel_directorio",
+    "lat": 42.335331,
+    "lon": -2.596652,
+    "siglos": [
+      16
+    ],
+    "estilos": [],
+    "fecha_fuente": null,
+    "proteccion": "ninguna",
+    "proteccion_extra": [],
+    "codigo_bic": [],
+    "wikidata": null,
+    "wikipedia_es": null,
+    "osm": [
+      "way/903971766",
+      "way/903971767",
+      "way/1208910361",
+      "way/1349694735"
+    ],
+    "foto": null,
+    "por_revisar": true,
+    "ruinas": false,
+    "motivo": "alta tras el cotejo con la web del Ayuntamiento de Sojuela (2027-01-02)",
+    "fuentes": [
+      {
+        "fuente": "Ayuntamiento de Sojuela",
+        "id": null,
+        "url": "https://sojuela.es/casa-de-la-nieve/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Ayuntamiento de Sojuela",
+        "id": null,
+        "url": "https://sojuela.es/las-neveras/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Ayuntamiento de Sojuela",
+        "id": null,
+        "url": "https://sojuela.es/senderos/",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "Diario La Rioja, En ruta por la historia del hielo (2013)",
+        "id": null,
+        "url": "https://www.larioja.com/v/20130125/sociedad/ruta-historia-hielo-20130125.html",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "COPE Rioja (2024)",
+        "id": null,
+        "url": "https://www.cope.es/emisoras/la-rioja/la-rioja-provincia/logrono/noticias/descubre-tradicion-las-neveras-moncalvillo-tesoros-historicos-mas-alto-rioja-20240126_3113310",
+        "licencia": "fuente consultada (solo dato factual)"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/903971766",
+        "url": "https://www.openstreetmap.org/way/903971766",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/903971767",
+        "url": "https://www.openstreetmap.org/way/903971767",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1208910361",
+        "url": "https://www.openstreetmap.org/way/1208910361",
+        "licencia": "ODbL"
+      },
+      {
+        "fuente": "OpenStreetMap",
+        "id": "way/1349694735",
+        "url": "https://www.openstreetmap.org/way/1349694735",
+        "licencia": "ODbL"
+      }
+    ]
   }
 ]

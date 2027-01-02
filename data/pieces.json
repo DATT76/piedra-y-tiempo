@@ -43811,6 +43811,118 @@
   "estilo_estado": "en_estudio"
  },
  {
+  "id": "neveras-de-sojuela-moncalvillo",
+  "nombre": "Neveras de Sojuela (Sierra de Moncalvillo)",
+  "nombre_en": null,
+  "nombre_fr": null,
+  "tipo": "edificio_civil",
+  "municipio": "Sojuela",
+  "comarca": "Logroño",
+  "comarca_metodo": "excel_directorio",
+  "lat": 42.335331,
+  "lon": -2.596652,
+  "siglos": [
+   16
+  ],
+  "estilos": [],
+  "fecha_fuente": "consulta individual (media): sojuela.es, sojuela.es, sojuela.es",
+  "proteccion": "ninguna",
+  "proteccion_extra": [],
+  "codigo_bic": [],
+  "wikidata": null,
+  "wikipedia_es": null,
+  "osm": [
+   "way/903971766",
+   "way/903971767",
+   "way/1208910361",
+   "way/1349694735"
+  ],
+  "foto": null,
+  "por_revisar": true,
+  "ruinas": false,
+  "motivo": "siglo documentado (media); estilo sin fuente",
+  "fuentes": [
+   {
+    "fuente": "Ayuntamiento de Sojuela",
+    "id": null,
+    "url": "https://sojuela.es/casa-de-la-nieve/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Ayuntamiento de Sojuela",
+    "id": null,
+    "url": "https://sojuela.es/las-neveras/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Ayuntamiento de Sojuela",
+    "id": null,
+    "url": "https://sojuela.es/senderos/",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "Diario La Rioja, En ruta por la historia del hielo (2013)",
+    "id": null,
+    "url": "https://www.larioja.com/v/20130125/sociedad/ruta-historia-hielo-20130125.html",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "COPE Rioja (2024)",
+    "id": null,
+    "url": "https://www.cope.es/emisoras/la-rioja/la-rioja-provincia/logrono/noticias/descubre-tradicion-las-neveras-moncalvillo-tesoros-historicos-mas-alto-rioja-20240126_3113310",
+    "licencia": "fuente consultada (solo dato factual)"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/903971766",
+    "url": "https://www.openstreetmap.org/way/903971766",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/903971767",
+    "url": "https://www.openstreetmap.org/way/903971767",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1208910361",
+    "url": "https://www.openstreetmap.org/way/1208910361",
+    "licencia": "ODbL"
+   },
+   {
+    "fuente": "OpenStreetMap",
+    "id": "way/1349694735",
+    "url": "https://www.openstreetmap.org/way/1349694735",
+    "licencia": "ODbL"
+   }
+  ],
+  "segun": {
+   "es": "Conjunto de pozos de nieve al nordeste de la cumbre de la Sierra de Moncalvillo, en el municipio de Sojuela. Su origen se remonta a finales del siglo XVI. El Ayuntamiento de Sojuela indica que investigaciones recientes los relacionan con los que el Concejo de Logroño mandó construir en 1597 para abastecer a la ciudad; el diario La Rioja fecha esa orden el 27 de enero de 1597. Se conservan cinco pozos troncocónicos revestidos de mampostería en piedra seca, de unos 8 a 10 metros de diámetro y 4 a 5 metros de profundidad. No se conserva la cubierta superior, que se supone semiesférica. La nieve y el hielo se transportaban de noche en animales de carga para conservar alimentos y para usos terapéuticos. Según algunas fuentes, dejaron de utilizarse a finales del siglo XIX (página «Las Neveras» del Ayuntamiento); según otras, funcionaron hasta principios del siglo XX (página «Casa de la Nieve» del Ayuntamiento) o hasta mediados del siglo XX (COPE Rioja). Las cinco neveras y una choza cercana han sido rehabilitadas y forman un ecomuseo etnográfico; el centro de interpretación se inauguró en 2007.",
+   "en": "Group of snow pits northeast of the summit of the Sierra de Moncalvillo, in the municipality of Sojuela. They date from the end of the 16th century. Sojuela Town Council states that recent research links them to the pits that the Council of Logroño ordered to be built in 1597 to supply the city; the newspaper La Rioja dates that order to 27 January 1597. Five truncated-cone pits lined with dry-stone masonry survive, each about 8 to 10 metres in diameter and 4 to 5 metres deep. The upper covering, believed to have been hemispherical, has not survived. Snow and ice were transported at night by pack animals for preserving food and for therapeutic uses. According to some sources, they fell out of use at the end of the 19th century (town council’s “Las Neveras” page); according to others, they operated until the beginning of the 20th century (town council’s “Casa de la Nieve” page) or until the middle of the 20th century (COPE Rioja). The five snow pits and a nearby hut have been restored and form an ethnographic open-air museum; the interpretation centre opened in 2007.",
+   "fr": "Ensemble de glacières situé au nord-est du sommet de la Sierra de Moncalvillo, dans la commune de Sojuela. Leur origine remonte à la fin du XVIe siècle. La mairie de Sojuela indique que des recherches récentes les associent à celles dont le conseil municipal de Logroño ordonna la construction en 1597 pour approvisionner la ville ; le journal La Rioja date cet ordre du 27 janvier 1597. Cinq fosses tronconiques revêtues de maçonnerie en pierre sèche sont conservées ; elles mesurent environ 8 à 10 mètres de diamètre et 4 à 5 mètres de profondeur. La couverture supérieure, supposée hémisphérique, n’a pas subsisté. La neige et la glace étaient transportées de nuit à dos d’animaux pour la conservation des aliments et à des fins thérapeutiques. Selon certaines sources, elles cessèrent d’être utilisées à la fin du XIXe siècle (page « Las Neveras » de la mairie) ; selon d’autres, elles fonctionnèrent jusqu’au début du XXe siècle (page « Casa de la Nieve » de la mairie) ou jusqu’au milieu du XXe siècle (COPE Rioja). Les cinq glacières et une cabane voisine ont été restaurées et forment un écomusée ethnographique ; le centre d’interprétation a été inauguré en 2007."
+  },
+  "datacion": {
+   "siglos": [
+    16
+   ],
+   "estilos": [],
+   "confianza": "media",
+   "fuentes": [
+    "https://sojuela.es/casa-de-la-nieve/",
+    "https://sojuela.es/las-neveras/",
+    "https://sojuela.es/senderos/",
+    "https://www.larioja.com/v/20130125/sociedad/ruta-historia-hielo-20130125.html",
+    "https://www.openstreetmap.org/way/903971766"
+   ],
+   "nota": "Cotejo 2027-01-02: finales del siglo XVI; el diario La Rioja indica que el Concejo de Logroño ordenó construirlas el 27 de enero de 1597. Rehabilitadas antes de la inauguración del centro de interpretación en 2007. Coordenadas: centro de OpenStreetMap way/903971766, uno de los pozos del conjunto."
+  },
+  "estilo_pendiente": true,
+  "duda": null,
+  "siglo_estado": "confirmado",
+  "estilo_estado": "en_estudio"
+ },
+ {
   "id": "osm-w-1462865195",
   "nombre": "Ermita de Santo Tomás",
   "nombre_en": null,

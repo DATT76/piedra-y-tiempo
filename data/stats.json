@@ -1,5 +1,5 @@
 {
- "total": 762,
+ "total": 763,
  "por_tipo": [
   [
    "iglesia",
@@ -39,7 +39,7 @@
   ],
   [
    "edificio_civil",
-   10
+   11
   ],
   [
    "muralla_puerta",
@@ -124,7 +124,7 @@
    1
   ]
  ],
- "sin_estilo": 519,
+ "sin_estilo": 520,
  "por_siglo": [
   [
    5,
@@ -168,7 +168,7 @@
   ],
   [
    16,
-   317
+   318
   ],
   [
    17,
@@ -183,7 +183,7 @@
  "por_comarca": [
   [
    "Logroño",
-   151
+   152
   ],
   [
    "Haro",
@@ -233,7 +233,7 @@
  "proteccion": [
   [
    "ninguna",
-   621
+   622
   ],
   [
    "BIC",
@@ -241,7 +241,7 @@
   ]
  ],
  "con_foto": 188,
- "por_revisar": 522,
+ "por_revisar": 523,
  "municipios_con_piezas": 170,
  "con_en": 0,
  "con_fr": 0,
@@ -387,6 +387,10 @@
    1
   ],
   [
+   "Ayuntamiento de Sojuela",
+   1
+  ],
+  [
    "aytourunuela.larioja.org",
    1
   ],
@@ -438,11 +442,11 @@
   ]
  ],
  "enriquecimiento": {
-  "con_consulta_individual": 735,
+  "con_consulta_individual": 736,
   "confianza": [
    [
     "media",
-    485
+    486
    ],
    [
     "alta",
@@ -454,7 +458,7 @@
    ]
   ],
   "siglo_y_estilo": 242,
-  "solo_siglo": 487,
+  "solo_siglo": 488,
   "sin_siglo": 33
  }
 }

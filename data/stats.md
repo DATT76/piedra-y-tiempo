@@ -1,6 +1,6 @@
 # Estadísticas
 
-Total: 762
+Total: 763
 
 ## Tipo
 - iglesia: 242
@@ -12,7 +12,7 @@ Total: 762
 - castillo: 29
 - monasterio: 17
 - torre: 11
-- edificio_civil: 10
+- edificio_civil: 11
 - muralla_puerta: 9
 - capilla: 6
 - santuario: 6
@@ -47,12 +47,12 @@ Total: 762
 - s. 13: 64
 - s. 14: 46
 - s. 15: 83
-- s. 16: 317
+- s. 16: 318
 - s. 17: 248
 - s. 18: 310
 
 ## Comarca (aprox.)
-- Logroño: 151
+- Logroño: 152
 - Haro: 136
 - Arnedo: 76
 - Camero Nuevo: 68
@@ -66,10 +66,10 @@ Total: 762
 - Alfaro: 12
 
 ## Protección
-- ninguna: 621
+- ninguna: 622
 - BIC: 141
 
-Con foto: 188 · por_revisar: 522 · municipios con piezas: 170/174 · nombre EN: 0 · nombre FR: 0
+Con foto: 188 · por_revisar: 523 · municipios con piezas: 170/174 · nombre EN: 0 · nombre FR: 0
 
 ## Licencias de foto
 - CC BY-SA 4.0: 96
@@ -84,6 +84,6 @@ Con foto: 188 · por_revisar: 522 · municipios con piezas: 170/174 · nombre EN
 - CC BY 4.0: 1
 
 ## Enriquecimiento (consulta individual)
-- piezas con datación consultada una a una: 735 (confianza: media 485, alta 208, baja 42)
-- con siglo y estilo: 242 · solo siglo: 487 · sin siglo: 33
+- piezas con datación consultada una a una: 736 (confianza: media 486, alta 208, baja 42)
+- con siglo y estilo: 242 · solo siglo: 488 · sin siglo: 33
 - por_revisar queda activo si falta siglo o estilo documentado, o la confianza es baja

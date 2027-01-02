@@ -34,6 +34,46 @@
    "tipo": "web municipal",
    "leida": false,
    "nota": "la web no responde desde esta máquina (error TLS); leída con el buscador y el lector web"
+  },
+  {
+   "url": "https://sojuela.es/historia/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://sojuela.es/casa-de-la-nieve/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://sojuela.es/las-neveras/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://sojuela.es/senderos/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://sojuela.es/sendero-de-las-neveras/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://sojuela.es/sendero-del-molinero/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://sojuela.es/14-neveras-de-moncalvillo/",
+   "tipo": "web municipal",
+   "leida": true
+  },
+  {
+   "url": "https://sojuela.es/galerias-fotograficas/",
+   "tipo": "web municipal",
+   "leida": true
   }
  ],
  "lugares": [
@@ -64,5 +104,21 @@
   }
  ],
  "altas": [],
- "correcciones": []
+ "correcciones": [],
+ "revision_2027_01_02": {
+  "fecha": "2027-01-02",
+  "ampliadas": [],
+  "altas": [
+   "neveras-de-sojuela-moncalvillo"
+  ],
+  "dudas": "data/enrich/dudas_sojuela.json",
+  "descartados": [
+   "Centro de interpretación Casa de la Nieve (2007), distinto de las neveras históricas",
+   "Urbanización de Moncalvillo Green Golf y campo de golf",
+   "Olivos centenarios y elementos naturales",
+   "Senderos y rutas deportivas como fichas independientes",
+   "Fiestas, concursos y eventos contemporáneos"
+  ],
+  "nota": "Cotejo de las páginas de historia, patrimonio y turismo de sojuela.es. Iglesia de Santa María del Pópulo: la web solo la nombra, sin datos históricos que permitan ampliar su ficha"
+ }
 }

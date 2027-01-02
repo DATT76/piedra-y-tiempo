@@ -1,0 +1,71 @@
+{
+  "fecha": "2027-01-02",
+  "fuente": "https://sojuela.es",
+  "lugares": [
+    {
+      "municipio": "Sojuela",
+      "nombre": "Monasterio de San Julián de Sojuela",
+      "accion": "duda",
+      "fuentes": [
+        "https://sojuela.es/historia/",
+        "https://sojuela.es/sendero-del-molinero/"
+      ],
+      "nota": "En proceso de estudio. La web municipal habla de las ruinas del monasterio junto al Sendero del Molinero. Según algunas fuentes, el monasterio fue restaurado a finales del siglo X por García III Sánchez de Pamplona (Ayuntamiento de Sojuela); según otras, la memoria de su restauración la redactó García Sánchez II de Pamplona (https://es.wikipedia.org/wiki/Sojuela), que también menciona sepulturas medievales en el lugar. En 1044 se le donaron Medrano y Sojuela. OpenStreetMap solo registra el paraje «San Julián» (node/1243103515, 42.3688289, -2.5606796), sin un edificio que identifique las ruinas."
+    },
+    {
+      "municipio": "Sojuela",
+      "nombre": "Ermita de la Hermedaña",
+      "accion": "duda",
+      "fuentes": [
+        "https://sojuela.es/14-neveras-de-moncalvillo/"
+      ],
+      "nota": "En proceso de estudio. La ruta de BTT solo menciona el camino de la ermita de la Hermedaña. Sin fecha ni coordenadas precisas verificadas y sin segunda fuente."
+    },
+    {
+      "municipio": "Sojuela",
+      "nombre": "Carboneras junto a las Neveras de Sojuela",
+      "accion": "duda",
+      "fuentes": [
+        "https://sojuela.es/las-neveras/"
+      ],
+      "nota": "En proceso de estudio. Restos de carboneras cerca de las neveras. Sin cronología precisa, coordenadas verificadas de cada resto ni segunda fuente."
+    },
+    {
+      "municipio": "Sojuela",
+      "nombre": "Fuente y lavadero de Sojuela",
+      "accion": "duda",
+      "fuentes": [
+        "https://sojuela.es/galerias-fotograficas/"
+      ],
+      "nota": "En proceso de estudio. La galería contiene imágenes tituladas «Fuente y Lavadero», sin indicar la fecha de las construcciones. Ya figuraban como dudas en cotejos anteriores."
+    },
+    {
+      "municipio": "Sojuela",
+      "nombre": "Fuente de María Albelda",
+      "accion": "duda",
+      "fuentes": [
+        "https://sojuela.es/13-ruta-de-las-bodegas/"
+      ],
+      "nota": "En proceso de estudio. Citada únicamente como punto de agua de una ruta. Sin fecha ni coordenadas precisas verificadas."
+    },
+    {
+      "municipio": "Sojuela",
+      "nombre": "Fuente de la Ojosa y fuente del Acebo",
+      "accion": "duda",
+      "fuentes": [
+        "https://sojuela.es/sendero-de-las-neveras/",
+        "https://sojuela.es/sendero-del-molinero/"
+      ],
+      "nota": "En proceso de estudio. Fuentes mencionadas en los senderos, sin fecha ni datos que confirmen que sean construcciones de los siglos V–XVIII."
+    },
+    {
+      "municipio": "Medrano",
+      "nombre": "Barrio de las Bodegas de Medrano",
+      "accion": "duda",
+      "fuentes": [
+        "https://sojuela.es/13-ruta-de-las-bodegas/"
+      ],
+      "nota": "En proceso de estudio. Situado en Medrano (La Rioja), en el recorrido de una ruta. La página no da su fecha; no se ha verificado una ubicación precisa."
+    }
+  ]
+}
